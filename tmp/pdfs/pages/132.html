@@ -1,0 +1,39 @@
+<div data-bbox="118 68 153 85" data-label="Page-Header">§32</div>
+<div data-bbox="308 68 680 85" data-label="Page-Header">Transition to turbulence by period doubling</div>
+<div data-bbox="832 68 873 84" data-label="Page-Header">123</div>
+<div data-bbox="118 93 876 160" data-label="Text">
+<p>not allow all the elements of the 2<sup>m</sup>-cycle described by this mapping to be determined.<sup>†</sup> In reality, the iterated mappings (32.5) are polynomials in <math>x_j^2</math> whose degree is doubled at each iteration. They are complicated functions of <math>x_j</math> with a rapidly increasing number of extrema lying symmetrically about <math>x_j = 0</math> (which also always remains an extremum).</p>
+</div>
+<div data-bbox="118 159 876 274" data-label="Text">
+<p>It is noteworthy that not only the values of <math>\delta</math> and <math>\alpha</math> but also the limiting form of the infinitely iterated mapping are in a certain sense independent of the form of the initial mapping <math>x_{j+1} = f(x_j; \lambda)</math>; it is sufficient that the function <math>f(x; \lambda)</math> of one parameter be smooth with a single quadratic maximum (let this be at <math>x = 0</math>)—it need not even be symmetrical about the maximum at great distances from it. This <i>universality</i> increases considerably the degree of generality of the theory described. The exact formulation of the property is as follows.</p>
+</div>
+<div data-bbox="118 273 876 338" data-label="Text">
+<p>Let us consider the mapping specified by <math>f(x)</math>, i.e. <math>f(x; \lambda)</math> with a particular choice of <math>\lambda</math> (see below), normalized by the condition <math>f(0) = 1</math>. By applying this twice, we get the function <math>f[f(x)]</math>. We change the scale of this function and of <math>x</math> by a factor <math>\alpha_0 = 1/f(1)</math>, obtaining a new function</p>
+</div>
+<div data-bbox="398 348 589 365" data-label="Equation-Block">
+<math display="block">f_1(x) = \alpha_0 f[f(x/\alpha_0)],</math>
+</div>
+<div data-bbox="118 372 876 405" data-label="Text">
+<p>for which again <math>f_1(0) = 1</math>. Repeating this operation, we find a sequence of functions connected by the recurrence formula<sup>‡</sup></p>
+</div>
+<div data-bbox="284 412 876 430" data-label="Equation-Block">
+<math display="block">f_{m+1}(x) = \alpha_m f_m[f_m(x/\alpha_m)] \equiv \hat{T}f_m, \quad \alpha_m = 1/f_m(1). \quad (32.12)</math>
+</div>
+<div data-bbox="118 437 876 487" data-label="Text">
+<p>If this sequence tends, as <math>m \rightarrow \infty</math>, to a definite limiting function <math>f_\infty(x) \equiv g(x)</math>, then the latter must be a “fixed function” of the operator <math>\hat{T}</math> defined in (32.12), i.e. must satisfy the functional relation</p>
+</div>
+<div data-bbox="284 494 876 512" data-label="Equation-Block">
+<math display="block">g(x) = \hat{T}g \equiv \alpha g[g(x/\alpha)], \quad \alpha = 1/g(1), \quad g(0) = 1. \quad (32.13)</math>
+</div>
+<div data-bbox="118 520 876 650" data-label="Text">
+<p>According to the assumed properties of the admissible functions <math>f(x), g(x)</math> must be smooth and have a quadratic extremum at <math>x = 0</math>; the specific form of <math>f(x)</math> has no other influence on equation (32.13) or on the conditions imposed on its solution. We should emphasize that, after the scale transformations used in the derivation (with <math>|\alpha_m| &gt; 1</math>), the solution of the equation is determined for all values of the variable <math>x</math> in it, from <math>-\infty</math> to <math>+\infty</math>, and not only in the range <math>-1 \leq x \leq 1</math>. The function <math>g(x)</math> is necessarily even, since the admissible functions <math>f(x)</math> include even ones, and an even mapping certainly remains even, after any number of iterations.</p>
+</div>
+<div data-bbox="118 650 876 750" data-label="Text">
+<p>Such a solution of equation (32.13) does in fact exist and is unique, although it cannot be derived in an analytical form; it is a function having an infinity of extrema and unlimited in magnitude, the constant <math>\alpha</math> being determined along with <math>g(x)</math>. In practice, it is sufficient to derive the function in the range <math>[-1, 1]</math>, after which it can be continued outside the range by iterating the operation <math>\hat{T}</math>. Note that at each stage of iteration of <math>\hat{T}</math> in (32.12) the values of <math>f_{m+1}(x)</math> in the range <math>[-1, 1]</math> are determined by those of <math>f_m(x)</math> in a part of this range</p>
+</div>
+<div data-bbox="118 802 876 867" data-label="Footnote">
+<p><sup>†</sup> That is, all the 2<sup>m</sup> points <math>x_*^{(1)}, x_*^{(2)}, \dots</math> which change successively into one another (and are periodic) when the mapping (31.5) is iterated, and are fixed (and stable) with respect to the 2<sup>m</sup>-fold iterated mapping. To avoid any doubts, it may be noted that the derivatives <math>dx_{j+2^m}/dx_j</math> are necessarily the same at all points <math>x_*^{(1)}, x_*^{(2)}, \dots</math> (and therefore pass simultaneously through <math>-1</math> at the next bifurcation); we shall not give here the proof of this property (which is evidently necessary).</p>
+</div>
+<div data-bbox="135 864 843 879" data-label="Footnote">
+<p><sup>‡</sup> There is an obvious analogy between this procedure and the one used previously in deriving (32.8).</p>
+</div>

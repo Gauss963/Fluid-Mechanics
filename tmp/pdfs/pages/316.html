@@ -1,0 +1,75 @@
+<div data-bbox="118 67 153 84" data-label="Page-Header">
+<p>§80</p>
+</div>
+<div data-bbox="411 67 577 84" data-label="Page-Header">
+<p><i>Acoustic streaming</i></p>
+</div>
+<div data-bbox="833 67 873 83" data-label="Page-Header">
+<p>307</p>
+</div>
+<div data-bbox="118 91 875 126" data-label="Text">
+<p>In the next approximation, we write <math>\mathbf{v} = \mathbf{v}^{(1)} + \mathbf{v}^{(2)}</math> and obtain for <math>\mathbf{v}^{(2)}</math>, from (80.2), the equation</p>
+</div>
+<div data-bbox="288 121 875 157" data-label="Equation-Block">
+<math display="block">\frac{\partial v^{(2)}}{\partial t} - \mathbf{v} \frac{\partial v^{(2)}}{\partial y^2} = U \frac{\partial U}{\partial x} - v^{(1)} \frac{\partial v^{(1)}}{\partial x} - v^{(1)} \frac{\partial v^{(1)}}{\partial y}. \quad (80.6)</math>
+</div>
+<div data-bbox="118 166 875 231" data-label="Text">
+<p>The right-hand side contains terms with frequencies <math>\omega + \omega = 2\omega</math> and <math>\omega - \omega = 0</math>. The latter give rise to time-independent terms in <math>\mathbf{v}^{(2)}</math>, which are the ones representing the steady flow in question; we shall take <math>\mathbf{v}^{(2)}</math> to mean only this part of the velocity. The corresponding part of the stream function is written as</p>
+</div>
+<div data-bbox="369 237 875 256" data-label="Equation-Block">
+<math display="block">\psi^{(2)} = (v_0^2/c) \sin 2kx \cdot \zeta^{(2)}(y), \quad (80.7)</math>
+</div>
+<div data-bbox="118 263 449 281" data-label="Text">
+<p>and we obtain for <math>\zeta^{(2)}(y)</math> the equation</p>
+</div>
+<div data-bbox="335 286 875 307" data-label="Equation-Block">
+<math display="block">\delta^2 \zeta^{(2)'''} = \frac{1}{2} - \frac{1}{2} |\zeta^{(1)''}|^2 + \frac{1}{2} \operatorname{re} (\zeta^{(1)} \zeta^{(1)''}), \quad (80.8)</math>
+</div>
+<div data-bbox="118 312 579 330" data-label="Text">
+<p>the primes denoting differentiation with respect to <math>y</math>.</p>
+</div>
+<div data-bbox="118 329 875 396" data-label="Text">
+<p>The solution of this equation must satisfy the conditions <math>\zeta^{(2)} = 0</math>, <math>\zeta^{(2)'}(0) = 0</math>, which are equivalent to <math>v^{(2)}_x = v^{(2)}_y = 0</math> on the solid surface. The condition far from this surface can only be that <math>v^{(2)}_x</math> tends to a finite value (not necessarily zero). Substitution of (80.5) in (80.8) and a twofold integration gives the following result for the derivative <math>\zeta^{(2)'}</math>:</p>
+</div>
+<div data-bbox="335 401 819 445" data-label="Equation-Block">
+<math display="block">\begin{aligned} \zeta^{(2)'}(y) &amp;= \frac{3}{8} - \frac{1}{8} e^{-2y/\delta} - e^{-y/\delta} \sin y/\delta - \\ &amp;\quad - \frac{1}{4} e^{-y/\delta} \cos y/\delta + (y/4\delta) e^{-y/\delta} (\cos y/\delta - \sin y/\delta). \end{aligned}</math>
+</div>
+<div data-bbox="118 452 310 469" data-label="Text">
+<p>As <math>y \rightarrow \infty</math>, it tends to</p>
+</div>
+<div data-bbox="429 467 875 485" data-label="Equation-Block">
+<math display="block">\zeta^{(2)'}(\infty) = 3/8, \quad (80.9)</math>
+</div>
+<div data-bbox="118 492 359 509" data-label="Text">
+<p>corresponding to a velocity</p>
+</div>
+<div data-bbox="373 510 875 528" data-label="Equation-Block">
+<math display="block">v^{(2)}_x(\infty) = (3v_0^2/8c) \sin 2kx. \quad (80.10)</math>
+</div>
+<div data-bbox="118 535 875 601" data-label="Text">
+<p>This demonstrates the effect described at the beginning of the section. We see that outside the boundary layer there is (in the second approximation with respect to <math>v_0</math>) a steady flow whose velocity is independent of the viscosity. Its value (80.10) serves as a boundary condition for determining the main acoustic flow (see Problem).†</p>
+</div>
+<div data-bbox="451 627 539 641" data-label="Section-Header">
+<p><b>PROBLEM</b></p>
+</div>
+<div data-bbox="118 651 875 691" data-label="Text">
+<p>Determine the acoustic streaming in the space between two plane-parallel walls (the planes <math>y = 0</math> and <math>y = h</math>), where there is a stationary sound wave (80.3). The distance <math>h</math> between the planes, which acts as the characteristic length <math>l</math>, satisfies the conditions (80.1) (Rayleigh 1883).</p>
+</div>
+<div data-bbox="118 700 875 751" data-label="Text">
+<p><b>SOLUTION.</b> Since the velocity <math>v^{(2)}</math> of the required steady flow is much less than that of sound, the flow may be regarded as incompressible. Moreover, since <math>v_0</math> is assumed infinitesimal in the sound wave (and therefore so is <math>v^{(2)} \sim v_0^2/c</math>), the quadratic terms in the equation of motion may be neglected.† Then equation (15.12) for the stream function reduces to</p>
+</div>
+<div data-bbox="377 744 609 776" data-label="Equation-Block">
+<math display="block">\Delta^2 \psi^{(2)} = \left( \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} \right) \psi^{(2)} = 0</math>
+</div>
+<div data-bbox="133 789 676 805" data-label="Footnote">
+<p>† The transverse velocity corresponding to the longitudinal velocity (80.10) is</p>
+</div>
+<div data-bbox="365 807 623 823" data-label="Equation-Block">
+<math display="block">v^{(2)}_y = -(3v_0^2/4c)y \cos 2kx \ll v^{(2)}_x.</math>
+</div>
+<div data-bbox="118 826 875 854" data-label="Text">
+<p>In solving the problem of flow outside the boundary layer, this arises automatically from the equation of continuity with the boundary condition <math>v^{(2)}_y = 0</math> at <math>y = 0</math>.</p>
+</div>
+<div data-bbox="118 851 875 878" data-label="Footnote">
+<p>† That is, the ratio <math>v_0/c</math> is assumed much smaller than any of the other small parameters of the problem; in particular, <math>v_0/c \ll \delta/h</math>.</p>
+</div>

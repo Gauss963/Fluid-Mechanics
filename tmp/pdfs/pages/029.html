@@ -1,0 +1,57 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">20</div>
+<div data-bbox="445 67 551 83" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="838 67 877 84" data-label="Page-Header">§10</div>
+<div data-bbox="125 92 879 125" data-label="Text">
+<p>theory of functions of a complex variable. † The basis of these methods is as follows. The potential and the stream function are related to the velocity components by ‡</p>
+</div>
+<div data-bbox="287 133 713 150" data-label="Equation-Block">
+<math display="block">v_x = \partial \phi / \partial x = \partial \psi / \partial y, \quad v_y = \partial \phi / \partial y = -\partial \psi / \partial x.</math>
+</div>
+<div data-bbox="125 157 879 191" data-label="Text">
+<p>These relations between the derivatives of <math>\phi</math> and <math>\psi</math>, however, are the same, mathematically, as the well-known Cauchy–Riemann conditions for a complex expression</p>
+</div>
+<div data-bbox="450 198 879 215" data-label="Equation-Block">
+<math display="block">w = \phi + i\psi \quad (10.12)</math>
+</div>
+<div data-bbox="125 223 879 256" data-label="Text">
+<p>to be an analytic function of the complex argument <math>z = x + iy</math>. This means that the function <math>w(z)</math> has at every point a well-defined derivative</p>
+</div>
+<div data-bbox="381 264 879 297" data-label="Equation-Block">
+<math display="block">\frac{dw}{dz} = \frac{\partial \phi}{\partial x} + i \frac{\partial \psi}{\partial x} = v_x - iv_y. \quad (10.13)</math>
+</div>
+<div data-bbox="125 307 879 357" data-label="Text">
+<p>The function <math>w</math> is called the <i>complex potential</i>, and <math>dw/dz</math> the <i>complex velocity</i>. The modulus and argument of the latter give the magnitude <math>v</math> of the velocity and the angle <math>\theta</math> between the direction of the velocity and that of the <math>x</math>-axis:</p>
+</div>
+<div data-bbox="433 363 879 381" data-label="Equation-Block">
+<math display="block">dw/dz = ve^{-i\theta}. \quad (10.14)</math>
+</div>
+<div data-bbox="125 389 879 487" data-label="Text">
+<p>At a solid surface past which the flow takes place, the velocity must be along the tangent. That is, the profile contour of the surface must be a streamline, i.e. <math>\psi = \text{constant}</math> along it; the constant may be taken as zero, and then the problem of flow past a given contour reduces to the determination of an analytic function <math>w(z)</math> which takes real values on the contour. The statement of the problem is more involved when the fluid has a free surface; an example is found in Problem 9.</p>
+</div>
+<div data-bbox="125 487 879 520" data-label="Text">
+<p>The integral of an analytic function round any closed contour <math>C</math> is well known to be equal to <math>2\pi i</math> times the sum of the residues of the function at its simple poles inside <math>C</math>; hence</p>
+</div>
+<div data-bbox="407 526 589 563" data-label="Equation-Block">
+<math display="block">\oint w' dz = 2\pi i \sum_k A_k,</math>
+</div>
+<div data-bbox="125 570 681 589" data-label="Text">
+<p>where <math>A_k</math> are the residues of the complex velocity. We also have</p>
+</div>
+<div data-bbox="313 594 704 675" data-label="Equation-Block">
+<math display="block">\begin{aligned} \oint w' dz &amp;= \oint (v_x - iv_y) (dx + idy) \\ &amp;= \oint (v_x dx + v_y dy) + i \oint (v_x dy - v_y dx). \end{aligned}</math>
+</div>
+<div data-bbox="125 682 879 732" data-label="Text">
+<p>The real part of this expression is just the velocity circulation <math>\Gamma</math> round the contour <math>C</math>. The imaginary part, multiplied by <math>\rho</math>, is the mass flux across <math>C</math>; if there are no sources of fluid within the contour, this flux is zero and we then have simply</p>
+</div>
+<div data-bbox="436 747 879 775" data-label="Equation-Block">
+<math display="block">\Gamma = 2\pi i \sum_k A_k; \quad (10.15)</math>
+</div>
+<div data-bbox="125 782 578 800" data-label="Text">
+<p>all the residues <math>A_k</math> are in this case purely imaginary.</p>
+</div>
+<div data-bbox="125 824 879 852" data-label="Footnote">
+<p>† A more detailed account of these methods and their numerous applications may be found in many books which treat fluid dynamics from a more mathematical standpoint. Here, we shall describe only the basic idea.</p>
+</div>
+<div data-bbox="125 850 879 876" data-label="Footnote">
+<p>‡ The existence of the stream function depends, however, only on the flow's being two-dimensional, not necessarily a potential flow.</p>
+</div>

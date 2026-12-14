@@ -1,0 +1,75 @@
+<div data-bbox="118 68 153 85" data-label="Page-Header">§34</div>
+<div data-bbox="349 67 637 85" data-label="Page-Header">The velocity correlation functions</div>
+<div data-bbox="832 67 872 83" data-label="Page-Header">145</div>
+<div data-bbox="397 96 875 150" data-label="Equation-Block">
+<math display="block">2v \int_0^\infty k^2 E(k, t) dk = \varepsilon. \quad (34.38)</math>
+</div>
+<div data-bbox="118 158 875 209" data-label="Text">
+<p>In the inertial range of wave numbers (<math>1/l \ll k \ll 1/\lambda_0</math>), the spectral functions, like the correlation functions in the coordinate representation, may be regarded as time-independent. According to (33.13), we have in this range</p>
+</div>
+<div data-bbox="403 215 875 232" data-label="Equation-Block">
+<math display="block">E(k) = C_1 \varepsilon^{2/3} k^{-5/3}, \quad (34.39)</math>
+</div>
+<div data-bbox="118 240 875 257" data-label="Text">
+<p>where <math>C_1</math> is a constant coefficient, related to the coefficient <math>C</math> in the correlation function</p>
+</div>
+<div data-bbox="422 264 875 281" data-label="Equation-Block">
+<math display="block">B_{rr}(r) = C(\varepsilon r)^{2/3} \quad (34.40)</math>
+</div>
+<div data-bbox="118 289 873 307" data-label="Text">
+<p>by <math>C_1 = 0.76C</math>; see the Problem. The empirical values are <math>C \cong 2</math>, <math>C_1 \cong 1.5</math>. † Then</p>
+</div>
+<div data-bbox="370 312 621 331" data-label="Equation-Block">
+<math display="block">|B_{rrr}|/B_{rr}^{3/2} = 4/5C^{3/2} \cong 0.3.</math>
+</div>
+<div data-bbox="452 357 540 371" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="118 382 875 409" data-label="Text">
+<p>Relate the coefficients <math>C_1</math> and <math>C</math> in formulae (34.39) and (34.40) for the correlation function and the spectral density of energy in the inertial range.</p>
+</div>
+<div data-bbox="135 419 318 433" data-label="Text">
+<p>SOLUTION. The functions</p>
+</div>
+<div data-bbox="365 437 627 453" data-label="Equation-Block">
+<math display="block">B_{ii}(r) = 2B_{ii}(r) + B_{rr}(r) = (11/3)B_{rr}(r)</math>
+</div>
+<div data-bbox="118 457 243 472" data-label="Text">
+<p>(from (34.6)) and</p>
+</div>
+<div data-bbox="324 475 667 491" data-label="Equation-Block">
+<math display="block">B_{ii}(k) = -2b_{ii}(k) = -4 F^{(2)}(k) = -8\pi^2 E(k)/k^2</math>
+</div>
+<div data-bbox="118 495 452 510" data-label="Text">
+<p>(<math>k \neq 0</math>) are related through the Fourier integral</p>
+</div>
+<div data-bbox="400 513 590 544" data-label="Equation-Block">
+<math display="block">B_{ii}(k) = \int B_{ii}(r) e^{-ik \cdot r} d^3x.</math>
+</div>
+<div data-bbox="118 550 875 602" data-label="Text">
+<p>If the wave number is in the inertial range (<math>1/l \ll k \ll 1/\lambda_0</math>), the oscillatory factor cuts off the integral at an upper limit <math>r \sim 1/k \ll l</math>. At small distances, the integral converges, since <math>B_{ii}(r) \rightarrow 0</math> as <math>r \rightarrow 0</math>. In practice, therefore, the integral is governed by distances that lie in the inertial range (<math>\lambda_0 \ll r \ll l</math>), and we can substitute in it <math>B_{rr}(r)</math> from (34.40), at the same time extending the integration to all space. In the integral</p>
+</div>
+<div data-bbox="414 605 563 636" data-label="Equation-Block">
+<math display="block">I = \int r^{3/2} e^{-ik \cdot r} d^3x,</math>
+</div>
+<div data-bbox="118 644 480 658" data-label="Text">
+<p>we first integrate over the directions of <math>\mathbf{r}</math>, obtaining</p>
+</div>
+<div data-bbox="341 664 650 710" data-label="Equation-Block">
+<math display="block">I = \frac{4\pi}{k} \operatorname{im} \int_0^\infty r^{5/3} e^{ikr} dr = \frac{4\pi}{k^{1/3}} \int_0^\infty \xi^{5/3} e^{i\xi} d\xi.</math>
+</div>
+<div data-bbox="118 714 875 741" data-label="Text">
+<p>The remaining integral is found by rotating the contour of integration in the complex <math>\xi</math>-plane from the right-hand half of the real axis to the upper half of the imaginary axis. The result is</p>
+</div>
+<div data-bbox="421 746 570 774" data-label="Equation-Block">
+<math display="block">I = -\frac{4\pi}{k^{1/3}} \frac{10\pi}{9\Gamma(1/3)}.</math>
+</div>
+<div data-bbox="118 780 436 795" data-label="Text">
+<p>Combining these expressions, we have finally</p>
+</div>
+<div data-bbox="403 800 588 829" data-label="Equation-Block">
+<math display="block">C_1 = \frac{55}{27\Gamma(1/3)} C = 0.76C.</math>
+</div>
+<div data-bbox="118 851 875 879" data-label="Footnote">
+<p>† The majority of the experiments relate to turbulence in the atmosphere or the ocean. The Reynolds numbers in these measurements were as high as <math>3 \times 10^8</math>.</p>
+</div>

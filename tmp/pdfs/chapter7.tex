@@ -1,0 +1,294 @@
+% Source PDF 247
+\chapter{Surface Phenomena}
+\origpage{238}%
+\section{Laplace's formula}
+
+In this chapter we shall study the phenomena which occur near the surface separating two continuous media (in reality, of course, the media are separated by a narrow transitional layer, but this is so thin that it may be regarded as a surface). If the surface of separation is curved, the pressures near it in the two media are different. To determine the pressure difference (called the \emph{surface pressure}), we write down the condition that the two media be in thermodynamic equilibrium together, taking into account the properties of the surface of separation.
+
+Let the surface of separation undergo an infinitesimal displacement. At each point of the undisplaced surface we draw the normal. The length of the segment of the normal lying between the points where it intersects the displaced and undisplaced surfaces is denoted by $\delta\zeta$. Then a volume element between the two surfaces is $\delta\zeta \dd f$, where $\dd f$ is a surface element. Let $p_1$ and $p_2$ be the pressures in the two media, and let $\delta\zeta$ be reckoned positive if the displacement of the surface is towards medium 2 (say). Then the work necessary to bring about the above change in volume is
+\[\int (-p_1 + p_2) \delta\zeta \dd f.\]
+The total work $\delta R$ done in displacing the surface is obtained by adding to this the work connected with the change in area of the surface. This part of the work is proportional to the change $\delta f$ in the area of the surface, and is $\alpha \delta f$, where $\alpha$ is called the \emph{surface-tension coefficient}. Thus the total work is
+\[\delta R = - \int (p_1 - p_2) \delta\zeta \dd f + \alpha \delta f.\tag{61.1}\]
+The condition of thermodynamic equilibrium is, of course, that $\delta R$ be zero.
+
+Next, let $R_1$ and $R_2$ be the principal radii of curvature at a given point of the surface; we reckon $R_1$ and $R_2$ as positive if they are drawn into medium 1. Then the elements of length $\dd l_1$ and $\dd l_2$ on the surface in its principal sections receive increments $(\delta\zeta/R_1)\dd l_1$ and $(\delta\zeta/R_2)\dd l_2$ respectively when the surface undergoes an infinitesimal displacement; here $\dd l_1$ and $\dd l_2$ are regarded as elements of the circumference of circles with radii $R_1$ and $R_2$. Hence the surface element $\dd f = \dd l_1 \dd l_2$ becomes, after the displacement,
+\[\dd l_1 (1 + \delta\zeta/R_1) \dd l_2 (1 + \delta\zeta/R_2) \cong \dd l_1 \dd l_2 (1 + \delta\zeta/R_1 + \delta\zeta/R_2),\]
+i.e.~it changes by $\delta\zeta \dd f (1/R_1 + 1/R_2)$. Hence we see that the total change in area of the surface of separation is
+\[\delta f = \int \delta\zeta \left( \frac{1}{R_1} + \frac{1}{R_2} \right) \dd f.\tag{61.2}\]
+% Source PDF 248
+\origpage{239}%
+Substituting these expressions in (61.1) and equating to zero, we obtain the equilibrium condition in the form
+\[\int \delta\zeta \left\{ (p_1 - p_2) - \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right) \right\} \dd f = 0.\]
+This condition must hold for every infinitesimal displacement of the surface, i.e.~for all $\delta\zeta$. Hence the expression in braces must be identically equal to zero:
+\[p_1 - p_2 = \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right).\tag{61.3}\]
+This is \emph{Laplace's formula}, which gives the surface pressure.\fn{The proof given here differs from that in SP 1, \S{}156, essentially only in that here we are considering a surface of separation having any shape, not necessarily spherical.} We see that, if $R_1$ and $R_2$ are positive, $p_1 - p_2 > 0$. This means that the pressure is greater in the medium whose surface is convex. If $R_1 = R_2 = \infty$, i.e.~the surface of separation is plane, the pressure is the same in either medium, as we should expect.
+
+Let us apply formula (61.3) to investigate the mechanical equilibrium of two adjoining media. We assume that no external forces act, either on the surface of separation or on the media themselves. Then the pressure is constant in each body. Using formula (61.3), we can therefore write the equation of equilibrium as
+\[\frac{1}{R_1} + \frac{1}{R_2} = \text{constant}.\tag{61.4}\]
+Thus the sum of the curvatures must be a constant over any free surface of separation. If the whole surface is free, the condition (61.4) means that it must be spherical (for instance, the surface of a small drop, for which the effect of gravity may be neglected). If, however, the surface is supported along some curve (for instance, a film of liquid on a solid frame), its shape is less simple.
+
+When the condition (61.4) is applied to the equilibrium of thin films supported on a solid frame, the constant on the right must be zero. For the sum $1/R_1 + 1/R_2$ must be the same everywhere on the free surface of the film, while on opposite sides of the film it must have opposite signs, since, if one side is convex, the other side is concave, and the radii of curvature are the same with opposite signs. Hence it follows that the equilibrium condition for a thin film is
+\[\frac{1}{R_1} + \frac{1}{R_2} = 0.\tag{61.5}\]
+Let us now consider the equilibrium condition on the surface of a medium in a gravitational field. We assume for simplicity that medium 2 is simply the atmosphere, whose pressure may be regarded as constant over the surface, and that medium 1 is an incompressible fluid. Then we have $p_2 = \text{constant}$, while $p_1$, the fluid pressure, is by (3.2) $p_1 = \text{constant} - \rho gz$, the coordinate $z$ being measured vertically upwards. Thus the equilibrium condition becomes
+\[\frac{1}{R_1} + \frac{1}{R_2} + \frac{g\rho z}{\alpha} = \text{constant}.\tag{61.6}\]
+% Source PDF 249
+\origpage{240}%
+It should be mentioned that, to determine the equilibrium form of the surface of the fluid in particular cases, it is usually convenient to use the condition of equilibrium, not in the form (61.6), but by directly solving the variational problem of minimizing the total free energy. The internal free energy of an incompressible fluid depends only on the volume of the fluid, and not on the shape of its surface. The latter affects, firstly, the surface free energy $\int \alpha \dd f$ and, secondly, the energy in the external field (gravity), which is $g\rho \int z \dd V$. Thus the equilibrium condition can be written
+\[\alpha \int \dd f + g\rho \int z \dd V = \text{minimum.}\tag{61.7}\]
+The minimum is to be determined subject to the condition
+\[\int \dd V = \text{constant,}\tag{61.8}\]
+which expresses the fact that the volume of the fluid is constant.
+
+The constants $\alpha$, $\rho$ and $g$ appear in the equilibrium conditions (61.6) and (61.7) only in the form $\alpha/g\rho$. This ratio has the dimensions $\text{cm}^2$. The length
+\[a = \sqrt{(2\alpha/g\rho)}\tag{61.9}\]
+is called the \emph{capillary constant} for the substance concerned.\fn{For water (e.g.), $a = 0.39 \text{ cm}$ at $20^\circ\text{C}$.} The shape of the fluid surface is determined by this quantity alone. If the capillary constant is large compared with the dimension of the medium, we may neglect gravity in determining the shape of the surface.
+
+In order to find the shape of the surface from the condition (61.4) or (61.6), we need formulae which determine the radii of curvature, given the shape of the surface. These formulae are obtained in differential geometry, but in the general case they are somewhat complicated. They are considerably simplified when the surface deviates only slightly from a plane. We shall derive the appropriate formula directly, without using the general results of differential geometry.
+
+Let $z = \zeta(x, y)$ be the equation of the surface; we suppose that $\zeta$ is everywhere small, i.e.~that the surface deviates only slightly from the plane $z = 0$. As is well known, the area $f$ of the surface is given by the integral
+\[f = \int \sqrt{\left[1 + \left(\frac{\partial \zeta}{\partial x}\right)^2 + \left(\frac{\partial \zeta}{\partial y}\right)^2\right]} \dd x \dd y,\]
+or, for small $\zeta$, approximately by
+\[f = \int \left[1 + \frac{1}{2} \left(\frac{\partial \zeta}{\partial x}\right)^2 + \frac{1}{2} \left(\frac{\partial \zeta}{\partial y}\right)^2\right] \dd x \dd y.\tag{61.10}\]
+The variation $\delta f$ is
+\[\delta f = \int \left\{ \frac{\partial \zeta}{\partial x} \frac{\partial \delta \zeta}{\partial x} + \frac{\partial \zeta}{\partial y} \frac{\partial \delta \zeta}{\partial y} \right\} \dd x \dd y.\]
+
+% Source PDF 250
+\origpage{241}%
+Integrating by parts, we find
+\[\delta f = - \int \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right) \delta \zeta \, \dd x \, \dd y.\]
+Comparing this with (61.2), we obtain
+\[\frac{1}{R_1} + \frac{1}{R_2} = - \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right).\tag{61.11}\]
+This is the required formula; it determines the sum of the curvatures of a slightly curved surface.
+
+When three adjoining media are in equilibrium, the surfaces of separation are such that the resultant of the surface-tension forces is zero on the common line of intersection. This condition implies that the surfaces of separation must intersect at angles (called \emph{angles of contact}) determined by the values of the surface-tension coefficients.
+
+Finally, let us consider the question of the boundary conditions that must be satisfied at the boundary between two fluids in motion, when the surface-tension forces are taken into account. If the latter forces are neglected, we have at the boundary between the fluids $n_k(\sigma_{2,ik} - \sigma_{1,ik}) = 0$, which expresses the equality of the forces of viscous friction on the surface of each fluid. When the surface tension is included, we have to add on the right-hand side a force determined in magnitude by Laplace's formula and directed along the normal:
+\[n_k \sigma_{2,ik} - n_k \sigma_{1,ik} = \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right) n_i.\tag{61.12}\]
+This equation can also be written
+\[(p_1 - p_2) n_i = (\sigma'_{1,ik} - \sigma'_{2,ik}) n_k + \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right) n_i.\tag{61.13}\]
+If the two fluids are both ideal, the viscous stresses $\sigma'_{ik}$ are zero, and we return to the simple equation (61.3).
+
+The condition (61.13), however, is still not completely general. The reason is that the surface-tension coefficient $\alpha$ may not be constant over the surface (for example, on account of a variation in temperature). Then, besides the normal force (which is zero for a plane surface), there is another force tangential to the surface. Just as there is a body force -- grad $p$ per unit volume in cases where the pressure is not uniform, so we have here a tangential force $\mathbf{f}_i = \nabla  \alpha$ per unit area of the surface of separation. In this case we take the positive gradient, because the surface-tension forces tend to reduce the area of the surface, whereas the pressure forces tend to increase the volume. Adding this force to the right-hand side of equation (61.13), we obtain the boundary condition
+\[\left[ p_1 - p_2 - \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right) \right] n_i = (\sigma'_{1,ik} - \sigma'_{2,ik}) n_k + \frac{\partial \alpha}{\partial x_i};\tag{61.14}\]
+the unit normal vector $\mathbf{n}$ is directed into medium 1. We notice that this condition can be satisfied only for a viscous fluid: in an ideal fluid, $\sigma'_{ik} = 0$ and the left-hand side of equation (61.14) is a vector along the normal, while the right-hand side is in this case a tangential vector. This equality cannot hold, except of course in the trivial case where both sides are zero.
+
+% Source PDF 251
+\origpage{242}%
+\problems
+
+\problem Determine the shape of a film of liquid supported on two circular frames with their centres on a line perpendicular to their planes, which are parallel; Fig.~41 shows a cross-section of the film.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig041}
+  \caption{}\label{fig:41}
+\end{figure}
+
+\solution The problem amounts to that of finding the surface having the smallest area that can be formed by the revolution about the line $r = 0$ of a curve $z = z(r)$ which passes between two given points $A$ and $B$. The area of a surface of rotation is
+\[f = 2\pi \int_{z_1}^{z_2} F(r, r') \dd z, \quad F = r(1 + r'^2)^{\frac{1}{2}},\]
+where $r' \equiv \dd r/\dd z$. The first integral of Euler's equation for the problem of minimizing such an integral (with $F$ independent of $z$) is
+\[F - r' \partial F / \partial r' = \text{constant}.\]
+In the present case, this gives
+\[r = c_1(1 + r'^2)^{\frac{1}{2}},\]
+whence we have by integration $r = c_1 \cosh[(z - c_2)/c_1]$. Thus the required surface (called a \emph{catenoid}) is that formed by the revolution of a catenary. The constants $c_1$ and $c_2$ must be chosen so that the curve $r(z)$ passes through the given points $A$ and $B$. The value of $c_2$ depends only on the choice of the origin of $z$. For the constant $c_1$, however, two values are obtained, of which the larger must be chosen (the smaller does not give a minimum of the integral).
+
+When the distance $h$ between the frames increases, it reaches a value for which the equation for the constant $c_1$ no longer has a real root. For greater values of $h$, only the shape consisting of one film on each frame is stable. For example, for two frames with equal radius $R$ the catenoid form is impossible for a distance $h$ between the frames greater than 1.33 $R$.
+
+\problem Determine the shape of the surface of a fluid in a gravitational field and bounded on one side by a vertical plane wall. The angle of contact between the fluid and the wall is $\theta$ (Fig.~42).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig042}
+  \caption{}\label{fig:42}
+\end{figure}
+
+% Source PDF 252
+\origpage{243}%
+\solution We take the coordinate axes as shown in Fig.~42. The plane $x = 0$ is the plane of the wall, and $z = 0$ is the plane of the fluid surface far from the wall. The radii of curvature of the surface $z = z(x)$ are $R_1 = \infty, R_2 = -(1 + z'^2)^{\frac{1}{2}}/z''$, so that equation (61.6) becomes
+\[\frac{2z}{a^2} - \frac{z''}{(1 + z'^2)^{\frac{1}{2}}} = \text{constant},\tag{1}\]
+where $a$ is the capillary constant. For $x = \infty$ we must have $z = 0, 1/R_2 = 0$, and the constant is therefore zero. A first integral of the resulting equation is
+\[\frac{1}{\sqrt{(1 + z'^2)}} = A - \frac{z^2}{a^2}.\tag{2}\]
+From the condition at infinity ($z = z' = 0$ for $x = \infty$) we have $A = 1$. A second integration gives
+\[x = -\frac{a}{\sqrt{2}} \cosh^{-1} \frac{\sqrt{2a}}{z} + a \sqrt{\left(2 - \frac{z^2}{a^2}\right)} + x_0.\]
+The constant $x_0$ must be chosen so that, at the surface of the wall ($x = 0$), we have $z' = -\cot\theta$ or, by (2), $z = h$, where $h = a\sqrt{(1 - \sin\theta)}$ is the height to which the fluid rises at the wall itself.
+
+\problem Determine the shape of the surface of a fluid rising between two parallel vertical flat plates (Fig.~43).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig043}
+  \caption{}\label{fig:43}
+\end{figure}
+
+\solution We take the $yz$-plane half-way between the two plates, and the $xy$-plane to coincide with the fluid surface far from the plates. In equation (1) of Problem 2, which gives the condition of equilibrium and is therefore valid everywhere on the surface of the fluid (both between the plates and elsewhere), the conditions at $x = \infty$ again give the constant as zero. In the integral (2), the constant $A$ is now different according as $|x| > \frac{1}{2}d$ or $|x| < \frac{1}{2}d$ (the function $z(x)$ having a discontinuity for $|x| = \frac{1}{2}d$). For the space between the plates, the conditions are $z' = 0$ for $x = 0$ and $z' = \cot\theta$ for $x = \frac{1}{2}d$, where $\theta$ is the angle of contact. According to (2) we have for the heights $z_0 = z(0)$ and $z_1 = z(\frac{1}{2}d)$: $z_0 = a\sqrt{(A-1)}$, $z_1 = a\sqrt{(A-\sin\theta)}$. Integrating (2), we obtain
+\[x = \int_{z_0}^z \frac{(A-z^2/a^2) \dd z}{\sqrt{[1-(A-z^2/a^2)^2]}} = \frac{1}{2}a \int_0^{a\sqrt{(A-\cos\xi)}} \frac{\cos\xi \dd \xi}{\sqrt{(A-\cos\xi)}},\]
+where $\xi$ is a new variable related to $z$ by $z = a\sqrt{(A-\cos\xi)}$. This is an elliptic integral, and cannot be expressed in terms of elementary functions. The constant $A$ is found from the condition that $z = z_1$ for $x = \frac{1}{2}d$, or
+\[d = a \int_0^{\frac{1}{2}\pi-\theta} \frac{\cos\xi \dd \xi}{\sqrt{(A-\cos\xi)}}.\]
+The formulae obtained above give the shape of the fluid surface in the space between the plates. As $\dd  \rightarrow 0$, $A$ tends to infinity. Hence we have for $\dd  \ll a$
+\[\dd  \cong \frac{a}{\sqrt{A}} \int_0^{\frac{1}{2}\pi-\theta} \cos\xi \dd \xi = \frac{a}{\sqrt{A}} \cos\theta,\]
+or $A = (a^2/\dd ^2) \cos^2\theta$. The height to which the fluid rises is $z_0 \cong z_1 \cong (a^2/d) \cos\theta$; this formula can also be obtained directly, of course.
+
+% Source PDF 253
+\origpage{244}%
+\problem A thin non-uniformly heated layer of fluid rests under gravity on a horizontal plane solid surface; its temperature is a given function of the coordinate $x$ in the plane, and (because the layer is thin) may be supposed independent of the coordinate $z$ across the layer. The non-uniform heating results in the occurrence of a steady flow, and its thickness $\zeta$ consequently varies in the $x$-direction. Determine the function $\zeta(x)$.
+
+\solution The fluid density $\rho$ and the surface tension $\alpha$ are, together with the temperature, known functions of $x$. The fluid pressure $p = p_0 + \rho g(\zeta - z)$, where $p_0$ is the atmospheric pressure (the pressure on the free surface); the variation of pressure due to the curvature of the surface may be neglected. The fluid velocity in the layer may be supposed everywhere parallel to the $x$-axis. The equation of motion is
+\[\eta \partial^2 v / \partial z^2 = \partial p / \partial x = g[\dd (\rho\zeta)/\dd x - z \dd \rho/\dd x].\tag{1}\]
+On the solid surface ($z = 0$) we have $v = 0$, while on the free surface ($z = \zeta$) the boundary condition (61.14) must be fulfilled; in this case it is $\eta[\dd v/\dd z]_{z=\zeta} = \dd \alpha/\dd x$. Integrating equation (1) with these conditions, we obtain
+\[\eta v = gz(\zeta - \frac{1}{2}z) \dd (\rho\zeta)/\dd x - \frac{1}{2}gz(3\zeta^2 - z^2) \dd \rho/\dd x - z \dd \alpha/\dd x.\tag{2}\]
+Since the flow is steady, the total mass flux through a cross-section of the layer must be zero:
+\[\int_0^\zeta v \dd z = 0.\]
+Substituting (2), we find
+\[\frac{1}{2}\rho \frac{\dd \zeta^2}{\dd x} + \frac{1}{2}\zeta^2 \frac{\dd \rho}{\dd x} = \frac{1}{g} \frac{\dd \alpha}{\dd x},\]
+which determines the function $\zeta(x)$. Integrating, we obtain
+\[g\zeta^2 = 3\rho^{-\frac{4}{3}} \left[ \int \rho^{-\frac{1}{2}} \dd \alpha + \text{constant} \right].\tag{3}\]
+If the temperature (and therefore $\rho$ and $\alpha$) varies only slightly, then (3) can be written
+\[\zeta^2 = \zeta_0^2 (\rho_0/\rho)^{\frac{4}{3}} + 3(\alpha - \alpha_0)/\rho g,\]
+where $\zeta_0$ is the value of $\zeta$ at a point where $\rho = \rho_0$ and $\alpha = \alpha_0$.
+
+\section{Capillary waves}
+
+Fluid surfaces tend to assume an equilibrium shape, both under the action of the force of gravity and under that of surface-tension forces. In studying waves on the surface of a fluid in \S{}12, we did not take the latter forces into account. We shall see below that capillarity has an important effect on gravity waves with short wavelength.
+
+As in \S{}12, we suppose the amplitude of the oscillations small compared with the wavelength. For the velocity potential we have as before the equation $\Delta\phi = 0$. The condition at the surface of the fluid is now different, however: the pressure difference between the two sides of the surface is not zero, as we supposed in \S{}12, but is given by Laplace's formula (61.3).
+
+We denote by $\zeta$ the $z$ coordinate of a point on the surface. Since $\zeta$ is small, we can use the expression (61.11), and write Laplace's formula as
+\[p - p_0 = -\alpha \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right).\]
+Here $p$ is the pressure in the fluid near the surface, and $p_0$ is the constant external pressure. For $p$ we substitute, according to (12.2),
+\[p = -\rho g\zeta - \rho \partial\phi / \partial t,\]
+% Source PDF 254
+\origpage{245}%
+obtaining
+\[\rho g \zeta + \rho \frac{\partial \phi}{\partial t} - \alpha \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right) = 0;\]
+for the same reasons as in \S{}12, we can omit the constant $p_0$ if we redefine $\phi$. Differentiating this relation with respect to $t$, and replacing $\partial \zeta / \partial t$ by $\partial \phi / \partial z$, we obtain the boundary condition on the potential $\phi$:
+\[\rho g \frac{\partial \phi}{\partial z} + \rho \frac{\partial^2 \phi}{\partial t^2} - \alpha \frac{\partial}{\partial z} \left( \frac{\partial^2 \phi}{\partial x^2} + \frac{\partial^2 \phi}{\partial y^2} \right) = 0 \quad \text{for } z = 0.\tag{62.1}\]
+Let us consider a plane wave propagated in the direction of the $x$-axis. As in \S{}12, we obtain a solution in the form $\phi = A \e^{kz} \cos(kx - \omega t)$. The relation between $k$ and $\omega$ is now obtained from the boundary condition (62.1), and is
+\[\omega^2 = gk + \alpha k^3 / \rho\tag{62.2}\]
+(W. Thomson 1871).
+
+We see that, for long wavelengths such that $k \ll \sqrt{(g\rho/\alpha)}$, or $k \ll 1/a$ (where $a$ is the capillary constant), the effect of capillarity may be neglected, and we have a pure gravity wave. In the opposite case of short wavelengths, the effect of gravity may be neglected. Then
+\[\omega^2 = \alpha k^3 / \rho.\tag{62.3}\]
+Such waves are called \emph{capillary waves} or \emph{ripples}. Intermediate cases are referred to as \emph{capillary gravity waves}.
+
+Let us also determine the characteristic oscillations of a spherical drop of incompressible fluid under the action of capillary forces. The oscillations cause the surface of the drop to deviate from the spherical form. As usual, we shall suppose the amplitude of the oscillations to be small.
+
+We begin by determining the value of the sum $1/R_1 + 1/R_2$ for a surface slightly different from that of a sphere. Here we proceed as in the derivation of formula (61.11). The area of a surface given in spherical polar coordinates $r, \theta, \phi$ by a function $r = r(\theta, \phi)$ is
+\[f = \int_0^{2\pi} \int_0^\pi \sqrt{\left[ r^2 + \left( \frac{\partial r}{\partial \theta} \right)^2 + \frac{1}{\sin^2 \theta} \left( \frac{\partial r}{\partial \phi} \right)^2 \right]} r \sin \theta \, \dd \theta \, \dd \phi.\tag{62.4}\]
+A spherical surface is given by $r = \text{constant} \equiv R$ (where $R$ is the radius of the sphere), and a neighbouring surface by $r = R + \zeta$, where $\zeta$ is small. Substituting in (62.4), we obtain approximately
+\[f = \int_0^{2\pi} \int_0^\pi \left\{ (R + \zeta)^2 + \frac{1}{2} \left[ \left( \frac{\partial \zeta}{\partial \theta} \right)^2 + \frac{1}{\sin^2 \theta} \left( \frac{\partial \zeta}{\partial \phi} \right)^2 \right] \right\} \sin \theta \, \dd \theta \, \dd \phi.\]\fn{In the remainder of this section $\phi$ denotes the azimuthal angle, and we denote the velocity potential by $\psi$.}
+
+% Source PDF 255
+\origpage{246}%
+Let us find the variation $\delta f$ in the area when $\zeta$ changes. We have
+\[\delta f = \int_0^{2\pi} \int_0^\pi \left\{ 2(R + \zeta) \delta\zeta + \frac{\partial\zeta}{\partial\theta} \frac{\partial\delta\zeta}{\partial\theta} + \frac{1}{\sin^2\theta} \frac{\partial\zeta}{\partial\phi} \frac{\partial\delta\zeta}{\partial\phi} \right\} \sin\theta \, \dd \theta \, \dd \phi.\]
+Integrating the second term by parts with respect to $\theta$, and the third by parts with respect to $\phi$, we obtain
+\[\delta f = \int_0^{2\pi} \int_0^\pi \left\{ 2(R + \zeta) - \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\zeta}{\partial\theta} \right) - \frac{1}{\sin^2\theta} \frac{\partial^2\zeta}{\partial\phi^2} \right\} \delta\zeta \sin\theta \, \dd \theta \, \dd \phi.\]
+If we divide the expression in braces by $R(R + 2\zeta)$, the resulting coefficient of $\delta\zeta \dd f \cong \delta\zeta R(R + 2\zeta) \sin\theta \, \dd \theta \, \dd \phi$ in the integrand is, by formula (61.2), just the required sum of the curvatures, correct to terms of the first order in $\zeta$. Thus we find
+\[\frac{1}{R_1} + \frac{1}{R_2} = \frac{2}{R} - \frac{2\zeta}{R^2} - \frac{1}{R^2} \left\{ \frac{1}{\sin^2\theta} \frac{\partial^2\zeta}{\partial\phi^2} + \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\zeta}{\partial\theta} \right) \right\}.\tag{62.5}\]
+The first term corresponds to a spherical surface, for which $R_1 = R_2 = R$.
+
+The velocity potential $\psi$ satisfies Laplace's equation $\Delta\psi = 0$, with a boundary condition at $r = R$ like that for a plane surface:
+\[\rho \frac{\partial\psi}{\partial t} + \alpha \left\{ \frac{2}{R} - \frac{2\zeta}{R^2} - \frac{1}{R^2} \left[ \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\zeta}{\partial\theta} \right) + \frac{1}{\sin^2\theta} \frac{\partial^2\zeta}{\partial\phi^2} \right] \right\} + p_0 = 0.\]
+The constant $p_0 + 2\alpha/R$ can again be omitted; differentiating with respect to time and putting $\partial\zeta/\partial t = v_r = \partial\psi/\partial r$, we have finally the boundary condition on $\psi$:
+\[\rho \frac{\partial^2\psi}{\partial t^2} - \frac{\alpha}{R^2} \left\{ 2 \frac{\partial\psi}{\partial r} + \frac{\partial}{\partial r} \left[ \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\psi}{\partial\theta} \right) + \frac{1}{\sin^2\theta} \frac{\partial^2\psi}{\partial\phi^2} \right] \right\} = 0\]
+for $r = R$. (62.6)
+
+We shall seek a solution in the form of a stationary wave: $\psi = \e^{-\ii \omega t} f(r, \theta, \phi)$, where the function $f$ satisfies Laplace's equation, $\Delta f = 0$. As is well known, any solution of Laplace's equation can be represented as a linear combination of what are called \emph{volume spherical harmonic functions} $r^l Y_{lm}(\theta, \phi)$, where $Y_{lm}(\theta, \phi)$ are Laplace's spherical harmonics: $Y_{lm}(\theta, \phi) = P_l^m(\cos\theta) \e^{im\phi}$. Here $P_l^m(\cos\theta) = \sin^m \theta \, d^m P_l(\cos\theta)/\dd (\cos\theta)^m$ is what is called an \emph{associated Legendre function}, $P_l(\cos\theta)$ being the Legendre polynomial of order $l$. As is well known, $l$ takes all integral values from zero upwards, while $m$ takes the values $0, \pm 1, \pm 2, \dots, \pm l$.
+
+Accordingly, we seek a particular solution of the problem in the form
+\[\psi = A \e^{-\ii \omega t} r^l P_l^m(\cos\theta) \e^{im\phi}.\tag{62.7}\]
+The frequency $\omega$ must be such as to satisfy the boundary condition (62.6). Substituting the expression (62.7) and using the fact that the spherical harmonics $Y_{lm}$ satisfy
+\[\frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial Y_{lm}}{\partial\theta} \right) + \frac{1}{\sin^2\theta} \frac{\partial^2 Y_{lm}}{\partial\phi^2} + l(l+1) Y_{lm} = 0,\]
+% Source PDF 256
+\origpage{247}%
+we find (cancelling $\psi$)
+\[\rho\omega^2 + l\alpha[2 - l(l+1)]/R^3 = 0,\]
+or
+\[\omega^2 = \alpha l(l-1)(l+2)/\rho R^3\tag{62.8}\]
+(Rayleigh 1879).
+
+This formula gives the eigenfrequencies of capillary oscillations of a spherical drop. We see that it depends only on $l$, and not on $m$. To a given $l$, however, there correspond $2l+1$ different functions (62.7). Thus each of the frequencies (62.8) corresponds to $2l+1$ different oscillations. Independent oscillations having the same frequency are said to be \emph{degenerate}; in this case we have $(2l+1)$-fold degeneracy.
+
+The expression (62.8) vanishes for $l = 0$ and $l = 1$. The value $l = 0$ would correspond to radial oscillations, i.e.~to spherically symmetrical pulsations of the drop; in an incompressible fluid such oscillations are clearly impossible. For $l = 1$ the motion is simply a translatory motion of the drop as a whole. The smallest possible frequency of oscillations of the drop corresponds to $l = 2$, and is
+\[\omega_{\min} = \sqrt{(8\alpha/\rho R^3)}.\tag{62.9}\]
+\problems
+
+\problem Determine the frequency as a function of the wave number for capillary gravity waves on the surface of a liquid with depth $h$.
+
+\solution Substituting in the condition (62.1) $\phi = A \cos(kx - \omega t) \cosh k(z + h)$ (cf.~\S{}12, Problem 1), we obtain $\omega^2 = (gk + \alpha k^3/\rho) \tanh kh$. For $kh \gg 1$ we return to formula (62.2), while for long waves ($kh \ll 1$) we have $\omega^2 = ghk^2 + \alpha hk^4/\rho$.
+
+\problem Determine the damping coefficient for capillary waves.
+
+\solution Substituting (62.3) in (25.5), we find $\gamma = 2\eta k^2/\rho = 2\eta\omega^{4/3}/\rho^{1/3}\alpha^{2/3}$.
+
+\problem Find the condition for the stability of a horizontal tangential discontinuity in a gravitational field, taking account of surface tension (the fluids on the two sides of the surface of discontinuity being supposed different (W. Thomson 1871).
+
+\solution Let $U$ be the velocity of the upper fluid relative to the lower. On the original flow we superpose a perturbation periodic in the horizontal direction, and seek the velocity potential in the form
+\[\begin{aligned} \phi &= A\e^{kz} \cos(kx - \omega t) \text{ in the lower fluid,} \\ \phi' &= A'\e^{-kz} \cos(kx - \omega t) + Ux \text{ in the upper fluid.} \end{aligned}\]
+For the lower fluid we have on the surface of discontinuity $v_z = \partial\phi/\partial z = \partial\zeta/\partial t$, where $\zeta$ is a vertical coordinate in the surface of discontinuity, and for the upper fluid
+\[v'_z = \partial\phi'/\partial z = U\partial\zeta/\partial x + \partial\zeta/\partial t.\]
+The condition of equal pressures in the two fluids at the surface of discontinuity is
+\[\rho\partial\phi/\partial t + \rho g\zeta - \alpha\partial^2\zeta/\partial x^2 = \rho'\partial\phi'/\partial t + \rho'g\zeta + \frac{1}{2}\rho'(v'^2 - U^2);\]
+only terms of the first order in $A'$ need be retained in expanding the expression $v'^2 - U^2$. We seek the displacement $\zeta$ in the form $\zeta = a \sin(kx - \omega t)$. Substituting $\phi, \phi'$ and $\zeta$ in the above three conditions for $z = 0$, we obtain three equations from which $a, A$ and $A'$ can be eliminated, leaving
+\[\omega = \frac{k\rho'U}{\rho + \rho'} \pm \sqrt{\left[ \frac{kg(\rho - \rho')}{\rho + \rho'} - \frac{k^2\rho\rho'U^2}{(\rho + \rho')^2} + \frac{\alpha k^3}{\rho + \rho'} \right]}.\]
+
+% Source PDF 257
+\origpage{248}%
+In order that this expression should be real for all $k$, it is necessary that
+\[U^4 \leq 4\alpha g(\rho - \rho')(\rho + \rho')^2/\rho^2\rho'^2.\]
+If this condition does not hold, there are complex $\omega$ with a positive imaginary part, and the motion is unstable.
+
+\section{The effect of adsorbed films on the motion of a liquid}
+
+The presence on the surface of a liquid of a film of adsorbed material may have a considerable effect on the hydrodynamical properties of the surface. The reason is that, when the shape of the surface changes with the motion of the liquid, the film is stretched or compressed, i.e.~the surface concentration of the adsorbed substance is changed. These changes result in the appearance of additional forces which have to be taken into account in the boundary conditions at the free surface.
+
+Here we shall consider only adsorbed films of substances which may be regarded as insoluble in the liquid. This means that the substance is entirely on the surface, and does not penetrate into the liquid. If the adsorbed substance is appreciably soluble, it is necessary to take into account the diffusion of it between the surface film and the volume of the liquid when the concentration of the film varies.
+
+When the adsorbed material is present, the surface-tension coefficient $\alpha$ is a function of the surface concentration of the material (the amount of it per unit surface area), which we denote by $\gamma$. If $\gamma$ varies over the surface, then the coefficient $\alpha$ is also a function of the coordinates in the surface. The boundary condition at the surface of the liquid therefore includes a tangential force, which we have already discussed at the end of \S{}61 (equation (61.14)). In the present case, the gradient of $\alpha$ can be expressed in terms of the surface concentration gradient, so that the tangential force on the surface is
+\[\mathbf{f}_i = (\partial\alpha/\partial\gamma) \nabla  \gamma.\tag{63.1}\]
+It has been mentioned in \S{}61 that the boundary condition (61.14), in which this force is taken into account, can be satisfied only for a viscous fluid. Hence it follows that, in cases where the viscosity of the liquid is small, and unimportant as regards the phenomenon under consideration, the presence of the film can be ignored.
+
+To determine the motion of a liquid covered by a film we must add to the equations of motion, with the boundary condition (61.14), a further equation, since we now have another unknown quantity, the surface concentration $\gamma$. This further equation is an equation of continuity, expressing the fact that the total amount of adsorbed material in the film is unchanged. The actual form of the equation depends on the shape of the surface. If the latter is plane, then the equation is evidently
+\[\partial\gamma/\partial t + \partial(\gamma v_x)/\partial x + \partial(\gamma v_y)/\partial y = 0,\tag{63.2}\]
+where all quantities have their values at the surface (taken as the $xy$-plane).
+
+The solution of problems of the motion of a liquid covered by an adsorbed film is considerably simplified in cases where the film may be supposed incompressible, i.e.~we may assume that the area of any surface element of the film remains constant during the motion.
+
+An example of the important hydrodynamic effects of an adsorbed film is given by the motion of a gas bubble in a viscous liquid. If there is no film on the surface of the bubble, the gas inside it moves also, and the drag force exerted on the bubble by the liquid is not the same as the drag on a solid sphere with the same radius (see \S{}20, Problem 2). If, however,
+% Source PDF 258
+\origpage{249}%
+the bubble is covered by a film of adsorbed material, it is clear from symmetry that the film remains at rest when the bubble moves. For a motion in the film could occur only along meridian lines on the bubble surface, and the result would be that material would continually accumulate at one of the poles (since the adsorbed material does not penetrate into the liquid or the gas); this is impossible. Besides the velocity of the film, the gas velocity at the surface of the bubble must also be zero, and with this boundary condition the gas in the bubble must be entirely at rest. Thus a bubble covered by a film moves like a solid sphere and, in particular, the drag on it (for small Reynolds numbers) is given by Stokes' formula. This result is due to V. G. Levich.
+
+\problems
+
+\problem Two vessels are joined by a long deep channel with width $a$ and length $l$, with plane parallel walls. The surface of the liquid in the system is covered by an adsorbed film, and the surface concentrations $\gamma_1$ and $\gamma_2$ of the film in the two vessels are different. There results a motion near the surface of the liquid in the channel. Determine the amount of film material transported by this motion.
+
+\solution We take the plane of one wall of the channel as the $xz$-plane, and the surface of the liquid as the $xy$-plane, so that the $x$-axis is along the channel; the liquid is in the region $z < 0$. There is no pressure gradient, so that the equation of steady flow is (cf.~\S{}17)
+\[\frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2} = 0,\tag{1}\]
+where $v$ is the liquid velocity, which is evidently in the $x$-direction. There is a concentration gradient $\dd \gamma/\dd x$ along the channel. At the surface of the liquid in the channel we have the boundary condition
+\[\eta \partial v / \partial z = \dd \alpha/\dd x \quad \text{for } z = 0.\tag{2}\]
+At the channel walls the liquid must be at rest, i.e.
+\[v = 0 \quad \text{for } y = 0 \quad \text{and} \quad y = a.\tag{3}\]
+The channel depth is supposed infinite, and so
+\[v = 0 \quad \text{for } z \rightarrow -\infty.\tag{4}\]
+Particular solutions of equation (1) which satisfy the conditions (3) and (4) are
+\[v_n = \text{constant} \times \exp [(2n+1)\pi z/a] \sin (2n+1)\pi y/a,\]
+with $n$ integral. The condition (2) is satisfied by the sum
+\[v = \frac{4a}{\eta\pi^2} \dd x \sum_{n=0}^{\infty} \frac{\exp [(2n+1)\pi z/a] \sin (2n+1)\pi y/a}{(2n+1)^2}.\]
+The amount of film material transferred per unit time is
+\[Q = \int_0^a \gamma[v]_{z=0} \dd y = \frac{8a^2}{\eta\pi^3} \left( \sum_{n=0}^{\infty} \frac{1}{(2n+1)^3} \right) \gamma \frac{\dd \alpha}{\dd x},\]
+the motion being in the direction of $\alpha$ increasing. The value of $Q$ must obviously be constant along the channel. Hence we can write
+\[\gamma \frac{\dd \alpha}{\dd x} = \text{constant} \equiv \frac{1}{l} \int_0^l \gamma \frac{\dd \alpha}{\dd x} \dd x = \frac{1}{l} \int_{\alpha_2}^{\alpha_1} \gamma \dd \alpha,\]
+where $\alpha_1 = \alpha(\gamma_1)$, $\alpha_2 = \alpha(\gamma_2)$, and we assume that $\alpha_1 > \alpha_2$. Thus we have finally
+\[Q = \frac{8a^2}{\eta l\pi^3} \left( \sum_{n=0}^{\infty} \frac{1}{(2n+1)^3} \right) \int_{\alpha_2}^{\alpha_1} \gamma \dd \alpha = 0.27 \frac{a^2}{\eta l} \int_{\alpha_2}^{\alpha_1} \gamma \dd \alpha.\]
+
+% Source PDF 259
+\origpage{250}%
+\problem Determine the damping coefficient for capillary waves on the surface of a liquid covered by an adsorbed film.
+
+\solution If the viscosity of the liquid is not too great, the stretching (tangential) forces exerted on the film by the liquid are small, and the film may therefore be regarded as incompressible. Accordingly, we can calculate the energy dissipation as if it took place at a solid wall, i.e.~from formula (24.14). Writing the velocity potential in the form
+\[\phi = \phi_0 \e^{\ii kx - \ii \omega t} \e^{-kz},\]
+we obtain for the dissipation per unit area of the surface
+\[\bar{E}_{\text{kin}} = -\sqrt{\left(\frac{1}{2}\rho\eta\omega\right)|k\phi_0|^2}.\]
+The total energy (also per unit area) is
+\[\bar{E} = \rho \int v^2 \dd z = \frac{1}{2}\rho|k\phi_0|^2/k.\]
+The damping coefficient is (using (62.3))
+\[\gamma = \frac{\omega^{7/6}\eta^{1/2}}{2\sqrt{2\alpha^{1/3}\rho^{1/6}}} = \frac{k^{7/4}\eta^{1/2}\alpha^{1/4}}{2\sqrt{2\rho^{3/4}}}.\]
+The ratio of this quantity to the damping coefficient for capillary waves on a clean surface (\S{}62, Problem 2) is $(\alpha\rho/k\eta^2)^{1/4}/4\sqrt{2}$, and is large compared with unity unless the wavelength is extremely short. Thus the presence of an adsorbed film on the surface of a liquid leads to a marked increase in the damping coefficient.

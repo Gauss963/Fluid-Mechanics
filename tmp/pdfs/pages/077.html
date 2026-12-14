@@ -1,0 +1,48 @@
+<div data-bbox="127 67 153 83" data-label="Page-Header">68</div>
+<div data-bbox="437 67 563 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="837 67 874 84" data-label="Page-Header">§21</div>
+<div data-bbox="125 92 879 208" data-label="Text">
+<p>We write the pressure in the form <math>p = p_0 + p'</math>, where <math>p_0</math> is the pressure at infinity. The integration of the constant term <math>p_0 \delta_{ik} + \rho U_i U_k</math> gives zero, since the vector integral <math>\oint \mathbf{df}</math> over a closed surface is zero. The integral <math>\oint \rho v_k \mathbf{df}_k</math> also vanishes: since the total mass of fluid in the volume considered is constant, the total mass flux through the surface surrounding the volume must be zero. Finally, the velocity <math>\mathbf{v}</math> far from the body is small compared with <math>\mathbf{U}</math>. Hence, if the surface in question is sufficiently far from the body, we can neglect the term <math>\rho v_i v_k</math> in <math>\Pi_{ik}</math> as compared with <math>\rho U_k v_i</math>. Thus the total momentum flux is</p>
+</div>
+<div data-bbox="407 212 585 250" data-label="Equation-Block">
+<math display="block">\oint (p' \delta_{ik} + \rho U_k v_i) \mathbf{df}_k.</math>
+</div>
+<div data-bbox="125 255 877 386" data-label="Text">
+<p>Let us now take the fluid volume concerned to be the volume between two infinite planes <math>x = \text{constant}</math>, one of them far in front of the body and the other far behind it. The integral over the infinitely distant "lateral" surface vanishes (since <math>p' = \mathbf{v} = 0</math> at infinity), and it is therefore sufficient to integrate only over the two planes. The momentum flux thus obtained is evidently the difference between the total momentum flux entering through the forward plane and that leaving through the backward plane. This difference, however, is just the quantity of momentum transmitted to the body by the fluid per unit time, i.e. the force <math>\mathbf{F}</math> exerted on the body.</p>
+</div>
+<div data-bbox="145 386 496 403" data-label="Text">
+<p>Thus the components of the force <math>\mathbf{F}</math> are</p>
+</div>
+<div data-bbox="336 416 662 465" data-label="Equation-Block">
+<math display="block">F_x = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) (p' + \rho U v_x) \mathbf{d}y dz,</math>
+</div>
+<div data-bbox="338 474 609 520" data-label="Equation-Block">
+<math display="block">F_y = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) \rho U v_y \mathbf{d}y dz,</math>
+</div>
+<div data-bbox="338 530 610 576" data-label="Equation-Block">
+<math display="block">F_z = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) \rho U v_z \mathbf{d}y dz,</math>
+</div>
+<div data-bbox="125 582 877 616" data-label="Text">
+<p>where the integration is taken over the infinite planes <math>x = x_1</math> (far behind the body) and <math>x = x_2</math> (far in front of it). Let us first consider the expression for <math>F_x</math>.</p>
+</div>
+<div data-bbox="145 614 808 632" data-label="Text">
+<p>Outside the wake we have potential flow, and therefore Bernoulli's equation</p>
+</div>
+<div data-bbox="328 638 672 657" data-label="Equation-Block">
+<math display="block">p + \frac{1}{2} \rho (\mathbf{U} + \mathbf{v})^2 = \text{constant} \equiv p_0 + \frac{1}{2} \rho U^2</math>
+</div>
+<div data-bbox="125 662 661 682" data-label="Text">
+<p>holds, or, neglecting the term <math>\frac{1}{2} \rho v^2</math> in comparison with <math>\rho \mathbf{U} \cdot \mathbf{v}</math>,</p>
+</div>
+<div data-bbox="441 687 560 704" data-label="Equation-Block">
+<math display="block">p' = -\rho U v_x.</math>
+</div>
+<div data-bbox="125 712 877 811" data-label="Text">
+<p>We see that in this approximation the integrand in <math>F_x</math> vanishes everywhere outside the wake. In other words, the integral over the plane <math>x = x_2</math> (which lies in front of the body and does not intersect the wake) is zero, and the integral over the plane <math>x = x_1</math> need be taken only over the area covered by the cross-section of the wake. Inside the wake, however, the pressure change <math>p'</math> is of the order of <math>\rho v^2</math>, i.e. small compared with <math>\rho U v_x</math>. Thus we reach the result that the drag on the body is</p>
+</div>
+<div data-bbox="400 815 877 853" data-label="Equation-Block">
+<math display="block">F_x = -\rho U \iint_{x_1}^{x_2} v_x \mathbf{d}y dz, \quad (21.1)</math>
+</div>
+<div data-bbox="125 859 877 895" data-label="Text">
+<p>where the integration is taken over the cross-sectional area of the wake far behind the body. The velocity <math>v_x</math> in the wake is, of course, negative: the fluid moves more slowly than it</p>
+</div>

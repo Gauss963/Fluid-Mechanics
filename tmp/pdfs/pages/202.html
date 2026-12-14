@@ -1,0 +1,57 @@
+<div data-bbox="122 67 157 84" data-label="Page-Header">
+<p>§49</p>
+</div>
+<div data-bbox="337 67 658 84" data-label="Page-Header">
+<p><i>The general equation of heat transfer</i></p>
+</div>
+<div data-bbox="837 67 876 83" data-label="Page-Header">
+<p>193</p>
+</div>
+<div data-bbox="120 93 876 142" data-label="Text">
+<p>Thus the total energy flux in a fluid when there is viscosity and thermal conduction is <math>\rho \mathbf{v}(\frac{1}{2}v^2 + w) - \mathbf{v} \cdot \boldsymbol{\sigma}' - \kappa \mathbf{grad} T</math>. Accordingly, the general law of conservation of energy is given by the equation</p>
+</div>
+<div data-bbox="260 147 875 180" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \epsilon) = -\operatorname{div} [\rho \mathbf{v}(\frac{1}{2}v^2 + w) - \mathbf{v} \cdot \boldsymbol{\sigma}' - \kappa \mathbf{grad} T]. \quad (49.2)</math>
+</div>
+<div data-bbox="120 190 876 256" data-label="Text">
+<p>This equation could be taken to complete the system of fluid-mechanical equations of a viscous fluid. It is convenient, however, to put it in another form by transforming it with the aid of the equations of motion. To do so, we calculate the time derivative of the energy in unit volume of fluid, starting from the equations of motion. We have</p>
+</div>
+<div data-bbox="287 264 691 297" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \epsilon) = \frac{1}{2}v^2 \frac{\partial \rho}{\partial t} + \rho \mathbf{v} \cdot \frac{\partial \mathbf{v}}{\partial t} + \rho \frac{\partial \epsilon}{\partial t} + \epsilon \frac{\partial \rho}{\partial t}.</math>
+</div>
+<div data-bbox="120 306 876 340" data-label="Text">
+<p>Substituting for <math>\partial \rho / \partial t</math> from the equation of continuity and for <math>\partial \mathbf{v} / \partial t</math> from the Navier-Stokes equation, we have</p>
+</div>
+<div data-bbox="240 349 746 426" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \epsilon) = &amp; -\frac{1}{2}v^2 \operatorname{div} (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \mathbf{grad} \frac{1}{2}v^2 - \mathbf{v} \cdot \mathbf{grad} p + \\ &amp; + v_i \frac{\partial \sigma'_{ik}}{\partial x_k} + \rho \frac{\partial \epsilon}{\partial t} - \epsilon \operatorname{div} (\rho \mathbf{v}). \end{aligned}</math>
+</div>
+<div data-bbox="120 434 855 453" data-label="Text">
+<p>Using now the thermodynamic relation <math>d\epsilon = T ds - p dV = T ds + (p/\rho^2) d\rho</math>, we find</p>
+</div>
+<div data-bbox="325 460 664 494" data-label="Equation-Block">
+<math display="block">\frac{\partial \epsilon}{\partial t} = T \frac{\partial s}{\partial t} + \frac{p}{\rho^2} \frac{\partial \rho}{\partial t} = T \frac{\partial s}{\partial t} - \frac{p}{\rho^2} \operatorname{div} (\rho \mathbf{v}).</math>
+</div>
+<div data-bbox="120 503 764 521" data-label="Text">
+<p>Substituting this and introducing the heat function <math>w = \epsilon + p/\rho</math>, we obtain</p>
+</div>
+<div data-bbox="220 529 767 605" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \epsilon) = &amp; -(\frac{1}{2}v^2 + w) \operatorname{div} (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \mathbf{grad} \frac{1}{2}v^2 - \mathbf{v} \cdot \mathbf{grad} p + \\ &amp; + \rho T \frac{\partial s}{\partial t} + v_i \frac{\partial \sigma'_{ik}}{\partial x_k}. \end{aligned}</math>
+</div>
+<div data-bbox="120 614 871 649" data-label="Text">
+<p>Next, from the thermodynamic relation <math>dw = T ds + dp/\rho</math> we have <math>\mathbf{grad} p = \rho \mathbf{grad} w - \rho T \mathbf{grad} s</math>. The last term on the right of the above equation can be written</p>
+</div>
+<div data-bbox="269 656 721 691" data-label="Equation-Block">
+<math display="block">v_i \frac{\partial \sigma'_{ik}}{\partial x_k} = \frac{\partial}{\partial x_k} (v_i \sigma'_{ik}) - \sigma'_{ik} \frac{\partial v_i}{\partial x_k} \equiv \operatorname{div} (\mathbf{v} \cdot \boldsymbol{\sigma}') - \sigma'_{ik} \frac{\partial v_i}{\partial x_k}.</math>
+</div>
+<div data-bbox="120 699 849 717" data-label="Text">
+<p>Substituting these expressions, and adding and subtracting <math>\operatorname{div} (\kappa \mathbf{grad} T)</math>, we obtain</p>
+</div>
+<div data-bbox="251 725 875 802" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \epsilon) = &amp; -\operatorname{div} [\rho \mathbf{v}(\frac{1}{2}v^2 + w) - \mathbf{v} \cdot \boldsymbol{\sigma}' - \kappa \mathbf{grad} T] + \\ &amp; + \rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \mathbf{grad} s \right) - \sigma'_{ik} \frac{\partial v_i}{\partial x_k} - \operatorname{div} (\kappa \mathbf{grad} T). \end{aligned} \quad (49.3)</math>
+</div>
+<div data-bbox="120 810 875 843" data-label="Text">
+<p>Comparing this expression for the time derivative of the energy in unit volume with (49.2), we have</p>
+</div>
+<div data-bbox="294 841 875 876" data-label="Equation-Block">
+<math display="block">\rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \mathbf{grad} s \right) = \sigma'_{ik} \frac{\partial v_i}{\partial x_k} + \operatorname{div} (\kappa \mathbf{grad} T). \quad (49.4)</math>
+</div>

@@ -1,0 +1,66 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">10</div>
+<div data-bbox="444 67 550 83" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="846 67 875 84" data-label="Page-Header">§6</div>
+<div data-bbox="146 92 846 109" data-label="Text">
+<p>In order to transform the derivative <math>\partial(\rho\epsilon)/\partial t</math>, we use the thermodynamic relation</p>
+</div>
+<div data-bbox="347 125 650 142" data-label="Equation-Block">
+<math display="block">d\epsilon = Tds - pdV = Tds + (p/\rho^2)d\rho.</math>
+</div>
+<div data-bbox="125 157 772 175" data-label="Text">
+<p>Since <math>\epsilon + p/\rho = \epsilon + pV</math> is simply the heat function <math>w</math> per unit mass, we find</p>
+</div>
+<div data-bbox="354 183 646 198" data-label="Equation-Block">
+<math display="block">d(\rho\epsilon) = \epsilon d\rho + \rho d\epsilon = w d\rho + \rho T ds,</math>
+</div>
+<div data-bbox="125 209 188 224" data-label="Text">
+<p>and so</p>
+</div>
+<div data-bbox="280 225 718 258" data-label="Equation-Block">
+<math display="block">\frac{\partial(\rho\epsilon)}{\partial t} = w \frac{\partial \rho}{\partial t} + \rho T \frac{\partial s}{\partial t} = -w \operatorname{div}(\rho\mathbf{v}) - \rho T \mathbf{v} \cdot \mathbf{grad} s.</math>
+</div>
+<div data-bbox="125 268 647 285" data-label="Text">
+<p>Here we have also used the general adiabatic equation (2.6).</p>
+</div>
+<div data-bbox="146 284 740 302" data-label="Text">
+<p>Combining the above results, we find the change in the energy to be</p>
+</div>
+<div data-bbox="259 309 739 342" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 + \rho\epsilon \right) = - \left( \frac{1}{2} v^2 + w \right) \operatorname{div}(\rho\mathbf{v}) - \rho \mathbf{v} \cdot \mathbf{grad} \left( \frac{1}{2} v^2 + w \right),</math>
+</div>
+<div data-bbox="125 352 215 368" data-label="Text">
+<p>or, finally,</p>
+</div>
+<div data-bbox="337 377 875 409" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 + \rho\epsilon \right) = - \operatorname{div} [\rho \mathbf{v} \left( \frac{1}{2} v^2 + w \right)]. \quad (6.1)</math>
+</div>
+<div data-bbox="146 420 860 438" data-label="Text">
+<p>In order to see the meaning of this equation, let us integrate it over some volume:</p>
+</div>
+<div data-bbox="293 449 703 487" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \left( \frac{1}{2} \rho v^2 + \rho\epsilon \right) dV = - \int \operatorname{div} [\rho \mathbf{v} \left( \frac{1}{2} v^2 + w \right)] dV,</math>
+</div>
+<div data-bbox="125 502 731 520" data-label="Text">
+<p>or, converting the volume integral on the right into a surface integral,</p>
+</div>
+<div data-bbox="319 533 878 570" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \left( \frac{1}{2} \rho v^2 + \rho\epsilon \right) dV = - \oint \rho \mathbf{v} \left( \frac{1}{2} v^2 + w \right) \cdot d\mathbf{f}. \quad (6.2)</math>
+</div>
+<div data-bbox="125 586 878 636" data-label="Text">
+<p>The left-hand side is the rate of change of the energy of the fluid in some given volume. The right-hand side is therefore the amount of energy flowing out of this volume in unit time. Hence we see that the expression</p>
+</div>
+<div data-bbox="447 643 878 661" data-label="Equation-Block">
+<math display="block">\rho \mathbf{v} \left( \frac{1}{2} v^2 + w \right) \quad (6.3)</math>
+</div>
+<div data-bbox="125 676 878 710" data-label="Text">
+<p>may be called the <i>energy flux density</i> vector. Its magnitude is the amount of energy passing in unit time through unit area perpendicular to the direction of the velocity.</p>
+</div>
+<div data-bbox="125 709 878 774" data-label="Text">
+<p>The expression (6.3) shows that any unit mass of fluid carries with it during its motion an amount of energy <math>w + \frac{1}{2} v^2</math>. The fact that the heat function <math>w</math> appears here, and not the internal energy <math>\epsilon</math>, has a simple physical significance. Putting <math>w = \epsilon + p/\rho</math>, we can write the flux of energy through a closed surface in the form</p>
+</div>
+<div data-bbox="375 780 625 817" data-label="Equation-Block">
+<math display="block">- \oint \rho \mathbf{v} \left( \frac{1}{2} v^2 + \epsilon \right) \cdot d\mathbf{f} - \oint \rho \mathbf{v} \cdot d\mathbf{f}.</math>
+</div>
+<div data-bbox="125 826 878 875" data-label="Text">
+<p>The first term is the energy (kinetic and internal) transported through the surface in unit time by the mass of fluid. The second term is the work done by pressure forces on the fluid within the surface.</p>
+</div>

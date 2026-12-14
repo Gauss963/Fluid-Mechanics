@@ -1,0 +1,60 @@
+<div data-bbox="124 69 159 84" data-label="Page-Header">526</div>
+<div data-bbox="391 69 601 85" data-label="Page-Header">Dynamics of Superfluids</div>
+<div data-bbox="824 68 872 84" data-label="Page-Header">§141</div>
+<div data-bbox="124 97 146 109" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="314 113 683 148" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho_n \partial \mathbf{v}_n / \partial t + \rho_n (\mathbf{v}_n \cdot \mathbf{grad}) \mathbf{v}_n + \rho_s \mathbf{grad} \frac{1}{2} v_s^2 + \rho_s \mathbf{grad} \partial \phi / \partial t \\ = -\mathbf{grad} p + \eta \operatorname{div} \mathbf{v}_n, \end{aligned}</math>
+</div>
+<div data-bbox="124 153 879 205" data-label="Text">
+<p>with the superfluid flow potential according to <math>\mathbf{v}_s = \mathbf{grad} \phi_s</math>, using the fact that <math>(\mathbf{v}_s \cdot \mathbf{grad}) \mathbf{v}_s = \mathbf{grad} \frac{1}{2} v_s^2</math>. Since <math>\operatorname{div} \mathbf{v}_s = 0</math>, the potential <math>\phi_s</math> satisfies Laplace's equation, <math>\Delta \phi_s = 0</math>. We use as auxiliary quantities the "pressures" <math>p_n</math> and <math>p_s</math> of the normal and superfluid flows: <math>p = p_0 + p_n + p_s</math>, where <math>p_0</math> is the pressure at infinity, and <math>p_s</math> is given by the usual formula for an ideal fluid:</p>
+</div>
+<div data-bbox="410 209 584 224" data-label="Equation-Block">
+<math display="block">p_s = -\rho_s \partial \phi_s / \partial t - \frac{1}{2} \rho_s v_s^2.</math>
+</div>
+<div data-bbox="124 243 447 258" data-label="Text">
+<p>The equation for the velocity <math>\mathbf{v}_n</math> then becomes</p>
+</div>
+<div data-bbox="347 268 646 298" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{v}_n}{\partial t} + (\mathbf{v}_n \cdot \mathbf{grad}) \mathbf{v}_n = -\frac{1}{\rho_n} \mathbf{grad} p_n + \frac{\eta}{\rho_n} \Delta \mathbf{v}_n.</math>
+</div>
+<div data-bbox="124 308 877 323" data-label="Text">
+<p>This equation is formally identical with the Navier-Stokes equation for a fluid with density <math>\rho_n</math> and viscosity <math>\eta</math>.</p>
+</div>
+<div data-bbox="124 320 877 397" data-label="Text">
+<p>Thus the problem of the flow of incompressible helium II reduces to two problems of ordinary fluid dynamics, one for an ideal fluid and the other for a viscous fluid. The superfluid flow is determined by Laplace's equation with a boundary condition on the normal derivative <math>\partial \phi_s / \partial n</math>, as in the ordinary problem of potential flow of an ideal fluid past a body. The normal flow is determined by the Navier-Stokes equation, with the same boundary condition on <math>\mathbf{v}_n</math> (in the absence of heat exchange between the surface and the fluid) as in ordinary flow of a viscous fluid. The pressure distribution is then determined by <math>p_0 + p_n + p_s</math>.</p>
+</div>
+<div data-bbox="124 395 879 459" data-label="Text">
+<p>To determine the temperature distribution, we write in (139.6), with <math>\mu</math> from (139.14), <math>\mathbf{v}_s = \mathbf{grad} \phi_s</math> and, integrating, we obtain <math>\mu(p, T) + \frac{1}{2} v_s^2 - \frac{1}{2} (\rho_n / \rho) (\mathbf{v}_n - \mathbf{v}_s)^2 + \partial \phi_s / \partial t = \text{constant}</math>. The changes of temperature and pressure in an incompressible fluid are small, and we have as far as terms of the first order <math>\mu - \mu_0 = -s(T - T_0) + (p - p_0)/\rho</math>, where <math>T_0</math> and <math>p_0</math> are the temperature and pressure at infinity. Substituting this expression in the above integral, and using <math>p_n</math> and <math>p_s</math>, we obtain</p>
+</div>
+<div data-bbox="370 473 626 503" data-label="Equation-Block">
+<math display="block">T - T_0 = \frac{\rho_n}{\rho_s} \left[ \frac{p_n}{\rho_n} - \frac{p_s}{\rho_s} - \frac{1}{2} (\mathbf{v}_n - \mathbf{v}_s)^2 \right].</math>
+</div>
+<div data-bbox="124 561 532 578" data-label="Section-Header">
+<h4>§141. The propagation of sound in superfluids</h4>
+</div>
+<div data-bbox="124 586 879 685" data-label="Text">
+<p>Let us apply the equations of fluid dynamics for helium II to the propagation of sound in it. As usual, the velocities in the sound wave are supposed small, and the density, pressure and entropy almost equal to their constant equilibrium values. Then we can linearize the equations, neglecting the terms quadratic in the velocity in (139.12)–(139.14), and regard the entropy <math>\rho s</math> as constant in the term <math>\operatorname{div} (\rho s \mathbf{v}_n)</math> in (139.5) (since the term already contains the small quantity <math>\mathbf{v}_n</math>). Thus the equations of fluid dynamics become</p>
+</div>
+<div data-bbox="423 700 876 717" data-label="Equation-Block">
+<math display="block">\partial \rho / \partial t + \operatorname{div} \mathbf{j} = 0, \quad (141.1)</math>
+</div>
+<div data-bbox="397 725 876 742" data-label="Equation-Block">
+<math display="block">\partial (\rho s) / \partial t + \rho s \operatorname{div} \mathbf{v}_n = 0, \quad (141.2)</math>
+</div>
+<div data-bbox="416 750 876 766" data-label="Equation-Block">
+<math display="block">\partial \mathbf{j} / \partial t + \mathbf{grad} p = 0, \quad (141.3)</math>
+</div>
+<div data-bbox="411 773 876 790" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v}_s / \partial t + \mathbf{grad} \mu = 0. \quad (141.4)</math>
+</div>
+<div data-bbox="124 797 798 814" data-label="Text">
+<p>Differentiating (141.1) with respect to time and substituting (141.3), we obtain</p>
+</div>
+<div data-bbox="433 829 876 847" data-label="Equation-Block">
+<math display="block">\partial^2 \rho / \partial t^2 = \Delta p. \quad (141.5)</math>
+</div>
+<div data-bbox="124 861 877 880" data-label="Text">
+<p>By the thermodynamic relation <math>d\mu = -s dT + dp/\rho</math>, we have <math>\mathbf{grad} p = \rho s \mathbf{grad} T</math></p>
+</div>

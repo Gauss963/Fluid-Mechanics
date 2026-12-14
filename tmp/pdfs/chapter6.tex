@@ -1,0 +1,234 @@
+% Source PDF 236
+\chapter{Diffusion}
+\origpage{227}%
+\section{The equations of fluid dynamics for a mixture of fluids}
+
+Throughout the above discussion it has been assumed that the fluid is completely homogeneous. If we are concerned with a mixture of fluids whose composition is different at different points, then the equations of fluid dynamics are considerably modified.
+
+We shall discuss here only mixtures with two components. The composition of the mixture is described by the concentration $c$, defined as the ratio of the mass of one component to the total mass of the fluid in a given volume element.
+
+In the course of time, the distribution of the concentration through the fluid will in general change. This change occurs in two ways. Firstly, when there is macroscopic motion of the fluid, any given small portion of it moves as a whole, its composition remaining unchanged. This results in a purely mechanical mixing of the fluid; although the composition of each moving portion of it is unchanged, the concentration of the fluid at any point in space varies with time. If we ignore any processes of thermal conduction and internal friction which may also be taking place, this change in concentration is a thermodynamically reversible process, and does not result in the dissipation of energy.
+
+Secondly, a change in composition can occur by the molecular transfer of the components from one part of the fluid to another. The equalization of the concentration by this direct change of composition of every small portion of fluid is called \emph{diffusion}. Diffusion is an irreversible process, and is, like thermal conduction and viscosity, one of the sources of energy dissipation in a mixture of fluids.
+
+We denote by $\rho$ the total density of the fluid. The equation of continuity for the total mass of the fluid is, as before,
+\[\partial \rho / \partial t + \nabla\cdot (\rho \mathbf{v}) = 0.\tag{58.1}\]
+It signifies that the total mass of fluid in any volume can vary only by the movement of fluid into or out of that volume. It must be emphasized that, strictly speaking, the concept of velocity itself must be redefined for a mixture of fluids. By writing the equation of continuity in the form (58.1), we have defined the velocity, as before, as the total momentum of unit mass of fluid.
+
+The Navier--Stokes equation (15.5) is also unchanged. We shall now derive the remaining equations of fluid dynamics for a mixture of fluids.
+
+In the absence of diffusion, the composition of any given fluid element would remain unchanged as it moved about. This means that the total derivative $\dd c/\dd t$ would be zero, i.e.~the equation $\dd c/\dd t = \partial c / \partial t + \mathbf{v} \cdot \nabla  c = 0$ would hold. This equation can be written, using (58.1), as
+\[\partial(\rho c) / \partial t + \nabla\cdot (\rho c \mathbf{v}) = 0,\]
+% Source PDF 237
+\origpage{228}%
+i.e.~as an equation of continuity for one of the components of the mixture ($\rho c$ being the mass of that component in unit volume). In the integral form
+\[\frac{\partial}{\partial t} \int \rho c \, \dd V = - \oint \rho c \, v \cdot \dd f\]
+it shows that the rate of change of the amount of this component in any volume is equal to the amount of the component transported through the surface of that volume by the motion of the fluid.
+
+When diffusion occurs, besides the flux $\rho c v$ of the component in question as it moves with the fluid, there is another flux which results in the transfer of the components even when the fluid as a whole is at rest. Let $\mathbf{i}$ be the density of this diffusion flux, i.e.~the amount of the component transported by diffusion through unit area in unit time.\fn{The sum of the flux densities for the two components must be $\rho v$. If the flux density for one component is $\rho c v + \mathbf{i}$, that for the other component is therefore $\rho(1 - c)v - \mathbf{i}$.} Then we have for the rate of change of the amount of the component in any volume
+\[\frac{\partial}{\partial t} \int \rho c \, \dd V = - \oint \rho c \, v \cdot \dd f - \oint \mathbf{i} \cdot \dd f,\]
+or, in differential form,
+\[\partial(\rho c)/\partial t = - \nabla\cdot (\rho c v) - \nabla\cdot  \mathbf{i}.\tag{58.2}\]
+Using (58.1), we can rewrite this equation of continuity for one component in the form
+\[\rho(\partial c/\partial t + v \cdot \nabla  c) = - \nabla\cdot  \mathbf{i}.\tag{58.3}\]
+To derive another equation, we repeat the arguments given in \S{}49, bearing in mind that the thermodynamic quantities for the fluid are now functions of the concentration also. In calculating the derivative $\partial(\frac{1}{2}\rho v^2 + \rho \varepsilon)/\partial t$ (in \S{}49) by means of the equations of motion, we had to transform the terms $\rho \partial \varepsilon/\partial t$ and $-v \cdot \nabla  p$. This transformation must now be modified, because the thermodynamic relations for the energy and the heat function now contain an additional term involving the differential of the concentration:
+\[\dd \varepsilon = T \, \dd s + (p/\rho^2) \dd \rho + \mu \, \dd c,\]
+\[\dd w = T \, \dd s + (1/\rho) \dd p + \mu \, \dd c,\]
+where $\mu$ is an appropriately defined chemical potential of the mixture.\fn{It is known from thermodynamics (see SP 1, \S{}85) that, for a mixture of two substances,
+\[\dd \varepsilon = T \, \dd s - p \, \dd V + \mu_1 \, \dd n_1 + \mu_2 \, \dd n_2,\]
+where $n_1$, $n_2$ are the numbers of particles of the two substances in unit mass of the mixture, and $\mu_1$, $\mu_2$ are the chemical potentials of the substances. The numbers $n_1$, $n_2$ satisfy the relation $n_1 m_1 + n_2 m_2 = 1$, where $m_1$ and $m_2$ are the masses of the two kinds of particle. If we introduce as a variable the concentration $c = n_1 m_1$, we have
+\[\dd \varepsilon = T \, \dd s - p \, \dd V + \left( \frac{\mu_1}{m_1} - \frac{\mu_2}{m_2} \right) \dd c.\]
+Comparing this with the relation given in the text, we see that the chemical potential $\mu$ is related to $\mu_1$ and $\mu_2$ by
+\[\mu = \frac{\mu_1}{m_1} - \frac{\mu_2}{m_2}.\]} Accordingly, an
+% Source PDF 238
+\origpage{229}%
+additional term $\rho\mu\partial c/\partial t$ appears in the derivative $\rho\partial\varepsilon/\partial t$. Writing the second thermodynamic relation in the form
+\[\dd p = \rho \, \dd w - \rho T \, \dd s - \rho\mu \, \dd c,\]
+we see that the term $-\mathbf{v}\cdot\nabla  p$ will contain an additional term $\rho\mu\mathbf{v}\cdot\nabla  c$.
+
+Thus we must add $\rho\mu(\partial c/\partial t + \mathbf{v}\cdot\nabla  c) = -\mu \, \nabla\cdot  \mathbf{i}$ to the expression (49.3). The result is
+\[\begin{aligned} \frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 + \rho\varepsilon \right) &= - \nabla\cdot  [ \rho \mathbf{v} (\frac{1}{2} v^2 + w) - \mathbf{v} \cdot \bm{\sigma}' + \mathbf{q}] + \\ &+ \rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \nabla  s \right) - \bm{\sigma}'_{ik} \frac{\partial v_i}{\partial x_k} + \nabla\cdot  \mathbf{q} - \mu \, \nabla\cdot  \mathbf{i}. \end{aligned}\tag{58.4}\]
+We have replaced $-\kappa \nabla  T$ by a heat flux $\mathbf{q}$, which may depend not only on the temperature gradient but also on the concentration gradient (see the next section). The sum of the last two terms on the right can be written
+\[\nabla\cdot  \mathbf{q} - \mu \, \nabla\cdot  \mathbf{i} = \nabla\cdot  (\mathbf{q} - \mu \mathbf{i}) + \mathbf{i} \cdot \nabla  \mu.\]
+The expression $\rho \mathbf{v} (\frac{1}{2} v^2 + w) - \mathbf{v} \cdot \bm{\sigma}' + \mathbf{q}$ which is the operand of the divergence operator in (58.4) is, by the definition of $\mathbf{q}$, the total energy flux in the fluid. The first term is the reversible energy flux, due simply to the movement of the fluid as a whole, while the sum $-\mathbf{v} \cdot \bm{\sigma}' + \mathbf{q}$ is the irreversible flux. When there is no macroscopic motion, the viscosity flux $\mathbf{v} \cdot \bm{\sigma}'$ is zero, and the heat flux is simply $\mathbf{q}$.
+
+The equation of conservation of energy is
+\[\frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 + \rho\varepsilon \right) = - \nabla\cdot  [ \rho \mathbf{v} (\frac{1}{2} v^2 + w) - \mathbf{v} \cdot \bm{\sigma}' + \mathbf{q}].\tag{58.5}\]
+Subtracting from (58.4), we obtain the required equation
+\[\rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \nabla  s \right) = \bm{\sigma}'_{ik} \frac{\partial v_i}{\partial x_k} - \nabla\cdot  (\mathbf{q} - \mu \mathbf{i}) - \mathbf{i} \cdot \nabla  \mu,\tag{58.6}\]
+which is a generalization of (49.4).
+
+We have thus obtained a complete system of equations of fluid dynamics for a mixture of fluids. The number of equations in this system is one more than for a single fluid, since there is one more unknown function, namely the concentration. The equations are the equation of continuity (58.1), the Navier--Stokes equations, the equation of continuity (58.2) for one component, and equation (58.6), which determines the change in entropy. It must be noticed that equations (58.2) and (58.6) as they stand determine only the form of the corresponding equations of fluid dynamics, since they involve the undetermined fluxes $\mathbf{i}$ and $\mathbf{q}$. These equations become determinate only when $\mathbf{i}$ and $\mathbf{q}$ are replaced by expressions in terms of the gradients of concentration and temperature. The corresponding expressions will be obtained in \S{}59.
+
+For the rate of change of the total entropy of the fluid, a calculation entirely similar to that of \S{}49, but using (58.6) in place of (49.4), gives the result
+\[\frac{\partial}{\partial t} \int \rho s \, \dd V = - \int \frac{(\mathbf{q} - \mu \mathbf{i}) \cdot \nabla  T}{T^2} \, \dd V - \int \frac{\mathbf{i} \cdot \nabla  \mu}{T} \, \dd V + \dots,\tag{58.7}\]
+where we have omitted, for brevity, the viscosity terms.
+
+% Source PDF 239
+\origpage{230}%
+\section{Coefficients of mass transfer and thermal diffusion}
+
+The diffusion flux $\dot{i}$ and the heat flux $\dot{q}$ are due to the presence of concentration and temperature gradients in the fluid. It should not be thought, however, that $\dot{i}$ depends only on the concentration gradient and $\dot{q}$ only on the temperature gradient. On the contrary, each of these fluxes depends, in general, on both gradients.
+
+If the concentration and temperature gradients are small, we can suppose that $\dot{i}$ and $\dot{q}$ are linear functions of $\nabla  \mu$ and $\nabla  T$. The fluxes $\dot{q}$ and $\dot{i}$ are independent of the pressure gradient (for given $\nabla  \mu$ and $\nabla  T$), for the same reason as that given with regard to $\dot{q}$ in \S{}49. Accordingly, we write $\dot{i}$ and $\dot{q}$ as
+\[\dot{i} = -\alpha \nabla  \mu - \beta \nabla  T, \quad \dot{q} = -\delta \nabla  \mu - \gamma \nabla  T + \mu\dot{i}.\]
+There is a simple relation between the coefficients $\beta$ and $\delta$, which is a consequence of a \emph{symmetry principle for the kinetic coefficients}. This symmetry principle is as follows (see SP1, \S{}120).
+
+Let us consider some closed system, and let $x_1, x_2, \dots$ be some quantities characterizing the state of the system. Their equilibrium values are determined by the fact that, in statistical equilibrium, the entropy $S$ of the whole system must be a maximum, i.e.~we must have $X_a = 0$ for all $a$, where $X_a$ denotes the derivative
+\[X_a = -\partial S / \partial x_a.\tag{59.1}\]
+We assume that the system is in a state near to equilibrium. This means that all the $x_a$ are very little different from their equilibrium values, and the $X_a$ are small. Processes will occur in the system which tend to bring it into equilibrium. The quantities $x_a$ are functions of time, and their rate of change is given by the time derivatives $\dot{x}_a$; we express the latter as functions of $X_a$, and expand these functions in series. As far as terms of the first order we have
+\[\dot{x}_a = - \sum_b \gamma_{ab} X_b.\tag{59.2}\]
+Onsager's symmetry principle for the kinetic coefficients states that the $\gamma_{ab}$ (called the \emph{kinetic coefficients}) are symmetrical with respect to the suffixes $a$ and $b$:
+\[\gamma_{ab} = \gamma_{ba}.\tag{59.3}\]
+The rate of change of the entropy $S$ is
+\[\dot{S} = - \sum_a X_a \dot{x}_a.\]
+Now let the $x_a$ themselves be different at different points of the system, i.e.~each volume element have its own values of the $x_a$. That is, we suppose the $x_a$ to be functions of the coordinates. Then, in the expression for $\dot{S}$, besides summing over $a$ we must integrate over the volume of the system:
+\[\dot{S} = - \int_a \sum_a X_a \dot{x}_a \dd V.\tag{59.4}\]
+It is usually true that the values of the $\dot{x}_a$ at any given point depend only on the values of the $X_a$ at that point. In this case we can write down the relation between $\dot{x}_a$ and $X_a$ for each point in the system, and obtain the same formulae as previously.
+
+% Source PDF 240
+\origpage{231}%
+In the problem under consideration we take as the $\dot{x}_a$ the components of the vectors $\mathbf{i}$ and $\mathbf{q} - \mu\mathbf{i}$. Then we see from a comparison of (58.7) and (59.4) that the $X_a$ are respectively the components of the vectors $(1/T) \nabla  \mu$ and $(1/T^2) \nabla  T$. The kinetic coefficients $\gamma_{ab}$ are the coefficients of these vectors in the equations
+\[\begin{aligned}\mathbf{i} &= -\alpha T \left( \frac{\nabla  \mu}{T} \right) - \beta T^2 \left( \frac{\nabla  T}{T^2} \right), \\ \mathbf{q} - \mu\mathbf{i} &= -\delta T \left( \frac{\nabla  \mu}{T} \right) - \gamma T^2 \left( \frac{\nabla  T}{T^2} \right).\end{aligned}\]
+By the symmetry of the kinetic coefficients, we must have $\beta T^2 = \delta T$, or $\delta = \beta T$. This is the required relation.
+
+We can therefore write the fluxes $\mathbf{i}$ and $\mathbf{q}$ as
+\[\begin{aligned}\mathbf{i} &= -\alpha \nabla  \mu - \beta \nabla  T, \\ \mathbf{q} &= -\beta T \nabla  \mu - \gamma \nabla  T + \mu\mathbf{i}, \end{aligned}\tag{59.5}\]
+with only three independent coefficients $\alpha, \beta, \gamma$. It is convenient to eliminate $\nabla  \mu$ from the expression for the heat flux, replacing it by $\mathbf{i}$ and $\nabla  T$. Then we have
+\[\begin{aligned}\mathbf{i} &= -\alpha \nabla  \mu - \beta \nabla  T, \\ \mathbf{q} &= (\mu + \beta T/\alpha)\mathbf{i} - \kappa \nabla  T, \end{aligned}\tag{59.6}\]
+where
+\[\kappa = \gamma - \beta^2 T/\alpha.\tag{59.7}\]
+If the diffusion flux $\mathbf{i}$ is zero, we have \emph{pure thermal conduction}. For this $\mathbf{i}$ be so, $T$ and $\mu$ must satisfy the equation $\alpha \nabla  \mu + \beta \nabla  T = 0$, or $\alpha \dd \mu + \beta \dd T = 0$. The integration of this equation gives a relation of the form $f(c, T) = 0$ which does not contain the coordinates explicitly. (The chemical potential is a function of the pressure, as well as of $c$ and $T$, but in equilibrium the pressure is constant.) This relation determines the dependence of the concentration on the temperature which must hold if there is no diffusion flux. Moreover, for $\mathbf{i} = 0$ we have from (59.7)
+\[\mathbf{q} = -\kappa \nabla  T,\]
+so that $\kappa$ is just the thermal conductivity.
+
+Let us now change to the usual variables $p, T$ and $c$. We have
+\[\nabla  \mu = (\partial \mu / \partial c)_{p,T} \nabla  c + (\partial \mu / \partial T)_{c,p} \nabla  T + (\partial \mu / \partial p)_{c,T} \nabla  p.\]
+In the last term we use the thermodynamic relation
+\[\dd \phi = -s \dd T + V \dd p + \mu \dd c,\tag{59.8}\]
+where $\phi$ is the Gibbs free energy per unit mass, and $V$ is the specific volume, obtaining
+\[(\partial \mu / \partial p)_{c,T} = \partial^2 \phi / \partial p \partial c = (\partial V / \partial c)_{p,T}.\]
+
+% Source PDF 241
+\origpage{232}%
+Substituting $\nabla  \mu$ in (59.6) and putting
+\[\left. \begin{aligned} D &= \frac{\alpha}{\rho} \left( \frac{\partial \mu}{\partial c} \right)_{p,T}, \\ \rho k_T D/T &= \alpha (\partial \mu / \partial T)_{c,p} + \beta, \end{aligned} \right\}\tag{59.9}\]
+\[k_p = p (\partial V / \partial c)_{p,T} / (\partial \mu / \partial c)_{p,T}\tag{59.10}\]
+we obtain
+\[\mathbf{i} = -\rho D [\nabla  c + (k_T/T) \nabla  T + (k_p/p) \nabla  p],\tag{59.11}\]
+\[\mathbf{q} = [k_T (\partial \mu / \partial c)_{p,T} - T (\partial \mu / \partial T)_{p,c} + \mu] \mathbf{i} - \kappa \nabla  T.\tag{59.12}\]
+The coefficient $D$ is called the \emph{diffusion coefficient} or \emph{mass transfer coefficient}; it gives the diffusion flux when only a concentration gradient is present. The diffusion flux due to the temperature gradient is given by the \emph{thermal diffusion coefficient} $k_T D$; the dimensionless quantity $k_T$ is called the \emph{thermal diffusion ratio}.
+
+The last term in (59.11) need be taken into account only when there is a considerable pressure gradient in the fluid (caused by an external field, say). The coefficient $k_p D$ may be called the \emph{barodiffusion coefficient}; we shall discuss it further at the end of this section.
+
+In a single fluid there is, of course, no diffusion flux. Hence it is clear that $k_T$ and $k_p$ must vanish in each of the two limiting cases $c = 0$ and $c = 1$.
+
+The condition that the entropy must increase places certain restrictions on the coefficients in formulae (59.6). Substituting these formulae in the expression (58.7) for the rate of change of the entropy, we find
+\[\frac{\partial}{\partial t} \int \rho s \, \dd V = \int \frac{\kappa (\nabla  T)^2}{T^2} \, \dd V + \int \frac{i^2}{\alpha T} \, \dd V + \dots\tag{59.13}\]
+Hence it is clear that, besides the condition $\kappa > 0$ which we already know, we must have also $\alpha > 0$. Bearing in mind that the derivative $(\partial \mu / \partial c)_{p,T}$ is always positive according to one of the thermodynamic inequalities (see SP1, \S{}96), we therefore find that the diffusion coefficient must be positive: $D > 0$. The quantities $k_T$ and $k_p$, however, may be either positive or negative.
+
+We shall not pause to write out the lengthy general equations obtained by substituting the above expressions for $\mathbf{i}$ and $\mathbf{q}$ in (58.3) and (58.6). We shall take only the case where there is no significant pressure gradient, while the concentration and temperature of the fluid vary so little that the coefficients in the expressions (59.11) and (59.12) may be supposed constant, although they are in general functions of $c$ and $T$. Furthermore, we shall suppose that there is no macroscopic motion in the fluid except that which may be caused by the temperature and concentration gradients. The velocity of this motion is proportional to the gradients, and the terms in equations (58.3) and (58.6) which involve the velocity are therefore quantities of the second order, and may be neglected. The term $-\mathbf{i} \cdot \nabla  \mu$ in (58.6) is also of the second order. Thus we have $\rho \partial c / \partial t + \nabla\cdot  \mathbf{i} = 0$, $\rho T \partial s / \partial t + \nabla\cdot  (\mathbf{q} - \mu \mathbf{i}) = 0$.
+
+Substituting for $\mathbf{i}$ and $\mathbf{q}$ the expressions (59.11) and (59.12) (without the term in $\nabla  p$), and transforming the derivative $\partial s / \partial t$ as follows:
+\[\frac{\partial s}{\partial t} = \left( \frac{\partial s}{\partial T} \right)_{c,p} \frac{\partial T}{\partial t} + \left( \frac{\partial s}{\partial c} \right)_{T,p} \frac{\partial c}{\partial t} = \frac{c_p}{T} \frac{\partial T}{\partial t} - \left( \frac{\partial \mu}{\partial T} \right)_{p,c} \frac{\partial c}{\partial t}\]
+% Source PDF 242
+\origpage{233}%
+(since by (59.8) $(\partial s/\partial c)_{p,T} = -\partial^2\phi/\partial c\partial T = -(\partial\mu/\partial T)_{p,c}$), we obtain after a simple calculation
+\[\partial c/\partial t = D[\Delta c + (k_T/T) \Delta T],\tag{59.14}\]
+\[\partial T/\partial t - (k_T/c_p)(\partial\mu/\partial c)_{p,T}\partial c/\partial t = \chi\Delta T.\tag{59.15}\]
+This system of linear equations determines the temperature and concentration distributions in the fluid.
+
+There is a particularly important case where the concentration is small. When the concentration tends to zero, the diffusion coefficient tends to a finite constant, but the thermal diffusion coefficient tends to zero. Hence $k_T$ is small for small concentrations, and we can neglect the term $k_T\Delta T$ in (59.14), which then becomes the diffusion equation
+\[\partial c/\partial t = D\Delta c.\tag{59.16}\]
+The boundary conditions on the solution of (59.16) are different in different cases. At the surface of a body insoluble in the fluid the normal component of the diffusion flux $\mathbf{i} = -\rho D \nabla  c$ must vanish, i.e.~we must have $\partial c/\partial n = 0$. If, however, there is diffusion from a body which dissolves in the fluid, equilibrium is rapidly established near its surface, and the concentration in the fluid adjoining the body is the saturation concentration $c_0$; the diffusion out of this layer takes place more slowly than the process of solution. The boundary condition at such a surface is therefore $c = c_0$. Finally, if a solid surface absorbs the diffusing substance incident on it, the boundary condition is $c = 0$; an example of such a case is found in the study of chemical reactions at the surface of a solid.
+
+Since the equations of pure diffusion (59.16) and of thermal conduction are of exactly the same form, we can immediately apply all the formulae derived in \S{}\S{}51 and 52 to the case of diffusion, simply replacing $T$ by $c$ and $\chi$ by $D$. The boundary condition for a thermally insulating surface corresponds to that for an insoluble surface, while a surface maintained at a constant temperature corresponds to a soluble surface from which diffusion takes place.
+
+In particular, we can write down, by analogy with (51.5), the following solution of the diffusion equation:
+\[c(\gamma, t) = \frac{M}{8\rho(\pi Dt)^{\frac{3}{2}}} \exp(-r^2/4Dt).\tag{59.17}\]
+This gives the distribution of the solute at any time, if at time $t = 0$ it is all concentrated at the origin ($M$ being the total amount of the solute).
+
+There is an important comment to be made regarding the above discussion. The expressions (59.5), or (59.11) and (59.12), are the first non-vanishing terms in an expansion of the fluxes in terms of the derivatives of the thermodynamic quantities. It is known from kinetic theory (see PK, \S{}\S{}5, 6, 14) that such an expansion is microscopically (for gases) one in powers of $l/L$, the ratio of the molecular mean free path $l$ to the characteristic distance $L$ for the problem. Including terms in higher-order derivatives would imply including quantities of higher order in this ratio. The terms next after those shown in (59.5), formed from derivatives of the scalars $\mu$ and $T$, would involve third-order derivatives, $\nabla  \Delta \mu$ and $\nabla  \Delta T$; there are certainly much less than those already included, in the ratio $(l/L)^2$.
+
+The expressions for the fluxes may, however, also contain terms involving velocity derivatives. With the first-order derivatives $\partial v_i/\partial x_k$ we can construct only tensor quantities; these form the viscous stress tensor which appears in the momentum flux density tensor.
+
+% Source PDF 243
+\origpage{234}%
+Vectors can be formed from the second-order derivatives. For example, the diffusion flux density vector contains terms
+\[\dot{\mathbf{i}}' = \rho \lambda_1 \Delta \mathbf{v} + \rho \lambda_2 \nabla  \nabla\cdot  \mathbf{v}.\tag{59.18}\]
+The condition that these terms be small in comparison with those which already appear in (59.11) and (59.12) leads to further conditions on the validity of the latter. For example, if it is meaningful to retain the grad $p$ term in (59.11) while omitting the terms (59.18), we must have
+\[D(p_2 - p_1)/pL \gg \lambda U/L^2,\]
+where $p_2 - p_1$ is a characteristic pressure drop over the distance $L$, and $U$ is a characteristic velocity drop; in this estimate, we have put $k_p \sim 1$ (see Problem). According to kinetic theory, $D$ and $\lambda$ can be expressed in terms of quantities describing the thermal motion of the gas molecules. It is evident from dimensional considerations that $\lambda/D \sim l/v_T$, where $v_T$ is the mean thermal velocity of the molecules. Using also the fact that the gas pressure $p \sim \rho v_T^2$, we obtain the condition
+\[p_2 - p_1 \gg \rho v_T U/L.\tag{59.19}\]
+This is by no means necessarily satisfied. On the contrary, in the important case of steady flow at low Reynolds numbers, the grad $p$ and $\Delta \mathbf{v}$ terms in the diffusion flux have the same order of magnitude (Yu. M. Kagan 1962). For this flow, the pressure gradient is related to the velocity derivatives by (20.1):
+\[(1/\rho) \nabla  p = \nu \Delta \mathbf{v};\tag{59.20}\]
+we assume that the gas may be regarded as incompressible. The kinematic viscosity is $v \sim v_T l$, and this equation therefore gives
+\[p_2 - p_1 \sim \rho v U/L \sim \rho v_T U/L,\]
+instead of the inequality (59.19). Since $\Delta \mathbf{v}$ is expressible directly in terms of grad $p$ by (20.1), the need to include the grad $p$ and $\Delta \mathbf{v}$ terms at the same time signifies that the barodiffusion coefficient $k_p$ is replaced by an effective coefficient
+\[(k_p)_{\text{eff}} = k_p - \rho \lambda_1 / \rho v D.\tag{59.21}\]
+Note that it is therefore a kinetic quantity and not a purely thermodynamic one like $k_p$ in (59.10).
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the barodiffusion coefficient for a mixture of two perfect gases.
+
+\solution We have for the specific volume $V = kT(n_1 + n_2)/p$ (the notation is that used in the second footnote to \S{}58), and the chemical potentials are (see SP 1, \S{}93)
+\[\mu_1 = f_1(p, T) + T \log [n_1/(n_1 + n_2)],\]
+\[\mu_2 = f_2(p, T) + T \log [n_2/(n_1 + n_2)].\]
+The numbers $n_1$ and $n_2$ are expressed in terms of the concentration of the first component by $n_1 m_1 = c$, $n_2 m_2 = 1 - c$. A calculation using formula (59.10) gives
+\[k_p = (m_2 - m_1)c(1 - c) \left[ \frac{1 - c}{m_2} + \frac{c}{m_1} \right].\]
+
+% Source PDF 244
+\origpage{235}%
+\section{Diffusion of particles suspended in a fluid}
+
+Under the influence of the molecular motion in a fluid, particles suspended in the fluid move in an irregular manner (called the \emph{Brownian motion}). Let one such particle be at the origin at the initial instant. Its subsequent motion may be regarded as a diffusion, in which the concentration is represented by the probability of finding the particle in any particular volume element. To determine this probability, therefore, we can use the solution (59.17) of the diffusion equation. The possibility of this procedure is due to the fact that, for diffusion in weak solutions (i.e.~when $c \ll 1$, which is when the diffusion equation can be used in the form (59.16)), the particles of the solute hardly affect one another, and so the motion of each particle can be considered independently.
+
+Let $w(r, t) \dd r$ be the probability of finding the particle at a distance between $r$ and $r + \dd r$ from the origin at time $t$. Putting in (59.17) $M/\rho = 1$ and multiplying by the volume $4\pi r^2 \dd r$ of the spherical shell, we find
+\[w(r, t) \dd r = \frac{1}{2\sqrt{(\pi D^3 t^3)}} \exp(-r^2/4Dt) r^2 \dd r.\tag{60.1}\]
+Let us determine the mean square distance from the origin at time $t$. We have
+\[\bar{r}^2 = \int_0^\infty r^2 w(r, t) \dd r.\tag{60.2}\]
+The result, using (60.1), is
+\[\bar{r}^2 = 6Dt.\tag{60.3}\]
+Thus the mean distance travelled by the particle during any time is proportional to the square root of the time.
+
+The diffusion coefficient for particles suspended in a fluid can be calculated from what is called their \emph{mobility}. Let us suppose that some constant external force $\mathbf{f}$ (the force of gravity, for example) acts on the particles. In a steady state, the force acting on each particle must be balanced by the drag force exerted by the fluid on a moving particle. When the velocity is small, the drag force is proportional to it and is $v/b$, say, where $b$ is a constant. Equating this to the external force $\mathbf{f}$, we have
+\[\mathbf{v} = b\mathbf{f},\tag{60.4}\]
+i.e.~the velocity acquired by the particle under the action of the external force is proportional to that force. The constant $b$ is called the \emph{mobility}, and can in principle be calculated from the equations of fluid dynamics. For example, for spherical particles with radius $R$, the drag force is $6\pi\eta Rv$ (see (20.14)), and therefore the mobility is
+\[b = 1/6\pi\eta R.\tag{60.5}\]
+For non-spherical particles, the drag depends on the direction of motion; it can be written in the form $a_{ik}v_k$, where $a_{ik}$ is a symmetrical tensor (see (20.15)). To calculate the mobility we have to average over all orientations of the particle; if $a_1, a_2, a_3$ are the principal values of the symmetrical tensor $a_{ik}$, then
+\[b = \frac{1}{3} \left( \frac{1}{a_1} + \frac{1}{a_2} + \frac{1}{a_3} \right).\tag{60.6}\]
+% Source PDF 245
+\origpage{236}%
+The mobility $b$ is simply related to the diffusion coefficient $D$. To derive this relation, we write down the diffusion flux $\mathbf{i}$, which contains the usual term $-\rho D \nabla  c$ due to the concentration gradient (we suppose the temperature constant), and also a term involving the velocity acquired by the particle owing to the external forces. This latter term is evidently $\rho c \mathbf{v} = \rho c \mathbf{bf}$. Thus\fn{Here $c$ may be defined as the number of suspended particles per unit mass of the fluid, and $\mathbf{i}$ as their number flux density.}
+\[\mathbf{i} = -\rho D \nabla  c + \rho c \mathbf{bf}.\tag{60.7}\]
+This can be rewritten as
+\[\mathbf{i} = -\frac{\rho D}{(\partial \mu / \partial c)_{T,p}} \nabla  \mu + \rho c \mathbf{bf},\]
+where $\mu$ is now the chemical potential of the suspended particles (which act as the solute). The dependence of this potential on the concentration (in a weak solution) is
+\[\mu = T \log c + \psi(p, T)\]
+(see SP 1, \S{}87), so that
+\[\mathbf{i} = -(\rho D c / T) \nabla  \mu + \rho c \mathbf{bf}.\]
+In thermodynamic equilibrium, there is no diffusion, and $\mathbf{i}$ must be zero. On the other hand, when an external field is present, the condition of equilibrium requires $\mu + U$ to be constant throughout the solution, where $U$ is the potential energy of a suspended particle in that field. Then $\nabla  \mu = -\nabla  U = -\mathbf{f}$, and the equation $\mathbf{i} = 0$ gives
+\[D = Tb.\tag{60.8}\]
+This is \emph{Einstein's relation} between the diffusion coefficient and the mobility.
+
+Substituting (60.5) in (60.8), we find the following expression for the diffusion coefficient for spherical particles:
+\[D = T/6\pi\eta R.\tag{60.9}\]
+Besides the translatory Brownian motion and diffusion of suspended particles, we may consider also their rotary Brownian motion and diffusion. Just as the translatory diffusion coefficient is calculated in terms of the drag force, so the rotary diffusion coefficient can be expressed in terms of the moment of the forces on a particle executing a rotary movement in the fluid.
+
+\problems
+
+\problem Particles execute Brownian motion in a fluid bounded on one side by a plane wall; particles incident on the wall ``adhere'' to it. Determine the probability that a particle which is at a distance $x_0$ from the wall at time $t = 0$ will have adhered to it after a time $t$.
+
+\solution The probability distribution $w(x, t)$ (where $x$ is the distance from the wall) is determined by the diffusion equation, with the boundary condition $w = 0$ for $x = 0$ and the initial condition $w = \delta(x - x_0)$ for $t = 0$. Such a solution is given by formula (52.4) when $T$ is replaced by $w, \chi$ by $D$, and $w_0(x')$ in the integrand by $\delta(x' - x_0)$. We then obtain
+\[w(x, t) = \frac{1}{2\sqrt{(\pi Dt)}} \{ \exp[-(x - x_0)^2/4Dt] - \exp[-(x + x_0)^2/4Dt] \}.\]
+
+% Source PDF 246
+\origpage{237}%
+The probability of adhering to the wall per unit time is given by the diffusion flux $D\partial w/\partial x$ for $x = 0$, and the required probability $W(t)$ over the time $t$ is
+\[W(t) = D \int_0^t [[\partial w/\partial x]_x]_x \dd t.\]
+Substituting for $w$, we find
+\[W(t) = 1 - \text{erf}[x_0/2\sqrt{(Dt)}].\]
+\problem Determine the order of magnitude of the time $\tau$ during which a particle suspended in a fluid turns through a large angle about its axis.
+
+\solution The required time $\tau$ is that during which a particle in Brownian motion moves over a distance of the order of its linear dimension $a$. According to (60.3) we have $\tau \sim a^2/D$, and by (60.9) $D \sim T/\eta a$. Thus $\tau \sim \eta a^3/T$.

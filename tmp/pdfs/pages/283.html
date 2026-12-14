@@ -1,0 +1,57 @@
+<div data-bbox="125 68 161 84" data-label="Page-Header">274</div>
+<div data-bbox="469 68 527 84" data-label="Page-Header">Sound</div>
+<div data-bbox="839 68 879 86" data-label="Page-Header">§72</div>
+<div data-bbox="125 93 818 111" data-label="Text">
+<p>is therefore zero. Thus we conclude that <math>dI/dt = 0</math>, i.e. <math>I</math> is independent of time:</p>
+</div>
+<div data-bbox="360 116 879 153" data-label="Equation-Block">
+<math display="block">I \equiv \int (\phi \dot{\psi} - \psi \dot{\phi}) dV = \text{constant.} \quad (72.1)</math>
+</div>
+<div data-bbox="145 161 804 178" data-label="Text">
+<p>Next, let us consider the following particular solution of the wave equation:</p>
+</div>
+<div data-bbox="405 186 879 203" data-label="Equation-Block">
+<math display="block">\psi = \delta[r - c(t_0 - t)]/r \quad (72.2)</math>
+</div>
+<div data-bbox="125 210 879 244" data-label="Text">
+<p>(where <math>r</math> is the distance from some given point <math>O</math>, <math>t_0</math> is some definite instant, and <math>\delta</math> denotes the delta function), and calculate the integral of <math>\psi</math> over all space. We have</p>
+</div>
+<div data-bbox="291 252 715 305" data-label="Equation-Block">
+<math display="block">\int \psi dV = \int_0^\infty \psi \cdot 4\pi r^2 dr = 4\pi \int_0^\infty r \delta[r - c(t_0 - t)] dr.</math>
+</div>
+<div data-bbox="125 312 879 347" data-label="Text">
+<p>The argument of the delta function is zero for <math>r = c(t_0 - t)</math> (we assume that <math>t_0 &gt; t</math>). Hence, from the properties of the delta function, we find</p>
+</div>
+<div data-bbox="410 353 879 391" data-label="Equation-Block">
+<math display="block">\int \psi dV = 4\pi c(t_0 - t). \quad (72.3)</math>
+</div>
+<div data-bbox="125 397 647 415" data-label="Text">
+<p>Differentiating this equation with respect to time, we obtain</p>
+</div>
+<div data-bbox="428 421 879 458" data-label="Equation-Block">
+<math display="block">\int \dot{\psi} dV = -4\pi c. \quad (72.4)</math>
+</div>
+<div data-bbox="125 466 879 564" data-label="Text">
+<p>We now substitute for <math>\psi</math>, in the integral (72.1), the function (72.2), and take <math>\phi</math> to be the required general solution of the wave equation. According to (72.1), <math>I</math> is a constant; using this, we write down the expressions for <math>I</math> at the instants <math>t = 0</math> and <math>t = t_0</math>, and equate the two. For <math>t = t_0</math> the two functions <math>\psi</math> and <math>\dot{\psi}</math> are each different from zero only for <math>r = 0</math>. Hence, on integrating, we can put <math>r = 0</math> in <math>\phi</math> and <math>\dot{\phi}</math> (i.e. take their values at the point <math>O</math>), and take <math>\phi</math> and <math>\dot{\phi}</math> outside the integral:</p>
+</div>
+<div data-bbox="307 574 696 611" data-label="Equation-Block">
+<math display="block">I = \phi(x, y, z, t_0) \int \dot{\psi} dV - \dot{\phi}(x, y, z, t_0) \int \psi dV,</math>
+</div>
+<div data-bbox="125 626 879 660" data-label="Text">
+<p>where <math>x, y, z</math> are the coordinates of <math>O</math>. According to (72.3) and (72.4), the second term is zero for <math>t = t_0</math>, and the first term gives</p>
+</div>
+<div data-bbox="402 667 596 684" data-label="Equation-Block">
+<math display="block">I = -4\pi c \phi(x, y, z, t_0).</math>
+</div>
+<div data-bbox="125 697 879 733" data-label="Text">
+<p>Let us now calculate <math>I</math> for <math>t = 0</math>. Putting <math>\dot{\psi} = \partial \psi / \partial t = -\partial \psi / \partial t_0</math>, and denoting by <math>\phi_0</math> the value of the function <math>\phi</math> for <math>t = 0</math>, we have</p>
+</div>
+<div data-bbox="214 739 784 776" data-label="Equation-Block">
+<math display="block">I = - \int \left( \phi_0 \frac{\partial \psi}{\partial t_0} + \dot{\phi}_0 \psi \right) dV = - \frac{\partial}{\partial t_0} \int \phi_0 \psi_{t=0} dV - \int \dot{\phi}_0 \psi_{t=0} dV.</math>
+</div>
+<div data-bbox="125 791 879 825" data-label="Text">
+<p>We write the element of volume as <math>dV = r^2 dr do</math>, where <math>do</math> is an element of solid angle, and then we obtain, by the properties of the delta function,</p>
+</div>
+<div data-bbox="261 835 739 874" data-label="Equation-Block">
+<math display="block">\int \phi_0 \psi_{t=0} dV = \int \phi_0 r \delta(r - ct_0) dr do = ct_0 \int \phi_{0,r=ct_0} do;</math>
+</div>

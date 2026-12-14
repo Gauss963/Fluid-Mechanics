@@ -1,0 +1,51 @@
+<div data-bbox="118 65 153 82" data-label="Page-Header">
+<p>§69</p>
+</div>
+<div data-bbox="389 65 602 82" data-label="Page-Header">
+<p>Characteristic vibrations</p>
+</div>
+<div data-bbox="833 65 872 82" data-label="Page-Header">
+<p>267</p>
+</div>
+<div data-bbox="118 92 872 190" data-label="Text">
+<p>The situation is very different when we consider a fluid in a vessel with finite dimensions. The equations of motion themselves (the wave equations) are of course unchanged, but they must now be supplemented by boundary conditions to be satisfied at the solid walls or at the free surface of the fluid. We shall consider here only what are called <i>free vibrations</i>, i.e. those which occur in the absence of variable external forces. Vibrations occurring as a result of external forces are called <i>forced vibrations</i>.</p>
+</div>
+<div data-bbox="118 190 872 272" data-label="Text">
+<p>The equations of motion for a finite fluid do not have solutions satisfying the appropriate boundary conditions for every frequency. Such solutions exist only for a series of definite frequencies <math>\omega</math>. In other words, in a medium with finite volume, free vibrations can occur only with certain frequencies. These are called the <i>characteristic frequencies</i> of the fluid in the vessel concerned.</p>
+</div>
+<div data-bbox="118 272 872 337" data-label="Text">
+<p>The actual values of the characteristic frequencies depend on the size and shape of the vessel. In any given case there is an infinite number of characteristic frequencies. To find them, it is necessary to examine the equations of motion with the appropriate boundary conditions.</p>
+</div>
+<div data-bbox="118 337 872 437" data-label="Text">
+<p>The order of magnitude of the first (i.e. smallest) characteristic frequency can be seen at once from dimensional considerations. The only parameter having the dimensions of length which appears in the problem is the linear dimension <math>l</math> of the body. Hence it is clear that the wavelength <math>\lambda_1</math> corresponding to the first characteristic frequency must be of the order of <math>l</math>, and the order of magnitude of the frequency <math>\omega_1</math> itself is obtained by dividing the velocity of sound by the wavelength. Thus</p>
+</div>
+<div data-bbox="418 443 872 461" data-label="Equation-Block">
+<math display="block">\lambda_1 \sim l, \quad \omega_1 \sim c/l. \quad (69.1)</math>
+</div>
+<div data-bbox="118 469 872 519" data-label="Text">
+<p>Let us ascertain the nature of the motion in characteristic vibrations. If we seek a solution of the wave equation for the velocity potential (say) which is periodic in time, having the form <math>\phi = \phi_0(x, y, z)e^{-i\omega t}</math>, then we find for <math>\phi_0</math> the equation</p>
+</div>
+<div data-bbox="401 524 872 543" data-label="Equation-Block">
+<math display="block">\triangle \phi_0 + (\omega^2/c^2)\phi_0 = 0. \quad (69.2)</math>
+</div>
+<div data-bbox="118 551 872 601" data-label="Text">
+<p>In an infinite medium, where no boundary conditions need be applied, this equation has both real and complex solutions. In particular, it has a solution proportional to <math>e^{ik \cdot r}</math>, which gives the velocity potential in the form</p>
+</div>
+<div data-bbox="354 607 640 625" data-label="Equation-Block">
+<math display="block">\phi = \text{constant} \times \exp[i(k \cdot r - \omega t)].</math>
+</div>
+<div data-bbox="118 632 872 649" data-label="Text">
+<p>Such a solution represents a wave propagated with a definite velocity—a <i>travelling wave</i>.</p>
+</div>
+<div data-bbox="118 648 872 779" data-label="Text">
+<p>For a medium with finite volume, however, complex solutions cannot in general exist. This can be seen as follows. The equation satisfied by <math>\phi_0</math> is real, and the boundary conditions are real also. Hence, if <math>\phi_0(x, y, z)</math> is a solution of the equations of motion, the complex conjugate function <math>\phi_0^*</math> is also a solution. Since, however, the solution of the equations for given boundary conditions is in general unique† apart from a constant factor, we must have <math>\phi_0^* = \text{constant} \times \phi_0</math>, where the constant is complex and its modulus is unity. Thus <math>\phi_0</math> must have the form <math>\phi_0 = f(x, y, z)e^{-i\alpha}</math>, the function <math>f</math> and the constant <math>\alpha</math> being real. The potential <math>\phi</math> thus has the form (taking the real part of <math>\phi_0 e^{-i\omega t}</math>)</p>
+</div>
+<div data-bbox="386 786 872 803" data-label="Equation-Block">
+<math display="block">\phi = f(x, y, z) \cos(\omega t + \alpha), \quad (69.3)</math>
+</div>
+<div data-bbox="118 811 872 843" data-label="Text">
+<p>i.e. it is the product of some function of the coordinates and a simple periodic function of the time.</p>
+</div>
+<div data-bbox="136 863 729 879" data-label="Footnote">
+<p>† This may not be true when the vessel is highly symmetrical in form (e.g. a sphere).</p>
+</div>

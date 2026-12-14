@@ -1,0 +1,57 @@
+<div data-bbox="125 68 160 83" data-label="Page-Header">
+<p>292</p>
+</div>
+<div data-bbox="469 68 527 83" data-label="Page-Header">
+<p>Sound</p>
+</div>
+<div data-bbox="838 68 877 84" data-label="Page-Header">
+<p>§76</p>
+</div>
+<div data-bbox="126 93 391 110" data-label="Section-Header">
+<p>§76. The reciprocity principle</p>
+</div>
+<div data-bbox="125 117 877 200" data-label="Text">
+<p>In deriving the equations of a sound wave in §64, it was assumed that the wave is propagated in a homogeneous medium. In particular, the density <math>\rho_0</math> of the medium and the velocity of sound in it, <math>c</math>, were regarded as constants. In order to obtain some general relations applicable for an arbitrary inhomogeneous medium, we shall first derive the equation for the propagation of sound in such a medium.</p>
+</div>
+<div data-bbox="125 199 877 232" data-label="Text">
+<p>We write the equation of continuity in the form <math>d\rho/dt + \rho \operatorname{div} \mathbf{v} = 0</math>. Since the propagation of sound is adiabatic, we have</p>
+</div>
+<div data-bbox="293 239 704 276" data-label="Equation-Block">
+<math display="block">\frac{d\rho}{dt} = \left( \frac{\partial \rho}{\partial p} \right)_s \frac{dp}{dt} = \frac{1}{c^2} \frac{dp}{dt} = \frac{1}{c^2} \left( \frac{\partial p}{\partial t} + \mathbf{v} \cdot \mathbf{grad} p \right),</math>
+</div>
+<div data-bbox="125 282 754 301" data-label="Text">
+<p>and the equation of continuity becomes <math>\partial p / \partial t + \mathbf{v} \cdot \mathbf{grad} p + \rho c^2 \operatorname{div} \mathbf{v} = 0</math>.</p>
+</div>
+<div data-bbox="125 300 877 367" data-label="Text">
+<p>As usual, we put <math>\rho = \rho_0 + \rho'</math>, where <math>\rho_0</math> is now a given function of the coordinates. In the equation <math>p = p_0 + p'</math>, however, we must put as before <math>p_0 = \text{constant}</math>, since the pressure must be constant throughout a medium in equilibrium (in the absence of an external field, of course). Thus we have to within second-order quantities <math>\partial p' / \partial t + \rho_0 c^2 \operatorname{div} \mathbf{v} = 0</math>.</p>
+</div>
+<div data-bbox="125 365 877 431" data-label="Text">
+<p>This equation is the same in form as equation (64.5), but the coefficient <math>\rho_0 c^2</math> is a function of the coordinates. As in §64, we obtain Euler's equation in the form <math>\partial \mathbf{v} / \partial t = -(1/\rho_0) \mathbf{grad} p'</math>. Eliminating <math>\mathbf{v}</math>, and omitting the suffix in <math>\rho_0</math>, we finally obtain the equation of propagation of sound in an inhomogeneous medium:</p>
+</div>
+<div data-bbox="381 437 877 474" data-label="Equation-Block">
+<math display="block">\operatorname{div} \frac{\mathbf{grad} p'}{\rho} - \frac{1}{\rho c^2} \frac{\partial^2 p'}{\partial t^2} = 0. \quad (76.1)</math>
+</div>
+<div data-bbox="125 481 802 500" data-label="Text">
+<p>If the wave is monochromatic, with frequency <math>\omega</math>, we have <math>\ddot{p}' = -\omega^2 p'</math>, so that</p>
+</div>
+<div data-bbox="392 507 877 542" data-label="Equation-Block">
+<math display="block">\operatorname{div} \frac{\mathbf{grad} p'}{\rho} + \frac{\omega^2}{\rho c^2} p' = 0. \quad (76.2)</math>
+</div>
+<div data-bbox="125 551 877 634" data-label="Text">
+<p>Let us consider a sound wave emitted by a pulsating source of small dimension; we have seen in §74 that the emission is isotropic. We denote by <math>A</math> the point where the source is, and by <math>p_A(B)</math> the pressure <math>p'</math> at a point <math>B</math> in the emitted wave. † If the same source is placed at <math>B</math>, it produces at <math>A</math> a pressure which we denote by <math>p_B(A)</math>. We shall derive the relation between <math>p_A(B)</math> and <math>p_B(A)</math>.</p>
+</div>
+<div data-bbox="125 632 877 665" data-label="Text">
+<p>To do so, we use equation (76.2), applying it first to the sound from a source at <math>A</math> and then to the sound from a source at <math>B</math>:</p>
+</div>
+<div data-bbox="264 672 733 708" data-label="Equation-Block">
+<math display="block">\operatorname{div} \frac{\mathbf{grad} p'_A}{\rho} + \frac{\omega^2}{\rho c^2} p'_A = 0, \quad \operatorname{div} \frac{\mathbf{grad} p'_B}{\rho} + \frac{\omega^2}{\rho c^2} p'_B = 0.</math>
+</div>
+<div data-bbox="125 716 877 734" data-label="Text">
+<p>We multiply the first equation by <math>p'_B</math> and the second by <math>p'_A</math> and subtract. The result is</p>
+</div>
+<div data-bbox="329 741 670 819" data-label="Equation-Block">
+<math display="block">\begin{aligned} p'_B \operatorname{div} \frac{\mathbf{grad} p'_A}{\rho} - p'_A \operatorname{div} \frac{\mathbf{grad} p'_B}{\rho} \\ = \operatorname{div} \left( \frac{p'_B \mathbf{grad} p'_A}{\rho} - \frac{p'_A \mathbf{grad} p'_B}{\rho} \right) = 0. \end{aligned}</math>
+</div>
+<div data-bbox="128 849 877 876" data-label="Footnote">
+<p>† The dimension of the source must be small compared with the distance between <math>A</math> and <math>B</math> and with the wavelength.</p>
+</div>

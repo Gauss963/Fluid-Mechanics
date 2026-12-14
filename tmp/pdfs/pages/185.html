@@ -1,0 +1,48 @@
+<div data-bbox="126 67 162 83" data-label="Page-Header">176</div>
+<div data-bbox="425 67 577 84" data-label="Page-Header">Boundary Layers</div>
+<div data-bbox="842 67 880 85" data-label="Page-Header">§43</div>
+<div data-bbox="125 92 879 126" data-label="Text">
+<p>fluctuations in the pressure are <math>p' \sim \rho v_*^2</math>, and so we can, to the same accuracy, neglect the first term in the above expression. Thus we have for the mean energy flux density</p>
+</div>
+<div data-bbox="387 133 878 150" data-label="Equation-Block">
+<math display="block">\langle q \rangle = \rho u \langle v'_x v'_y \rangle = u\sigma. \quad (42.11)</math>
+</div>
+<div data-bbox="124 157 878 207" data-label="Text">
+<p>As the surface is approached, this flux decreases, because energy is dissipated. The derivative <math>d\langle q \rangle/dy</math> gives the dissipation per unit volume of the fluid; dividing it by <math>\rho</math>, we get the dissipation per unit mass:</p>
+</div>
+<div data-bbox="373 206 878 224" data-label="Equation-Block">
+<math display="block">\varepsilon = v_*^3/\kappa y = (1/\kappa y)(\sigma/\rho)^{3/2}. \quad (42.12)</math>
+</div>
+<div data-bbox="124 231 878 330" data-label="Text">
+<p>So far, we have assumed that the surface is sufficiently smooth. If it is rough, the formulae derived may be somewhat modified. As a measure of the roughness, we can take the order of magnitude <math>d</math> of the projections from the surface. What is important is the comparative size of <math>d</math> and the sublayer thickness <math>y_0</math>. If the latter is much the greater, the roughness is not significant, and this is what is meant by a sufficiently smooth surface. If <math>y_0</math> and <math>d</math> have the same order of magnitude, no general formulae can be obtained.</p>
+</div>
+<div data-bbox="124 329 878 461" data-label="Text">
+<p>In the opposite limiting case of a very rough surface (<math>d \gg y_0</math>), some general relationships can again be established. In this case, we obviously cannot speak of a viscous sublayer. Near the projections on the surface, turbulent flow occurs, with characteristics <math>\rho</math>, <math>\sigma</math>, <math>d</math>; the viscosity <math>v</math>, as usual, will not appear explicitly. The flow velocity is of the order of <math>v_*</math>, the only available quantity having the dimensions of velocity. Thus we see that in flow along a rough surface the velocity is small (<math>\sim v_*</math>) at distances <math>y \sim d</math>, instead of <math>y \sim y_0</math> as for flow along a smooth surface. It is therefore clear that the velocity distribution will be given by a formula obtained from (42.7) on replacing <math>v/v_*</math> by <math>d</math>:</p>
+</div>
+<div data-bbox="411 468 878 485" data-label="Equation-Block">
+<math display="block">u = (v_*/\kappa) \log(y/d). \quad (42.13)</math>
+</div>
+<div data-bbox="126 503 377 520" data-label="Section-Header">
+<h3>§43. Turbulent flow in pipes</h3>
+</div>
+<div data-bbox="124 527 879 610" data-label="Text">
+<p>Let us now apply the above results to turbulent flow in a pipe. Near the walls of the pipe (at distances small compared with its radius <math>a</math>), the surface may be approximately regarded as plane, and the velocity distribution must be given by formula (42.7) or (42.8). Since the function <math>\log y</math> varies only slowly, we can use formula (42.7) to logarithmic accuracy to give the mean velocity <math>U</math> of the flow in the pipe if we replace <math>y</math> in that formula by <math>a</math>:</p>
+</div>
+<div data-bbox="402 616 878 634" data-label="Equation-Block">
+<math display="block">U = (v_*/\kappa) \log(av_*/v). \quad (43.1)</math>
+</div>
+<div data-bbox="125 642 879 675" data-label="Text">
+<p>By <math>U</math> we mean the volume of fluid that passes through a cross-section of the pipe per unit time, divided by the cross-sectional area: <math>U = Q/\rho\pi a^2</math>.</p>
+</div>
+<div data-bbox="125 674 879 756" data-label="Text">
+<p>In order to relate the velocity <math>U</math> to the pressure gradient <math>\Delta p/l</math> which maintains the flow (<math>\Delta p</math> being the pressure difference between the ends of the pipe, and <math>l</math> its length), we notice that the force on a cross-section of the flow is <math>\pi a^2 \Delta p</math>. This force overcomes the friction at the walls. Since the frictional force per unit area of the wall is <math>\sigma = \rho v_*^2</math>, the total frictional force is <math>2\pi a \rho v_*^2</math>. Equating the two forces, we have</p>
+</div>
+<div data-bbox="430 763 878 780" data-label="Equation-Block">
+<math display="block">\Delta p/l = 2\rho v_*^2/a. \quad (43.2)</math>
+</div>
+<div data-bbox="125 787 879 852" data-label="Text">
+<p>Equations (43.1) and (43.2) determine, through the parameter <math>v_*</math>, the relation between the velocity of flow in the pipe and the pressure gradient. This relation is called the <i>resistance law</i> of the pipe. Expressing <math>v_*</math> in terms of <math>\Delta p/l</math> by (43.2), and substituting in (43.1), we obtain the resistance law in the form</p>
+</div>
+<div data-bbox="314 857 878 877" data-label="Equation-Block">
+<math display="block">U = \sqrt{(a\Delta p/2\kappa^2\rho l) \log[(a/v)\sqrt{(a\Delta p/2\rho l)}]}. \quad (43.3)</math>
+</div>

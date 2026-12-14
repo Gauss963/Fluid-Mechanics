@@ -1,0 +1,78 @@
+<div data-bbox="125 67 150 82" data-label="Page-Header">36</div>
+<div data-bbox="445 67 551 82" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="838 67 877 84" data-label="Page-Header">§12</div>
+<div data-bbox="125 94 423 108" data-label="Text">
+<p>The velocity of propagation of the wave is</p>
+</div>
+<div data-bbox="358 110 642 143" data-label="Equation-Block">
+<math display="block">U = \frac{1}{2} \sqrt{\frac{g}{k \tanh kh}} \left[ \tanh kh + \frac{kh}{\cosh^2 kh} \right].</math>
+</div>
+<div data-bbox="125 148 619 163" data-label="Text">
+<p>For <math>kh \gg 1</math> we have the result (12.10), and for <math>kh \ll 1</math> the result (12.20).</p>
+</div>
+<div data-bbox="125 179 877 229" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the relation between frequency and wavelength for gravity waves on the surface separating two liquids, the upper liquid being bounded above by a fixed horizontal plane, and the lower liquid being similarly bounded below. The density and depth of the lower liquid are <math>\rho</math> and <math>h</math>, those of the upper liquid are <math>\rho'</math> and <math>h'</math>, and <math>\rho &gt; \rho'</math>.</p>
+</div>
+<div data-bbox="125 238 875 265" data-label="Text">
+<p><b>SOLUTION.</b> We take the <math>xy</math>-plane as the equilibrium plane of separation of the two liquids. Let us seek a solution having in the two liquids the forms</p>
+</div>
+<div data-bbox="383 270 877 308" data-label="Equation-Block">
+<math display="block">\begin{cases} \phi = A \cosh k(z + h) \cos(kx - \omega t), \\ \phi' = B \cosh k(z - h') \cos(kx - \omega t), \end{cases} \quad (1)</math>
+</div>
+<div data-bbox="125 312 877 340" data-label="Text">
+<p>so that the conditions at the upper and lower boundaries are satisfied; see the solution to Problem 1. At the surface of separation, the pressure must be continuous; by (12.2), this gives the condition</p>
+</div>
+<div data-bbox="361 345 637 373" data-label="Equation-Block">
+<math display="block">\rho g \zeta + \rho \frac{\partial \phi}{\partial t} = \rho' g \zeta + \rho' \frac{\partial \phi'}{\partial t} \quad \text{for } z = \zeta,</math>
+</div>
+<div data-bbox="125 382 145 394" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="395 399 877 430" data-label="Equation-Block">
+<math display="block">\zeta = \frac{1}{g(\rho - \rho')} \left( \rho' \frac{\partial \phi'}{\partial t} - \rho \frac{\partial \phi}{\partial t} \right). \quad (2)</math>
+</div>
+<div data-bbox="125 436 877 462" data-label="Text">
+<p>Moreover, the velocity component <math>v_z</math> must be the same for each liquid at the surface of separation. This gives the condition</p>
+</div>
+<div data-bbox="397 466 877 481" data-label="Equation-Block">
+<math display="block">\partial \phi / \partial z = \partial \phi' / \partial z \quad \text{for } z = 0. \quad (3)</math>
+</div>
+<div data-bbox="125 486 508 501" data-label="Text">
+<p>Now <math>v_z = \partial \phi / \partial z = \partial \zeta / \partial t</math> and, substituting (2), we have</p>
+</div>
+<div data-bbox="392 505 877 534" data-label="Equation-Block">
+<math display="block">g(\rho - \rho') \frac{\partial \phi}{\partial z} = \rho' \frac{\partial^2 \phi'}{\partial t^2} - \rho \frac{\partial^2 \phi}{\partial t^2}. \quad (4)</math>
+</div>
+<div data-bbox="125 541 877 568" data-label="Text">
+<p>Substituting (1) in (3) and (4) gives two homogeneous linear equations for <math>A</math> and <math>B</math>, and the condition of compatibility gives</p>
+</div>
+<div data-bbox="398 572 600 602" data-label="Equation-Block">
+<math display="block">\omega^2 = \frac{kg(\rho - \rho')}{\rho \coth kh + \rho' \coth kh'}.</math>
+</div>
+<div data-bbox="125 606 434 622" data-label="Text">
+<p>For <math>kh \gg 1</math>, <math>kh' \gg 1</math> (both liquids very deep),</p>
+</div>
+<div data-bbox="443 627 555 656" data-label="Equation-Block">
+<math display="block">\omega^2 = kg \frac{\rho - \rho'}{\rho + \rho'},</math>
+</div>
+<div data-bbox="125 662 392 677" data-label="Text">
+<p>while for <math>kh \ll 1</math>, <math>kh' \ll 1</math> (long waves),</p>
+</div>
+<div data-bbox="422 679 577 710" data-label="Equation-Block">
+<math display="block">\omega = k \sqrt{\frac{g(\rho - \rho')hh'}{\rho h' + \rho' h}}.</math>
+</div>
+<div data-bbox="125 716 329 731" data-label="Text">
+<p>Lastly, if <math>kh \gtrsim 1</math> and <math>kh' \ll 1</math>,</p>
+</div>
+<div data-bbox="422 733 575 749" data-label="Equation-Block">
+<math display="block">\omega^2 = k^2 g h' (\rho - \rho') / \rho.</math>
+</div>
+<div data-bbox="125 759 877 798" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the relation between frequency and wavelength for gravity waves propagated simultaneously on the surface of separation and on the upper surface of two liquid layers, the lower (density <math>\rho</math>) being infinitely deep, and the upper (density <math>\rho'</math>) having depth <math>h'</math> and a free upper surface.</p>
+</div>
+<div data-bbox="125 808 877 835" data-label="Text">
+<p><b>SOLUTION.</b> We take the <math>xy</math>-plane as the equilibrium plane of separation of the two liquids. Let us seek a solution having in the two liquids the forms</p>
+</div>
+<div data-bbox="396 838 877 877" data-label="Equation-Block">
+<math display="block">\begin{cases} \phi = A e^{kz} \cos(kx - \omega t), \\ \phi' = [B e^{-kz} + C e^{kz}] \cos(kx - \omega t). \end{cases} \quad (1)</math>
+</div>

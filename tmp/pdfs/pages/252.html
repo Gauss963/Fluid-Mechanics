@@ -1,0 +1,58 @@
+<div data-bbox="121 67 154 84" data-label="Page-Header">
+<p>§61</p>
+</div>
+<div data-bbox="418 67 576 84" data-label="Page-Header">
+<p>Laplace's formula</p>
+</div>
+<div data-bbox="836 67 876 83" data-label="Page-Header">
+<p>243</p>
+</div>
+<div data-bbox="120 95 876 134" data-label="Text">
+<p>SOLUTION. We take the coordinate axes as shown in Fig. 42. The plane <math>x = 0</math> is the plane of the wall, and <math>z = 0</math> is the plane of the fluid surface far from the wall. The radii of curvature of the surface <math>z = z(x)</math> are <math>R_1 = \infty, R_2 = -(1 + z'^2)^{\frac{1}{2}}/z''</math>, so that equation (61.6) becomes</p>
+</div>
+<div data-bbox="400 140 876 169" data-label="Equation-Block">
+<math display="block">\frac{2z}{a^2} - \frac{z''}{(1 + z'^2)^{\frac{1}{2}}} = \text{constant}, \quad (1)</math>
+</div>
+<div data-bbox="120 175 876 201" data-label="Text">
+<p>where <math>a</math> is the capillary constant. For <math>x = \infty</math> we must have <math>z = 0, 1/R_2 = 0</math>, and the constant is therefore zero. A first integral of the resulting equation is</p>
+</div>
+<div data-bbox="417 206 876 236" data-label="Equation-Block">
+<math display="block">\frac{1}{\sqrt{(1 + z'^2)}} = A - \frac{z^2}{a^2}. \quad (2)</math>
+</div>
+<div data-bbox="120 241 796 256" data-label="Text">
+<p>From the condition at infinity (<math>z = z' = 0</math> for <math>x = \infty</math>) we have <math>A = 1</math>. A second integration gives</p>
+</div>
+<div data-bbox="336 260 654 291" data-label="Equation-Block">
+<math display="block">x = -\frac{a}{\sqrt{2}} \cosh^{-1} \frac{\sqrt{2a}}{z} + a \sqrt{\left(2 - \frac{z^2}{a^2}\right)} + x_0.</math>
+</div>
+<div data-bbox="120 296 876 323" data-label="Text">
+<p>The constant <math>x_0</math> must be chosen so that, at the surface of the wall (<math>x = 0</math>), we have <math>z' = -\cot\theta</math> or, by (2), <math>z = h</math>, where <math>h = a\sqrt{(1 - \sin\theta)}</math> is the height to which the fluid rises at the wall itself.</p>
+</div>
+<div data-bbox="120 332 876 359" data-label="Text">
+<p>PROBLEM 3. Determine the shape of the surface of a fluid rising between two parallel vertical flat plates (Fig. 43).</p>
+</div>
+<div data-bbox="412 382 574 493" data-label="Figure"><img/></div>
+<div data-bbox="467 506 525 519" data-label="Caption">
+<p>FIG. 43</p>
+</div>
+<div data-bbox="120 542 876 631" data-label="Text">
+<p>SOLUTION. We take the <math>yz</math>-plane half-way between the two plates, and the <math>xy</math>-plane to coincide with the fluid surface far from the plates. In equation (1) of Problem 2, which gives the condition of equilibrium and is therefore valid everywhere on the surface of the fluid (both between the plates and elsewhere), the conditions at <math>x = \infty</math> again give the constant as zero. In the integral (2), the constant <math>A</math> is now different according as <math>|x| &gt; \frac{1}{2}d</math> or <math>|x| &lt; \frac{1}{2}d</math> (the function <math>z(x)</math> having a discontinuity for <math>|x| = \frac{1}{2}d</math>). For the space between the plates, the conditions are <math>z' = 0</math> for <math>x = 0</math> and <math>z' = \cot\theta</math> for <math>x = \frac{1}{2}d</math>, where <math>\theta</math> is the angle of contact. According to (2) we have for the heights <math>z_0 = z(0)</math> and <math>z_1 = z(\frac{1}{2}d)</math>: <math>z_0 = a\sqrt{(A-1)}</math>, <math>z_1 = a\sqrt{(A-\sin\theta)}</math>. Integrating (2), we obtain</p>
+</div>
+<div data-bbox="288 633 702 685" data-label="Equation-Block">
+<math display="block">x = \int_{z_0}^z \frac{(A-z^2/a^2) dz}{\sqrt{[1-(A-z^2/a^2)^2]}} = \frac{1}{2}a \int_0^{a\sqrt{(A-\cos\xi)}} \frac{\cos\xi d\xi}{\sqrt{(A-\cos\xi)}},</math>
+</div>
+<div data-bbox="120 687 876 715" data-label="Text">
+<p>where <math>\xi</math> is a new variable related to <math>z</math> by <math>z = a\sqrt{(A-\cos\xi)}</math>. This is an elliptic integral, and cannot be expressed in terms of elementary functions. The constant <math>A</math> is found from the condition that <math>z = z_1</math> for <math>x = \frac{1}{2}d</math>, or</p>
+</div>
+<div data-bbox="403 717 585 766" data-label="Equation-Block">
+<math display="block">d = a \int_0^{\frac{1}{2}\pi-\theta} \frac{\cos\xi d\xi}{\sqrt{(A-\cos\xi)}}.</math>
+</div>
+<div data-bbox="120 769 876 796" data-label="Text">
+<p>The formulae obtained above give the shape of the fluid surface in the space between the plates. As <math>d \rightarrow 0</math>, <math>A</math> tends to infinity. Hence we have for <math>d \ll a</math></p>
+</div>
+<div data-bbox="368 798 620 847" data-label="Equation-Block">
+<math display="block">d \cong \frac{a}{\sqrt{A}} \int_0^{\frac{1}{2}\pi-\theta} \cos\xi d\xi = \frac{a}{\sqrt{A}} \cos\theta,</math>
+</div>
+<div data-bbox="120 851 876 878" data-label="Text">
+<p>or <math>A = (a^2/d^2) \cos^2\theta</math>. The height to which the fluid rises is <math>z_0 \cong z_1 \cong (a^2/d) \cos\theta</math>; this formula can also be obtained directly, of course.</p>
+</div>

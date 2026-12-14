@@ -1,0 +1,63 @@
+<div data-bbox="121 69 157 86" data-label="Page-Header">§56</div>
+<div data-bbox="424 69 564 85" data-label="Page-Header">Free convection</div>
+<div data-bbox="834 69 877 84" data-label="Page-Header">219</div>
+<div data-bbox="121 95 707 111" data-label="Text">
+<p>taken to be the Prandtl number <math>P = v/\chi</math> and the Rayleigh number†</p>
+</div>
+<div data-bbox="420 118 877 135" data-label="Equation-Block">
+<math display="block">\mathcal{R} = \beta g \Theta h^3 / v \chi. \quad (56.9)</math>
+</div>
+<div data-bbox="121 144 877 177" data-label="Text">
+<p>The Prandtl number depends only on the properties of the fluid; the Rayleigh number is the chief characteristic of the convection as such.</p>
+</div>
+<div data-bbox="142 177 490 193" data-label="Text">
+<p>The similarity law for free convection is</p>
+</div>
+<div data-bbox="304 206 877 223" data-label="Equation-Block">
+<math display="block">\mathbf{v} = (v/h)\mathbf{f}(\mathbf{r}/h, \mathcal{R}, \mathbf{P}), \quad T = \Theta f(\mathbf{r}/h, \mathcal{R}, \mathbf{P}). \quad (56.10)</math>
+</div>
+<div data-bbox="121 240 877 289" data-label="Text">
+<p>Two flows are similar if their Rayleigh and Prandtl numbers are the same. Convective heat transfer under gravity is again described by the Nusselt number (53.7), which is now a function of <math>\mathcal{R}</math> and <math>\mathbf{P}</math> only.</p>
+</div>
+<div data-bbox="121 289 877 322" data-label="Text">
+<p>Convective flow may be either laminar or turbulent. The onset of turbulence is governed by the Rayleigh number: the convection becomes turbulent when <math>\mathcal{R}</math> is very large.</p>
+</div>
+<div data-bbox="445 367 544 381" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="121 392 879 442" data-label="Text">
+<p><b>PROBLEM 1.</b> Reduce to the solution of ordinary differential equations the determination of the Nusselt number for free convection on a flat vertical wall. It is assumed that the velocity and the temperature differences are appreciably different from zero only in a thin boundary layer adjoining the surface of the wall (E. Pohlhausen 1921).</p>
+</div>
+<div data-bbox="121 453 877 504" data-label="Text">
+<p><b>SOLUTION.</b> We take the origin on the lower edge of the wall, the x-axis vertical, and the y-axis perpendicular to the wall. The pressure in the boundary layer does not vary along the y-axis (cf. §39), and therefore is everywhere equal to the hydrostatic pressure <math>p_0(x)</math>, i.e. <math>p' = 0</math>. With the usual accuracy of boundary-layer theory, equations (56.6)–(56.8) become</p>
+</div>
+<div data-bbox="364 515 877 623" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} &amp;= v \frac{\partial^2 v_x}{\partial y^2} + \beta g (T - T_0), \\ v_x \frac{\partial T}{\partial x} + v_y \frac{\partial T}{\partial y} &amp;= \chi \frac{\partial^2 T}{\partial y^2}, \\ \frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} &amp;= 0, \end{aligned} \right\} \quad (1)</math>
+</div>
+<div data-bbox="121 637 877 677" data-label="Text">
+<p>with the boundary conditions <math>v_x = v_y = 0</math> and <math>T = T_1</math> for <math>y = 0</math> (<math>T_1</math> being the temperature of the wall), <math>v_x = 0</math> and <math>T = T_0</math> for <math>y = \infty</math> (<math>T_0</math> being the fluid temperature at a great distance). These equations can be converted into ordinary differential equations by introducing as the independent variable</p>
+</div>
+<div data-bbox="343 679 877 696" data-label="Equation-Block">
+<math display="block">\xi = G^{\frac{1}{2}} y / (4xh^3)^{\frac{1}{2}}, \quad G = \beta g (T_1 - T_0) h^3 / v^2, \quad (2)</math>
+</div>
+<div data-bbox="121 701 409 716" data-label="Text">
+<p>where <math>h</math> is the height of the wall. We put</p>
+</div>
+<div data-bbox="371 718 877 752" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v_x &amp;= (2v/h^{3/2}) \sqrt{(Gx) \phi'(\xi)}, \\ T - T_0 &amp;= (T_1 - T_0) \theta(\xi). \end{aligned} \right\} \quad (3)</math>
+</div>
+<div data-bbox="121 757 342 772" data-label="Text">
+<p>The last equation (1) then gives</p>
+</div>
+<div data-bbox="394 772 594 791" data-label="Equation-Block">
+<math display="block">v_y = v G^{\frac{1}{2}} (\xi \phi' - 3\phi) / (4xh^3)^{\frac{1}{2}},</math>
+</div>
+<div data-bbox="121 794 470 810" data-label="Text">
+<p>and the first two give equations for <math>\phi(\xi)</math> and <math>\theta(\xi)</math>:</p>
+</div>
+<div data-bbox="337 811 877 827" data-label="Equation-Block">
+<math display="block">\phi''' + 3\phi\phi'' - 2\phi'^2 + \theta = 0, \quad \theta'' + 3P\phi\theta' = 0. \quad (4)</math>
+</div>
+<div data-bbox="136 867 622 884" data-label="Footnote">
+<p>† The Grashof number <math>G = \beta g \Theta h^3 / v^2 = \mathcal{R}/P</math> is also sometimes used.</p>
+</div>

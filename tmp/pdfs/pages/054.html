@@ -1,0 +1,51 @@
+<div data-bbox="122 69 159 86" data-label="Page-Header">§15</div>
+<div data-bbox="315 69 677 87" data-label="Page-Header">The equations of motion of a viscous fluid</div>
+<div data-bbox="848 69 879 85" data-label="Page-Header">45</div>
+<div data-bbox="117 96 879 212" data-label="Text">
+<p>that the momentum transfer due to viscosity depends only on the first derivatives of the velocity. To the same approximation, <math>\sigma'_{ik}</math> may be supposed a linear function of the derivatives <math>\partial v_i/\partial x_k</math>. There can be no terms in <math>\sigma'_{ik}</math> independent of <math>\partial v_i/\partial x_k</math>, since <math>\sigma'_{ik}</math> must vanish for <math>\mathbf{v} = \text{constant}</math>. Next, we notice that <math>\sigma'_{ik}</math> must also vanish when the whole fluid is in uniform rotation, since it is clear that in such a motion no internal friction occurs in the fluid. In uniform rotation with angular velocity <math>\Omega</math>, the velocity <math>\mathbf{v}</math> is equal to the vector product <math>\Omega \times \mathbf{r}</math>. The sums</p>
+</div>
+<div data-bbox="447 211 539 246" data-label="Equation-Block">
+<math display="block">\frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i}</math>
+</div>
+<div data-bbox="117 254 877 288" data-label="Text">
+<p>are linear combinations of the derivatives <math>\partial v_i/\partial x_k</math>, and vanish when <math>\mathbf{v} = \Omega \times \mathbf{r}</math>. Hence <math>\sigma'_{ik}</math> must contain just these symmetrical combinations of the derivatives <math>\partial v_i/\partial x_k</math>.</p>
+</div>
+<div data-bbox="139 287 757 304" data-label="Text">
+<p>The most general tensor of rank two satisfying the above conditions is</p>
+</div>
+<div data-bbox="319 310 877 347" data-label="Equation-Block">
+<math display="block">\sigma'_{ik} = \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right) + \zeta \delta_{ik} \frac{\partial v_l}{\partial x_i}, \quad (15.3)</math>
+</div>
+<div data-bbox="117 354 877 454" data-label="Text">
+<p>with coefficients <math>\eta</math> and <math>\zeta</math> independent of the velocity. In making this statement we use the fact that the fluid is isotropic, as a result of which its properties must be described by scalar quantities only (in this case, <math>\eta</math> and <math>\zeta</math>). The terms in (15.3) are arranged so that the expression in parentheses has the property of vanishing on contraction with respect to <math>i</math> and <math>k</math>. † The constants <math>\eta</math> and <math>\zeta</math> are called <i>coefficients of viscosity</i>, and <math>\zeta</math> often the <i>second viscosity</i>. As we shall show in §§16 and 49, they are both positive:</p>
+</div>
+<div data-bbox="418 461 877 478" data-label="Equation-Block">
+<math display="block">\eta &gt; 0, \quad \zeta &gt; 0. \quad (15.4)</math>
+</div>
+<div data-bbox="117 485 879 520" data-label="Text">
+<p>The equations of motion of a viscous fluid can now be obtained by simply adding the expressions <math>\partial \sigma'_{ik}/\partial x_k</math> to the right-hand side of Euler's equation</p>
+</div>
+<div data-bbox="381 526 605 563" data-label="Equation-Block">
+<math display="block">\rho \left( \frac{\partial v_i}{\partial t} + v_k \frac{\partial v_i}{\partial x_k} \right) = - \frac{\partial p}{\partial x_i}.</math>
+</div>
+<div data-bbox="117 570 242 586" data-label="Text">
+<p>Thus we have</p>
+</div>
+<div data-bbox="180 592 877 629" data-label="Equation-Block">
+<math display="block">\rho \left( \frac{\partial v_i}{\partial t} + v_k \frac{\partial v_i}{\partial x_k} \right) = - \frac{\partial p}{\partial x_i} + \frac{\partial}{\partial x_k} \left\{ \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right) \right\} + \frac{\partial}{\partial x_i} \left( \zeta \frac{\partial v_l}{\partial x_i} \right). \quad (15.5)</math>
+</div>
+<div data-bbox="117 645 879 712" data-label="Text">
+<p>This is the most general form of the equations of motion of a viscous fluid. The quantities <math>\eta</math> and <math>\zeta</math> are functions of pressure and temperature. In general, <math>p</math> and <math>T</math>, and therefore <math>\eta</math> and <math>\zeta</math>, are not constant throughout the fluid, so that <math>\eta</math> and <math>\zeta</math> cannot be taken outside the gradient operator.</p>
+</div>
+<div data-bbox="117 711 879 744" data-label="Text">
+<p>In most cases, however, the viscosity coefficients do not change noticeably in the fluid, and they may be regarded as constant. We then have equations (15.5), in vector form, as</p>
+</div>
+<div data-bbox="242 750 879 786" data-label="Equation-Block">
+<math display="block">\rho \left[ \frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} \right] = - \mathbf{grad} p + \eta \Delta \mathbf{v} + (\zeta + \frac{1}{3}\eta) \mathbf{grad} \operatorname{div} \mathbf{v}. \quad (15.6)</math>
+</div>
+<div data-bbox="117 793 879 827" data-label="Text">
+<p>This is called the <i>Navier–Stokes equation</i>. It becomes considerably simpler if the fluid may be regarded as incompressible, so that <math>\operatorname{div} \mathbf{v} = 0</math>, and the last term on the right of (15.6)</p>
+</div>
+<div data-bbox="134 863 551 880" data-label="Footnote">
+<p>† That is, on taking the sum of the components with <math>i = k</math>.</p>
+</div>

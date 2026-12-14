@@ -1,0 +1,59 @@
+<div data-bbox="122 67 166 84" data-label="Page-Header">
+<p>§101</p>
+</div>
+<div data-bbox="353 67 639 84" data-label="Page-Header">
+<p>One-dimensional travelling waves</p>
+</div>
+<div data-bbox="835 67 875 84" data-label="Page-Header">
+<p>383</p>
+</div>
+<div data-bbox="347 95 644 306" data-label="Figure"><img/></div>
+<div data-bbox="467 313 523 327" data-label="Caption">
+<p>FIG. 81</p>
+</div>
+<div data-bbox="119 335 620 351" data-label="Text">
+<p>the time when this happens is determined from formula (101.15), and is</p>
+</div>
+<div data-bbox="436 355 554 370" data-label="Equation-Block">
+<math display="block">t = 2c_0/a(\gamma + 1).</math>
+</div>
+<div data-bbox="136 380 788 394" data-label="Text">
+<p>PROBLEM 2. The same as Problem 1, but for the case where the piston moves in any manner.</p>
+</div>
+<div data-bbox="119 403 875 456" data-label="Text">
+<p>SOLUTION. Let the piston begin to move at time <math>t = 0</math> according to the law <math>x = X(t)</math> (with <math>X(0) = 0</math>); its velocity is <math>U = X'(t)</math>. The boundary condition on the piston (<math>v = U</math> for <math>x = X</math>) gives <math>v = X'(t)</math>, <math>f(v) = X(t) - t[c_0 + \frac{1}{2}(\gamma + 1)X'(t)]</math>. If we now regard <math>t</math> as a parameter, these two equations determine the function <math>f(v)</math> in parametric form. Denoting the parameter by <math>\tau</math>, we can write the solution as</p>
+</div>
+<div data-bbox="321 460 873 475" data-label="Equation-Block">
+<math display="block">v = X'(\tau), \quad x = X(\tau) + (t - \tau)[c_0 + \frac{1}{2}(\gamma + 1)X'(\tau)], \quad (2)</math>
+</div>
+<div data-bbox="119 479 873 506" data-label="Text">
+<p>which determines, in parametric form, the requied function <math>v(t, x)</math> in the simple wave which is caused by the motion of the piston.</p>
+</div>
+<div data-bbox="119 520 875 547" data-label="Text">
+<p>PROBLEM 3. Determine the time and place of formation of the shock wave when the piston (Problem 1) moves according to the law <math>U = at^n</math> (<math>n &gt; 0</math>).</p>
+</div>
+<div data-bbox="119 557 875 595" data-label="Text">
+<p>SOLUTION. If <math>a &lt; 0</math>, i.e. the piston moves out of the pipe, a simple rarefaction wave results, in which no shock wave is formed. We therefore assume that <math>a &gt; 0</math>, i.e. the piston moves into the pipe, causing a simple compression wave.</p>
+</div>
+<div data-bbox="119 593 875 621" data-label="Text">
+<p>When the function <math>v(x, t)</math> is given by the parametric formulae (2), and <math>X = a\tau^{n+1}/(n+1)</math>, the time and place of formation of the shock wave are given by the equations</p>
+</div>
+<div data-bbox="257 625 873 692" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \left( \frac{\partial x}{\partial \tau} \right)_t &amp;= -c_0 + \frac{1}{2}t\tau^{n-1} an(\gamma + 1) - \frac{1}{2}a\tau^n [\gamma - 1 + n(\gamma + 1)] = 0, \\ \left( \frac{\partial^2 x}{\partial \tau^2} \right)_t &amp;= \frac{1}{2}t\tau^{n-2} an(n-1)(\gamma + 1) - \frac{1}{2}an\tau^{n-1} [\gamma - 1 + n(\gamma + 1)] = 0, \end{aligned} \right\} \quad (3)</math>
+</div>
+<div data-bbox="119 696 875 723" data-label="Text">
+<p>where the second equation must be replaced by <math>\tau = 0</math> if we are concerned with the formation of a shock wave at the forward front of the simple wave.</p>
+</div>
+<div data-bbox="119 721 875 748" data-label="Text">
+<p>For <math>n = 1</math> we find <math>\tau = 0</math>, <math>t = 2c_0/a(\gamma + 1)</math>, i.e. the shock wave is formed at the forward front at a finite time after the motion begins, in accordance with the results of Problem 1.</p>
+</div>
+<div data-bbox="119 745 875 772" data-label="Text">
+<p>For <math>n &lt; 1</math>, the derivative <math>\partial x / \partial \tau</math> is of variable sign (and therefore the function <math>v(x)</math> for given <math>t</math> is many-valued) for any <math>t &gt; 0</math>. This means that a shock wave is formed at the piston as soon as it begins to move.</p>
+</div>
+<div data-bbox="119 769 875 808" data-label="Text">
+<p>For <math>n &gt; 1</math> the shock wave is formed, not at the forward front of the simple wave, but at some intermediate point given by (3). Having determined <math>\tau</math> and <math>t</math> from (3), we can then find the place of formation of the discontinuity from (2). The result is</p>
+</div>
+<div data-bbox="265 811 726 878" data-label="Equation-Block">
+<math display="block">t = \left( \frac{2c_0}{a} \right)^{1/n} \frac{1}{\gamma + 1} \left[ \frac{n+1}{n-1} \gamma + 1 \right]^{(n-1)/n},</math>
+<math display="block">x = 2c_0 \left( \frac{2c_0}{a} \right)^{1/n} \left[ \frac{\gamma}{\gamma + 1} + \frac{n-1}{n+1} \right] \frac{1}{(n-1)^{(n-1)/n} [\gamma - 1 + n(\gamma + 1)]^{1/n}}.</math>
+</div>

@@ -1,0 +1,17 @@
+set -e
+n=$1
+d=tmp/pdfs/chapters
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+$P - "$n" <<'PY'
+from pathlib import Path
+import sys,re
+p=Path('main.tex').read_text()
+s=re.sub(r'\\input\{chapter(\d+)\}',lambda m:m[0] if int(m[1])<=int(sys.argv[1]) else '',p)
+Path('tmp/pdfs/chapters/current.tex').write_text(s)
+PY
+tectonic -Z search-path="$(pwd)" "$d/current.tex" --keep-logs >"$d/$n.log" 2>&1 || { tail -12 "$d/$n.log"; exit 1; }
+cp "$d/current.pdf" "$d/book-$n.pdf"
+cp "$d/current.pdf" main.pdf
+cp "$d/current.log" main.log
+grep -E 'Overfull|Underfull|Missing character|Warning:' main.log |head -15
+tail -3 "$d/$n.log"

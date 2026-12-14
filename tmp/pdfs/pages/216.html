@@ -1,0 +1,55 @@
+<div data-bbox="121 68 157 85" data-label="Page-Header">§52</div>
+<div data-bbox="331 68 661 84" data-label="Page-Header">Thermal conduction in a finite medium</div>
+<div data-bbox="835 68 876 83" data-label="Page-Header">207</div>
+<div data-bbox="117 93 876 126" data-label="Text">
+<p>The heat flux <math>q = -\kappa\partial T/\partial x</math> through the bounding plane <math>x = 0</math> is found by a simple calculation to be</p>
+</div>
+<div data-bbox="345 121 876 176" data-label="Equation-Block">
+<math display="block">q(t) = \frac{\kappa}{\sqrt{(\pi\chi)}} \int_{-\infty}^t \frac{dT_0(\tau)}{d\tau} \frac{d\tau}{\sqrt{(t-\tau)}}. \quad (52.14)</math>
+</div>
+<div data-bbox="118 185 446 201" data-label="Text">
+<p>This formula is the inverse of (52.11).</p>
+</div>
+<div data-bbox="117 201 874 314" data-label="Text">
+<p>The solution is easily obtained for the important problem where the temperature on the bounding plane <math>x = 0</math> is a given periodic function of time: <math>T = T_0 e^{-i\omega t}</math> for <math>x = 0</math>. It is clear that the temperature distribution in all space will also depend on the time through a factor <math>e^{-i\omega t}</math>. Since the one-dimensional equation of thermal conduction is formally identical with the equation (24.3) which determines the motion of a viscous fluid above an oscillating plane, we can immediately write down the required temperature distribution by analogy with (24.5):</p>
+</div>
+<div data-bbox="271 314 873 335" data-label="Equation-Block">
+<math display="block">T = T_0 \exp[-x\sqrt{(\omega/2\chi)}] \exp\{i[x\sqrt{(\omega/2\chi)} - \omega t]\}. \quad (52.15)</math>
+</div>
+<div data-bbox="117 342 873 375" data-label="Text">
+<p>We see that the oscillations of the temperature on the bounding surface are propagated from it as <i>thermal waves</i> which are rapidly damped in the interior of the medium.</p>
+</div>
+<div data-bbox="117 375 873 457" data-label="Text">
+<p>Another kind of thermal-conduction problem comprises those concerning the rate at which the temperature is equalized in a non-uniformly heated finite body whose surface is maintained in given conditions. To solve these problems by general methods, we seek a solution of the equation of thermal conduction in the form <math>T = T_n(\mathbf{r})e^{-\lambda_n t}</math>, with <math>\lambda_n</math> a constant. For the function <math>T_n</math> we have the equation</p>
+</div>
+<div data-bbox="417 465 873 481" data-label="Equation-Block">
+<math display="block">\chi \triangle T_n = -\lambda_n T_n. \quad (52.16)</math>
+</div>
+<div data-bbox="117 489 873 572" data-label="Text">
+<p>This equation, with given boundary conditions, has non-zero solutions only for certain <math>\lambda_n</math>, its <i>eigenvalues</i>. All the eigenvalues are real and positive, and the corresponding functions <math>T_n(x, y, z)</math> form a complete set of orthogonal functions. Let the temperature distribution at the initial instant be given by the function <math>T_0(x, y, z)</math>. Expanding this as a series of functions <math>T_n</math>,</p>
+</div>
+<div data-bbox="414 568 573 587" data-label="Equation-Block">
+<math display="block">T_0(\mathbf{r}) = \sum c_n T_n(\mathbf{r}),</math>
+</div>
+<div data-bbox="118 594 500 610" data-label="Text">
+<p>we obtain the required solution in the form</p>
+</div>
+<div data-bbox="369 616 875 636" data-label="Equation-Block">
+<math display="block">T(\mathbf{r}, t) = \sum c_n T_n(\mathbf{r}) \exp(-\lambda_n t). \quad (52.17)</math>
+</div>
+<div data-bbox="117 643 874 693" data-label="Text">
+<p>The rate of equalization of the temperature is evidently determined mainly by the term corresponding to the smallest <math>\lambda_n</math>, which we call <math>\lambda_1</math>. The “equalization time” may be defined as <math>\tau = 1/\lambda_1</math>.</p>
+</div>
+<div data-bbox="445 719 543 731" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="118 742 875 770" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the temperature distribution around a spherical surface (with radius <math>R</math>) whose temperature is a given function <math>T_0(t)</math> of time.</p>
+</div>
+<div data-bbox="118 778 874 830" data-label="Text">
+<p><b>SOLUTION.</b> The thermal-conduction equation for a centrally symmetrical temperature distribution is, in spherical polar coordinates, <math>\partial T / \partial t = (\chi/r) \partial^2 (r T) / \partial r^2</math>. The substitution <math>r T(r, t) = F(r, t)</math> reduces this to <math>\partial F / \partial t = \chi \partial^2 F / \partial r^2</math>, which is the ordinary one-dimensional thermal-conduction equation. Hence the required solution can be found at once from (52.13), and is</p>
+</div>
+<div data-bbox="293 830 697 876" data-label="Equation-Block">
+<math display="block">T(r, t) = \frac{R(r-R)}{2r\sqrt{(\pi\chi)}} \oint_{-\infty}^t \frac{T_0(\tau)}{(t-\tau)^{\frac{1}{2}}} \exp[-(r-R)^2/4\chi(t-\tau)] d\tau.</math>
+</div>
+<div data-bbox="125 893 154 902" data-label="Page-Footer">PH-B</div>

@@ -1,0 +1,780 @@
+Absolute instability 95η., 103
+Acoustic
+ boundary layer 306
+ point 331
+ streaming 305
+Activation energy 484n.
+Adiabatic
+ flow 3
+ index 318n.
+Adsorbed film, effect on motion of liquid 248-50
+Alternation of turbulence 129, 147n.
+Amplitude, complex 253
+Angle
+ ideal potential flow near 23
+ supersonic flow round 427-32
+ turbulent flow near 147-9, 167
+Antinodes 268
+Attack, angle of 184
+Attraction, domain of 109
+Attractor 109
+ stochastic 115
+ strange 115
+Barodiffusion coefficient 232, 234
+Bernoulli's equation
+ for an ideal fluid 9
+ for incompressible flow 18
+ for potential flow 17
+Bifurcation 109
+ period-doubling 119
+ reverse doubling 127
+Bose liquid 515
+Boundary layers 15, 147, (IV) 157-91
+ acoustic 306
+ heat transfer in 210-14
+ laminar 157-63
+  in a compressible fluid 162n.
+  in a converging channel 162-3
+  in a pipe 162
+  on a plate 159-61
+  stability of flow in 167-72
+ logarithmic velocity profile in 172-6
+ separation of 163
+ in intersection of shock wave with surface 425-7
+ thickness of 159
+ turbulent 178-83
+  on a plate 178-9
+Bow wave 467
+Brownian motion 235
+Bubble, drag on 182
+Burgers equation 352n.
+Cantor set 1 16
+Capillary constant 240
+Capillary wave 245-8, 250
+Chaplygin's equation 443
+ for a polytropic gas 445
+ for transonic flow 447-8
+Chapman-Jouguet point 491, 495, 498
+Characteristic lines, see Characteristics
+Characteristics 314,391—4
+ leaving a point 315
+ limiting 456
+ reaching a point 315
+ in steady two-dimensional flow 314-5, 445-7,
+  453-5
+Characteristic surface 314
+Circulation, velocity 12
+ law of conservation of 13
+Combustion 484
+ detonation 489-500
+ fluid dynamics of (XIV) 484-504
+ on a liquid 489
+ slow 484-9
+ zone 484
+Compressible flow 25Iff.; see Gas flow
+Condensation adiabatic 503-4
+Condensation discontinuities 503—4
+Conduction, thermal
+ equation of 197
+  boundary conditions on 198
+ in finite media 203-8
+ in fluids (V) 192-226
+ in incompressible fluids 196-9
+ in infinite media 200-3
+ pure 231
+ relaxation time for 202
+ turbulent 211
+Conductivity
+ thermal 192
+ thermometric 197
+ turbulent 211
+Cone, gas flow past 432-4
+Contact, angles of 241
+Continuity, equation of 2; see Equation of continuity
+Convected instability 104
+Convection 7, 208
+ condition for absence of 8
+ free 217-21
+  on a vertical wall 219-20
+ in a pipe 225-6
+Convective instability 221-6
+Convective range 213
+Converging channel
+ boundary layer in 162-3
+ flow in 76-9
+Corrugation instability 336-43
+Couette flow 55n.
+Critical
+ point 108
+ velocity 317
+  in superfluids 518
+Cross-section 298
+ for absorption of sound by a sphere 305
+ for scattering of sound
+  by a drop 299
+  by a sphere 299-300
+ total 298
+Cycle elements 120n.
+Cylinders, flow between rotating 55-6
+ stability of 99-103
+d'Alembert's paradox 29, 326
+Dampling
+ coefficient 93, 250
+ of gravity waves 92—4
+Detonation 489-500
+ adiabatic 490
+  significance of 500-3
+ in pipe 494-5, 499-500
+ spinning 499
+ waves 490
+  over-compressed 499
+  in a poly tropic gas 492-4
+  propagation of 494-500
+  reflection of 500
+  stability of 501-3
+Diffraction 299
+Diffusion (VI) 227-37
+ in absorption of sound 305
+ boundary conditions 233
+ coefficient 232
+  baro- 232, 234
+  thermal 232
+ flux 228
+ ratio, thermal 232
+ of suspended particles 235-7
+Discharge 53, 361
+Discontinuities 320-60
+ boundary conditions for 320-1
+ compression 324n.
+ condensation 503-^
+ contact 321
+ initial 373
+  break-up of 374-7
+ intersection of (XI) 414-34
+ isothermal 357
+ shock-wave 321; see Shock waves
+ in a sound wave 385-91
+ surface 320-60
+ tangential 15, 107, 321-4, 413
+  collision with shock waves 377
+  instability of 106-8, 247, 321-2
+  intersection of 414n.
+  intersection with weak discontinuities 425
+  weak 360
+ weak 358-60
+  intersection with shock waves 423-4
+  intersection with sonic line 461-6
+  intersection with tangential discontinuities 425
+Dispersion relation 33
+Displacement thickness 161
+Dissipation lange 134
+Dissipative function 525
+Diverging channel, flow in 79-81
+Doppler effect 264
+Drag
+ coefficient 160, 180, 188
+ crisis 181
+ force 29. 68
+  on bubble 182
+  dissipative 88
+  induced 185
+  inertial 88
+  on oscillating bodies 87-91
+  at large Reynolds numbers 180-3
+  on slowly moving bodies 61
+  on a wing 476, 478, 482
+ wave 29,471.478
+Dummy suffixes xiii
+Eddies, turbulent 130
+ size of 130
+Eikonal 261, 393
+Emulsion 301n.
+Energy dissipation
+ in absorption of sound 300-5
+ in an incompressible viscous fluid 50-1, 85, 92-4
+ relativistic 512-4
+ in a superfluid 524-6
+ in turbulent flow 131-2, 175-6
+Energy flux density
+ in an ideal fluid 9-10
+ relativistic 506
+ in a sound wave 256
+ in a viscous fluid 193
+Energy-momentum tensor 505-6
+Energy range 134
+Enthalpy 4
+Entropy flux density 4
+Equation of continuity 2, 44
+ for a component of a mixture 228
+ in cylindrical polar coordinates 48
+ for entropy 4
+ for a film 248
+ for flow in a pipe 295
+ for incompressible flow 17
+ for a laminar boundary layer 158
+ for motion in a channel 34, 412
+ relativistic 507
+ for a sound wave 251
+ in spherical polar coordinates 49
+Equations of motion
+ for an ideal fluid 1 -5
+  boundary conditions on 4-5, 18
+  for incompressible flow 17-21
+ for a laminar boundary layer 158
+ for a mixture of fluids 227-9
+ relativistic 506-10
+ for a sound wave 251
+ superfluid 518-24
+ for a viscous fluid 45-9, 193-4
+  boundary conditions on 47-8
+  exact solutions of 75-83
+  for incompressible flow 46; see Navier-Stokes
+   equation
+Ergodic property 116
+Error function 205
+Eulers equation
+ for an ideal fluid 3—4
+  for incompressible flow 17
+ relativistic 508
+ for a sound wave 251
+ for a viscous fluid 44
+  for incompressible flow 45; see Navier-Stokes
+   equation
+Euler-Tricomi equation 448
+ solutions of 449-55
+Evolutionary shock waves 331-3
+Exchange of stabilities 101 n.
+Explosion
+ strong 403-6
+ thermal 198-9
+Feigenbaum number 122
+Fermat's principle 266
+Fermi liquid 515
+Films
+ adsorbed 248-50
+ equilibrium of 239^40, 242-4
+Fixed point 118
+Flame 484
+ front 485
+ normal velocity of 485
+Fluctuating part of velocity 130
+Fluid
+ contour 12
+ dynamics 1
+ ideal 3
+ particle 1
+ point in 1
+Fourier's equation 197
+Frequency 32, 96
+ characteristic 267
+ locking 113
+Froude number 58
+Gas, combustion of 484
+Gas dynamics 313; see Gas flow
+Gas flow
+ one-dimensional (X) 361—413
+  arbitrary 397-402
+  similarity 366-73
+  in travelling waves 378—85
+ past a cone 432-4
+ past finite bodies (XIII) 467-83
+ potential 435-7
+ round an angle 427-32
+ steady 316-20
+ through a nozzle 361 -4
+ two-dimensional (XII) 435-66
+  arbitrary (potential) 442
+  in travelling waves 438-42
+ viscous, in a pipe 364-6
+ See also Perfect gas; Polytropic gas
+Gas, propagation of small disturbances in 313-16
+Geometrical acoustics 261, 393
+ in moving media 265
+Grashof number 219n.
+Green's formula 11
+Group velocity 103, 263
+Heat function 4
+Heat transfer
+ in boundary layers 210-14
+ coefficient 209
+ general equation of 194
+  for a mixture of fluids 229
+ in a moving fluid 215-17
+ similarity law for 208-10
+Helium, superfluid properties of 515-31
+Hodograph
+ plane 442
+ transformation 442
+Hugoniot adiabatic 325
+Hydraulic
+ approximation 343,411
+ jump 412
+Hydrostatics 5-7
+Hypersonic flow 481
+Ideal flow (I) 1 -43
+Incompressible flow
+ of ideal fluids 17-26
+  conditions for 21
+  past a body 26-31
+  past a cylinder 22
+  past a sphere 21 -2
+ of superfluids 525-6
+ of viscous fluids 45
+Induced-mass tensor 28
+Inertial range 134
+Initial point 325
+Instability
+ absolute 103
+ convected 104
+ corrugation 336-43
+Intermittency of turbulence 147n.
+Irrotational flow 14
+Isentropic flow 4
+Jet
+ from a slit, form of 25-6
+ laminar convective 220-1
+ submerged laminar 81-3
+ submerged turbulent 149-51, 220
+ turbulent 147-52
+Jouguet point, see Chapman-Jouguet point
+Joukowski's theorem, see ZhukovskiT's theorem
+Kelvin's theorem on circulation 13
+Kinetic coefficients 230
+ symmetry principle for 230
+Kolmogorov and Obukhov's law 133
+Kutta-Joukowski theorem, see Zhukovskflf's theorem
+Lagrangian variable 5
+A-point 515
+Laminar flow 110
+Landau constant 97
+Lift coefficient 184
+Lift force 29, 69
+ on a wing 153-5, 184, 189-91, 475, 478, 483
+Limit cycle 108
+Limiting line 444
+Limit point 108
+Logarithmic velocity profile 174
+LoïtsyanskiTs integral 140
+Lyapunov characteristic indices 117
+Mach
+ angle 314
+ number 182, 314
+ reflection 427
+ surface 314
+Mass flux density 2
+Mass transfer coefficient 232
+Metastable flow 97
+Mixed flow 447
+Mixing length 15In.
+Mobility of suspended particles 235
+ Einstein's relation for 236
+Momentum flux density tensor
+ in an ideal fluid 12
+ relativistic 506
+ in a viscous fluid 44
+Multiplier 109
+Navier-Stokes equation 45
+ in cylindrical polar coordinates 48
+ for a laminar boundary layer 158
+ in spherical polar coordinates 49
+Neutral curve 104, 168
+Nodes 268
+Normal flow (of superfluid) 516
+Normal part (of superfluid) 516
+Notation xiii
+Nozzle 361
+ de Laval 362
+Oscillations
+ degenerate 247
+ in finite media 267-9
+ of a half-plane 85n.
+ in an ideal fluid 16
+ of a plane 83-5
+ sound 251, 281
+ of a sphere 30-1, 91-2
+ of a spherical drop 245-7
+ in a viscous fluid 83-92
+Oseen's equation 62
+Over-compressed detonation waves 499
+Péclet number 209n.
+Penetration, depth of 84
+Perfect gas 318; see also Polytropic gas
+Period doubling 119-28
+Phase space 108n.
+Phase velocity 263
+Physical plane 442
+Pipes
+ absorption of sound in 304
+ (slow) combustion in 487
+ convection in 225-6
+ detonation in 494-5, 499-500
+ emission of sound from 296-7
+ equation of continuity for flow in 295
+ laminar boundary layer in 162
+ laminar flow in 51-5
+  stability of 103-6
+ narrow, propagation of sound in 294-7
+ resistance coefficient for 177
+ resistance law for 176
+ shock waves in 343-5
+ similarity flow in 366, 370-3
+  characteristics for 391-2
+ turbulent flow in 176-9
+ viscous gas flow in 364-6
+Plane flow 19
+ of gas (XII) 435-66
+Plate, flow along a
+ laminar 159-62
+ turbulent 178-9
+Poincaré mapping 118
+Poiseuille flow 53n.
+Poisson's formula 275
+Polytropic gas 318
+ arbitrary one-dimensional flow of 399
+ detonation in 492^4
+ flow through a heated tube 363
+ flow in pipes 370-2, 382-5
+ shock waves in 333-6
+ steady flow of 318-20
+ thermodynamic relations for 318
+Potential flow
+ of a gas 435-7
+ of an ideal fluid 14-17
+Prandtl number 209
+ for diffusion 213n.
+Prandtl's equations 158
+Pressure coefficient 477
+Proper frame 505
+Proper values 505
+Quantum fluids 515
+Rankine-Hugoniot relations 325
+Rarefaction waves
+ non-steady (one-dimensional) 368-70
+  centred 391, 402
+  isothermal 372
+ steady (two dimensional) 416-9, 439
+  centred 439
+  form of streamlines 419
+Rayleigh number 219
+Rayleigh stability equation 170
+Rays, sound 261
+Reciprocity principle 294
+ for dipole emission 294
+Reflection coefficient 260
+Relativistic fluid dynamics (XV) 505-14
+ of dissipative processes 512-14
+ energy-momentum tensor 505-6
+ equations of motion 506-10
+Resistance coefficient for a pipe 177
+Resistance law for a pipe 177
+Resonator 268
+Reynolds number 57
+ critical 96; see also Drag crisis
+ in gas dynamics 313
+ flow at small 58-67
+ for turbulent eddies 130
+Reynolds stress tensor 175n.
+Riemann invariants 394, 446
+Ripples 245
+Rotational flow 14
+Saddle paths 115
+Scenario 110
+Self-excitation
+ hard 97n.
+ soft 97n.
+Self-similarity 133n., 150
+Separation 15, 147, 163
+ line of 147
+  flow near 163-7
+Sequence mapping 118
+Shallow-water theory 411-13
+Shock, see Shock wave
+Shock adiabatic 325
+ relativistic 511
+Shock polar 347
+Shockwaves, (IX) 313-60
+ back of 324
+ boundary conditions at 320-1
+ collision of 377, 422
+  with tangential discontinuities 377
+ damping of 387-90
+ in detonation 489-94
+ evolutionary 332
+ formed in flow past bodies 441 -2, 467-70
+ front of 324
+ imploding spherical 406-11
+ instability of 336-41
+ intersection of 414-25
+  with a solid surface 425-7
+  with a weak discontinuity 423—4
+ normal 324n.
+ oblique 324n., 345-50
+ in a pipe 343-5
+ in a poly tropic gas 333-6
+ potential flow behind 435-7
+ reflection of 377-8, 426-7
+  regular 426
+ relativistic 510-12
+ in a relaxing medium 355-6
+ formed in sound waves 381-2, 385-90
+ stability of 331-3, 336^1
+ strong spherical 403-6
+ thickness of 350-3
+ variation of quantities in 329-31
+ weak 327-9, 435-7
+ weak and strong families of 349
+Shooting flow 412
+Similarity
+ for flow past a cone 432-4
+ for heat transfer 208-10
+ for hypersonic flow 481 -3
+ index 407
+ in a laminar boundary layer 159
+ for one-dimensional gas flow 366-73
+ for transonic flow 479-81
+ in viscous flow 56-8
+Sonic
+ analogy 471, 481
+ flow 456-61
+ line 452,461-6
+ surface 447
+Sound (VIII) 251-312
+ absorption of 300-5
+  coefficient of 301
+  due to diffusion 305
+  in a pipe 304
+  by a sphere 305
+  in a two-phase system 30In.
+  at a wall 303-4
+ emission of 281-9
+  dipole 284
+  by an oscillating cylinder 284-5, 288
+  by an oscillating sphere 286-7
+  from a tube 296-7
+  near a wall 288
+ excitation by turbulence 289-91
+ first 529-31
+ fourth 53 In.
+ propagation of
+  in a gravitational field 263
+  in a moving medium 263-6
+  in a superfluid 526-31
+  in a tube 294-7
+ scattering of 297-300
+  by a drop 299
+  by a sphere 299-300
+ second 529-31
+ third 53 In.
+ velocity of 252-3
+  at high temperatures 255
+  local 314
+  relativistic 509
+  in a two-phase system 254-5
+Sound waves 251-81
+ cylindrical 271-3
+  monochromatic 272
+  stationary 272
+ damping of 381, 385
+ direct 276
+ discontinuities in 385-91
+ energy of 255-7
+ formation of shock waves in 381-2, 385-90
+ lateral 276-81
+ longitudinal 252
+Sound waves (contd.)
+ mean pressure change in 257-9, 270, 273
+ monochromatic 253-4
+ plane 252
+  of arbitrary amplitude 378-85
+  monochromatic 253
+  stationary 268
+  travelling 252
+ reflected 259, 277, 341
+ reflection and refraction of 259-60,323-4
+ refracted 259
+ in the second approximation 385
+ spherical 269-71
+  monochromatic 270
+  reflection of 276
+  stationary 270
+ stationary 268
+ in a superfluid 526-31
+ travelling 252, 267
+Source, imaginary 277
+Space of states 108
+Span of wing 153, 183
+Spectral representation 142
+Spectrum
+ continuous 96n.
+ discrete 96n.
+Stability
+ of a flame 486-7, 501-3
+ of flow in a laminar boundary layer 167-72
+ of flow in a pipe 103-6
+ of flow between rotating cylinders 99-103
+ global 106
+ neutral 104
+ of shock waves 331-3, 336-41
+ of steady flow 95-7
+ of tangential discontinuities 106-8
+Stagnation point 18
+ boundary layer near 162
+ ideal flow near 23
+Steady flow 8
+ of gases 316-20,439
+ stability of 95-7
+Stochastic attractor 115
+Stokes' formula 61 -4
+Strange attractor 115
+Stream function 19
+Streaming, acoustic 305
+Streaming flow 412
+Streamlined bodies 183
+ flow past 183-91
+ in supersonic flow 470-9
+Streamlines 8, 14
+ in a rarefaction wave 419
+Stress tensor 44
+ in an incompressible fluid 46
+  in cylindrical polar coordinates 48
+  in spherical polar coordinates 49
+ viscous 45
+Strouhal number 58
+Subsonic flow 313
+ past a thin wing 474-6
+Substantial derivative 3n.
+Summation convention xiii
+Superfluid flow 516
+Superfluid part 516
+Superfluids, dynamics of (XVI) 515-31
+ dissipative processes in 523-6
+ equations of motion for 518-24
+ properties of 515-17
+ propagation of sound in 526-31
+ thermo-mechanical effect in 517-18
+Supersonic flow 313
+ round an angle 427-32
+ past a conical obstacle 432-4
+ past bodies 467-70
+ past pointed bodies 470-4
+ past a wing 476-9
+Surface phenomena (VII) 238-50
+Surface pressure 238
+ Laplace's formula for 239
+Surface-tension coefficient 238
+Suspension 73
+ diffusion of 235-7
+ viscosity of 73-5
+Taub adiabatic 511
+Taylor vortices 101
+Thermal explosion 198-9
+Thermo-mechanical effect
+ in ordinary fluids 517n.
+ in superfluids 517-18
+Transition line 452; see Sonic line
+Transitional surface 447
+Transonic flow 437, 447
+Transonic similarity, law of 479-81
+Turbulence (III) 95-156
+ fully developed 129-35
+ onset of 96-8, 108-29
+ scales of 130
+ sound excitation by 289-91
+Turbulent boundary layer 178-83
+ on a plate 178-9
+Turbulent conduction 211
+Turbulent flow 108-13
+ in pipes 176-9
+ region of 147
+Turbulent jet 147-52, 220
+Turbulent region 147
+Turbulent temperature fluctuations 212-13
+Turbulent viscosity 131
+Turbulent wake 152-3, 155-6
+ contraction of 181
+Turn-over 380n.
+2-cycle 120n.
+Two-dimensional flow 19
+ of gas (XII) 435-66
+Velocity
+ circulation 12
+  conservation of 13
+ complex 20
+ correlation 135-45. 214
+ hodograph 418
+ potential 16, 20
+Vibrations
+ characteristic 266-9
+ forced 267
+ free 267
+Virtual mass 31
+Viscosity 44
+ coefficients of 45-6, 195
+ dynamic 46
+ kinematic 46
+ second 45, 308-12
+  dispersion of 309
+ ofsupensions 73-5
+ turbulent 131
+Viscous flow (II) 44-94
+Viscous sublayer 174
+von Kârmân constant 173
+Vortex sheets, see Discontinuities, tangential
+Vorticity 13
+ in turbulent flow 146
+Wake
+ laminar 67-72
+ turbulent 152-3, 155-6
+  contraction of 181
+Wave
+ amplitude 253
+ drag 29,471,478
+ equation 35, 252
+  general solution of 275
+ length 32
+ number 32,254,295,311
+ packet 257, 262, 359
+ phase 253
+ profile 378
+ region 283, 472
+ train 257
+ vector 254
+Waves
+ bow 467
+ capillary 245-8
+  damping coefficient for 247, 250
+ cylindrical 271-3
+ detonation, see Detonation waves
+ Fourier components of 254
+ gravity 31 -7
+  capillary 245
+  damping of 92-4
+  in an incompressible fluid 37-9
+  long 33-5
+ inertial 41
+ lateral 277
+ longitudinal 252
+ monochromatic 253
+  components 254
+ plane 252
+  of arbitrary amplitude 378-85
+  stationary 268
+  travelling 252
+ rarefaction, see Rarefaction waves
+ in a rotating fluid 40-3
+ shock, see Shock waves
+ simple one-dimensional (non-steady) 380, 395
+  centred 391, 402
+  characteristics for 391
+  relativistic 510
+ simple two-dimensional (steady) 439
+  centred 439
+ sound, see Sound waves
+ spectral resolution of 254
+ spherical 269-71
+ stationary 268
+ thermal 207, 305n.
+ travelling 267
+Wing 153, 183, 189-91, 456, 474-9
+Yaw, angle of 478
+ZhukovskiTs theorem 155

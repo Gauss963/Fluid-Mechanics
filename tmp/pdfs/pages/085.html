@@ -1,0 +1,41 @@
+<div data-bbox="127 68 153 84" data-label="Page-Header">76</div>
+<div data-bbox="436 69 562 85" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="837 70 877 87" data-label="Page-Header">§23</div>
+<div data-bbox="292 95 689 317" data-label="Figure"><img/></div>
+<div data-bbox="473 327 523 342" data-label="Caption">FIG. 7</div>
+<div data-bbox="125 376 878 409" data-label="Text">
+<p>Substituting in the Navier–Stokes equation and in the equation of continuity, we obtain the following equations for the functions <math>F</math>, <math>G</math>, <math>H</math> and <math>P</math>:</p>
+</div>
+<div data-bbox="297 415 878 453" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} F^2 - G^2 + F'H &amp;= F'', &amp; 2FG + G'H &amp;= G'', \\ HH' &amp;= P' + H'', &amp; 2F + H' &amp;= 0; \end{aligned} \right\} \quad (23.2)</math>
+</div>
+<div data-bbox="125 460 834 478" data-label="Text">
+<p>the prime denotes differentiation with respect to <math>z_1</math>. The boundary conditions are</p>
+</div>
+<div data-bbox="291 483 878 521" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} F &amp;= 0, &amp; G &amp;= 1, &amp; H &amp;= 0 &amp; \text{for } z_1 &amp;= 0. \\ F &amp;= 0, &amp; G &amp;= 0 &amp; &amp; \text{for } z_1 &amp;= \infty. \end{aligned} \right\} \quad (23.3)</math>
+</div>
+<div data-bbox="125 527 879 595" data-label="Text">
+<p>We have therefore reduced the solution of the problem to the integration of a system of ordinary differential equations in one variable; this can be achieved numerically. Figure 7 shows the functions <math>F</math>, <math>G</math> and <math>-H</math> thus obtained. The limiting value of <math>H</math> as <math>z_1 \rightarrow \infty</math> is <math>-0.886</math>; in other words, the fluid velocity at infinity is <math>v_z(\infty) = -0.886\sqrt{(v\Omega)}</math>.</p>
+</div>
+<div data-bbox="125 593 879 643" data-label="Text">
+<p>The frictional force acting on unit area of the disk perpendicularly to the radius is <math>\sigma_{z\phi} = \eta(\partial v_\phi / \partial z)_{z=0}</math>. Neglecting edge effects, we may write the moment of the frictional forces acting on a disk with large but finite radius <math>R</math> as</p>
+</div>
+<div data-bbox="318 652 677 706" data-label="Equation-Block">
+<math display="block">M = 2 \int_0^R 2\pi r^2 \sigma_{z\phi} dr = \pi R^4 \rho \sqrt{(v\Omega^3)} G'(0).</math>
+</div>
+<div data-bbox="125 714 878 747" data-label="Text">
+<p>The factor 2 in front of the integral appears because the disk has two sides exposed to the fluid. A numerical calculation of the function <math>G</math> leads to the formula</p>
+</div>
+<div data-bbox="390 753 878 772" data-label="Equation-Block">
+<math display="block">M = -1.94 R^4 \rho \sqrt{(v\Omega^3)}. \quad (23.4)</math>
+</div>
+<div data-bbox="125 780 518 795" data-label="Section-Header">
+<h4>FLOW IN DIVERGING AND CONVERGING CHANNELS</h4>
+</div>
+<div data-bbox="125 795 878 844" data-label="Text">
+<p>Determine the steady flow between two plane walls meeting at an angle <math>\alpha</math> (Fig. 8 shows a cross-section of the two planes); the fluid flows out from the line of intersection of the planes (G. Hamel 1917).</p>
+</div>
+<div data-bbox="125 843 878 877" data-label="Text">
+<p>We take cylindrical polar coordinates <math>r</math>, <math>z</math>, <math>\phi</math>, with the <math>z</math>-axis along the line of intersection of the planes (the point <math>O</math> in Fig. 8), and the angle <math>\phi</math> measured as shown in Fig. 8. The flow is</p>
+</div>

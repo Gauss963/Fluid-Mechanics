@@ -1,0 +1,66 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">434</div>
+<div data-bbox="305 67 693 84" data-label="Page-Header">The Intersection of Surfaces of Discontinuity</div>
+<div data-bbox="828 67 877 84" data-label="Page-Header">§113</div>
+<div data-bbox="125 92 879 174" data-label="Text">
+<p>the gas velocity nowhere differs greatly from the velocity <math>v_1</math> of the incident stream. Denoting by <math>v</math> the small difference between the gas velocity at the point considered and <math>v_1</math>, and using its potential <math>\phi</math>, we can apply the linearized equation (114.4); if we take cylindrical polar coordinates <math>x, r, \omega</math> with the polar axis along the axis of the cone (<math>\omega</math> being the polar angle), this equation becomes</p>
+</div>
+<div data-bbox="352 181 879 217" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{\partial}{\partial r} \left( r \frac{\partial \phi}{\partial r} \right) + \frac{1}{r^2} \frac{\partial^2 \phi}{\partial \omega^2} - \beta^2 \frac{\partial^2 \phi}{\partial x^2} = 0, \quad (113.2)</math>
+</div>
+<div data-bbox="125 226 463 242" data-label="Text">
+<p>or, for an axially symmetrical solution,</p>
+</div>
+<div data-bbox="389 250 879 286" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{\partial}{\partial r} \left( r \frac{\partial \phi}{\partial r} \right) - \beta^2 \frac{\partial^2 \phi}{\partial x^2} = 0, \quad (113.3)</math>
+</div>
+<div data-bbox="125 281 182 296" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="423 303 879 323" data-label="Equation-Block">
+<math display="block">\beta = \sqrt{(M_1^2 - 1)}. \quad (113.4)</math>
+</div>
+<div data-bbox="123 329 879 380" data-label="Text">
+<p>In order that the velocity distribution should be a function of <math>\theta</math> only, the potential must be of the form <math>\phi = xf(\xi)</math>, where <math>\xi = r/x = \tan \theta</math>. Substituting this, we obtain for the function <math>f(\xi)</math> the equation</p>
+</div>
+<div data-bbox="401 387 596 404" data-label="Equation-Block">
+<math display="block">\xi(1 - \beta^2 \xi^2)f'' + f' = 0,</math>
+</div>
+<div data-bbox="123 411 877 444" data-label="Text">
+<p>of which the solution is elementary. The trivial solution <math>f = \text{constant}</math> corresponds to a uniform flow; the other solution is</p>
+</div>
+<div data-bbox="300 450 695 470" data-label="Equation-Block">
+<math display="block">f = \text{constant} \times [\sqrt{(1 - \beta^2 \xi^2)} - \cosh^{-1}(1/\beta \xi)].</math>
+</div>
+<div data-bbox="123 477 784 495" data-label="Text">
+<p>The boundary condition on the surface of the cone (i.e. for <math>\xi = \tan \chi \cong \chi</math>) is</p>
+</div>
+<div data-bbox="369 502 877 519" data-label="Equation-Block">
+<math display="block">v_r/(v_1 + v_x) \cong (1/v_1) \partial \phi / \partial r = \chi \quad (113.5)</math>
+</div>
+<div data-bbox="123 525 877 560" data-label="Text">
+<p>or <math>f' = v_1 \chi</math>. Hence the constant is <math>v_1 \chi^2</math>, and we have the following expression for the potential in the region <math>x &gt; \beta r</math>: <math>\dagger</math></p>
+</div>
+<div data-bbox="316 564 877 585" data-label="Equation-Block">
+<math display="block">\phi = v_1 \chi^2 [\sqrt{(x^2 - \beta^2 r^2)} - x \cosh^{-1}(x/\beta r)]. \quad (113.6)</math>
+</div>
+<div data-bbox="123 591 702 608" data-label="Text">
+<p>It should be noticed that <math>\phi</math> has a logarithmic singularity for <math>r \rightarrow 0</math>.</p>
+</div>
+<div data-bbox="144 607 514 624" data-label="Text">
+<p>We can now find the velocity components:</p>
+</div>
+<div data-bbox="383 626 877 687" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v_x &amp;= -v_1 \chi^2 \cosh^{-1}(x/\beta r), \\ v_r &amp;= (v_1 \chi^2 / r) \sqrt{(x^2 - \beta^2 r^2)}. \end{aligned} \right\} \quad (113.7)</math>
+</div>
+<div data-bbox="123 688 877 754" data-label="Text">
+<p>The pressure on the surface of the cone is calculated from formula (114.5); since <math>\phi</math> has a logarithmic singularity for <math>r \rightarrow 0</math>, the velocity <math>v_r</math> on the surface of the cone (i.e. for small <math>r</math>) is large compared with <math>v_x</math>, and therefore we need retain only the term in <math>v_r^2</math> in the formula for the pressure. The result is</p>
+</div>
+<div data-bbox="355 761 877 780" data-label="Equation-Block">
+<math display="block">p - p_1 = \rho_1 v_1^2 \chi^2 [\log(2/\beta \chi) - \frac{1}{2}]. \quad (113.8)</math>
+</div>
+<div data-bbox="123 786 875 820" data-label="Text">
+<p>All these formulae, which have been derived by means of a linearized theory, cease to be valid for large <math>M_1</math>, comparable with <math>1/\chi</math> (see §127).</p>
+</div>
+<div data-bbox="123 837 877 876" data-label="Footnote">
+<p><math>\dagger</math> In this approximation, the cone <math>x = \beta r</math> is a surface of weak discontinuity. In the next approximation, a shock wave occurs whose strength (relative to the pressure discontinuity) is proportional to <math>\chi^4</math>; the vertical semi-angle exceeds the Mach angle by an amount that is likewise proportional to <math>\chi^4</math>.</p>
+</div>

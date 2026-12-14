@@ -1,0 +1,42 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§59</div>
+<div data-bbox="281 67 712 84" data-label="Page-Header">Coefficients of mass transfer and thermal diffusion</div>
+<div data-bbox="835 67 876 83" data-label="Page-Header">233</div>
+<div data-bbox="119 92 875 125" data-label="Text">
+<p>(since by (59.8) <math>(\partial s/\partial c)_{p,T} = -\partial^2\phi/\partial c\partial T = -(\partial\mu/\partial T)_{p,c}</math>), we obtain after a simple calculation</p>
+</div>
+<div data-bbox="364 134 875 151" data-label="Equation-Block">
+<math display="block">\partial c/\partial t = D[\Delta c + (k_T/T) \Delta T], \quad (59.14)</math>
+</div>
+<div data-bbox="329 158 875 177" data-label="Equation-Block">
+<math display="block">\partial T/\partial t - (k_T/c_p)(\partial\mu/\partial c)_{p,T}\partial c/\partial t = \chi\Delta T. \quad (59.15)</math>
+</div>
+<div data-bbox="119 184 875 215" data-label="Text">
+<p>This system of linear equations determines the temperature and concentration distributions in the fluid.</p>
+</div>
+<div data-bbox="119 216 876 282" data-label="Text">
+<p>There is a particularly important case where the concentration is small. When the concentration tends to zero, the diffusion coefficient tends to a finite constant, but the thermal diffusion coefficient tends to zero. Hence <math>k_T</math> is small for small concentrations, and we can neglect the term <math>k_T\Delta T</math> in (59.14), which then becomes the diffusion equation</p>
+</div>
+<div data-bbox="432 289 875 306" data-label="Equation-Block">
+<math display="block">\partial c/\partial t = D\Delta c. \quad (59.16)</math>
+</div>
+<div data-bbox="119 313 876 461" data-label="Text">
+<p>The boundary conditions on the solution of (59.16) are different in different cases. At the surface of a body insoluble in the fluid the normal component of the diffusion flux <math>\mathbf{i} = -\rho D \mathbf{grad} c</math> must vanish, i.e. we must have <math>\partial c/\partial n = 0</math>. If, however, there is diffusion from a body which dissolves in the fluid, equilibrium is rapidly established near its surface, and the concentration in the fluid adjoining the body is the saturation concentration <math>c_0</math>; the diffusion out of this layer takes place more slowly than the process of solution. The boundary condition at such a surface is therefore <math>c = c_0</math>. Finally, if a solid surface absorbs the diffusing substance incident on it, the boundary condition is <math>c = 0</math>; an example of such a case is found in the study of chemical reactions at the surface of a solid.</p>
+</div>
+<div data-bbox="119 461 876 559" data-label="Text">
+<p>Since the equations of pure diffusion (59.16) and of thermal conduction are of exactly the same form, we can immediately apply all the formulae derived in §§51 and 52 to the case of diffusion, simply replacing <math>T</math> by <math>c</math> and <math>\chi</math> by <math>D</math>. The boundary condition for a thermally insulating surface corresponds to that for an insoluble surface, while a surface maintained at a constant temperature corresponds to a soluble surface from which diffusion takes place.</p>
+</div>
+<div data-bbox="119 559 876 592" data-label="Text">
+<p>In particular, we can write down, by analogy with (51.5), the following solution of the diffusion equation:</p>
+</div>
+<div data-bbox="351 600 876 636" data-label="Equation-Block">
+<math display="block">c(\gamma, t) = \frac{M}{8\rho(\pi Dt)^{\frac{3}{2}}} \exp(-r^2/4Dt). \quad (59.17)</math>
+</div>
+<div data-bbox="119 648 876 682" data-label="Text">
+<p>This gives the distribution of the solute at any time, if at time <math>t = 0</math> it is all concentrated at the origin (<math>M</math> being the total amount of the solute).</p>
+</div>
+<div data-bbox="119 682 876 828" data-label="Text">
+<p>There is an important comment to be made regarding the above discussion. The expressions (59.5), or (59.11) and (59.12), are the first non-vanishing terms in an expansion of the fluxes in terms of the derivatives of the thermodynamic quantities. It is known from kinetic theory (see PK, §§5, 6, 14) that such an expansion is microscopically (for gases) one in powers of <math>l/L</math>, the ratio of the molecular mean free path <math>l</math> to the characteristic distance <math>L</math> for the problem. Including terms in higher-order derivatives would imply including quantities of higher order in this ratio. The terms next after those shown in (59.5), formed from derivatives of the scalars <math>\mu</math> and <math>T</math>, would involve third-order derivatives, <math>\mathbf{grad} \Delta \mu</math> and <math>\mathbf{grad} \Delta T</math>; there are certainly much less than those already included, in the ratio <math>(l/L)^2</math>.</p>
+</div>
+<div data-bbox="119 827 876 876" data-label="Text">
+<p>The expressions for the fluxes may, however, also contain terms involving velocity derivatives. With the first-order derivatives <math>\partial v_i/\partial x_k</math> we can construct only tensor quantities; these form the viscous stress tensor which appears in the momentum flux density tensor.</p>
+</div>

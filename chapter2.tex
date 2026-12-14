@@ -1,0 +1,1187 @@
+% Source PDF 53
+\chapter{Viscous Fluids}
+\origpage{44}%
+\section{The equations of motion of a viscous fluid}
+
+Let us now study the effect of energy dissipation, occurring during the motion of a fluid, on that motion itself. This process is the result of the thermodynamic irreversibility of the motion. This irreversibility always occurs to some extent, and is due to internal friction (viscosity) and thermal conduction.
+
+In order to obtain the equations describing the motion of a viscous fluid, we have to include some additional terms in the equation of motion of an ideal fluid. The equation of continuity, as we see from its derivation, is equally valid for any fluid, whether viscous or not. Euler's equation, on the other hand, requires modification.
+
+We have seen in \S{}7 that Euler's equation can be written in the form
+\[\frac{\partial}{\partial t}(\rho v_i) = -\frac{\partial \Pi_{ik}}{\partial x_k},\]
+where $\Pi_{ik}$ is the momentum flux density tensor. The momentum flux given by formula (7.2) represents a completely reversible transfer of momentum, due simply to the mechanical transport of the different particles of fluid from place to place and to the pressure forces acting in the fluid. The viscosity (internal friction) causes another, irreversible, transfer of momentum from points where the velocity is large to those where it is small.
+
+The equation of motion of a viscous fluid may therefore be obtained by adding to the ``ideal'' momentum flux (7.2) a term $-\sigma'_{ik}$ which gives the irreversible ``viscous'' transfer of momentum in the fluid. Thus we write the momentum flux density tensor in a viscous fluid in the form
+\[\Pi_{ik} = p\delta_{ik} + \rho v_i v_k - \sigma'_{ik} = -\sigma_{ik} + \rho v_i v_k.\tag{15.1}\]
+The tensor
+\[\sigma_{ik} = -p\delta_{ik} + \sigma'_{ik}\tag{15.2}\]
+is called the \emph{stress tensor}, and $\sigma'_{ik}$ the \emph{viscous stress tensor}. $\sigma_{ik}$ gives the part of the momentum flux that is not due to the direct transfer of momentum with the mass of moving fluid.\fn{We shall see below that $\sigma'_{ik}$ contains a term proportional to $\delta_{ik}$, i.e.~of the same form as the term $p\delta_{ik}$. When the momentum flux tensor is put in such a form, therefore, we should specify what is meant by the pressure $p$; see the end of \S{}49.}
+
+The general form of the tensor $\sigma'_{ik}$ can be established as follows. Processes of internal friction occur in a fluid only when different fluid particles move with different velocities, so that there is a relative motion between various parts of the fluid. Hence $\sigma'_{ik}$ must depend on the space derivatives of the velocity. If the velocity gradients are small, we may suppose
+% Source PDF 54
+\origpage{45}%
+that the momentum transfer due to viscosity depends only on the first derivatives of the velocity. To the same approximation, $\sigma'_{ik}$ may be supposed a linear function of the derivatives $\partial v_i/\partial x_k$. There can be no terms in $\sigma'_{ik}$ independent of $\partial v_i/\partial x_k$, since $\sigma'_{ik}$ must vanish for $\mathbf{v} = \text{constant}$. Next, we notice that $\sigma'_{ik}$ must also vanish when the whole fluid is in uniform rotation, since it is clear that in such a motion no internal friction occurs in the fluid. In uniform rotation with angular velocity $\bm{\Omega}$, the velocity $\mathbf{v}$ is equal to the vector product $\bm{\Omega} \times \mathbf{r}$. The sums
+\[\frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i}\]
+are linear combinations of the derivatives $\partial v_i/\partial x_k$, and vanish when $\mathbf{v} = \bm{\Omega} \times \mathbf{r}$. Hence $\sigma'_{ik}$ must contain just these symmetrical combinations of the derivatives $\partial v_i/\partial x_k$.
+
+The most general tensor of rank two satisfying the above conditions is
+\[\sigma'_{ik} = \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right) + \zeta \delta_{ik} \frac{\partial v_l}{\partial x_l},\tag{15.3}\]
+with coefficients $\eta$ and $\zeta$ independent of the velocity. In making this statement we use the fact that the fluid is isotropic, as a result of which its properties must be described by scalar quantities only (in this case, $\eta$ and $\zeta$). The terms in (15.3) are arranged so that the expression in parentheses has the property of vanishing on contraction with respect to $i$ and $k$. \fn{That is, on taking the sum of the components with $i = k$.} The constants $\eta$ and $\zeta$ are called \emph{coefficients of viscosity}, and $\zeta$ often the \emph{second viscosity}. As we shall show in \S{}\S{}16 and 49, they are both positive:
+\[\eta > 0, \quad \zeta > 0.\tag{15.4}\]
+The equations of motion of a viscous fluid can now be obtained by simply adding the expressions $\partial \sigma'_{ik}/\partial x_k$ to the right-hand side of Euler's equation
+\[\rho \left( \frac{\partial v_i}{\partial t} + v_k \frac{\partial v_i}{\partial x_k} \right) = - \frac{\partial p}{\partial x_i}.\]
+Thus we have
+\[\rho \left( \frac{\partial v_i}{\partial t} + v_k \frac{\partial v_i}{\partial x_k} \right) = - \frac{\partial p}{\partial x_i} + \frac{\partial}{\partial x_k} \left\{ \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right) \right\} + \frac{\partial}{\partial x_i} \left( \zeta \frac{\partial v_l}{\partial x_l} \right).\tag{15.5}\]
+This is the most general form of the equations of motion of a viscous fluid. The quantities $\eta$ and $\zeta$ are functions of pressure and temperature. In general, $p$ and $T$, and therefore $\eta$ and $\zeta$, are not constant throughout the fluid, so that $\eta$ and $\zeta$ cannot be taken outside the gradient operator.
+
+In most cases, however, the viscosity coefficients do not change noticeably in the fluid, and they may be regarded as constant. We then have equations (15.5), in vector form, as
+\[\rho \left[ \frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \nabla ) \mathbf{v} \right] = - \nabla  p + \eta \Delta \mathbf{v} + (\zeta + \frac{1}{3}\eta) \nabla(\nabla\cdot\mathbf{v}).\tag{15.6}\]
+This is called the \emph{Navier--Stokes equation}. It becomes considerably simpler if the fluid may be regarded as incompressible, so that $\nabla\cdot  \mathbf{v} = 0$, and the last term on the right of (15.6)
+% Source PDF 55
+\origpage{46}%
+is zero. In discussing viscous fluids, we shall almost always regard them as incompressible, and accordingly use the equation of motion in the form\fn{Equation (15.7) was first stated as a result of studies on models by C. L. Navier (1827). A derivation, similar to the modern one, for equations (15.6) (without the $\zeta$ term) and (15.7) was given by G. G. Stokes (1845).}
+\[\frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \nabla )\mathbf{v} = -\frac{1}{\rho} \nabla  p + \frac{\eta}{\rho} \Delta \mathbf{v}.\tag{15.7}\]
+The stress tensor in an incompressible fluid takes the simple form
+\[\sigma_{ik} = -p \delta_{ik} + \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right).\tag{15.8}\]
+We see that the viscosity of an incompressible fluid is determined by only one coefficient. Since most fluids may be regarded as practically incompressible, it is this viscosity coefficient $\eta$ which is generally of importance. The ratio
+\[\nu = \eta / \rho\tag{15.9}\]
+is called the \emph{kinematic viscosity} (while $\eta$ itself is called the \emph{dynamic viscosity}). We give below the values of $\eta$ and $\nu$ for various fluids, at a temperature of 20\textdegree{} C:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{.72\linewidth}{@{\extracolsep{\fill}}lcc@{}}
+\toprule
+ & $\eta$ (g/cm sec) & $\nu$ (cm$^2$/sec)\\
+\midrule
+Water & 0.010 & 0.010\\
+Air & 0.00018 & 0.150\\
+Alcohol & 0.018 & 0.022\\
+Glycerine & 8.5 & 6.8\\
+Mercury & 0.0156 & 0.0012\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+It may be mentioned that the dynamic viscosity of a gas at a given temperature is independent of the pressure. The kinematic viscosity, however, is inversely proportional to the pressure.
+
+The pressure can be eliminated from equation (15.7) in the same way as from Euler's equation. Taking the curl of both sides, we obtain, instead of equation (2.11) as for an ideal fluid,
+\[\frac{\partial}{\partial t} (\nabla\times  \mathbf{v}) = \nabla\times  (\mathbf{v} \times \nabla\times  \mathbf{v}) + \nu \Delta (\nabla\times  \mathbf{v})\]
+Since the fluid is incompressible, the equation can be transformed by expanding the product in the first term on the right and using the equation $\nabla\cdot  \mathbf{v} = 0$:
+\[\begin{aligned} &\frac{\partial}{\partial t} (\nabla\times\mathbf{v}) + (\mathbf{v} \cdot \nabla ) \nabla\times  \mathbf{v} - ((\nabla\times\mathbf{v})\cdot \nabla ) \mathbf{v} \\ &\qquad = \nu \Delta \nabla\times  \mathbf{v}. \end{aligned}\tag{15.10}\]
+% Source PDF 56
+\origpage{47}%
+When the velocity distribution is known, the pressure distribution in the fluid can be found by solving the Poisson-type equation
+\[\Delta p = -\rho \frac{\partial v_i}{\partial x_k} \frac{\partial v_k}{\partial x_i} = -\rho \frac{\partial^2 v_i v_k}{\partial x_k \partial x_i},\tag{15.11}\]
+which is obtained by taking the divergence of (15.7).
+
+We may also give the equation satisfied by the stream function $\psi(x, y)$ in two-dimensional flow of an incompressible viscous fluid. It is derived by substituting (10.9) in (15.10):
+\[\frac{\partial}{\partial t} \Delta \psi - \frac{\partial \psi}{\partial x} \frac{\partial \Delta \psi}{\partial y} + \frac{\partial \psi}{\partial y} \frac{\partial \Delta \psi}{\partial x} - \nu \Delta \Delta \psi = 0.\tag{15.12}\]
+We must also write down the boundary conditions on the equations of motion of a viscous fluid. There are always forces of molecular attraction between a viscous fluid and the surface of a solid body, and these forces have the result that the layer of fluid immediately adjacent to the surface is brought completely to rest, and ``adheres'' to the surface. Accordingly, the boundary conditions on the equations of motion of a viscous fluid require that the fluid velocity should vanish at fixed solid surfaces:
+\[\mathbf{v} = 0.\tag{15.13}\]
+It should be emphasized that both the normal and the tangential velocity component must vanish, whereas for an ideal fluid the boundary conditions require only the vanishing of $v_n$.\fn{We may note that, in general, Euler's equations cannot be satisfied with the extra boundary condition (in comparison with the case of an ideal fluid) that the tangential velocity be zero. Mathematically, this occurs because the equation is first-order in the derivatives with respect to the coordinates, whereas the Navier-Stokes equation is second-order.}
+
+In the general case of a moving surface, the velocity $\mathbf{v}$ must be equal to the velocity of the surface.
+
+It is easy to write down an expression for the force acting on a solid surface bounding the fluid. The force acting on an element of the surface is just the momentum flux through this element. The momentum flux through the surface element $\dd \mathbf{f}$ is
+\[\Pi_{ik} \dd f_k = (\rho v_i v_k - \sigma_{ik}) \dd f_k.\]
+Writing $\dd f_k$ in the form $\dd f_k = n_k \dd f$, where $\mathbf{n}$ is a unit vector along the normal, and recalling that $\mathbf{v} = 0$ at a solid surface,\fn{In determining the force acting on the surface, each surface element must be considered in a frame of reference in which it is at rest. The force is equal to the momentum flux only when the surface is fixed.} we find that the force $\mathbf{P}$ acting on unit surface area is
+\[P_i = -\sigma_{ik} n_k = p n_i - \sigma'_{ik} n_k.\tag{15.14}\]
+The first term is the ordinary pressure of the fluid, while the second is the force of friction, due to the viscosity, acting on the surface. We must emphasize that $\mathbf{n}$ in (15.14) is a unit vector along the outward normal to the fluid, i.e.~along the inward normal to the solid surface.
+
+% Source PDF 57
+\origpage{48}%
+If we have a surface of separation between two immiscible fluids, the conditions at the surface are that the velocities of the fluids must be equal and the forces which they exert on each other must be equal and opposite. The latter condition is written
+\[n_{1,k}\sigma_{1,ik} + n_{2,k}\sigma_{2,ik} = 0,\]
+where the suffixes 1 and 2 refer to the two fluids. The normal vectors $\mathbf{n}_1$ and $\mathbf{n}_2$ are in opposite directions, i.e.~$\mathbf{n}_1 = -\mathbf{n}_2 \equiv \mathbf{n}$, so that we can write
+\[n_i \sigma_{1,ik} = n_i \sigma_{2,ik}.\tag{15.15}\]
+At a free surface of the fluid the condition
+\[\sigma_{ik} n_k \equiv \sigma'_{ik} n_k - p n_i = 0\tag{15.16}\]
+must hold.
+
+\subsection*{Equations of motion in curvilinear coordinates}
+
+We give below, for reference, the equations of motion for a viscous incompressible fluid in frequently used curvilinear coordinates. In cylindrical polar coordinates $r$, $\phi$, $z$ the components of the stress tensor are
+\[\begin{aligned} \sigma_{rr} &= -p + 2\eta \frac{\partial v_r}{\partial r}, & \sigma_{r\phi} &= \eta \left( \frac{1}{r} \frac{\partial v_r}{\partial \phi} + \frac{\partial v_\phi}{\partial r} - \frac{v_\phi}{r} \right), \\ \sigma_{\phi\phi} &= -p + 2\eta \left( \frac{1}{r} \frac{\partial v_\phi}{\partial \phi} + \frac{v_r}{r} \right), & \sigma_{\phi z} &= \eta \left( \frac{\partial v_\phi}{\partial z} + \frac{1}{r} \frac{\partial v_z}{\partial \phi} \right), \\ \sigma_{zz} &= -p + 2\eta \frac{\partial v_z}{\partial z}, & \sigma_{zr} &= \eta \left( \frac{\partial v_z}{\partial r} + \frac{\partial v_r}{\partial z} \right). \end{aligned}\tag{15.17}\]
+The three components of the Navier-Stokes equation are
+\[\begin{aligned} \frac{\partial v_r}{\partial t} + (\mathbf{v} \cdot \nabla ) v_r - \frac{v_\phi^2}{r} &= -\frac{1}{\rho} \frac{\partial p}{\partial r} + \nu \left( \Delta v_r - \frac{2}{r^2} \frac{\partial v_\phi}{\partial \phi} - \frac{v_r}{r^2} \right), \\ \frac{\partial v_\phi}{\partial t} + (\mathbf{v} \cdot \nabla ) v_\phi + \frac{v_r v_\phi}{r} &= -\frac{1}{\rho r} \frac{\partial p}{\partial \phi} + \nu \left( \Delta v_\phi + \frac{2}{r^2} \frac{\partial v_r}{\partial \phi} - \frac{v_\phi}{r^2} \right), \\ \frac{\partial v_z}{\partial t} + (\mathbf{v} \cdot \nabla ) v_z &= -\frac{1}{\rho} \frac{\partial p}{\partial z} + \nu \Delta v_z, \end{aligned}\tag{15.18}\]
+where
+\[\begin{aligned} (\mathbf{v} \cdot \nabla ) f &= v_r \frac{\partial f}{\partial r} + \frac{v_\phi}{r} \frac{\partial f}{\partial \phi} + v_z \frac{\partial f}{\partial z}, \\ \Delta f &= \frac{1}{r} \frac{\partial}{\partial r} \left( r \frac{\partial f}{\partial r} \right) + \frac{1}{r^2} \frac{\partial^2 f}{\partial \phi^2} + \frac{\partial^2 f}{\partial z^2}. \end{aligned}\]
+The equation of continuity is
+\[\frac{1}{r} \frac{\partial (r v_r)}{\partial r} + \frac{1}{r} \frac{\partial v_\phi}{\partial \phi} + \frac{\partial v_z}{\partial z} = 0.\tag{15.19}\]
+% Source PDF 58
+\origpage{49}%
+In spherical polar coordinates $r$, $\phi$, $\theta$ we have for the stress tensor
+\[\begin{aligned}\sigma_{rr} &= -p + 2\eta \frac{\partial v_r}{\partial r}, \\ \sigma_{\phi\phi} &= -p + 2\eta \left( \frac{1}{r \sin \theta} \frac{\partial v_\phi}{\partial \phi} + \frac{v_r}{r} + \frac{v_\theta \cot \theta}{r} \right), \\ \sigma_{\theta\theta} &= -p + 2\eta \left( \frac{1}{r} \frac{\partial v_\theta}{\partial \theta} + \frac{v_r}{r} \right), \\ \sigma_{r\theta} &= \eta \left( \frac{1}{r} \frac{\partial v_r}{\partial \theta} + \frac{\partial v_\theta}{\partial r} - \frac{v_\theta}{r} \right), \\ \sigma_{\theta\phi} &= \eta \left( \frac{1}{r \sin \theta} \frac{\partial v_\theta}{\partial \phi} + \frac{1}{r} \frac{\partial v_\phi}{\partial \theta} - \frac{v_\phi \cot \theta}{r} \right), \\ \sigma_{\phi r} &= \eta \left( \frac{\partial v_\phi}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial v_r}{\partial \phi} - \frac{v_\phi}{r} \right).\end{aligned}\tag{15.20}\]
+while the Navier--Stokes equations are
+\[\begin{aligned}&\frac{\partial v_r}{\partial t} + (\mathbf{v} \cdot \nabla )v_r - \frac{v_\theta^2 + v_\phi^2}{r} \\ &\quad = -\frac{1}{\rho} \frac{\partial p}{\partial r} + \nu \left[ \Delta v_r - \frac{2}{r^2 \sin^2 \theta} \frac{\partial (v_\theta \sin \theta)}{\partial \theta} - \frac{2}{r^2 \sin \theta} \frac{\partial v_\phi}{\partial \phi} - \frac{2v_r}{r^2} \right], \\ &\frac{\partial v_\theta}{\partial t} + (\mathbf{v} \cdot \nabla )v_\theta + \frac{v_r v_\theta}{r} - \frac{v_\phi^2 \cot \theta}{r} \\ &\quad = -\frac{1}{\rho r} \frac{\partial p}{\partial \theta} + \nu \left[ \Delta v_\theta - \frac{2 \cos \theta}{r^2 \sin^2 \theta} \frac{\partial v_\phi}{\partial \phi} + \frac{2}{r^2} \frac{\partial v_r}{\partial \theta} - \frac{v_\theta}{r^2 \sin^2 \theta} \right], \\ &\frac{\partial v_\phi}{\partial t} + (\mathbf{v} \cdot \nabla )v_\phi + \frac{v_r v_\phi}{r} + \frac{v_\theta v_\phi \cot \theta}{r} \\ &\quad = -\frac{1}{\rho r \sin \theta} \frac{\partial p}{\partial \phi} + \nu \left[ \Delta v_\phi + \frac{2}{r^2 \sin \theta} \frac{\partial v_r}{\partial \phi} + \frac{2 \cos \theta}{r^2 \sin^2 \theta} \frac{\partial v_\theta}{\partial \phi} - \frac{v_\phi}{r^2 \sin^2 \theta} \right],\end{aligned}\tag{15.21}\]
+where
+\[\begin{aligned}(\mathbf{v} \cdot \nabla )f &= v_r \frac{\partial f}{\partial r} + \frac{v_\theta}{r} \frac{\partial f}{\partial \theta} + \frac{v_\phi}{r \sin \theta} \frac{\partial f}{\partial \phi}, \\ \Delta f &= \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial f}{\partial r} \right) + \frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial f}{\partial \theta} \right) + \frac{1}{r^2 \sin^2 \theta} \frac{\partial^2 f}{\partial \phi^2} = 0.\end{aligned}\]
+The equation of continuity is
+\[\frac{1}{r^2} \frac{\partial (r^2 v_r)}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial (v_\theta \sin \theta)}{\partial \theta} + \frac{1}{r \sin \theta} \frac{\partial v_\phi}{\partial \phi} = 0.\tag{15.22}\]
+% Source PDF 59
+\origpage{50}%
+\section{Energy dissipation in an incompressible fluid}
+
+The presence of viscosity results in the dissipation of energy, which is finally transformed into heat. The calculation of the energy dissipation is especially simple for an incompressible fluid.
+
+The total kinetic energy of an incompressible fluid is
+\[E_{\text{kin}} = \frac{1}{2}\rho \int v^2 \dd V.\]
+We take the time derivative of this energy, writing $\partial(\frac{1}{2}\rho v^2)/\partial t = \rho v_i \partial v_i / \partial t$ and substituting for $\partial v_i / \partial t$ the expression for it given by the Navier--Stokes equation:
+\[\frac{\partial v_i}{\partial t} = -v_k \frac{\partial v_i}{\partial x_k} - \frac{1}{\rho} \frac{\partial p}{\partial x_i} + \frac{1}{\rho} \frac{\partial \sigma'_{ik}}{\partial x_k}.\]
+The result is
+\[\begin{aligned} \frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 \right) &= -\rho \mathbf{v} \cdot (\mathbf{v} \cdot \nabla ) \mathbf{v} - \mathbf{v} \cdot \nabla  p + v_i \frac{\partial \sigma'_{ik}}{\partial x_k} \\ &= -\rho (\mathbf{v} \cdot \nabla ) \left( \frac{1}{2} v^2 + \frac{p}{\rho} \right) + \nabla\cdot  (\mathbf{v} \cdot \bm{\sigma}') - \sigma'_{ik} \frac{\partial v_i}{\partial x_k}. \end{aligned}\]
+Here $\mathbf{v} \cdot \bm{\sigma}'$ denotes the vector whose components are $v_i \sigma'_{ik}$. Since $\nabla\cdot  \mathbf{v} = 0$ for an incompressible fluid, we can write the first term on the right as a divergence:
+\[\frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 \right) = -\nabla\cdot  \left[ \rho \mathbf{v} \left( \frac{1}{2} v^2 + \frac{p}{\rho} \right) - \mathbf{v} \cdot \bm{\sigma}' \right] - \sigma'_{ik} \frac{\partial v_i}{\partial x_k}.\tag{16.1}\]
+The expression in brackets is just the energy flux density in the fluid: the term $\rho \mathbf{v} \left( \frac{1}{2} v^2 + p / \rho \right)$ is the energy flux due to the actual transfer of fluid mass, and is the same as the energy flux in an ideal fluid (see (10.5)). The second term, $\mathbf{v} \cdot \bm{\sigma}'$, is the energy flux due to processes of internal friction. For the presence of viscosity results in a momentum flux $\sigma'_{ik}$; a transfer of momentum, however, always involves a transfer of energy, and the energy flux is clearly equal to the scalar product of the momentum flux and the velocity.
+
+If we integrate (16.1) over some volume $V$, we obtain
+\[\frac{\partial}{\partial t} \int \frac{1}{2} \rho v^2 \dd V = -\oint \left[ \rho \mathbf{v} \left( \frac{1}{2} v^2 + \frac{p}{\rho} \right) - \mathbf{v} \cdot \bm{\sigma}' \right] \cdot \dd \mathbf{f} - \int \sigma'_{ik} \frac{\partial v_i}{\partial x_k} \dd V.\tag{16.2}\]
+The first term on the right gives the rate of change of the kinetic energy of the fluid in $V$ owing to the energy flux through the surface bounding $V$. The integral in the second term is consequently the decrease per unit time in the kinetic energy owing to dissipation.
+
+If the integration is extended to the whole volume of the fluid, the surface integral vanishes (since the velocity vanishes at infinity\fn{We are considering the motion of the fluid in a system of coordinates such that the fluid is at rest at infinity. Here, and in similar cases, we speak, for the sake of definiteness, of an infinite volume of fluid, but this implies no loss of generality. For a fluid enclosed in a finite volume, the surface integral again vanishes, because the velocity at the surface vanishes.}), and we find the energy dissipated per unit time in the whole fluid to be
+\[\dot{E}_{\text{kin}} = -\int \sigma'_{ik} \frac{\partial v_i}{\partial x_k} \dd V = -\frac{1}{2} \int \sigma'_{ik} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) \dd V,\]
+% Source PDF 60
+\origpage{51}%
+since the tensor $\sigma'_{ik}$ is symmetrical. In incompressible fluids, the tensor $\sigma'_{ik}$ is given by (15.8), so that we have finally for the energy dissipation in an incompressible fluid
+\[\dot{E}_{\mathrm{kin}} = -\frac{1}{2}\eta \int \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2 \dd V.\tag{16.3}\]
+The dissipation leads to a decrease in the mechanical energy, i.e.~we must have $\dot{E}_{\mathrm{kin}} < 0$. The integral in (16.3), however, is always positive. We therefore conclude that the viscosity coefficient $\eta$ is always positive.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Transform the integral (16.3) for potential flow into an integral over the surface bounding the region of flow.
+
+\solution Putting $\partial v_i / \partial x_k = \partial v_k / \partial x_i$ and integrating once by parts, we find
+\[\dot{E}_{\mathrm{kin}} = -2\eta \int \left( \frac{\partial v_i}{\partial x_k} \right)^2 \dd V = -2\eta \int v_i \frac{\partial v_i}{\partial x_k} \dd f_k,\]
+or
+\[\dot{E}_{\mathrm{kin}} = -\eta \int \nabla  v^2 \cdot \dd \mathbf{f}.\]
+\section{Flow in a pipe}
+
+We shall now consider some simple problems of motion of an incompressible viscous fluid.
+
+Let the fluid be enclosed between two parallel planes moving with a constant relative velocity $\mathbf{u}$. We take one of these planes as the $xz$-plane, with the $x$-axis in the direction of $\mathbf{u}$. It is clear that all quantities depend only on $y$, and that the fluid velocity is everywhere in the $x$-direction. We have from (15.7) for steady flow
+\[\dd p/\dd y = 0, \quad \dd ^2v/\dd y^2 = 0.\]
+(The equation of continuity is satisfied identically.) Hence $p = \text{constant}$, $v = ay + b$. For $y = 0$ and $y = h$ ($h$ being the distance between the planes) we must have respectively $v = 0$ and $v = u$. Thus
+\[v = yu/h.\tag{17.1}\]
+The fluid velocity distribution is therefore linear. The mean fluid velocity is
+\[\bar{v} = \frac{1}{h} \int_0^h v \dd y = \frac{1}{2}u.\tag{17.2}\]
+From (15.14) we find that the normal component of the force on either plane is just $p$, as it should be, while the tangential friction force on the plane $y = 0$ is
+\[\sigma_{xy} = \eta \dd v/\dd y = \eta u/h;\tag{17.3}\]
+the force on the plane $y = h$ is $-\eta u/h$.
+
+Next, let us consider steady flow between two fixed parallel planes in the presence of a pressure gradient. We choose the coordinates as before; the $x$-axis is in the direction of
+% Source PDF 61
+\origpage{52}%
+motion of the fluid. The Navier--Stokes equations give, since the velocity clearly depends only on $y$,
+\[\frac{\partial^2 v}{\partial y^2} = \frac{1}{\eta} \frac{\partial p}{\partial x}, \quad \frac{\partial p}{\partial y} = 0.\]
+The second equation shows that the pressure is independent of $y$, i.e.~it is constant across the depth of the fluid between the planes. The right-hand side of the first equation is therefore a function of $x$ only, while the left-hand side is a function of $y$ only; this can be true only if both sides are constant. Thus $\dd p/\dd x = \text{constant}$, i.e.~the pressure is a linear function of the coordinate $x$ along the direction of flow. For the velocity we now obtain
+\[v = \frac{1}{2\eta} \frac{\dd p}{\dd x} y^2 + ay + b.\]
+The constants $a$ and $b$ are determined from the boundary conditions, $v = 0$ for $y = 0$ and $y = h$. The result is
+\[v = -\frac{1}{2\eta} \frac{\dd p}{\dd x} y(y - h).\tag{17.4}\]
+Thus the velocity varies parabolically across the fluid, reaching its maximum value in the middle. The mean fluid velocity (averaged over the depth of the fluid) is
+\[\bar{v} = -\frac{h^2}{12\eta} \frac{\dd p}{\dd x}.\tag{17.5}\]
+The frictional force acting on one of the fixed planes is
+\[\sigma_{xy} = \eta(\partial v / \partial y)_{y=0} = -\frac{1}{2} h \dd p / \dd x.\tag{17.6}\]
+Finally, let us consider steady flow in a pipe with arbitrary cross-section (the same along the whole length of the pipe, however). We take the axis of the pipe as the $x$-axis. The fluid velocity is evidently along the $x$-axis at all points, and is a function of $y$ and $z$ only. The equation of continuity is satisfied identically, while the $y$ and $z$ components of the Navier--Stokes equation again give $\partial p / \partial y = \partial p / \partial z = 0$, i.e.~the pressure is constant over the cross-section of the pipe. The $x$-component of equation (15.7) gives
+\[\frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2} = \frac{1}{\eta} \frac{\dd p}{\dd x}.\tag{17.7}\]
+Hence we again conclude that $\dd p/\dd x = \text{constant}$; the pressure gradient may therefore be written $-\Delta p/l$, where $\Delta p$ is the pressure difference between the ends of the pipe and $l$ is its length.
+
+Thus the velocity distribution for flow in a pipe is determined by a two-dimensional equation of the form $\Delta v = \text{constant}$. This equation has to be solved with the boundary condition $v = 0$ at the circumference of the cross-section of the pipe. We shall solve the equation for a pipe with circular cross-section. Taking the origin at the centre of the circle and using polar coordinates, we have by symmetry $v = v(r)$. Using the expression for the Laplacian in polar coordinates, we have
+\[\frac{1}{r} \frac{\dd }{\dd r} \left( r \frac{\dd v}{\dd r} \right) = -\frac{\Delta p}{\eta l}.\]
+
+% Source PDF 62
+\origpage{53}%
+Integration gives
+\[v = -\frac{\Delta p}{4\eta l} r^2 + a \log r + b.\tag{17.8}\]
+The constant $a$ must be put equal to zero, since the velocity must remain finite at the centre of the pipe. The constant $b$ is determined from the requirement that $v = 0$ for $r = R$, where $R$ is the radius of the pipe. We then find
+\[v = \frac{\Delta p}{4\eta l} (R^2 - r^2).\tag{17.9}\]
+Thus the velocity distribution across the pipe is parabolic.
+
+It is easy to determine the mass $Q$ of fluid passing per unit time through any cross-section of the pipe (called the \emph{discharge}). A mass $\rho \cdot 2\pi rv \dd r$ passes per unit time through an annular element $2\pi r \dd r$ of the cross-sectional area. Hence
+\[Q = 2\pi \rho \int_0^R rv \dd r.\]
+Using (17.9), we obtain
+\[Q = \frac{\pi \Delta p}{8\nu l} R^4.\tag{17.10}\]
+The mass of fluid is thus proportional to the fourth power of the radius of the pipe. \fn{The dependence of $Q$ on $\Delta p$ and $R$ given by this formula was established empirically by G. Hagen (1839) and J. L. M. Poiseuille (1840) and theoretically justified by G. G. Stokes (1845).\par Parallel viscous flow between fixed walls is often called \emph{Poiseuille flow} in the literature; equation (17.4) relates to two-dimensional Poiseuille flow.}
+
+\problems
+
+\problem Determine the flow in a pipe of annular cross-section, the internal and external radii being $R_1, R_2$.
+
+\solution Determining the constants $a$ and $b$ in the general solution (17.8) from the conditions that $v = 0$ for $r = R_1$ and $r = R_2$, we find
+\[v = \frac{\Delta p}{4\eta l} \left[ R_2^2 - r^2 + \frac{R_2^2 - R_1^2}{\log(R_2/R_1)} \log \frac{r}{R_2} \right].\]
+The discharge is
+\[Q = \frac{\pi \Delta p}{8\nu l} \left[ R_2^4 - R_1^4 - \frac{(R_2^2 - R_1^2)^2}{\log(R_2/R_1)} \right].\]
+\problem The same as Problem 1, but for a pipe of elliptical cross-section.
+
+\solution We seek a solution of equation (17.7) in the form $v = Ay^2 + Bz^2 + C$. The constants $A, B, C$ are determined from the requirement that this expression must satisfy the boundary condition $v = 0$ on the circumference of the ellipse (i.e.~$Ay^2 + Bz^2 + C = 0$ must be the same as the equation $y^2/a^2 + z^2/b^2 = 1$, where $a$ and $b$ are the semi-axes of the ellipse). The result is
+\[v = \frac{\Delta p}{2\eta l} \frac{a^2 b^2}{a^2 + b^2} \left( 1 - \frac{y^2}{a^2} - \frac{z^2}{b^2} \right).\]
+
+% Source PDF 63
+\origpage{54}%
+The discharge is
+\[Q = \frac{\pi \Delta p}{4\nu l} \frac{a^3 b^3}{a^2 + b^2}.\]
+\problem The same as Problem 1, but for a pipe whose cross-section is an equilateral triangle with side $a$.
+
+\solution The solution of equation (17.7) which vanishes on the bounding triangle is
+\[v = \frac{\Delta p}{l} \frac{2}{\sqrt{3}a\eta} h_1 h_2 h_3,\]
+where $h_1, h_2, h_3$ are the lengths of the perpendiculars from a given point in the triangle to its three sides. For each of the expressions $\Delta h_1, \Delta h_2, \Delta h_3$ (where $\Delta = \partial^2/\partial z^2 + \partial^2/\partial y^2$) is zero; this is seen at once from the fact that each of the perpendiculars $h_1, h_2, h_3$ may be taken as the axis of $y$ or $z$, and the result of applying the Laplacian to a coordinate is zero. We therefore have
+\[\Delta(h_1 h_2 h_3) = 2(h_1 \nabla  h_2 \cdot \nabla  h_3 + h_2 \nabla  h_3 \cdot \nabla  h_1 + h_3 \nabla  h_1 \cdot \nabla  h_2)\]
+But $\nabla  h_1 = \mathbf{n}_1$, $\nabla  h_2 = \mathbf{n}_2$, $\nabla  h_3 = \mathbf{n}_3$, where $\mathbf{n}_1, \mathbf{n}_2, \mathbf{n}_3$ are unit vectors along the perpendiculars $h_1, h_2, h_3$. Any two of $\mathbf{n}_1, \mathbf{n}_2, \mathbf{n}_3$ are at an angle $2\pi/3$, so that $\nabla  h_1 \cdot \nabla  h_2 = \mathbf{n}_1 \cdot \mathbf{n}_2 = \cos(2\pi/3) = -\frac{1}{2}$, and so on. We thus obtain the relation
+\[\Delta(h_1 h_2 h_3) = -(h_1 + h_2 + h_3) = -\frac{1}{2}\sqrt{3}a,\]
+and we see that equation (17.7) is satisfied. The discharge is
+\[Q = \frac{\sqrt{3}a^4 \Delta p}{320\nu l}.\]
+\problem A cylinder with radius $R_1$ moves parallel to its axis with velocity $u$ inside a coaxial cylinder with radius $R_2$. Determine the motion of a fluid occupying the space between the cylinders.
+
+\solution We take cylindrical polar coordinates, with the $z$-axis along the axis of the cylinders. The velocity is everywhere along the $z$-axis and depends only on $r$ (as does the pressure): $v_z = v(r)$. We obtain for $v$ the equation
+\[\Delta v = \frac{1}{r} \frac{\dd }{\dd r} \left( r \frac{\dd v}{\dd r} \right) = 0;\]
+the term $(\mathbf{v} \cdot \nabla )v = v \partial v / \partial z$ vanishes identically. Using the boundary conditions $v = u$ for $r = R_1$ and $v = 0$ for $r = R_2$, we find
+\[v = u \frac{\log(r/R_2)}{\log(R_1/R_2)}.\]
+The frictional force per unit length of either cylinder is $2\pi\eta u / \log(R_2/R_1)$.
+
+\problem A layer of fluid with thickness $h$ is bounded above by a free surface and below by a fixed plane inclined at an angle $\alpha$ to the horizontal. Determine the flow due to gravity.
+
+\solution We take the fixed plane as the $xy$-plane, with the $x$-axis in the direction of flow (Fig.~6). We seek a solution depending only on $z$. The Navier-Stokes equations with $v_x = v(z)$ in a gravitational field are
+\[\eta \frac{\dd ^2 v}{\dd z^2} + \rho g \sin \alpha = 0, \quad \frac{\dd p}{\dd z} + \rho g \cos \alpha = 0.\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig006}
+  \caption{}\label{fig:6}
+\end{figure}
+
+% Source PDF 64
+\origpage{55}%
+At the free surface ($z = h$) we must have $\sigma_{xz} = \eta \dd v/\dd z = 0$, $\sigma_{zz} = -p = -p_0$ ($p_0$ being the atmospheric pressure). For $z = 0$ we must have $v = 0$. The solution satisfying these conditions is
+\[p = p_0 + \rho g (h - z) \cos \alpha, \quad v = \frac{\rho g \sin \alpha}{2\eta} z (2h - z).\]
+The discharge, per unit length in the $y$-direction, is
+\[Q = \rho \int_0^h v \dd z = \frac{\rho g h^3 \sin \alpha}{3\nu}.\]
+\problem Determine the way in which the pressure falls along a tube of circular cross-section in which a viscous perfect gas is flowing isothermally (bearing in mind that the dynamic viscosity $\eta$ of a perfect gas is independent of the pressure).
+
+\solution Over any short section of the pipe the gas may be supposed incompressible, provided that the pressure gradient is not too great, and we can therefore use formula (17.10), according to which
+\[-\frac{\dd p}{\dd x} = \frac{8\eta Q}{\pi \rho R^4}.\]
+Over greater distances, however, $\rho$ varies, and the pressure is not a linear function of $x$. According to the equation of state, the gas density $\rho = mp/T$, where $m$ is the mass of a molecule, so that
+\[-\frac{\dd p}{\dd x} = \frac{8\eta QT}{\pi m R^4} \cdot \frac{1}{p}.\]
+(The discharge $Q$ of the gas through the tube is obviously the same, whether or not the gas is incompressible.) From this we find
+\[p_2^2 - p_1^2 = \frac{16\eta QT}{\pi m R^4} l,\]
+where $p_2, p_1$ are the pressures at the ends of a section of the tube with length $l$.
+
+\section{Flow between rotating cylinders}
+
+Let us now consider the motion of a fluid between two infinite coaxial cylinders with radii $R_1, R_2$ ($R_2 > R_1$), rotating about their axis with angular velocities $\Omega_1, \Omega_2$.\fn{Flow between rotating cylinders is often called \emph{Couette flow} in the literature (M. Couette 1890). In the limit $R_1 \rightarrow R_2$, it becomes the flow (17.1) between moving parallel planes, referred to as two-dimensional Couette flow.} We take cylindrical polar coordinates $r, \phi, z$, with the $z$-axis along the axis of the cylinders. It is evident from symmetry that
+\[v_z = v_r = 0, \quad v_\phi = v(r), \quad p = p(r).\]
+The Navier-Stokes equation in cylindrical polar coordinates gives in this case two equations:
+\[\dd p/\dd r = \rho v^2/r,\tag{18.1}\]
+\[\frac{\dd ^2 v}{\dd r^2} + \frac{1}{r} \frac{\dd v}{\dd r} - \frac{v}{r^2} = 0.\tag{18.2}\]
+The latter equation has solutions of the form $r^n$; substitution gives $n = \pm 1$, so that
+\[v = ar + \frac{b}{r}.\]
+The constants $a$ and $b$ are found from the boundary conditions, according to which the fluid velocity at the inner and outer cylindrical surfaces must be equal to that of the
+
+% Source PDF 65
+\origpage{56}%
+corresponding cylinder: $v = R_1 \Omega_1$ for $r = R_1$, $v = R_2 \Omega_2$ for $r = R_2$. As a result we find the velocity distribution to be
+\[v = \frac{\Omega_2 R_2^2 - \Omega_1 R_1^2}{R_2^2 - R_1^2} r + \frac{(\Omega_1 - \Omega_2) R_1^2 R_2^2}{R_2^2 - R_1^2} \frac{1}{r}.\tag{18.3}\]
+The pressure distribution is then found from (18.1) by straightforward integration.
+
+For $\Omega_1 = \Omega_2 = \Omega$ we have simply $v = \Omega r$, i.e.~the fluid rotates rigidly with the cylinders. When the outer cylinder is absent ($\Omega_2 = 0$, $R_2 = \infty$) we have $v = \Omega_1 R_1^2/r$.
+
+Let us also determine the moment of the frictional forces acting on the cylinders. The frictional force acting on unit area of the inner cylinder is along the tangent to the surface and, from (15.14), is equal to the component $\sigma'_{r\phi}$ of the stress tensor. Using formulae (15.17), we find
+\[\begin{aligned} [\sigma'_{r\phi}]_{r=R_1} &= \eta \left[ \left( \frac{\partial v}{\partial r} - \frac{v}{r} \right) \right]_{r=R_1} \\ &= -2\eta \frac{(\Omega_1 - \Omega_2) R_2^2}{R_2^2 - R_1^2}. \end{aligned}\]
+The moment of this force is found by multiplying by $R_1$, and the total moment $M_1$ acting on unit length of the cylinder by multiplying the result by $2\pi R_1$. We thus have
+\[M_1 = -\frac{4\pi\eta(\Omega_1 - \Omega_2) R_1^2 R_2^2}{R_2^2 - R_1^2}.\tag{18.4}\]
+The moment of the forces acting on the outer cylinder is $M_2 = -M_1$. When $\Omega_2 = 0$ and the gap between the cylinders is small ($\delta \equiv R_2 - R_1 \ll R_2$), (18.4) becomes
+\[M_2 = \eta R S u / \delta,\tag{18.5}\]
+where $S \cong 2\pi R$ is the surface area of the cylinder per unit length, and $u = \Omega_1 R$ is its peripheral velocity.\fn{The solution of the more complex problem of the motion of a viscous fluid in a narrow space between cylinders whose axes are parallel but not coincident may be found in: N. E. Kochin, I. A. Kibel' and N. V. Roze. \emph{Theoretical Hydromechanics (Teoreticheskaya gidromekhanika)}, Part 2, p. 534, Moscow 1963; A. Sommerfeld, \emph{Mechanics of Deformable Bodies}, \S{}36, New York 1950.}
+
+The following general remark may be made concerning the solutions of the equations of motion of a viscous fluid which we have obtained in \S{}\S{}17 and 18. In all these cases the non-linear term ($\mathbf{v} \cdot \nabla  \mathbf{v}$) in the equations which determine the velocity distribution is identically zero, so that we are actually solving linear equations, a fact which very much simplifies the problem. For this reason all the solutions also satisfy the equations of motion for an incompressible ideal fluid, say in the form (10.2) and (10.3). This is why formulae (17.1) and (18.3) do not contain the viscosity coefficient at all. This coefficient appears only in formulae, such as (17.9), which relate the velocity to the pressure gradient in the fluid, since the presence of a pressure gradient is due to the viscosity; an ideal fluid could flow in a pipe even if there were no pressure gradient.
+
+\section{The law of similarity}
+
+In studying the motion of viscous fluids we can obtain a number of important results from simple arguments concerning the dimensions of various physical quantities. Let us
+% Source PDF 66
+\origpage{57}%
+consider any particular type of motion, for instance the motion of a body of some definite shape through a fluid. If the body is not a sphere, its direction of motion must also be specified: e.g.~the motion of an ellipsoid in the direction of its greatest or least axis. Alternatively, we may be considering flow in a region with boundaries having a definite form (a pipe with given cross-section, etc.).
+
+In such a case we say that bodies of the same shape are \emph{geometrically similar}; they can be obtained from one another by changing all linear dimensions in the same ratio. Hence, if the shape of the body is given, it suffices to specify any one of its linear dimensions (the radius of a sphere or of a cylindrical pipe, one semi-axis of a spheroid with given eccentricity, and so on) in order to determine its dimensions completely.
+
+We shall at present consider steady flow. If, for example, we are discussing flow past a solid body (which case we shall take below, for definiteness), the velocity of the main stream must therefore be constant. We shall suppose the fluid incompressible.
+
+Of the parameters which characterize the fluid itself, only the kinematic viscosity $\nu = \eta/\rho$ appears in the equations of hydrodynamics (the Navier-Stokes equations); the unknown functions which have to be determined by solving the equations are the velocity $\mathbf{v}$ and the ratio $p/\rho$ of the pressure $p$ to the constant density $\rho$. Moreover, the flow depends, through the boundary conditions, on the shape and dimensions of the body moving through the fluid and on its velocity. Since the shape of the body is supposed given, its geometrical properties are determined by one linear dimension, which we denote by $l$. Let the velocity of the main stream be $u$. Then any flow is specified by three parameters, $\nu$, $u$ and $l$. These quantities have the following dimensions:
+\[\nu = \text{cm}^2/\text{sec}, \quad l = \text{cm}, \quad u = \text{cm/sec}.\]
+It is easy to verify that only one dimensionless quantity can be formed from the above three, namely $ul/\nu$. This combination is called the \emph{Reynolds number} and is denoted by $\mathrm{R}$:
+\[\mathrm{R} = \rho ul/\eta = ul/\nu.\tag{19.1}\]
+Any other dimensionless parameter can be written as a function of $\mathrm{R}$.
+
+We shall now measure lengths in terms of $l$, and velocities in terms of $u$, i.e.~we introduce the dimensionless quantities $\mathbf{r}/l$, $\mathbf{v}/u$. Since the only dimensionless parameter is the Reynolds number, it is evident that the velocity distribution obtained by solving the equations of incompressible flow is given by a function having the form
+\[\mathbf{v} = u\mathbf{f}(\mathbf{r}/l, \mathrm{R}).\tag{19.2}\]
+It is seen from this expression that, in two different flows of the same type (for example, flow past spheres with different radii by fluids with different viscosities), the velocities $\mathbf{v}/u$ are the same functions of the ratio $\mathbf{r}/l$ if the Reynolds number is the same for each flow. Flows which can be obtained from one another by simply changing the unit of measurement of coordinates and velocities are said to be \emph{similar}. Thus flows of the same type with the same Reynolds number are similar. This is called the \emph{law of similarity} (O. Reynolds 1883).
+
+A formula similar to (19.2) can be written for the pressure distribution in the fluid. To do so, we must construct from the parameters $\nu$, $l$, $u$ some quantity with the dimensions of pressure divided by density; this quantity can be $u^2$, for example. Then we can say that $p/\rho u^2$ is a function of the dimensionless variable $\mathbf{r}/l$ and the dimensionless parameter $\mathrm{R}$. Thus
+\[p = \rho u^2 f(\mathbf{r}/l, \mathrm{R}).\tag{19.3}\]
+% Source PDF 67
+\origpage{58}%
+Finally, similar considerations can also be applied to quantities which characterize the flow but are not functions of the coordinates. Such a quantity is, for instance, the drag force $F$ acting on the body. We can say that the dimensionless ratio of $F$ to some quantity formed from $\nu$, $u$, $l$, $\rho$ and having the dimensions of force must be a function of the Reynolds number alone. Such a combination of $\nu$, $u$, $l$, $\rho$ can be $\rho u^2 l^2$, for example. Then
+\[F = \rho u^2 l^2 f(\mathrm{R}).\tag{19.4}\]
+If the force of gravity has an important effect on the flow, then the latter is determined not by three but by four parameters, $l$, $u$, $\nu$ and the acceleration $g$ due to gravity. From these parameters we can construct not one but two independent dimensionless quantities. These can be, for instance, the Reynolds number and the \emph{Froude number}, which is
+\[\mathrm F = u^2 / lg.\tag{19.5}\]
+In formulae (19.2)--(19.4) the function $f$ will now depend on not one but two parameters ($\mathrm{R}$ and $\mathrm F$), and two flows will be similar only if both these numbers have the same values.
+
+Finally, we may say a little regarding non-steady flows. A non-steady flow of a given type is characterized not only by the quantities $\nu$, $u$, $l$ but also by some time interval $\tau$ characteristic of the flow, which determines the rate of change of the flow. For instance, in oscillations, according to a given law, of a solid body, of a given shape, immersed in a fluid, $\tau$ may be the period of oscillation. From the four quantities $\nu$, $u$, $l$, $\tau$ we can again construct two independent dimensionless quantities, which may be the Reynolds number and the number
+\[\mathrm S = u\tau / l,\tag{19.6}\]
+sometimes called the \emph{Strouhal number}. Similar motion takes place in these cases only if both these numbers have the same values.
+
+If the oscillations of the fluid occur spontaneously (and not under the action of a given external exciting force), then for motion of a given type $\mathrm S$ will be a definite function of $\mathrm{R}$:
+\[\mathrm S = f(\mathrm{R}).\]
+\section{Flow with small Reynolds numbers}
+
+The Navier--Stokes equation is considerably simplified in the case of flow with small Reynolds numbers. For steady flow of an incompressible fluid, this equation is
+\[(\mathbf{v} \cdot \nabla )\mathbf{v} = -(1/\rho)\nabla p + (\eta/\rho)\Delta \mathbf{v}.\]
+The term $(\mathbf{v} \cdot \nabla )\mathbf{v}$ is of the order of magnitude of $u^2/l$, $u$ and $l$ having the same meaning as in \S{}19. The quantity $(\eta/\rho)\Delta \mathbf{v}$ is of the order of magnitude of $\eta u / \rho l^2$. The ratio of the two is just the Reynolds number. Hence the term $(\mathbf{v} \cdot \nabla )\mathbf{v}$ may be neglected if the Reynolds number is small, and the equation of motion reduces to a linear equation
+\[\eta \Delta \mathbf{v} - \nabla p = 0.\tag{20.1}\]
+Together with the equation of continuity
+\[\nabla\cdot  \mathbf{v} = 0\tag{20.2}\]
+it completely determines the motion. It is useful to note also the equation
+\[\Delta \nabla\times  \mathbf{v} = 0,\tag{20.3}\]
+which is obtained by taking the curl of equation (20.1).
+
+% Source PDF 68
+\origpage{59}%
+As an example, let us consider rectilinear and uniform motion of a sphere in a viscous fluid (G. G. Stokes 1851). The problem of the motion of a sphere, it is clear, is exactly equivalent to that of flow past a fixed sphere, the fluid having a given velocity $\mathbf{u}$ at infinity. The velocity distribution in the first problem is obtained from that in the second problem by simply subtracting the velocity $\mathbf{u}$; the fluid is then at rest at infinity, while the sphere moves with velocity $-\mathbf{u}$. If we regard the flow as steady, we must, of course, speak of the flow past a fixed sphere, since, when the sphere moves, the velocity of the fluid at any point in space varies with time.
+
+Since $\nabla\cdot (\mathbf{v} - \mathbf{u}) = \nabla\cdot  \mathbf{v} = 0$, $\mathbf{v} - \mathbf{u}$ can be expressed as the curl of some vector $\mathbf{A}$:
+\[\mathbf{v} - \mathbf{u} = \nabla\times  \mathbf{A},\]
+with $\nabla\times  \mathbf{A}$ equal to zero at infinity. The vector $\mathbf{A}$ must be axial, in order for its curl to be polar, like the velocity. In flow past a sphere, a completely symmetrical body, there is no preferred direction other than that of $\mathbf{u}$. This parameter $\mathbf{u}$ must appear linearly in $\mathbf{A}$, because the equation of motion and its boundary conditions are linear. The general form of a vector function $\mathbf{A}(\mathbf{r})$ satisfying all these requirements is $\mathbf{A} = f'(r)\mathbf{n} \times \mathbf{u}$, where $\mathbf{n}$ is a unit vector parallel to the position vector $\mathbf{r}$ (the origin being taken at the centre of the sphere), and $f'(r)$ is a scalar function of $r$. The product $f'(r)\mathbf{n}$ can be represented as the gradient of another function $f(r)$. We shall thus look for the velocity in the form
+\[\mathbf{v} = \mathbf{u} + \nabla\times (\nabla  f \times \mathbf{u}) = \mathbf{u} + \nabla\times  \nabla\times (f \mathbf{u});\tag{20.4}\]
+the last expression is obtained by noting that $\mathbf{u}$ is constant.
+
+To determine the function $f$, we use equation (20.3). Since
+\[\begin{aligned} \nabla\times  \mathbf{v} &= \nabla\times  \nabla\times  \nabla\times (f \mathbf{u}) = (\nabla  \nabla\cdot  - \Delta) \nabla\times (f \mathbf{u}) \\ &= -\Delta \nabla\times (f \mathbf{u}), \end{aligned}\]
+(20.3) takes the form $\Delta^2 \nabla\times (f \mathbf{u}) = \Delta^2 (\nabla  f \times \mathbf{u}) = (\Delta^2 \nabla  f) \times \mathbf{u} = 0$. It follows from this that
+\[\Delta^2 \nabla  f = 0.\tag{20.5}\]
+A first integration gives
+\[\Delta^2 f = \text{constant}.\]
+It is easy to see that the constant must be zero, since the velocity difference $\mathbf{v} - \mathbf{u}$ must vanish at infinity, and so must its derivatives. The expression $\Delta^2 f$ contains fourth derivatives of $f$, whilst the velocity is given in terms of the second derivatives of $f$. Thus we have
+\[\Delta^2 f \equiv \frac{1}{r^2} \frac{\dd }{\dd r} \left( r^2 \frac{\dd }{\dd r} \right) \Delta f = 0.\]
+Hence
+\[\Delta f = 2a/r + c.\]
+The constant $c$ must be zero if the velocity $\mathbf{v} - \mathbf{u}$ is to vanish at infinity. From $\Delta f = 2a/r$ we obtain
+\[f = ar + b/r.\tag{20.6}\]
+The additive constant is omitted, since it is immaterial (the velocity being given by derivatives of $f$).
+
+% Source PDF 69
+\origpage{60}%
+Substituting in (20.4), we have after a simple calculation
+\[\mathbf{v} = \mathbf{u} - a \frac{\mathbf{u} + \mathbf{n}(\mathbf{u} \cdot \mathbf{n})}{r} + b \frac{3\mathbf{n}(\mathbf{u} \cdot \mathbf{n}) - \mathbf{u}}{r^3}.\tag{20.7}\]
+The constants $a$ and $b$ have to be determined from the boundary conditions: at the surface of the sphere ($r = R$), $\mathbf{v} = 0$, i.e.
+\[-\mathbf{u} \left( \frac{a}{R} + \frac{b}{R^3} - 1 \right) + \mathbf{n}(\mathbf{u} \cdot \mathbf{n}) \left( -\frac{a}{R} + \frac{3b}{R^3} \right) = 0.\]
+Since this equation must hold for all $\mathbf{n}$, the coefficients of $\mathbf{u}$ and $\mathbf{n}(\mathbf{u} \cdot \mathbf{n})$ must each vanish. Hence $a = \frac{3}{4}R$, $b = \frac{1}{4}R^3$. Thus we have finally
+\[f = \frac{3}{4}Rr + \frac{1}{4}R^3/r,\tag{20.8}\]
+\[\mathbf{v} = -\frac{3}{4}R \frac{\mathbf{u} + \mathbf{n}(\mathbf{u} \cdot \mathbf{n})}{r} - \frac{1}{4}R^3 \frac{\mathbf{u} - 3\mathbf{n}(\mathbf{u} \cdot \mathbf{n})}{r^3} + \mathbf{u},\tag{20.9}\]
+or, in spherical polar components with the axis parallel to $\mathbf{u}$,
+\[\left. \begin{aligned} v_r &= u \cos \theta \left[ 1 - \frac{3R}{2r} + \frac{R^3}{2r^3} \right], \\ v_\theta &= -u \sin \theta \left[ 1 - \frac{3R}{4r} - \frac{R^3}{4r^3} \right]. \end{aligned} \right\}\tag{20.10}\]
+This gives the velocity distribution about the moving sphere. To determine the pressure, we substitute (20.4) in (20.1):
+\[\begin{aligned} \nabla  p &= \eta \Delta \mathbf{v} = \eta \Delta \nabla\times  \nabla\times   (f\mathbf{u}) \\ &= \eta \Delta (\nabla  \nabla\cdot   (f\mathbf{u}) - \mathbf{u} \Delta f). \end{aligned}\]
+But $\Delta^2 f = 0$, and so
+\[\nabla  p = \nabla [\eta \Delta \nabla\cdot (f\mathbf{u})] = \nabla (\eta \mathbf{u} \cdot \nabla  \Delta f).\]
+Hence
+\[p = \eta \mathbf{u} \cdot \nabla  \Delta f + p_0,\tag{20.11}\]
+where $p_0$ is the fluid pressure at infinity. Substitution for $f$ leads to the final expression
+\[p = p_0 - \frac{3}{2} \eta \frac{\mathbf{u} \cdot \mathbf{n}}{r^2} R.\tag{20.12}\]
+Using the above formulae, we can calculate the force $\mathbf{F}$ exerted on the sphere by the moving fluid (or, what is the same thing, the drag on the sphere as it moves through the fluid). To do so, we take spherical polar coordinates with the axis parallel to $\mathbf{u}$; symmetry, all quantities are functions only of $r$ and of the polar angle $\theta$. The force $\mathbf{F}$ is evidently parallel to the velocity $\mathbf{u}$. The magnitude of this force can be determined from (15.14). Taking from this formula the components, normal and tangential to the surface, of the force on an element of the surface of the sphere, and projecting these components on the direction of $\mathbf{u}$, we find
+\[F = \oint (-p \cos \theta + \sigma'_{rr} \cos \theta - \sigma'_{r\theta} \sin \theta) \dd f,\tag{20.13}\]
+where the integration is taken over the whole surface of the sphere.
+
+% Source PDF 70
+\origpage{61}%
+Substituting the expressions (20.10) in the formulae
+\[\sigma'_{rr} = 2\eta \frac{\partial v_r}{\partial r}, \quad \sigma'_{r\theta} = \eta \left( \frac{1}{r} \frac{\partial v_r}{\partial \theta} + \frac{\partial v_\theta}{\partial r} - \frac{v_\theta}{r} \right)\]
+(see (15.20)), we find that at the surface of the sphere
+\[\sigma'_{rr} = 0, \quad \sigma'_{r\theta} = -(3\eta/2R)u \sin \theta,\]
+while the pressure (20.12) is $p = p_0 - (3\eta/2R)u \cos \theta$. Hence the integral (20.13) reduces to $F = (3\eta u/2R) \oint \dd f$. In this way we finally arrive at \emph{Stokes' formula} for the drag on a sphere moving slowly in a fluid:\fn{With a view to later applications, it may be mentioned that calculations with (20.7) and the constants $a$ and $b$ undetermined give
+\[F=8\pi\eta au.\tag{20.14a}\]
+The drag can also be calculated for a slowly moving ellipsoid with any shape. The relevant formulae are given by H. Lamb, \emph{Hydrodynamics}, 6th ed., \S{}339, Cambridge 1932. Here we shall give the limiting expressions for a plane circular disk with radius $R$ moving perpendicular to its plane:
+\[F=16\eta Ru,\]
+and for a similar disk moving in its plane:
+\[F=32\eta Ru/3.\]}
+
+\[F = 6\pi\eta Ru.\tag{20.14}\]
+The drag is proportional to the velocity and linear size of the body. This could have been foreseen from dimensional arguments: the fluid density $\rho$ does not appear in the approximate equations (20.1), (20.2), and so the force $F$ which they give must be expressed only in terms of $\eta$, $u$ and $R$; from these, only one combination with the dimensions of force can be formed, namely the product $\eta Ru$.
+
+A similar dependence occurs for slowly moving bodies with other shapes. The direction of the drag on a body of arbitrary shape is not the same as that of the velocity; the general form of the dependence of $F$ on $u$ can be written
+\[F_i = \eta a_{ik} u_k,\tag{20.15}\]
+where $a_{ik}$ is a tensor of rank two, independent of the velocity. It is important to note that this tensor is symmetrical, a result which holds in the linear approximation with respect to the velocity, and is a particular case of a general law valid for slow motion accompanied by dissipative processes (see \emph{SP1}, \S{}121).
+
+\subsection*{Refinement of Stokes' formula}
+
+The above solution of the problem of flow past a sphere is not valid at large distances, even if the Reynolds number is small. To see this, let us estimate the term $(\mathbf{v} \cdot \nabla )\mathbf{v}$ neglected in (20.1). At large distances, $\mathbf{v} \cong \mathbf{u}$; the velocity derivatives there are of the order of $uR/r^2$, as is seen from (20.9). Hence $(\mathbf{v} \cdot \nabla )\mathbf{v} \sim u^2 R/r^2$. The terms retained in (20.1) are of the order of $\eta Ru/\rho r^3$, as can be seen from the same expression (20.9) for the velocity or (20.12) for the pressure. The condition $\eta Ru/\rho r^3 \gg u^2 R/r^2$ is satisfied only for distances such that
+\[r \ll \nu/u.\tag{20.16}\]
+At greater distances, the terms neglected are not negligible, and the velocity distribution so found is incorrect.
+% Source PDF 71
+\origpage{62}%
+To find the velocity distribution at large distances from the body, we have to include the term $(\mathbf{v} \cdot \nabla )\mathbf{v}$ omitted from (20.1). Since at these distances $\mathbf{v}$ is almost the same as $\mathbf{u}$, we can approximately replace $\mathbf{v} \cdot \nabla$ by $\mathbf{u} \cdot \nabla$. We then find for the velocity at large distances the linear equation
+\[(\mathbf{u} \cdot \nabla )\mathbf{v} = -(1/\rho) \nabla  p + \nu\Delta\mathbf{v}\tag{20.17}\]
+(C. W. Oseen 1910). We shall not pause to give here the procedure for solving this equation for flow past a sphere, \fn{It is given by N. E. Kochin, I. A. Kibel' and N. V. Roze, \emph{Theoretical Hydromechanics (Teoreticheskaya gidromekhanika)}, Part 2, chapter II, \S{}25--26, Moscow 1963; H. Lamb, \emph{Hydrodynamics}, 6th ed., \S{}342--3, Cambridge 1932.} but merely mention that the velocity distribution thus obtained can be used to derive a more accurate formula for the drag on the sphere, which includes the next term in the expansion of the drag in powers of the Reynolds number $\mathrm{R} = uR/\nu$:
+\[F = 6\pi\eta u R (1 + 3uR/8\nu).\tag{20.18}\]
+In solving the problem of flow past an infinite cylinder at right angles to its axis, Oseen's equation has to be used from the start; the equation (20.1) has in this case no solution satisfying the boundary conditions at the surface of the cylinder and also at infinity. The drag per unit length of the cylinder is found to be
+\[F = \frac{4\pi\eta u}{\frac{1}{2} - C - \log(uR/4\nu)} = \frac{4\pi\eta u}{\log(3.70\nu/uR)},\tag{20.19}\]
+where $C = 0.577 \dots$ is Euler's constant (H. Lamb 1911).\fn{The impossibility of calculating the drag in the cylinder problem by means of (20.1) is evident from dimensional arguments. As already mentioned, the result would have to be expressed in terms of $\eta$, $u$ and $R$, but in this case we are concerned with the force per unit length of the cylinder, and the only quantity having the right dimensions would be $\eta u$, which is independent of the size of the body and therefore does not vanish as $R \rightarrow 0$; this is physically absurd.}
+
+Another comment should be made regarding the problem of flow past a sphere. The replacement of $\mathbf{v}$ by $\mathbf{u}$ in the non-linear term in (20.17) is valid at large distances from the sphere, $r \gg R$. It is therefore natural that Oseen's equation, while correctly refining the picture of flow at large distances, does not do the same at short distances. This is evident from the fact that the solution of (20.17) which satisfies the necessary conditions at infinity does not satisfy the exact condition that the velocity be zero on the surface of the sphere, which is met only by the zero-order term in the expansion of the velocity in powers of the Reynolds number and not even by the first-order term.
+
+It might therefore seem at first sight that the solution of Oseen's equation cannot be used for a valid calculation of the correction term in the drag. This is not so, however, for the following reason. The contribution to $\mathbf{F}$ from the motion of the fluid at short distances (for which $u \ll \nu/r$) has to be expandable in powers of $\mathbf{u}$. The first non-zero correction term in the vector $\mathbf{F}$ arising from this contribution therefore has to be proportional to $\mathbf{u}u^2$, and gives a second-order correction relative to the Reynolds number; it thus does not affect the first-order correction in (20.18).
+
+Further corrections to Stokes' formula and a valid refinement of the flow pattern at short distances can not be obtained by a direct solution of (20.17). Although these refinements themselves are not very important, there is considerable methodological interest in deriving and analysing a consistent perturbation theory for solving problems of viscous flow at small Reynolds numbers (S. Kaplun and P. A. Lagerstrom 1957; I.
+
+% Source PDF 72
+\origpage{63}%
+Proudman and J. R. A. Pearson 1957). We shall describe the existing situation and give all expressions needed to illustrate it, without going through the calculations in detail.\fn{These may be found in M. Van Dyke, \emph{Perturbation Methods in Fluid Mechanics}, New York 1964. The calculations there are given not in terms of the velocity $\mathbf{v}(\mathbf{r})$ but in the more compact, less visualizable, terminology of the stream function. For axially symmetrical flow, including flow past a sphere, the stream function $\psi(r, \theta)$ in spherical polar coordinates is defined by
+\[
+v_r=\frac{1}{r^2\sin\theta}\frac{\partial\psi}{\partial\theta},
+\qquad v_\theta=-\frac{1}{r\sin\theta}\frac{\partial\psi}{\partial r},\qquad v_\phi=0.
+\]
+These satisfy identically the continuity equation (15.22).}
+
+To show explicitly the small parameter $\mathrm{R}$, the Reynolds number, we use the dimensionless velocity and position vector $\mathbf{v}' = \mathbf{v}/u$, $\mathbf{r}' = \mathbf{r}/R$, and in the rest of this section denote them by $\mathbf{v}$ and $\mathbf{r}$ without the primes. The exact solution of the equation of motion (which we take in the form (15.10) with the pressure eliminated) is then
+\[\mathrm{R} \nabla\times  (\mathbf{v} \times \nabla\times  \mathbf{v}) + \Delta \nabla\times  \mathbf{v} = 0.\tag{20.20}\]
+We distinguish two regions of space around the sphere: the near region with $r \ll 1/\mathrm{R}$, and the far region with $r \gg 1$. These together cover all space, overlapping in the intermediate range
+\[1/\mathrm{R} \gg r \gg 1.\tag{20.21}\]
+In a consistent perturbation theory, the initial approximation in the near region is the Stokes approximation, i.e.~the solution of the equation $\Delta \nabla\times  \mathbf{v} = 0$ obtained from (20.20) by neglecting the term which contains the factor $\mathrm{R}$. This solution is given by formulae (20.10); in dimensionless variables, it is
+\[v_r^{(1)} = \cos \theta \left( 1 - \frac{3}{2r} + \frac{1}{2r^3} \right), \quad v_\theta^{(1)} = -\sin \theta \left( 1 - \frac{3}{4r} - \frac{1}{4r^3} \right),\]
+\[r \ll 1/\mathrm{R},\tag{20.22}\]
+the superscript (1) denoting the first approximation.
+
+The first approximation in the far region is simply the constant $\mathbf{v}^{(1)} = \bm{\nu}$ corresponding to the unperturbed uniform incoming flow ($\bm{\nu}$ being a unit vector in the direction of the flow). Substitution of $\mathbf{v} = \bm{\nu} + \mathbf{v}^{(2)}$ in (20.20) gives for $\mathbf{v}^{(2)}$ Oseen's equation
+\[\mathrm{R} \nabla\times  (\bm{\nu} \times \nabla\times  \mathbf{v}^{(2)}) + \Delta \nabla\times  \mathbf{v}^{(2)} = 0.\tag{20.23}\]
+The solution must satisfy the condition that the velocity $\mathbf{v}^{(2)}$ be zero at infinity and the condition for joining to the solution (20.22) in the intermediate range. The latter excludes, in particular, solutions that increase too rapidly with decreasing $r$.\fn{To determine the numerical coefficients in the solution, we have also to take account of the condition that the total amount of fluid passing through any closed surface around the sphere must be zero.} The appropriate solution is
+\[v_r^{(1)} + v_r^{(2)} = \cos \theta + \frac{3}{2r^2 \mathrm{R}} \{ 1 - [1 + \frac{1}{2} r \mathrm{R} (1 + \cos \theta)] \e^{-\frac{1}{2} r \mathrm{R} (1 - \cos \theta)} \},\]
+\[v_\theta^{(1)} + v_\theta^{(2)} = -\sin \theta + \frac{3}{4r} \sin \theta \e^{-\frac{1}{2} r \mathrm{R} (1 - \cos \theta)},\]
+\[r \gg 1.\tag{20.24}\]
+% Source PDF 73
+\origpage{64}%
+Note that the variable for the far region is really the product $\rho = r\mathrm{R}$, not the radial coordinate $r$ itself. When this variable is used, $\mathrm{R}$ disappears from (20.20), in accordance with the fact that when $r \gtrsim 1/\mathrm{R}$ the viscous and inertia terms in the equation become comparable in order of magnitude. The number $\mathrm{R}$ occurs in the solution only through the boundary condition for joining to that in the near region. The expansion of $\mathbf{v}(\mathbf{r})$ in the far region is therefore an expansion in powers of $\mathrm{R}$ for given values of $\rho = r\mathrm{R}$, since the second terms in (20.24), when expressed in terms of $\rho$, contain $\mathrm{R}$ as a factor.
+
+To test the correctness of joining for the solutions (20.22) and (20.24), we observe that in the intermediate range (20.21) $r\mathrm{R} \ll 1$ and the expressions (20.24) can be expanded in powers of this variable. As far as the first two terms (apart from the uniform flow), we have
+\[\left. \begin{aligned} v_r &= \cos \theta \left( 1 - \frac{3}{2r} \right) + \frac{3\mathrm{R}}{16} (1 - \cos \theta) (1 + 3 \cos \theta), \\ v_\theta &= -\sin \theta \left( 1 - \frac{3}{4r} \right) - \frac{3\mathrm{R}}{8} \sin \theta (1 - \cos \theta). \end{aligned} \right\}\tag{20.25}\]
+In the same range, on the other hand, $r \gg 1$ and therefore we can omit the terms in $1/r^3$ in (20.22); the remaining terms are the same as the first terms in (20.25), and the second terms there will be made use of later.
+
+On going to the next approximation in the near region, we write $\mathbf{v} = \mathbf{v}^{(1)} + \mathbf{v}^{(2)}$ and obtain from (20.20) an equation for the correction in the second approximation:
+\[\Delta \nabla\times  \mathbf{v}^{(2)} = -\mathrm{R} \nabla\times  (\mathbf{v}^{(1)} \times \nabla\times  \mathbf{v}^{(1)}).\tag{20.26}\]
+The solution of this equation must satisfy the condition of vanishing on the surface of the sphere and that of joining to the solution in the far region; the latter means that the leading terms in the function $\mathbf{v}^{(2)}(\mathbf{r})$ when $r \gg 1$ must agree with the second terms in (20.25). The appropriate solution is
+\[\begin{aligned} v_r^{(2)} &= \frac{3\mathrm{R}}{8} v_r^{(1)} + \frac{3\mathrm{R}}{32} \left( 1 - \frac{1}{r} \right)^2 \left( 2 + \frac{1}{r} + \frac{1}{r^2} \right) (1 - 3 \cos^2 \theta), \\ v_\theta^{(2)} &= \frac{3\mathrm{R}}{8} v_\theta^{(1)} + \frac{3\mathrm{R}}{32} \left( 1 - \frac{1}{r} \right) \left( 4 + \frac{1}{r} + \frac{1}{r^2} + \frac{2}{r^3} \right) \sin \theta \cos \theta, \\ r \ll 1/\mathrm{R}. \end{aligned}\tag{20.27}\]
+In the intermediate region, only the terms without a factor $1/r$ remain in these expressions, and they do in fact agree with the second terms in (20.25).
+
+From the velocity distribution (20.27), we can calculate the correction to Stokes' formula for the drag. The second terms in (20.27), because of their angular dependence, do not contribute to the drag; the first terms give the correction $3\mathrm{R}/8$ shown in (20.18). According to the above discussion, the exact velocity distribution near the sphere leads in this approximation to the same result for the drag as the solution of Oseen's equation.
+
+The next approximation can be obtained by continuing the procedure described. It involves logarithmic terms in the velocity distribution; in the expression (20.18) for the drag, the brackets are replaced by
+\[1 + \frac{3}{8}\mathrm{R} - \frac{9}{40}\mathrm{R}^2 \log(1/\mathrm{R}),\]
+the logarithm being assumed large. \fn{See I. Proudman and J. R. A. Pearson, \emph{Journal of Fluid Mechanics} 2, 237, 1957.}
+
+% Source PDF 74
+\origpage{65}%
+\problems
+
+\problem Determine the motion of a fluid occupying the space between two concentric spheres with radii $R_1$, $R_2$ ($R_2 > R_1$), rotating uniformly about different diameters with angular velocities $\bm{\Omega}_1$, $\bm{\Omega}_2$; the Reynolds numbers $\Omega_1 R_1^2/\nu$, $\Omega_2 R_2^2/\nu$ are small compared with unity.
+
+\solution On account of the linearity of the equations, the motion between two rotating spheres may be regarded as a superposition of the two motions obtained when one sphere is at rest and the other rotates. We first put $\bm{\Omega}_2 = 0$, i.e.~only the inner sphere is rotating. It is reasonable to suppose that the fluid velocity at every point is along the tangent to a circle in a plane perpendicular to the axis of rotation with its centre on the axis. On account of the axial symmetry, the pressure gradient in this direction is zero. Hence the equation of motion (20.1) becomes $\Delta \mathbf{v} = 0$. The angular velocity vector $\bm{\Omega}_1$ is an axial vector. Arguments similar to those given previously show that the velocity can be written as
+\[\mathbf{v} = \nabla\times [f(r)\bm{\Omega}_1] = \nabla f \times \bm{\Omega}_1.\]
+The equation of motion then gives $\nabla  \Delta f \times \bm{\Omega}_1 = 0$. Since the vector $\nabla  \Delta f$ is parallel to the position vector, and the vector product $\mathbf{r} \times \bm{\Omega}_1$ cannot be zero for given $\bm{\Omega}_1$ and arbitrary $\mathbf{r}$, we must have $\nabla  \Delta f = 0$, so that
+\[\Delta f = \text{constant}.\]
+Integrating, we find
+\[f = ar^2 + \frac{b}{r}, \quad \mathbf{v} = \left(\frac{b}{r^3} - 2a\right)\bm{\Omega}_1 \times \mathbf{r}.\]
+The constants $a$ and $b$ are found from the conditions that $\mathbf{v} = 0$ for $r = R_2$ and $\mathbf{v} = \mathbf{u}$ for $r = R_1$, where $\mathbf{u} = \bm{\Omega}_1 \times \mathbf{r}$ is the velocity of points on the rotating sphere. The result is
+\[\mathbf{v} = \frac{R_1^3 R_2^3}{R_2^3 - R_1^3} \left(\frac{1}{r^3} - \frac{1}{R_2^3}\right) \bm{\Omega}_1 \times \mathbf{r}.\]
+The fluid pressure is constant ($p = p_0$). Similarly, we have for the case where the outer sphere rotates and the inner one is at rest ($\bm{\Omega}_1 = 0$)
+\[\mathbf{v} = \frac{R_1^3 R_2^3}{R_2^3 - R_1^3} \left(\frac{1}{R_1^3} - \frac{1}{r^3}\right) \bm{\Omega}_2 \times \mathbf{r}.\]
+In the general case where both spheres rotate, we have
+\[\mathbf{v} = \frac{R_1^3 R_2^3}{R_2^3 - R_1^3} \left\{ \left(\frac{1}{r^3} - \frac{1}{R_2^3}\right) \bm{\Omega}_1 \times \mathbf{r} + \left(\frac{1}{R_1^3} - \frac{1}{r^3}\right) \bm{\Omega}_2 \times \mathbf{r} \right\}.\]
+If the outer sphere is absent ($R_2 = \infty$, $\bm{\Omega}_2 = 0$), i.e.~we have simply a sphere with radius $R$ rotating in an infinite fluid, then
+\[\mathbf{v} = (R^3/r^3) \bm{\Omega} \times \mathbf{r}.\]
+Let us calculate the moment of the frictional forces acting on the sphere in this case. If we take spherical polar coordinates with the polar axis parallel to $\bm{\Omega}$, we have $v_r = v_\theta = 0$, $v_\phi = v = (R^2 \Omega / r^2) \sin \theta$. The frictional force on unit area of the sphere is
+\[\sigma'_{r\phi} = \eta \left( \frac{\partial v}{\partial r} - \frac{v}{r} \right)_{r=R} = -3\eta \Omega \sin \theta.\]
+The total moment on the sphere is
+\[M = \int_0^\pi \sigma'_{r\phi} R \sin \theta \cdot 2\pi R^2 \sin \theta \, \dd \theta,\]
+whence we find
+\[M = -8\pi\eta R^3 \Omega.\]
+If the inner sphere is absent, $\mathbf{v} = \bm{\Omega}_2 \times \mathbf{r}$, i.e.~the fluid simply rotates rigidly with the sphere surrounding it.
+
+\problem Determine the velocity of a spherical drop of fluid (with viscosity $\eta'$) moving under gravity in a fluid with viscosity $\eta$ (W. Rybczyński 1911).
+
+% Source PDF 75
+\origpage{66}%
+\solution We use a system of coordinates in which the drop is at rest. For the fluid outside the drop we again seek a solution of equation (20.5) in the form (20.6), so that the velocity has the form (20.7). For the fluid inside the drop, we have to find a solution which does not have a singularity at $r = 0$ (and the second derivatives of $f$, which determine the velocity, must also remain finite). This solution is
+\[f = \frac{1}{4} A r^2 + \frac{1}{8} B r^4,\]
+and the corresponding velocity is
+\[\mathbf{v} = -A\mathbf{u} + Br^2[\mathbf{n}(\mathbf{u} \cdot \mathbf{n}) - 2\mathbf{u}].\]
+At the surface of the sphere \fn{We may neglect the change of shape of the drop in its motion, since this change is of a higher order of smallness. However, it must be borne in mind that, in order that the moving drop should in fact be spherical, the forces due to surface tension at its boundary must exceed the forces due to pressure differences, which tend to make the drop non-spherical. This means that we must have $\eta u / R \ll \alpha / R$, where $\alpha$ is the surface-tension coefficient, or, substituting $u \sim R^2 g \rho / \eta$,
+\[R \ll \sqrt{(\alpha / \rho g)}.\]
+} the following conditions must be satisfied. The normal velocity components outside ($v_e$) and inside ($v_i$) the drop must be zero:
+\[v_{i,r} = v_{e,r} = 0.\]
+The tangential velocity component must be continuous:
+\[v_{i,\theta} = v_{e,\theta},\]
+as must be the component $\sigma_{r\theta}$ of the stress tensor:
+\[\sigma_{i,r\theta} = \sigma_{e,r\theta}.\]
+The condition that the stress tensor components $\sigma_{rr}$ be equal need not be written down; it would determine the required velocity $u$, which is more simply found in the manner shown below. From the above four conditions we obtain four equations for the constants $a$, $b$, $A$, $B$, whose solutions are
+\[a = R \frac{2\eta + 3\eta'}{4(\eta + \eta')}, \quad b = R^3 \frac{\eta'}{4(\eta + \eta')}, \quad A = -BR^2 = \frac{\eta}{2(\eta + \eta')}.\]
+By (20.14a), we have for the drag
+\[F = 2\pi u \eta R (2\eta + 3\eta') / (\eta + \eta').\]
+As $\eta' \rightarrow \infty$ (corresponding to a solid sphere) this formula becomes Stokes' formula. In the limit $\eta' \rightarrow 0$ (corresponding to a gas bubble) we have $F = 4\pi u \eta R$, i.e.~the drag is two-thirds of that on a solid sphere.
+
+Equating $F$ to the force of gravity on the drop, $\frac{4}{3}\pi R^3 (\rho - \rho')g$, we find
+\[u = \frac{2R^2 g (\rho - \rho') (\eta + \eta')}{3\eta (2\eta + 3\eta')}.\]
+\problem Two parallel plane circular disks (with radius $R$) lie one above the other a small distance apart; the space between them is filled with fluid. The disks approach at a constant velocity $u$, displacing the fluid. Determine the resistance to their motion (O. Reynolds).
+
+\solution We take cylindrical polar coordinates, with the origin at the centre of the lower disk, which we suppose fixed. The flow is axially symmetric and, since the fluid layer is thin, predominantly radial: $v_z \ll v_r$, and also $\partial v_r / \partial r \ll \partial v_r / \partial z$. Hence the equations of motion become
+\[\eta \frac{\partial^2 v_r}{\partial z^2} = \frac{\partial p}{\partial r}, \quad \frac{\partial p}{\partial z} = 0,\tag{1}\]
+\[\frac{1}{r} \frac{\partial (r v_r)}{\partial r} + \frac{\partial v_z}{\partial z} = 0,\tag{2}\]
+with the boundary conditions
+\[\text{at } z = 0: \quad v_r = v_z = 0;\]
+\[\text{at } z = h: \quad v_r = 0, \quad v_z = -u;\]
+\[\text{at } r = R: \quad p = p_0,\]
+% Source PDF 76
+\origpage{67}%
+where $h$ is the distance between the disks, and $p_0$ the external pressure. From equations (1) we find
+\[v_r = \frac{1}{2\eta} \frac{\dd p}{\dd r} z(z-h).\]
+Integrating equation (2) with respect to $z$, we obtain
+\[u = \frac{1}{r} \frac{\dd }{\dd r} \int_0^h r v_r \dd z = - \frac{h^3}{12\eta r} \frac{\dd }{\dd r} \left( r \frac{\dd p}{\dd r} \right)\]
+whence
+\[p = p_0 + \frac{3\eta u}{h^3} (R^2 - r^2).\]
+The total resistance to the moving disk is
+\[F = 3\pi\eta u R^4 / 2h^3.\]
+\section{The laminar wake}
+
+In steady flow of a viscous fluid past a solid body, the flow at great distances behind the body has certain characteristics which can be investigated independently of the particular shape of the body.
+
+Let us denote by $\mathbf{U}$ the constant velocity of the incident current; we take the direction of $\mathbf{U}$ as the $x$-axis, with the origin somewhere inside the body. The actual fluid velocity at any point may be written $\mathbf{U} + \mathbf{v}$; $\mathbf{v}$ vanishes at infinity.
+
+It is found that, at great distances behind the body, the velocity $\mathbf{v}$ is noticeably different from zero only in a relatively narrow region near the $x$-axis. This region, called the \emph{laminar wake}, \fn{In contradistinction to the turbulent wake; see \S{}37.} is reached by fluid particles which move along streamlines passing fairly close to the body. Hence the flow in the wake is essentially rotational. The reason is that rotational flow of a viscous fluid past a solid body is due to the surface of the body. \fn{The fact that the relation $\nabla\times  \mathbf{v} = 0$ does not remain valid along a streamline which passes over a solid surface has already been noted (\S{}9).} This is easily seen if we recall that, in the pattern of potential flow for an ideal fluid, only the normal velocity component is zero on the surface of the body, not the tangential component $\mathbf{v}_t$. The boundary condition of adhesion for a real fluid makes $\mathbf{v}_t$ also zero, however. If the pattern of potential flow were maintained, this would cause a non-zero discontinuity of $\mathbf{v}_t$, i.e.~the occurrence of a surface vorticity. The viscosity smooths out the discontinuity, and the rotational state penetrates into the fluid, from which it passes by convection into the wake region.
+
+On the other hand, the viscosity has almost no effect at any point on streamlines that do not pass near the body, and the vorticity, which is zero in the incident current, remains practically zero on these streamlines, as it would in an ideal fluid. Thus the flow at great distances from the body may be regarded as potential flow everywhere except in the wake.
+
+We shall now derive formulae relating the properties of the flow in the wake to the forces acting on the body. The total momentum transported by the fluid through any closed surface surrounding the body is equal to the integral of the momentum flux density tensor over that surface, $\oint \Pi_{ik} \dd f_k$. The components of the tensor $\Pi_{ik}$ are
+\[\Pi_{ik} = p \delta_{ik} + \rho (U_i + v_i) (U_k + v_k).\]
+
+% Source PDF 77
+\origpage{68}%
+We write the pressure in the form $p = p_0 + p'$, where $p_0$ is the pressure at infinity. The integration of the constant term $p_0 \delta_{ik} + \rho U_i U_k$ gives zero, since the vector integral $\oint \dd\mathbf{f}$ over a closed surface is zero. The integral $\oint \rho v_k \dd f_k$ also vanishes: since the total mass of fluid in the volume considered is constant, the total mass flux through the surface surrounding the volume must be zero. Finally, the velocity $\mathbf{v}$ far from the body is small compared with $\mathbf{U}$. Hence, if the surface in question is sufficiently far from the body, we can neglect the term $\rho v_i v_k$ in $\Pi_{ik}$ as compared with $\rho U_k v_i$. Thus the total momentum flux is
+\[\oint (p' \delta_{ik} + \rho U_k v_i) \dd f_k.\]
+Let us now take the fluid volume concerned to be the volume between two infinite planes $x = \text{constant}$, one of them far in front of the body and the other far behind it. The integral over the infinitely distant ``lateral'' surface vanishes (since $p' = \mathbf{v} = 0$ at infinity), and it is therefore sufficient to integrate only over the two planes. The momentum flux thus obtained is evidently the difference between the total momentum flux entering through the forward plane and that leaving through the backward plane. This difference, however, is just the quantity of momentum transmitted to the body by the fluid per unit time, i.e.~the force $\mathbf{F}$ exerted on the body.
+
+Thus the components of the force $\mathbf{F}$ are
+\[F_x = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) (p' + \rho U v_x) \dd y \dd z,\]
+\[F_y = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) \rho U v_y \dd y \dd z,\]
+\[F_z = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) \rho U v_z \dd y \dd z,\]
+where the integration is taken over the infinite planes $x = x_1$ (far behind the body) and $x = x_2$ (far in front of it). Let us first consider the expression for $F_x$.
+
+Outside the wake we have potential flow, and therefore Bernoulli's equation
+\[p + \frac{1}{2} \rho (\mathbf{U} + \mathbf{v})^2 = \text{constant} \equiv p_0 + \frac{1}{2} \rho U^2\]
+holds, or, neglecting the term $\frac{1}{2} \rho v^2$ in comparison with $\rho \mathbf{U} \cdot \mathbf{v}$,
+\[p' = -\rho U v_x.\]
+We see that in this approximation the integrand in $F_x$ vanishes everywhere outside the wake. In other words, the integral over the plane $x = x_2$ (which lies in front of the body and does not intersect the wake) is zero, and the integral over the plane $x = x_1$ need be taken only over the area covered by the cross-section of the wake. Inside the wake, however, the pressure change $p'$ is of the order of $\rho v^2$, i.e.~small compared with $\rho U v_x$. Thus we reach the result that the drag on the body is
+\[F_x = -\rho U \iint v_x \dd y \dd z,\tag{21.1}\]
+where the integration is taken over the cross-sectional area of the wake far behind the body. The velocity $v_x$ in the wake is, of course, negative: the fluid moves more slowly than it
+% Source PDF 78
+\origpage{69}%
+would if the body were absent. Attention is called to the fact that the integral in (21.1) gives the amount by which the discharge through the wake falls short of its value in the absence of the body.
+
+Let us now consider the force (whose components are $F_y$, $F_z$) which tends to move the body transversely. This force is called the \emph{lift}. Outside the wake, where we have potential flow, we can write $v_y = \partial\phi/\partial y$, $v_z = \partial\phi/\partial z$; the integral over the plane $x = x_2$, which does not meet the wake, is zero:
+\[\iint v_y \dd y \dd z = \iint \frac{\partial\phi}{\partial y} \dd y \dd z = 0, \quad \iint \frac{\partial\phi}{\partial z} \dd y \dd z = 0,\]
+since $\phi = 0$ at infinity. We therefore find for the lift
+\[F_y = -\rho U \iint v_y \dd y \dd z, \quad F_z = -\rho U \iint v_z \dd y \dd z.\tag{21.2}\]
+The integration in these formulae is again taken only over the cross-sectional area of the wake. If the body has an axis of symmetry (not necessarily complete axial symmetry), and the flow is parallel to this axis, then the flow past the body has an axis of symmetry also. In this case the lift is, of course, zero.
+
+Let us return to the flow in the wake. An estimate of the magnitudes of various terms in the Navier--Stokes equation shows that the term $\nu \Delta \mathbf{v}$ can in general be neglected at distances $r$ from the body such that $rU/\nu \gg 1$ (cf.~the derivation of the opposite condition (20.16)); these are the distances at which the flow outside the wake may be regarded as potential flow. It is not possible to neglect that term inside the wake even at these distances, however, since the transverse derivatives $\partial^2 v / \partial y^2$, $\partial^2 v / \partial z^2$ are large compared with $\partial^2 v / \partial x^2$.
+
+Let $Y$ be of the order of magnitude of the width of the wake, i.e.~the distances from the $x$-axis at which the velocity $v$ falls off markedly. The order of magnitude of the terms in the Navier--Stokes equation is then
+\[(\mathbf{v} \cdot \nabla )\mathbf{v} \sim U \partial v / \partial x \sim Uv/x, \quad \nu \Delta \mathbf{v} \sim \nu \partial^2 v / \partial y^2 \sim \nu v/Y^2.\]
+If these two magnitudes are comparable, we find
+\[Y = \sqrt{(\nu x/U)}.\tag{21.3}\]
+This quantity is in fact small compared with $x$, by the assumed condition $Ux/\nu \gg 1$. Thus the width of the laminar wake increases as the square root of the distance from the body.
+
+In order to determine how the velocity decreases with increasing $x$ in the wake, we return to formula (21.1). The region of integration has an area of the order of $Y^2$. Hence the integral can be estimated as $F_x \sim \rho UvY^2$, and by using the relation (21.3) we obtain
+\[v \sim F_x/\rho \nu x.\tag{21.4}\]
+Having thus elucidated the qualitative features of laminar flow far from the body, we will now derive some quantitative formulae describing the flow pattern inside and outside the wake.
+
+\subsection*{Flow inside the wake}
+
+In the Navier--Stokes equation for steady flow,
+\[(\mathbf{v} \cdot \nabla )\mathbf{v} = -\nabla (p/\rho) + \nu \Delta \mathbf{v},\tag{21.5}\]
+we use far from the body Oseen's approximation, replacing the term $(\mathbf{v} \cdot \nabla )\mathbf{v}$ by $(\mathbf{U} \cdot \nabla )\mathbf{v}$; cf.~(20.17). Furthermore, inside the wake the derivative with respect to the
+% Source PDF 79
+\origpage{70}%
+longitudinal coordinate $x$ in $\Delta \mathbf{v}$ can be neglected in comparison with the transverse derivatives. We thus start from the equation
+\[U \frac{\partial \mathbf{v}}{\partial x} = - \nabla  (p/\rho) + \nu \left( \frac{\partial^2 \mathbf{v}}{\partial y^2} + \frac{\partial^2 \mathbf{v}}{\partial z^2} \right).\tag{21.6}\]
+We seek the solution of this in the form $\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_2$, where $\mathbf{v}_1$ is the solution of
+\[U \frac{\partial \mathbf{v}_1}{\partial x} = \nu \left( \frac{\partial^2 \mathbf{v}_1}{\partial y^2} + \frac{\partial^2 \mathbf{v}_1}{\partial z^2} \right).\tag{21.7}\]
+The quantity $\mathbf{v}_2$ arising from the term $-\nabla  (p/\rho)$ in the initial equation (21.6) may be sought as the gradient of a scalar $\Phi$.\fn{The velocity potential will be denoted in the rest of this section by $\Phi$, so as to distinguish it from the azimuthal angle $\phi$ in spherical polar coordinates.} Since, far from the body, the derivatives with respect to $x$ are small in comparison with those with respect to $y$ and $z$, in the approximation considered we may neglect the term $\partial \Phi / \partial x$, i.e.~take $v_x = v_{1x}$. We thus have for $v_x$ the equation
+\[U \frac{\partial v_x}{\partial x} = \nu \left( \frac{\partial^2 v_x}{\partial y^2} + \frac{\partial^2 v_x}{\partial z^2} \right).\tag{21.8}\]
+This is formally the same as the two-dimensional equation of heat conduction, with $x/U$ in place of the time, and the viscosity $\nu$ in place of the thermometric conductivity. The solution which decreases with increasing $y$ and $z$ (for fixed $x$) and gives an infinitely narrow wake as $x \rightarrow 0$ (in this approximation the dimensions of the body are regarded as small) is (cf.~\S{}51)
+\[v_x = - \frac{F_x}{4\pi\rho \nu x} \exp \{ -U(y^2 + z^2)/4\nu x \}.\tag{21.9}\]
+The constant coefficient in this formula is expressed in terms of the drag by means of formula (21.1), in which the integration may be extended over the whole $yz$-plane because of the rapid convergence. If the Cartesian coordinates are replaced by spherical polar coordinates $r$, $\theta$, $\phi$ with the polar axis along the $x$-axis, then the region of the wake, $\sqrt{(y^2 + z^2)} \ll x$, corresponds to $\theta \ll 1$. In these coordinates, formula (21.9) becomes
+\[v_x = - \frac{F_x}{4\pi\rho \nu r} \exp \{ -Ur\theta^2/4\nu  \}.\tag{21.10}\]
+The term in $\partial \Phi / \partial x$ (with $\Phi$ given by formula (21.12) below), which we have omitted, would give a term in $v_x$ which contains an additional small factor $\theta$.
+
+The form of $v_{1y}$ and $v_{1z}$ must be the same as (21.9) but with different coefficients. We take the direction of the lift as the $y$-axis (so that $F_z = 0$). According to (21.2) we have, since $\Phi = 0$ at infinity,
+\[\begin{aligned} \iint v_y \dd y \dd z &= \iint (v_{1y} + \partial \Phi / \partial y) \dd y \dd z \\ &= \iint v_{1y} \dd y \dd z = -F_y / \rho U, \\ \iint v_{1z} \dd y \dd z &= 0. \end{aligned}\]
+% Source PDF 80
+\origpage{71}%
+It is therefore clear that $v_{1y}$ differs from (21.9) in that $F_x$ is replaced by $F_y$, and $v_{1z} = 0$. Thus we find
+\[v_y = -\frac{F_x}{4\pi\rho \nu x} \exp \{-U(y^2 + z^2)/4\nu x\} + \partial\Phi/\partial y, \quad v_z = \partial\Phi/\partial z.\tag{21.11}\]
+To determine the function $\Phi$, we proceed as follows. We write the equation of continuity, neglecting the longitudinal derivative:
+\[\nabla\cdot  \mathbf{v} \cong \frac{\partial v_y}{\partial y} + \frac{\partial v_z}{\partial z} = \left(\frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right) \Phi + \frac{\partial v_{1y}}{\partial y} = 0.\]
+Differentiating this equation with respect to $x$ and using equation (21.7) for $v_{1y}$, we obtain
+\[\begin{aligned} \left(\frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right) \frac{\partial \Phi}{\partial x} &= -\frac{\partial}{\partial y} \left(\frac{\partial v_{1y}}{\partial x}\right) \\ &= -\frac{\nu}{U} \left(\frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right) \frac{\partial v_{1y}}{\partial y}. \end{aligned}\]
+Hence
+\[\partial\Phi/\partial x = -(\nu/U)\partial v_{1y}/\partial y.\]
+Finally, substituting the expression for $v_{1y}$ (the first term in (21.11)) and integrating with respect to $x$, we have
+\[\Phi = -\frac{F_y}{2\pi\rho U} \frac{y}{y^2 + z^2} \{\exp[-U(y^2 + z^2)/4\nu x] - 1\};\tag{21.12}\]
+the constant of integration is chosen so that $\Phi$ remains finite when $y = z = 0$. In spherical polar coordinates (with the azimuthal angle $\phi$ measured from the $xy$-plane)
+\[\Phi = -\frac{F_y}{2\pi\rho U} \frac{\cos \phi}{r\theta} \{\exp[-Ur\theta^2/4\nu ] - 1\}.\tag{21.13}\]
+It is seen from (21.11)--(21.13) that $v_y$ and $v_z$, unlike $v_x$, contain terms which decrease only as $1/\theta^2$ when we move away from the axis of the wake, as well as those which decrease exponentially with increasing $\theta$ (for a given $r$).
+
+If there is no lift, the flow in the wake is axially symmetrical, and $\Phi \equiv 0$.\fn{This is true, in particular, for the wake behind a sphere. In this connection it may be noted that the formulae obtained, like (21.16) below, are in agreement with the velocity distribution (20.24) for flow at very low Reynolds numbers. In this case, the whole of the flow pattern described is moved to very large distances $r \gg l/\mathrm{R}$, where $l$ is the size of the body.}
+
+\subsection*{Flow outside the wake}
+
+Outside the wake, potential flow may be assumed. Since we are interested only in the terms in the potential $\Phi$ which decrease least rapidly at large distances, we seek a solution of Laplace's equation
+\[\Delta \Phi = \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial \Phi}{\partial r} \right) + \frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial \Phi}{\partial \theta} \right) + \frac{1}{r^2 \sin^2 \theta} \frac{\partial^2 \Phi}{\partial \phi^2} = 0\]
+% Source PDF 81
+\origpage{72}%
+as a sum of two terms:
+\[\Phi = \frac{a}{r} + \frac{\cos \phi}{r} f(\theta),\tag{21.14}\]
+of which the first is spherically symmetrical and belongs to the force $F_x$, while the second is symmetrical about the $xy$-plane and belongs to the force $F_y$.
+
+We obtain for the function $f(\theta)$ the equation
+\[\frac{\dd }{\dd \theta} \left( \sin \theta \frac{\dd f}{\dd \theta} \right) - \frac{f}{\sin \theta} = 0.\]
+The solution of this equation finite as $\theta \rightarrow \pi$ is
+\[f = b \cot \frac{1}{2} \theta.\tag{21.15}\]
+The coefficient $b$ must be determined from the condition for joining the solution to that inside the wake. The reason is that (21.13) relates to the angle range $\theta \ll 1$, and (21.14) to $\theta \gg \sqrt{(\nu/Ur)}$. These ranges overlap when $\sqrt{(\nu/Ur)} \ll \theta \ll 1$, and (21.13) then becomes
+\[\Phi = \frac{F_y}{2\pi\rho U} \frac{\cos \phi}{r\theta},\]
+and the second term in (21.14) is $(2b/r\theta)\cos \phi$. Comparison of these expressions shows that we must take $b = F_y/4\pi\rho U$.
+
+To determine the coefficient $a$ in (21.14), we notice that the total mass flux through a sphere $S$ with large radius $r$ equals zero, as for any closed surface. The rate of inflow through the part $S_0$ of $S$ intercepted by the wake is
+\[- \iint_{S_0} v_x \dd y \dd z = F_x/\rho U.\]
+Hence the same quantity must flow out through the rest of the surface of the sphere, i.e.~we must have
+\[\oint_{S-S_0} \mathbf{v} \cdot \dd \mathbf{f} = F_x/\rho U.\]
+Since $S_0$ is small compared with $S$, we can put
+\[\oint_S \mathbf{v} \cdot \dd \mathbf{f} = \int_S \nabla  \Phi \cdot \dd \mathbf{f} = -4\pi a = F_x/\rho U,\tag{21.16}\]
+whence $a = -F_x/4\pi\rho U$.
+
+The complete expression for the velocity potential is thus
+\[\Phi = \frac{1}{4\pi\rho Ur} (-F_x + F_y \cos \phi \cot \frac{1}{2}\theta),\tag{21.17}\]
+which gives the flow everywhere outside the wake far from the body. The potential diminishes with increasing distance as $1/r$; the velocity accordingly decreases as $1/r^2$. If there is no lift, the flow outside the wake is axially symmetrical.
+
+% Source PDF 82
+\origpage{73}%
+\section{The viscosity of suspensions}
+
+A fluid in which numerous fine solid particles are suspended (forming a \emph{suspension}) may be regarded as a homogeneous medium if we are concerned with phenomena whose characteristic lengths are large compared with the dimensions of the particles. Such a medium has an effective viscosity $\eta$ which is different from the viscosity $\eta_0$ of the original fluid. The value of $\eta$ can be calculated for the case where the concentration of the suspended particles is small (i.e.~their total volume is small in comparison with that of the fluid). The calculations are relatively simple for the case of spherical particles (A. Einstein 1906).
+
+It is necessary to consider first the effect of a single solid globule, immersed in a fluid, on flow having a constant velocity gradient. Let the unperturbed flow be described by a linear velocity distribution
+\[v_{0i} = \alpha_{ik} x_k,\tag{22.1}\]
+where $\alpha_{ik}$ is a constant symmetrical tensor. The fluid pressure is constant:
+\[p_0 = \text{constant},\]
+and in future we shall take $p_0$ to be zero, i.e.~measure only the deviation from this constant value. If the fluid is incompressible ($\nabla\cdot  \mathbf{v}_0 = 0$), the sum of the diagonal elements, or trace, of the tensor $\alpha_{ik}$ must be zero:
+\[\alpha_{ii} = 0.\tag{22.2}\]
+Now let a small sphere with radius $R$ be placed at the origin. We denote the altered fluid velocity by $\mathbf{v} = \mathbf{v}_0 + \mathbf{v}_1$; $\mathbf{v}_1$ must vanish at infinity, but near the sphere $\mathbf{v}_1$ is not small compared with $\mathbf{v}_0$. It is clear from the symmetry of the flow that the sphere remains at rest, so that the boundary condition is $\mathbf{v} = 0$ for $r = R$.
+
+The required solution of the equations of motion (20.1) to (20.3) may be obtained at once from the solution (20.4), with the function $f$ given by (20.6), if we notice that the space derivatives of this solution are themselves solutions. In the present case we desire a solution depending on the components of the tensor $\alpha_{ik}$ as parameters (and not on the vector $\mathbf{u}$ as in \S{}20). Such a solution is
+\[\mathbf{v}_1 = \nabla\times  \nabla\times  [(\bm{\alpha} \cdot \nabla )f], \quad p = \eta_0 \alpha_{ik} \partial^2 \Delta f / \partial x_i \partial x_k,\]
+where $(\bm{\alpha} \cdot \nabla )f$ denotes a vector whose components are $\alpha_{ik} \partial f / \partial x_k$. Expanding these expressions and determining the constants $a$ and $b$ in the function $f = ar + b/r$ so as to satisfy the boundary conditions at the surface of the sphere, we obtain the following formulae for the velocity and pressure:
+\[v_{1i} = \frac{5}{2} \left( \frac{R^5}{r^4} - \frac{R^3}{r^2} \right) \alpha_{kl} n_i n_k n_l - \frac{R^5}{r^4} \alpha_{ik} n_k,\tag{22.3}\]
+\[p = -5\eta_0 \frac{R^3}{r^3} \alpha_{ik} n_i n_k,\tag{22.4}\]
+where $\mathbf{n}$ is a unit vector in the direction of the position vector.
+
+Returning now to the problem of determining the effective viscosity of a suspension, we calculate the mean value (over the volume) of the momentum flux density tensor $\Pi_{ik}$, which, in the linear approximation with respect to the velocity, is the same as the stress tensor $-\sigma_{ik}$:
+\[\bar{\sigma}_{ik} = (1/V) \int \sigma_{ik} \dd V.\]
+
+% Source PDF 83
+\origpage{74}%
+The integration here may be taken over the volume $V$ of a sphere with large radius, which is then extended to infinity.
+
+First of all, we have the identity
+\[\bar{\sigma}_{ik} = \eta_0 \left( \overline{\frac{\partial v_i}{\partial x_k}} + \overline{\frac{\partial v_k}{\partial x_i}} \right) - \bar{p} \delta_{ik} + \frac{1}{V} \int \left\{ \sigma_{ik} - \eta_0 \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) + p \delta_{ik} \right\} \dd V.\tag{22.5}\]
+The integrand on the right is zero except within the solid spheres; since the concentration of the suspension is supposed small, the integral may be calculated for a single sphere as if the others were absent, and then multiplied by the concentration $n$ of the suspension (the number of spheres per unit volume). The direct calculation of this integral would require an investigation of internal stresses in the spheres. We can circumvent this difficulty, however, by transforming the volume integral into a surface integral over an infinitely distant sphere, which lies entirely in the fluid. To do so, we note that the equation of motion $\partial \sigma_{il}/\partial x_l = 0$ leads to the identity
+\[\sigma_{ik} = \partial(\sigma_{il}x_k)/\partial x_l;\]
+hence the transformation of the volume integral into a surface integral gives
+\[\bar{\sigma}_{ik} = \eta_0 \left( \overline{\frac{\partial v_i}{\partial x_k}} + \overline{\frac{\partial v_k}{\partial x_i}} \right) + n \oint \{ \sigma_{il}x_k \dd f_l - \eta_0(v_i \dd f_k + v_k \dd f_i) \}.\]
+We have omitted the term in $\bar{p}$, since the mean pressure is necessarily zero; $\bar{p}$ is a scalar, which must be given by a linear combination of the components $\alpha_{ik}$, and the only such scalar is $\alpha_{ii} = 0$.
+
+In calculating the integral over a sphere with very large radius, only the terms of order $1/r^2$ need be retained in the expression (22.3) for the velocity. A simple calculation gives the value of the integral as
+\[n\eta_0 \cdot 20\pi R^3 \{ 5\alpha_{lm}\overline{n_i n_k n_l n_m} - \alpha_{il}\overline{n_k n_l} \},\]
+where the bar denotes an average with respect to directions of the unit vector $\mathbf{n}$. Effecting the averaging,\fn{The required mean values of products of components of the unit vector are symmetrical tensors, which can be formed only from the unit tensor $\delta_{ik}$. We then easily find
+\[\begin{gathered}
+\overline{n_i n_k}=\tfrac13\delta_{ik},\\
+\overline{n_i n_k n_l n_m}=\tfrac1{15}(\delta_{ik}\delta_{lm}+\delta_{il}\delta_{km}+\delta_{im}\delta_{kl}).
+\end{gathered}\]} we finally have
+\[\bar{\sigma}_{ik} = \eta_0 \left( \overline{\frac{\partial v_i}{\partial x_k}} + \overline{\frac{\partial v_k}{\partial x_i}} \right) + 5\eta_0\alpha_{ik} \cdot \frac{4}{3}\pi R^3n.\tag{22.6}\]
+The first term in (22.6), on substitution of $\mathbf{v}_0$ from (22.1), gives $2\eta_0\alpha_{ik}$; the first-order small component is identically zero after averaging with respect to the directions of $\mathbf{n}$, as it should be, since the effect resides entirely in the integral separated in (22.5). Hence the required relative correction to the effective viscosity $\eta$ of the suspension is determined by the ratio of the second and first terms in (22.6). We thus obtain
+\[\eta = \eta_0(1 + \frac{5}{2}\phi), \quad \phi = 4\pi R^3n/3,\tag{22.7}\]
+% Source PDF 84
+\origpage{75}%
+where $\phi$ is the small ratio of the total volume of the spheres to the total volume of the suspension.
+
+The corresponding calculations and results become very lengthy even for a suspension of spheroidal particles.\fn{In the flow of a suspension of non-spherical particles, the presence of velocity gradients has an orienting effect on them. The simultaneous action of orienting hydrodynamic forces and disorienting rotary Brownian motion gives rise to an anisotropic distribution of the particles as regards their orientation in space. This, however, need not be considered when calculating the correction to the viscosity $\eta$: the anisotropy of the orientation distribution is itself dependent on the velocity gradients (linearly in the first approximation), and including it would give stress tensor terms non-linear in the gradients.} As an illustration, we give the numerical values of the correction factor $A$ in the formula
+\[\eta = \eta_0(1 + A\phi), \quad \phi = 4\pi ab^2 n/3,\]
+for various values of $a/b$, where $a$ and $b = c$ are the semi-axes of the spheroids:
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+$a/b$ & 0.1 & 0.2 & 0.5 & 1.0 & 2 & 5 & 10\\
+$A$ & 8.04 & 4.71 & 2.85 & 2.5 & 2.91 & 5.81 & 13.6\\
+\bottomrule
+\end{tabular}
+\end{center}
+The correction increases on either side of the value $a/b = 1$ which corresponds to spherical particles.
+
+\section{Exact solutions of the equations of motion for a viscous fluid}
+
+If the non-linear terms in the equations of motion of a viscous fluid do not vanish identically, the solving of these equations offers great difficulties, and exact solutions can be obtained only in a very small number of cases. Such solutions are of considerable methodological interest, if not always of physical interest (because in practice turbulence occurs when the Reynolds number is sufficiently large).
+
+We give below examples of exact solutions of the equations of motion for a viscous fluid.
+
+\subsection*{Entrainment of fluid by a rotating disk}
+
+An infinite plane disk immersed in a viscous fluid rotates uniformly about its axis. Determine the motion of the fluid caused by this motion of the disk (T. von Kármán 1921).
+
+We take cylindrical polar coordinates, with the plane of the disk as the plane $z = 0$. Let the disk rotate about the $z$-axis with angular velocity $\Omega$. We consider the unbounded volume of fluid on the side $z > 0$. The boundary conditions are
+\[v_r = 0, \quad v_\phi = \Omega r, \quad v_z = 0 \quad \text{for } z = 0,\]
+\[v_r = 0, \quad v_\phi = 0 \quad \text{for } z = \infty.\]
+The axial velocity $v_z$ does not vanish as $z \rightarrow \infty$, but tends to a constant negative value determined by the equations of motion. The reason is that, since the fluid moves radially away from the axis of rotation, especially near the disk, there must be a constant vertical flow from infinity in order to satisfy the equation of continuity. We seek a solution of the equations of motion in the form
+\[\left. \begin{aligned} v_r &= r\Omega F(z_1); & v_\phi &= r\Omega G(z_1); & v_z &= \sqrt{\nu\Omega}\,H(z_1); \\ p &= -\rho \nu\Omega P(z_1), & \text{where} & z_1 &= \sqrt{\Omega/\nu}\,z. \end{aligned} \right\}\tag{23.1}\]
+In this velocity distribution, the radial and azimuthal velocities are proportional to the distance from the axis of rotation, while $v_z$ is constant on each horizontal plane.
+
+% Source PDF 85
+\origpage{76}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig007}
+  \caption{}\label{fig:7}
+\end{figure}
+
+Substituting in the Navier--Stokes equation and in the equation of continuity, we obtain the following equations for the functions $F$, $G$, $H$ and $P$:
+\[\left. \begin{aligned} F^2 - G^2 + F'H &= F'', & 2FG + G'H &= G'', \\ HH' &= P' + H'', & 2F + H' &= 0; \end{aligned} \right\}\tag{23.2}\]
+the prime denotes differentiation with respect to $z_1$. The boundary conditions are
+\[\left. \begin{aligned} F &= 0, & G &= 1, & H &= 0 & \text{for } z_1 &= 0. \\ F &= 0, & G &= 0 & & \text{for } z_1 &= \infty. \end{aligned} \right\}\tag{23.3}\]
+We have therefore reduced the solution of the problem to the integration of a system of ordinary differential equations in one variable; this can be achieved numerically. Figure 7 shows the functions $F$, $G$ and $-H$ thus obtained. The limiting value of $H$ as $z_1 \rightarrow \infty$ is $-0.886$; in other words, the fluid velocity at infinity is $v_z(\infty) = -0.886\sqrt{(\nu\Omega)}$.
+
+The frictional force acting on unit area of the disk perpendicularly to the radius is $\sigma_{z\phi} = \eta(\partial v_\phi / \partial z)_{z=0}$. Neglecting edge effects, we may write the moment of the frictional forces acting on a disk with large but finite radius $R$ as
+\[M = 2 \int_0^R 2\pi r^2 \sigma_{z\phi} \dd r = \pi R^4 \rho \sqrt{(\nu\Omega^3)} G'(0).\]
+The factor 2 in front of the integral appears because the disk has two sides exposed to the fluid. A numerical calculation of the function $G$ leads to the formula
+\[M = -1.94 R^4 \rho \sqrt{(\nu\Omega^3)}.\tag{23.4}\]
+\subsection*{Flow in diverging and converging channels}
+
+Determine the steady flow between two plane walls meeting at an angle $\alpha$ (Fig.~8 shows a cross-section of the two planes); the fluid flows out from the line of intersection of the planes (G. Hamel 1917).
+
+We take cylindrical polar coordinates $r$, $z$, $\phi$, with the $z$-axis along the line of intersection of the planes (the point $O$ in Fig.~8), and the angle $\phi$ measured as shown in Fig.~8. The flow is
+% Source PDF 86
+\origpage{77}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig008}
+  \caption{}\label{fig:8}
+\end{figure}
+
+uniform in the $z$-direction, and we naturally assume it to be entirely radial, i.e.
+\[v_\phi = v_z = 0, \quad v_r = v(r, \phi).\]
+The equations (15.18) give
+\[v \frac{\partial v}{\partial r} = -\frac{1}{\rho} \frac{\partial p}{\partial r} + \nu \left( \frac{\partial^2 v}{\partial r^2} + \frac{1}{r^2} \frac{\partial^2 v}{\partial \phi^2} + \frac{1}{r} \frac{\partial v}{\partial r} - \frac{v}{r^2} \right),\tag{23.5}\]
+\[-\frac{1}{\rho r} \frac{\partial p}{\partial \phi} + \frac{2\nu}{r^2} \frac{\partial v}{\partial \phi} = 0,\tag{23.6}\]
+\[\partial(rv)/\partial r = 0.\]
+It is seen from the last of these that $rv$ is a function of $\phi$ only. Introducing the function
+\[u(\phi) = rv/6\nu,\tag{23.7}\]
+we obtain from (23.6)
+\[\frac{1}{\rho} \frac{\partial p}{\partial \phi} = \frac{12\nu^2}{r^2} \frac{\dd u}{\dd \phi},\]
+whence
+\[\frac{p}{\rho} = \frac{12\nu^2}{r^2} u(\phi) + f(r).\]
+Substituting this expression in (23.5), we have
+\[\frac{\dd ^2 u}{\dd \phi^2} + 4u + 6u^2 = \frac{1}{6\nu^2} r^3 f'(r),\]
+from which we see that, since the left-hand side depends only on $\phi$ and the right-hand side only on $r$, each must be a constant, which we denote by $2C_1$. Thus $f'(r) = 12\nu^2 C_1 / r^3$, whence $f(r) = -6\nu^2 C_1 / r^2 + \text{constant}$, and we have for the pressure
+\[\frac{p}{\rho} = \frac{6\nu^2}{r^2} (2u - C_1) + \text{constant}.\tag{23.8}\]
+For $u(\phi)$ we have the equation
+\[u'' + 4u + 6u^2 = 2C_1,\]
+which, on multiplication by $u'$ and one integration, gives
+\[\frac{1}{2} u'^2 + 2u^2 + 2u^3 - 2C_1 u - 2C_2 = 0.\]
+
+% Source PDF 87
+\origpage{78}%
+Hence we have
+\[2\phi = \pm \int \frac{\dd u}{\sqrt{(-u^3 - u^2 + C_1 u + C_2)}} + C_3,\tag{23.9}\]
+which gives the required dependence of the velocity on $\phi$; the function $u(\phi)$ can be expressed in terms of elliptic functions. The three constants $C_1, C_2, C_3$ are determined from the boundary conditions at the walls
+\[u(\pm \frac{1}{2}\alpha) = 0\tag{23.10}\]
+and from the condition that the same mass $Q$ of fluid passes in unit time through any cross-section $r = \text{constant}$:
+\[Q = \rho \int_{-\alpha/2}^{\alpha/2} vr \, \dd \phi = 6\nu\rho \int_{-\alpha/2}^{\alpha/2} u \, \dd \phi.\tag{23.11}\]
+$Q$ may be either positive or negative. If $Q > 0$, the line of intersection of the planes is a source, i.e.~the fluid emerges from the vertex of the angle: this is called \emph{flow in a diverging channel}. If $Q < 0$, the line of intersection is a sink, and we have \emph{flow in a converging channel}. The ratio $|Q|/\nu\rho$ is dimensionless and plays the part of the Reynolds number in the problem considered.
+
+Let us first discuss converging flow ($Q < 0$). To investigate the solution (23.9)--(23.11) we make the assumptions, which will be justified later, that the flow is symmetrical about the plane $\phi = 0$ (i.e.~$u(\phi) = u(-\phi)$), and that the function $u(\phi)$ is everywhere negative (i.e.~the velocity is everywhere towards the vertex) and decreases monotonically from $u = 0$ at $\phi = \pm \frac{1}{2}\alpha$ to $u = -u_0 < 0$ at $\phi = 0$, so that $u_0$ is the maximum value of $|u|$. Then for $u = -u_0$ we must have $\dd u/\dd \phi = 0$, whence it follows that $u = -u_0$ is a zero of the cubic expression under the radical in the integrand of (23.9). We can therefore write
+\[-u^3 - u^2 + C_1 u + C_2 = (u + u_0) \{ -u^2 - (1 - u_0)u + q \},\]
+where $q$ is another constant. Thus
+\[2\phi = \pm \int_{-u_0}^u \frac{\dd u}{\sqrt{[(u + u_0)\{ -u^2 - (1 - u_0)u + q \}]}},\tag{23.12}\]
+the constants $u_0$ and $q$ being determined from the conditions
+\[\left. \begin{aligned} \alpha &= \int_{-u_0}^0 \frac{\dd u}{\sqrt{[(u + u_0)\{ -u^2 - (1 - u_0)u + q \}]}}, \\ \frac{1}{6} \mathrm{R} &= \int_{-u_0}^0 \frac{u \, \dd u}{\sqrt{[(u + u_0)\{ -u^2 - (1 - u_0)u + q \}]}} \end{aligned} \right\}\tag{23.13}\]
+($\mathrm{R} = |Q|/\nu\rho$); the constant $q$ must be positive, since otherwise these integrals would be complex. The two equations just given may be shown to have solutions $u_0$ and $q$ for any $\mathrm{R}$ and $\alpha < \pi$. In other words, convergent symmetrical flow (Fig.~9) is possible for any aperture
+% Source PDF 88
+\origpage{79}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig009}
+  \caption{}\label{fig:9}
+\end{figure}
+
+angle $\alpha < \pi$ and any Reynolds number. Let us consider in more detail the flow for very large $\mathrm{R}$. This corresponds to large $u_0$. Writing (23.12) (for $\phi > 0$) as
+\[2(\frac{1}{2}\alpha - \phi) = \int_u^0 \frac{\dd u}{\sqrt{[(u + u_0)\{-u^2 - (1 - u_0)u + q\}]}},\]
+we see that the integrand is small throughout the range of integration if $|u|$ is not close to $u_0$. This means that $|u|$ can differ appreciably from $u_0$ only for $\phi$ close to $\pm \frac{1}{2}\alpha$, i.e.~in the immediate neighbourhood of the walls.\fn{The question may be asked how the integral can cease to be small, even if $u \cong -u_0$. The answer is that, for $u_0$ very large, one of the roots of $-u^2 - (1 - u_0)u + q = 0$ is close to $-u_0$, so that the radicand has two almost coincident zeros. The whole integral therefore being ``almost divergent'' at $u = -u_0$.} In other words, we have $u \cong \text{constant} = -u_0$ for almost all angles $\phi$, and in addition $u_0 = \mathrm{R}/6\alpha$, as we see from equations (23.13). The velocity $v$ itself is $|Q|/\rho\alpha r$, giving a non-viscous potential flow with velocity independent of angle and inversely proportional to $r$. Thus, for large Reynolds numbers, the flow in a converging channel differs very little from potential flow of an ideal fluid. The effect of the viscosity appears only in a very narrow layer near the walls, where the velocity falls rapidly to zero from the value corresponding to the potential flow (Fig.~10).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig010}
+  \caption{}\label{fig:10}
+\end{figure}
+
+Now let $Q > 0$, so that we have divergent flow. At first we again suppose that the flow is symmetrical about the plane $\phi = 0$, and that $u(\phi)$ (where now $u > 0$) varies monotonically from zero at $\phi = \pm \frac{1}{2}\alpha$ to $u_0 > 0$ at $\phi = 0$. Instead of (23.13) we now have
+% Source PDF 89
+\origpage{80}%
+\[\left.\begin{aligned}\alpha &= \int_0^{u_0} \frac{\dd u}{\sqrt{[(u_0 - u)\{u^2 + (1 + u_0)u + q\}]}},\\\frac{1}{6} \mathrm{R} &= \int_0^{u_0} \frac{u \dd u}{\sqrt{[(u_0 - u)\{u^2 + (1 + u_0)u + q\}]}}.\end{aligned}\right\}\tag{23.14}\]
+If we regard $u_0$ as given, then $\alpha$ increases monotonically as $q$ decreases, and takes its greatest value for $q = 0$:
+\[\alpha_{\max} = \int_0^{u_0} \frac{\dd u}{\sqrt{[u(u_0 - u)(u + u_0 + 1)]}}.\]
+It is easy to see that for given $q$, on the other hand, $\alpha$ is a monotonically decreasing function of $u_0$. Hence it follows that $u_0$ is a monotonically decreasing function of $q$ for given $\alpha$, so that its greatest value is for $q = 0$ and is given by the above equation. The maximum $\mathrm{R} = \mathrm{R}_{\max}$ corresponds to the maximum $u_0$. Using the substitutions $k^2 = u_0/(1 + 2u_0)$, $u = u_0 \cos^2 x$, we can write the dependence of $\mathrm{R}_{\max}$ on $\alpha$ in the parametric form
+\[\left.\begin{aligned}\alpha &= 2\sqrt{(1 - 2k^2)} \int_0^{\pi/2} \frac{\dd x}{\sqrt{(1 - k^2 \sin^2 x)}},\\\mathrm{R}_{\max} &= -6\alpha \frac{1 - k^2}{1 - 2k^2} + \frac{12}{\sqrt{(1 - 2k^2)}} \int_0^{\pi/2} \sqrt{(1 - k^2 \sin^2 x)} \dd x.\end{aligned}\right\}\tag{23.15}\]
+Thus symmetrical flow, everywhere divergent (Fig.~11a), is possible for a given aperture angle only for Reynolds numbers not exceeding a definite value. As $\alpha \rightarrow \pi$ ($k \rightarrow 0$), $\mathrm{R}_{\max} \rightarrow 0$; as $\alpha \rightarrow 0$ ($k \rightarrow 1/\sqrt{2}$), $\mathrm{R}_{\max}$ tends to infinity as $18.8/\alpha$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig011}
+  \caption{}\label{fig:11}
+\end{figure}
+
+For $\mathrm{R} > \mathrm{R}_{\max}$ the assumption of symmetrical flow, everywhere divergent, is unjustified, since the conditions (23.14) cannot be satisfied. In the range of angles $-\frac{1}{2}\alpha \leq \phi \leq \frac{1}{2}\alpha$ the function $u(\phi)$ must now have maxima or minima. The values of $u(\phi)$ corresponding to these extrema must again be zeros of the polynomial under the radical sign. It is therefore clear that the trinomial $u^2 + (1 + u_0)u + q$ (with $u_0 > 0$, $q > 0$) must have two real negative roots in the range mentioned, so that the radicand can be written
+% Source PDF 90
+\origpage{81}%
+$(u_0 - u)(u + u_0')(u + u_0'')$, where $u_0 > 0$, $u_0' > 0$, $u_0'' > 0$; we suppose $u_0' < u_0''$. The function $u(\phi)$ can evidently vary in the range $u_0 \geq u \geq -u_0'$, $u = u_0$ corresponding to a positive maximum of $u(\phi)$, and $u = -u_0'$ to a negative minimum. Without pausing to make a detailed investigation of the solutions obtained in this way, we may mention that for $\mathrm{R} > \mathrm{R}_{\max}$ a solution appears in which the velocity has one maximum and one minimum, the flow being asymmetric about the plane $\phi = 0$ (Fig.~11b). When $\mathrm{R}$ increases further, a symmetrical solution with one maximum and two minima appears (Fig.~11c), and so on. In all these solutions, therefore, there are regions of both outward and inward flow (though of course the total discharge $Q$ is positive). As $\mathrm{R} \rightarrow \infty$ the number of alternating minima and maxima increases without limit, so that there is no definite limiting solution. We may emphasize that in divergent flow as $\mathrm{R} \rightarrow \infty$ the solution does not, therefore, tend to the solution of Euler's equations as it does for convergent flow. Finally, it may be mentioned that, as $\mathrm{R}$ increases, the steady divergent flow of the kind described becomes unstable soon after $\mathrm{R}$ exceeds $\mathrm{R}_{\max}$, and in practice a non-steady or \emph{turbulent} flow occurs (Chapter III).
+
+\subsection*{Submerged jet}
+
+Determine the flow in a jet emerging from the end of a narrow tube into an infinite space filled with the fluid---the \emph{submerged jet} (L. Landau 1943).
+
+We take spherical polar coordinates $r$, $\theta$, $\phi$, with the polar axis in the direction of the jet at its point of emergence, and with this point as origin. The flow is symmetrical about the polar axis, so that $v_\phi = 0$ and $v_\theta, v_r$ are functions of $r$ and $\theta$ only. The same total momentum flux (the ``momentum of the jet'') must pass through any closed surface surrounding the origin (in particular, through an infinitely distant surface). For this to be so, the velocity must be inversely proportional to $r$, so that
+\[v_r = F(\theta)/r, \quad v_\theta = f(\theta)/r,\tag{23.16}\]
+where $F$ and $f$ are some functions of $\theta$ only. The equation of continuity is
+\[\frac{1}{r^2} \frac{\partial(r^2 v_r)}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (v_\theta \sin \theta) = 0.\]
+Hence we find that
+\[F(\theta) = -\dd f/\dd \theta - f \cot \theta.\tag{23.17}\]
+The components $\Pi_{r\phi}$, $\Pi_{\theta\phi}$ of the momentum flux density tensor in the jet vanish identically by symmetry. We assume that the components $\Pi_{\theta\theta}$ and $\Pi_{\phi\phi}$ also vanish; this assumption is justified when we obtain a solution satisfying all the necessary conditions. Using the expressions (15.20) for the components of the tensor $\sigma_{ik}$, and formulae (23.16), (23.17), we easily see that the relation
+\[\sin^2 \theta \Pi_{r\theta} = \frac{1}{2} \frac{\partial}{\partial \theta} [\sin^2 \theta (\Pi_{\phi\phi} - \Pi_{\theta\theta})]\]
+holds between the components of the momentum flux density tensor in the jet. Hence it follows that $\Pi_{r\theta} = 0$. Thus only the component $\Pi_{rr}$ is non-zero, and it varies as $1/r^2$. It is easy to see that the equations of motion $\partial \Pi_{ik} / \partial x_k = 0$ are automatically satisfied.
+
+Next, we write
+\[(\Pi_{\theta\theta} - \Pi_{\phi\phi})/\rho = (f^2 + 2\nu f \cot \theta - 2\nu f')/r^2 = 0,\]
+% Source PDF 91
+\origpage{82}%
+or
+\[\dd (1/f)/\dd \theta + (1/f)\cot\theta + 1/2\nu  = 0.\]
+The solution of this equation is
+\[f = -2\nu  \sin\theta/(A - \cos\theta),\tag{23.18}\]
+and then we have from (23.17)
+\[F = 2\nu  \left\{ \frac{A^2 - 1}{(A - \cos\theta)^2} - 1 \right\}.\tag{23.19}\]
+The pressure distribution is found from the equation
+\[\Pi_{\theta\theta}/\rho = p/\rho + f(f + 2\nu  \cot\theta)/r^2 = 0,\]
+which gives
+\[p - p_0 = -\frac{4\rho \nu ^2(A \cos\theta - 1)}{r^2(A - \cos\theta)^2},\tag{23.20}\]
+with $p_0$ the pressure at infinity. The constant $A$ can be found in terms of the momentum of the jet, i.e.~the total momentum flux in it. This flux is equal to the integral over the surface of a sphere
+\[P = \oint \Pi_{rr} \cos\theta \, \dd f = 2\pi \int_0^\pi r^2 \Pi_{rr} \cos\theta \sin\theta \, \dd \theta.\]
+The value of $\Pi_{rr}$ is given by
+\[\frac{1}{\rho} \Pi_{rr} = \frac{4\nu ^2}{r^2} \left\{ \frac{(A^2 - 1)^2}{(A - \cos\theta)^4} - \frac{A}{A - \cos\theta} \right\},\]
+and a calculation of the integral gives
+\[P = 16\pi \nu ^2 \rho A \left\{ 1 + \frac{4}{3(A^2 - 1)} - \frac{1}{2} A \log \frac{A + 1}{A - 1} \right\}.\tag{23.21}\]
+Formulae (23.16)--(23.21) give the solution of the problem. When $A$ varies from 1 to $\infty$, the jet momentum $P$ takes all values between $\infty$ and 0.
+
+The streamlines are determined by the equation $\dd r/v_r = r \, \dd \theta/v_\theta$, integration of which gives
+\[\frac{r \sin^2\theta}{A - \cos\theta} = \text{constant}.\tag{23.22}\]
+Figure 12 shows the characteristic form of the streamlines. The flow is a jet which comes from the origin and sucks in the surrounding fluid. If we arbitrarily regard as the boundary of the jet the surface where the streamlines have the least distance ($r \sin\theta$) from the axis, it is a cone with angle $2\theta_0$, where $\cos\theta_0 = 1/A$.
+
+In the limiting case of a weak jet (small $P$, corresponding to large $A$), we have from (23.21)
+\[P = 16\pi \nu ^2 \rho/A.\]
+
+% Source PDF 92
+\origpage{83}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig012}
+  \caption{}\label{fig:12}
+\end{figure}
+
+In this case, the velocity is
+\[v_\theta = -\frac{P}{8\pi\nu\rho} \frac{\sin \theta}{r}, \quad v_r = \frac{P}{4\pi\nu\rho} \frac{\cos \theta}{r}.\tag{23.23}\]
+In the opposite limit of a strong jet (large $P$, corresponding to $A \rightarrow 1$)\fn{However, the flow in a sufficiently strong jet is actually turbulent (\S{}36). The Reynolds number for the jet considered is represented by the dimensionless parameter $\sqrt{(P/\rho\nu^2)}$.}, we have
+\[A = 1 + \frac{1}{2}\theta_0^2, \quad \theta_0^2 = 64\pi\nu^2\rho/3P.\]
+For large angles ($\theta \cong 1$), the velocity distribution is given by
+\[v_\theta = -(2\nu/r)\cot\frac{1}{2}\theta, \quad v_r = -2\nu/r;\tag{23.24}\]
+for small angles ($\theta \cong \theta_0$),
+\[v_\theta = -\frac{4\nu\theta}{(\theta_0^2 + \theta^2)r}, \quad v_r = \frac{8\nu\theta_0^2}{(\theta_0^2 + \theta^2)^2r}.\tag{23.25}\]
+The solution here obtained is exact for a jet regarded as emerging from a point source. If the finite dimensions of the tube mouth are taken into account, the solution becomes the first term of an expansion in powers of the ratio of these dimensions to the distance $r$ from the mouth of the tube. This is why, if we calculate from the above solution the total mass flux through a closed surface surrounding the origin, the result is zero. A non-zero total mass flux is obtained when further terms in the above-mentioned expansion are considered.\fn{See Yu. B. Rumer, \emph{Prikladnaya matematika i mekhanika} 16, 255, 1952. The submerged laminar jet with a non-zero angular momentum has been discussed by L. G. Loitsyanskiĭ (\emph{ibid.} 17, 3, 1953). The hydrodynamic equations for any steady axially symmetrical flow of an incompressible viscous fluid with the velocity decreasing as $1/r$ can be reduced to a single second-order ordinary linear differential equation; see N. A. Slezkin, \emph{Uchenye zapiski Moskovskogo gosudarstvennogo universiteta}, No. 2, 1934; \emph{Prikladnaya matematika i mekhanika} 18, 764, 1954.}
+
+\section{Oscillatory motion in a viscous fluid}
+
+When a solid body immersed in a viscous fluid oscillates, the flow thereby set up has a number of characteristic properties. In order to study these, it is convenient to begin with a simple but typical example (G. G. Stokes 1851). Let us suppose that an incompressible fluid is bounded by an infinite plane surface which executes a simple harmonic oscillation in its own plane, with frequency $\omega$. We require the resulting motion of the fluid. We take the
+% Source PDF 93
+\origpage{84}%
+solid surface as the $yz$-plane, and the fluid region as $x > 0$; the $y$-axis is taken in the direction of the oscillation. The velocity $u$ of the oscillating surface is a function of time, of the form $A \cos(\omega t + \alpha)$. It is convenient to write this as the real part of a complex quantity:
+\[u = \operatorname{re}(u_0 \e^{-\ii \omega t}),\]
+where the constant $u_0 = A\e^{-\ii \alpha}$ is in general complex, but can always be made real by a proper choice of the origin of time.
+
+So long as the calculations involve only linear operations on the velocity $u$, we may omit the sign $\operatorname{re}$ and proceed as if $u$ were complex, taking the real part of the final result. Thus we write
+\[u_y = u = u_0 \e^{-\ii \omega t}.\tag{24.1}\]
+The fluid velocity must satisfy the boundary condition $\mathbf{v} = \mathbf{u}$ for $x = 0$, i.e.~$v_x = v_z = 0$, $v_y = u$.
+
+It is evident from symmetry that all quantities will depend only on the coordinate $x$ and the time $t$. From the equation of continuity $\nabla\cdot  \mathbf{v} = 0$ we therefore have $\partial v_x / \partial x = 0$, whence $v_x = \text{constant} = \text{zero}$, from the boundary condition. Since all quantities are independent of the coordinates $y$ and $z$, and since $v_x$ is zero, it follows that $(\mathbf{v} \cdot \nabla ) \mathbf{v} = 0$ identically. The equation of motion (15.7) becomes
+\[\partial \mathbf{v} / \partial t = -(1/\rho) \nabla  p + \nu \Delta \mathbf{v}.\tag{24.2}\]
+This is a linear equation. Its $x$-component is $\partial p / \partial x = 0$, i.e.~$p = \text{constant}$.
+
+It is further evident from symmetry that the velocity $\mathbf{v}$ is everywhere in the $y$-direction. For $v_y = v$ we have by (24.2)
+\[\partial v / \partial t = \nu \partial^2 v / \partial x^2,\tag{24.3}\]
+that is, a (one-dimensional) heat conduction equation. We shall look for a solution of this equation which is periodic in $x$ and $t$, of the form
+\[v = u_0 \e^{\ii (kx - \omega t)},\]
+so that $v = u$ for $x = 0$. Substituting in (24.3), we find
+\[\ii \omega = \nu k^2, \quad k = (1+\ii )/\delta, \quad \delta = \sqrt{(2\nu/\omega)},\tag{24.4}\]
+so that the velocity is
+\[v = u_0 \e^{-x/\delta} \e^{\ii (x/\delta - \omega t)},\tag{24.5}\]
+the choice of the sign of $\sqrt{\ii }$ in (24.4) is determined by the need for the velocity to decrease into the fluid.
+
+Thus transverse waves can occur in a viscous fluid, with the velocity $v_y = v$ perpendicular to the direction of propagation. They are, however, rapidly damped as we move away from the solid surface whose motion generates the waves. The amplitude damping is exponential, the \emph{depth of penetration} being $\delta$. \fn{Over a distance $\delta$, the wave amplitude decreases by a factor of $\e$; over one wavelength, it decreases by a factor of $\e^{2\pi} \approx 540$.} This depth decreases with increasing frequency of the wave, but increases with the kinematic viscosity of the fluid.
+
+The frictional force on the solid surface is evidently in the $y$-direction. The force per unit area is
+\[\sigma_{xy} = \eta(\partial v_y / \partial x)_{x=0} = \sqrt{(\frac{1}{2}\omega\eta\rho)}(\ii-1)u.\tag{24.6}\]
+% Source PDF 94
+\origpage{85}%
+Supposing $u_0$ real and taking the real part of (24.6), we have
+\[\sigma_{xy} = -\sqrt{(\omega\eta\rho)}\,u_0\cos(\omega t + \frac{1}{4}\pi).\]
+The velocity of the oscillating surface, however, is $u = u_0 \cos \omega t$. There is therefore a phase difference between the velocity and the frictional force. \fn{For oscillations of a half-plane (parallel to its edge) there is an additional frictional force due to edge effects. The problem of the motion of a viscous fluid caused by oscillations of a half-plane, and also the more general problem of the oscillations of a wedge with any angle, can be solved by a class of solutions of the equation $\Delta f + k^2 f = 0$, used in the theory of diffraction by a wedge. We give here, for reference, only one result: the increase in the frictional force on a half-plane, arising from the edge effect, can be regarded as the result of increasing the area of the half-plane by moving the edge a distance $\frac{1}{2}\delta$, with $\delta$ as in (24.4) (L. D. Landau 1947).}
+
+It is easy to calculate also the (time) average of the energy dissipation in the above problem. This may be done by means of the general formula (16.3); in this particular case, however, it is simpler to calculate the required dissipation directly as the work done by the frictional forces. The energy dissipated per unit time per unit area of the oscillating plane is equal to the mean value of the product of the force $\sigma_{xy}$ and the velocity $u_y = u$:
+\[-\overline{\sigma_{xy}u} = \frac{1}{2}u_0^2\sqrt{(\frac{1}{2}\omega\eta\rho)}.\tag{24.7}\]
+It is proportional to the square root of the frequency of the oscillations, and to the square root of the viscosity.
+
+An explicit solution can also be given of the problem of a fluid set in motion by a plane surface moving in its plane according to any law $u = u(t)$. We shall not pause to give the corresponding calculations here, since the required solution of equation (24.3) is formally identical with that of an analogous problem in the theory of thermal conduction, which we shall discuss in \S{}52 (the solution is formula (52.15)). In particular, the frictional force on unit area of the surface is given by
+\[\sigma_{xy} = -\sqrt{\frac{\eta\rho}{\pi}} \int_{-\infty}^t \frac{\dd u(\tau)}{\dd \tau} \frac{\dd \tau}{\sqrt{(t-\tau)}};\tag{24.8}\]
+cf.~(52.14).
+
+Let us now consider the general case of an oscillating body with any shape. In the case of an oscillating plane considered above, the term $(\mathbf{v} \cdot \nabla )\mathbf{v}$ in the equation of motion of the fluid was identically zero. This does not happen, of course, for a surface with arbitrary shape. We shall assume, however, that this term is small in comparison with the other terms, so that it may be neglected. The conditions necessary for this procedure to be valid will be examined below.
+
+We shall therefore begin, as before, from the linear equation (24.2). We take the curl of both sides; the term $\nabla\times\nabla p$ vanishes identically, giving
+\[\partial(\nabla\times  \mathbf{v})/\partial t = \nu \Delta \nabla\times  \mathbf{v},\tag{24.9}\]
+i.e.~$\nabla\times\mathbf{v}$ satisfies a heat conduction equation. We have seen above, however, that such an equation gives an exponential decrease of the quantity which satisfies it. We can therefore say that the vorticity decreases towards the interior of the fluid. In other words, the motion of the fluid caused by the oscillations of the body is rotational in a certain layer round the
+% Source PDF 95
+\origpage{86}%
+body, while at larger distances it rapidly changes to potential flow. The depth of penetration of the rotational flow is of the order of $\delta$.
+
+Two important limiting cases are possible here: the quantity $\delta$ may be either large or small compared with the dimension of the oscillating body. Let $l$ be the order of magnitude of this dimension. We first consider the case $\delta \gg l$; this implies that $l^2\omega \ll \nu$. Besides this condition, we shall also suppose that the Reynolds number is small. If $a$ is the amplitude of the oscillations, the velocity of the body is of the order of $a\omega$. The Reynolds number for the flow in question is therefore $\omega al/\nu$. We thus suppose that
+\[l^2\omega \ll \nu, \quad \omega al/\nu \ll 1.\tag{24.10}\]
+This is the case of low frequencies of oscillation, which in turn means that the velocity varies only slowly with time, and therefore that we can neglect the derivative $\partial \mathbf{v} / \partial t$ in the general equation of motion $\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \nabla )\mathbf{v} = -(1/\rho)\nabla p + \nu\Delta \mathbf{v}$. The term $(\mathbf{v} \cdot \nabla )\mathbf{v}$, on the other hand, can be neglected because the Reynolds number is small.
+
+The absence of the term $\partial \mathbf{v} / \partial t$ from the equation of motion means that the flow is steady. Thus, for $\delta \gg l$, the flow can be regarded as steady at any given instant. This means that the flow at any given instant is what it would be if the body were moving uniformly with its instantaneous velocity. If, for example, we are considering the oscillations of a sphere immersed in the fluid, with a frequency satisfying the inequalities (24.10) ($l$ being now the radius of the sphere), then we can say that the drag on the sphere will be that given by Stokes' formula (20.14) for uniform motion of the sphere at small Reynolds numbers.
+
+Let us now consider the opposite case, where $l \gg \delta$. In order that the term $(\mathbf{v} \cdot \nabla )\mathbf{v}$ should again be negligible, it is necessary that the amplitude of the oscillations should be small in comparison with the dimensions of the body:
+\[l^2\omega \gg \nu, \quad a \ll l;\tag{24.11}\]
+in this case, it should be noticed, the Reynolds number need not be small. The above inequality is obtained by estimating the magnitude of $(\mathbf{v} \cdot \nabla )\mathbf{v}$. The operator $(\mathbf{v} \cdot \nabla )$ denotes differentiation in the direction of the velocity. Near the surface of the body, however, the velocity is nearly tangential. In the tangential direction the velocity changes appreciably only over distances of the order of the dimension of the body. Hence
+\[(\mathbf{v} \cdot \nabla )\mathbf{v} \sim v^2/l \sim a^2\omega^2/l,\]
+since the velocity itself is of the order of $a\omega$. The derivative $\partial \mathbf{v} / \partial t$, however, is of the order of $v\omega \sim a\omega^2$. Comparing these, we see that
+\[(\mathbf{v} \cdot \nabla )\mathbf{v} \ll \partial \mathbf{v} / \partial t\]
+if $a \ll l$. The terms $\partial \mathbf{v} / \partial t$ and $\nu\Delta \mathbf{v}$ are then easily seen to be of the same order.
+
+We may now discuss the nature of the flow round an oscillating body when the conditions (24.11) hold. In a thin layer near the surface of the body the flow is rotational, but in the rest of the fluid we have potential flow. \fn{For oscillations of a plane surface not only $\nabla\times \mathbf{v}$ but also $\mathbf{v}$ itself decreases exponentially with characteristic distance $\delta$. This is because the oscillating plane does not displace the fluid, and therefore the fluid remote from it remains at rest. For oscillations of bodies with other shapes the fluid is displaced, and therefore executes a motion where the velocity decreases appreciably only over distances of the order of the dimension of the body.} Hence the flow everywhere except in the layer adjoining the body is given by the equations
+\[\nabla\times \mathbf{v} = 0, \quad \nabla\cdot \mathbf{v} = 0.\tag{24.12}\]
+% Source PDF 96
+\origpage{87}%
+Hence it follows that $\Delta \mathbf{v} = 0$, and the Navier--Stokes equation reduces to Euler's equation. The flow is therefore ideal everywhere except in the surface layer. Since this layer is thin, in solving equations (24.12) to determine the flow of the rest of the fluid we should take as boundary conditions those which must be satisfied at the surface of the body, i.e.~that the fluid velocity be equal to that of the body. The solutions of the equations of motion for an ideal fluid cannot satisfy these conditions, however. We can require only the fulfilment of the corresponding condition for the fluid velocity component normal to the surface.
+
+Although equations (24.12) are inapplicable in the surface layer of fluid, the velocity distribution obtained by solving them satisfies the necessary boundary condition for the normal velocity component, and the actual variation of this component near the surface therefore has no significant properties. The tangential component would be found, by solving the equations (24.12), to have some value different from the corresponding velocity component of the body, whereas these velocity components should be equal also. Hence the tangential velocity component must change rapidly in the surface layer. The nature of this variation is easily determined. Let us consider any portion of the surface of the body, with dimension large compared with $\delta$, but small compared with the dimension of the body. Such a portion may be regarded as approximately plane, and therefore we can use the results obtained above for a plane surface. Let the $x$-axis be directed along the normal to the portion considered, and the $y$-axis parallel to the tangential velocity component of the surface there. We denote by $v_y$ the tangential component of the fluid velocity relative to the body; $v_y$ must vanish on the surface. Lastly, let $v_0 \e^{-\ii \omega t}$ be the value of $v_y$ found by solving equations (24.12). From the results obtained at the beginning of this section, we can say that in the surface layer the quantity $v_y$ will fall off towards the surface according to the law \fn{The velocity distribution (24.13) is written in a frame where the solid body is at rest ($v_y = 0$ when $x = 0$). Hence $v_0$ must be taken as the solution of the problem of potential flow past a body at rest.}
+\[v_y = v_0 \e^{-\ii \omega t} [1 - \e^{-(1-\ii )x\sqrt{(\omega/2\nu)}}].\tag{24.13}\]
+Finally, the total amount of energy dissipated in unit time will be given by the integral
+\[\overline{\dot E}_{\text{kin}} = -\frac{1}{2} \sqrt{(\frac{1}{2} \omega \eta \rho)} \oint |v_0|^2 \dd f\tag{24.14}\]
+taken over the surface of the oscillating body.
+
+In the Problems at the end of this section we calculate the drag on various bodies oscillating in a viscous fluid. Here we shall make the following general remark regarding these forces. Writing the velocity of the body in the complex form $u = u_0 \e^{-\ii \omega t}$, we obtain a drag $F$ proportional to the velocity $u$, and also complex: $F = \beta u$, where $\beta = \beta_1 + \ii \beta_2$ is a complex constant. This expression can be written as the sum of two terms with real coefficients:
+\[F = (\beta_1 + \ii \beta_2)u = \beta_1 u - \beta_2 \dot{u}/\omega,\tag{24.15}\]
+one proportional to the velocity $u$ and the other to the acceleration $\dot{u}$.
+
+The (time) average of the energy dissipation is given by the mean product of the drag and the velocity, where of course we must first take the real parts of the expressions given above, i.e.~$u = \frac{1}{2}(u_0 \e^{-\ii \omega t} + u_0^* \e^{\ii \omega t})$, $F = \frac{1}{2}(u_0 \beta \e^{-\ii \omega t} + u_0^* \beta^* \e^{\ii \omega t})$. Noticing that the mean values of $\e^{\pm 2\ii \omega t}$ are zero, we have
+\[\overline{\dot E}_{\text{kin}} = \overline{Fu} = \frac{1}{4}(\beta + \beta^*)|u_0|^2 = \frac{1}{2}\beta_1|u_0|^2.\tag{24.16}\]
+% Source PDF 97
+\origpage{88}%
+Thus we see that the energy dissipation arises only from the real part of $\beta$; the corresponding part of the drag (24.15), proportional to the velocity, may be called the \emph{dissipative part}. The other part of the drag, proportional to the acceleration and determined by the imaginary part of $\beta$, does not involve the dissipation of energy and may be called the \emph{inertial part}.
+
+Similar considerations hold for the moment of the forces on a body executing rotary oscillations in a viscous fluid.
+
+\problems
+
+\problem Determine the frictional force on each of two parallel solid planes, between which is a layer of viscous fluid, when one of the planes oscillates in its own plane.
+
+\solution We seek a solution of equation (24.3) in the form \fn{In all the Problems to this section $k$ and $\delta$ are defined as in (24.4).}
+\[v = (A \sin kx + B \cos kx) \e^{-\ii \omega t},\]
+and determine $A$ and $B$ from the conditions $v = u = u_0 \e^{-\ii \omega t}$ for $x = 0$ and $v = 0$ for $x = h$, where $h$ is the distance between the planes. The result is
+\[v = u \frac{\sin k(h-x)}{\sin kh},\]
+The frictional force per unit area on the moving plane is
+\[P_{1y} = \eta(\partial v / \partial x)_{x=0} = -\eta k u \cot kh,\]
+while that on the fixed plane is
+\[P_{2y} = -\eta(\partial v / \partial x)_{x=h} = \eta k u \operatorname{cosec} kh,\]
+the real parts of all quantities being understood.
+
+\problem Determine the frictional force on an oscillating plane covered by a layer of fluid with thickness $h$, the upper surface being free.
+
+\solution The boundary condition at the solid plane is $v = u$ for $x = 0$, and that at the free surface is $\sigma_{xy} = \eta \partial v / \partial x = 0$ for $x = h$. We find the velocity
+\[v = u \frac{\cos k(h-x)}{\cos kh}.\]
+The frictional force is
+\[P_y = \eta(\partial v / \partial x)_{x=0} = \eta k u \tan kh.\]
+\problem A plane disk with large radius $R$ executes rotary oscillations with small amplitude about its axis, the angle of rotation being $\theta = \theta_0 \cos \omega t$, where $\theta_0 \ll 1$. Determine the moment of the frictional forces acting on the disk.
+
+\solution For oscillations with small amplitude the term $(\mathbf{v}\cdot\nabla)\mathbf{v}$ in the equation of motion is always small compared with $\partial\mathbf{v} / \partial t$, whatever the frequency $\omega$. If $R \gg \delta$, the disk may be regarded as infinite in determining the velocity distribution. We take cylindrical polar coordinates, with the $z$-axis along the axis of rotation, and seek a solution such that $v_r = v_z = 0$, $v_\phi = v = r\Omega(z, t)$. For the angular velocity $\Omega(z, t)$ of the fluid we obtain the equation
+\[\partial\Omega/\partial t = \nu\partial^2\Omega/\partial z^2.\]
+The solution of this equation which is $-\omega\theta_0 \sin \omega t$ for $z = 0$ and zero for $z = \infty$ is
+\[\Omega = -\omega\theta_0 \e^{-z/\delta} \sin(\omega t - z/\delta).\]
+
+% Source PDF 98
+\origpage{89}%
+The moment of the frictional forces on both sides of the disk is
+\[M = 2 \int_0^R r \cdot 2\pi r \eta (\partial v / \partial z)_{z=0}\, \dd r = \omega \theta_0 \pi \sqrt{(\omega \rho \eta)} R^4 \cos(\omega t - \frac{1}{4}\pi).\]
+\problem Determine the flow between two parallel planes when there is a pressure gradient which varies harmonically with time.
+
+\solution We take the $xz$-plane half-way between the two planes, with the $x$-axis parallel to the pressure gradient, which we write in the form
+\[-(1/\rho) \partial p / \partial x = a \e^{-\ii \omega t}.\]
+The velocity is everywhere in the $x$-direction, and is determined by the equation
+\[\partial v / \partial t = a \e^{-\ii \omega t} + \nu \partial^2 v / \partial y^2.\]
+The solution of this equation which satisfies the conditions $v = 0$ for $y = \pm \frac{1}{2}h$ is
+\[v = \frac{\ii a}{\omega} \e^{-\ii \omega t} \left[ 1 - \frac{\cos ky}{\cos \frac{1}{2}kh} \right].\]
+The mean value of the velocity over a cross-section is
+\[\bar{v} = \frac{\ii a}{\omega} \e^{-\ii \omega t} \left( 1 - \frac{2}{kh} \tan \frac{1}{2}kh \right).\]
+For $h/\delta \ll 1$ this becomes
+\[\bar{v} \cong a \e^{-\ii \omega t} h^2 / 12\nu,\]
+in agreement with (17.5), while for $h/\delta \gg 1$ we have
+\[\bar{v} \cong (\ii a/\omega) \e^{-\ii \omega t},\]
+in accordance with the fact that in this case the velocity must be almost constant over the cross-section, varying only in a thin surface layer.
+
+\problem Determine the drag on a sphere with radius $R$ which executes translatory oscillations in a fluid.
+
+\solution We write the velocity of the sphere in the form $\mathbf{u} = \mathbf{u}_0 \e^{-\ii \omega t}$. As in \S{}20, we seek the fluid velocity in the form $\mathbf{v} = \e^{-\ii \omega t} \nabla\times\nabla\times(f\mathbf{u}_0)$, where $f$ is a function of $r$ only (the origin is taken at the instantaneous position of the centre of the sphere). Substituting in (24.9) and effecting transformations similar to those in \S{}20, we obtain the equation
+\[\Delta^2 f + (\ii \omega/\nu) \Delta f = 0\]
+(instead of the equation $\Delta^2 f = 0$ in \S{}20). Hence we have
+\[\Delta f = \text{constant} \times \e^{\ii kr}/r,\]
+the solution being chosen which decreases exponentially with $r$. Integrating, we have
+\[\dd f/\dd r = [a \e^{\ii kr} (r - 1/\ii k) + b]/r^2;\tag{1}\]
+the function $f$ itself is not needed, since only the derivatives $f'$ and $f''$ appear in the velocity. The constants $a$ and $b$ are determined from the condition that $\mathbf{v} = \mathbf{u}$ for $r = R$, and are found to be
+\[a = -\frac{3R}{2\ii k} \e^{-\ii kR}, \quad b = -\frac{1}{2} R^3 \left( 1 - \frac{3}{\ii kR} - \frac{3}{k^2 R^2} \right).\tag{2}\]
+It may be pointed out that, at high frequencies ($R \gg \delta$), $a \rightarrow 0$ and $b \rightarrow -\frac{1}{2} R^3$, the values for potential flow obtained in \S{}10, Problem 2; this is in accordance with what was said in \S{}24.
+
+The drag is calculated from formula (20.13), in which the integration is over the surface of the sphere. The result is
+\[F = 6\pi\eta R \left( 1 + \frac{R}{\delta} \right) u + 3\pi R^2 \sqrt{(2\eta\rho/\omega)} \left( 1 + \frac{2R}{9\delta} \right) \frac{\dd u}{\dd t}.\tag{3}\]
+For $\omega = 0$ this becomes Stokes' formula, while for large frequencies we have
+\[F = \frac{2}{3}\pi\rho R^3 \frac{\dd u}{\dd t} + 3\pi R^2 \sqrt{(2\eta\rho\omega)}u.\]
+
+% Source PDF 99
+\origpage{90}%
+The first term in this expression corresponds to the inertial force in potential flow past a sphere (see \S{}11, Problem 1), while the second gives the limit of the dissipative force. This second term could also have been found by calculating the energy dissipation according to (24.14); see Problem 6.
+
+\problem Find the expression, in the limit of high frequencies ($\delta \ll R$), for the dissipative drag on an infinite cylinder with radius $R$ oscillating at right angles to its axis.
+
+\solution The velocity distribution round a cylinder at rest in a transverse flow is
+\[\mathbf{v} = (R^2/r^2) [2\mathbf{n}(\mathbf{u} \cdot \mathbf{n}) - \mathbf{u}] - \mathbf{u};\]
+see \S{}10, Problem 3. From this, we find as the tangential velocity at the surface of the cylinder
+\[v_0 = -2u \sin \phi,\]
+where $r$ and $\phi$ are polar coordinates in the transverse plane, with $\phi$ measured from the direction of $\mathbf{u}$. From (24.14) we find the energy dissipated per unit length of the cylinder:
+\[\overline{\dot E}_{\text{kin}} = \pi u^2 R \sqrt{(2\eta\rho\omega)}.\]
+Comparison with (24.15) and (24.16) gives the result
+\[F_{\text{\dd is}} = 2\pi u R \sqrt{(2\eta\rho\omega)}.\]
+\problem Determine the drag on a sphere moving in an arbitrary manner, the velocity being given by a function $u(t)$.
+
+\solution We represent $u(t)$ as a Fourier integral:
+\[u(t) = \frac{1}{2\pi} \int_{-\infty}^{\infty} u_{\omega} \e^{-\ii \omega t} \dd \omega, \quad u_{\omega} = \int_{-\infty}^{\infty} u(\tau) \e^{\ii \omega \tau} \dd \tau.\]
+Since the equations are linear, the total drag may be written as the integral of the drag forces for velocities which are the separate Fourier components $u_{\omega} \e^{-\ii \omega t}$; these forces are given by (3) of Problem 5, and are
+\[\pi \rho R^3 u_{\omega} \e^{-\ii \omega t} \left\{ \frac{6\nu}{R^2} - \frac{2\ii \omega}{3} + \frac{3\sqrt{(2\nu)}}{R} (1-\ii )\sqrt{\omega} \right\}.\]
+Noticing that $(\dd u/\dd t)_{\omega} = -\ii \omega u_{\omega}$, we can rewrite this as
+\[\pi \rho R^3 \e^{-\ii \omega t} \left\{ \frac{6\nu}{R^2} u_{\omega} + \frac{2}{3} (\dot{u})_{\omega} + \frac{3\sqrt{(2\nu)}}{R} (\dot{u})_{\omega} \frac{1+\ii }{\sqrt{\omega}} \right\}.\]
+On integration over $\omega/2\pi$, the first and second terms give respectively $u(t)$ and $\dot{u}(t)$. To integrate the third term, we notice first of all that for negative $\omega$ this term must be written in the complex conjugate form, $(1+\ii )\sqrt{\omega}$ being replaced by $(1-\ii )/\sqrt{|\omega|}$; this is because formula (3) of Problem 5 was derived for a velocity $u = u_0 \e^{-\ii \omega t}$ with $\omega > 0$, and for a velocity $u_0 \e^{\ii \omega t}$ we should obtain the complex conjugate. Instead of an integral over $\omega$ from $-\infty$ to $+\infty$, we can therefore take twice the real part of the integral from 0 to $\infty$. We write
+\[\begin{aligned} &\frac{1}{\pi} \operatorname{re} \left\{ (1+\ii ) \int_0^{\infty} \frac{(\dot{u})_{\omega} \e^{-\ii \omega t}}{\sqrt{\omega}} \dd \omega \right\} \\ &= \frac{1}{\pi} \operatorname{re} \left\{ (1+\ii ) \int_{-\infty}^{\infty} \int_0^{\infty} \frac{\dot{u}(\tau) \e^{\ii \omega(\tau-t)}}{\sqrt{\omega}} \dd \omega \dd \tau \right\} \\ &= \frac{1}{\pi} \operatorname{re} \left\{ (1+\ii ) \int_{-\infty}^t \int_0^{\infty} \frac{\dot{u}(\tau) \e^{-\ii \omega(t-\tau)}}{\sqrt{\omega}} \dd \omega \dd \tau \right.\\ &\qquad\left. + (1+\ii ) \int_t^{\infty} \int_0^{\infty} \frac{\dot{u}(\tau) \e^{\ii \omega(\tau-t)}}{\sqrt{\omega}} \dd \omega \dd \tau \right\} \\ &= \sqrt{\frac{2}{\pi}} \operatorname{re} \left\{ \int_{-\infty}^t \frac{\dot{u}(\tau)}{\sqrt{(t-\tau)}} \dd \tau + \ii  \int_t^{\infty} \frac{\dot{u}(\tau)}{\sqrt{(\tau-t)}} \dd \tau \right\} \\ &= \sqrt{\frac{2}{\pi}} \int_{-\infty}^t \frac{\dot{u}(\tau)}{\sqrt{(t-\tau)}} \dd \tau. \end{aligned}\]
+% Source PDF 100
+\origpage{91}%
+Thus we have finally for the drag
+\[F = 2\pi\rho R^3 \left\{ \frac{1}{3} \frac{\dd u}{\dd t} + \frac{3\nu u}{R^2} + \frac{3}{R} \sqrt{\frac{\nu }{\pi}} \int_{-\infty}^t \frac{\dd u}{\dd \tau} \frac{\dd \tau}{\sqrt{(t-\tau)}} \right\}.\tag{4}\]
+\problem Determine the drag on a sphere which at time $t = 0$ begins to move with a uniform acceleration, $u = \alpha t$.
+
+\solution Putting, in formula (4) of Problem 7, $u = 0$ for $t < 0$ and $u = \alpha t$ for $t > 0$ we have for $t > 0$
+\[F = 2\pi\rho R^3 \alpha \left[ \frac{1}{3} + \frac{3\nu t}{R^2} + \frac{6}{R} \sqrt{\frac{t\nu }{\pi}} \right].\]
+\problem The same as Problem 8, but for a sphere brought instantaneously into uniform motion.
+
+\solution We have $u = 0$ for $t < 0$ and $u = u_0$ for $t > 0$. The derivative $\dd u/\dd t$ is zero except at the instant $t = 0$, when it is infinite, but the time integral of $\dd u/\dd t$ is finite, and equals $u_0$. As a result, we have for all $t > 0$
+\[F = 6\pi\rho \nu  R u_0 \left[ 1 + \frac{R}{\sqrt{(\pi \nu  t)}} \right] + \frac{2}{3}\pi\rho R^3 u_0 \delta(t),\]
+where $\delta(t)$ is the delta function. For $t \rightarrow \infty$ this expression tends asymptotically to the value given by Stokes' formula. The impulsive drag on the sphere at $t = 0$ is obtained by integrating the last term and is $\frac{2}{3}\pi\rho R^3 u_0$.
+
+\problem Determine the moment of the forces on a sphere executing rotary oscillations about a diameter in a viscous fluid.
+
+\solution For the same reasons as in \S{}20, Problem 1, the pressure-gradient term can be omitted from the equation of motion, so that we have $\partial \mathbf{v} / \partial t = \nu\Delta \mathbf{v}$. We seek a solution in the form $\mathbf{v} = \nabla\times  f \bm{\Omega}_0 \e^{-\ii \omega t}$, where $\bm{\Omega} = \bm{\Omega}_0 \e^{-\ii \omega t}$ is the angular velocity of rotation of the sphere. We then obtain for $f$, instead of the equation $\Delta f = \text{constant}$,
+\[\Delta f + k^2 f = \text{constant}.\]
+Omitting an unimportant constant term in the solution of this equation, we find $f = a \e^{\ii kr}/r$, taking the solution which vanishes at infinity. The constant $a$ is determined from the boundary condition that $\mathbf{v} = \bm{\Omega} \times \mathbf{r}$ at the surface of the sphere. The result is
+\[f = \frac{R^3}{r(1-\ii kR)} \e^{\ii k(r-R)}, \quad \mathbf{v} = (\bm{\Omega} \times \mathbf{r}) \left( \frac{R}{r} \right)^3 \frac{1-\ii kr}{1-\ii kR} \e^{\ii k(r-R)},\]
+where $R$ is the radius of the sphere. A calculation like that in \S{}20, Problem 1, gives the following expression for the moment of the forces exerted on the sphere by the fluid:
+\[M = -\frac{8\pi}{3} \eta R^3 \bm{\Omega} \frac{3+6R/\delta+6(R/\delta)^2+2(R/\delta)^3-2\ii (R/\delta)^2(1+R/\delta)}{1+2R/\delta+2(R/\delta)^2}.\]
+For $\omega \rightarrow 0$ (i.e.~$\delta \rightarrow \infty$), we obtain $M = -8\pi\eta R^3 \bm{\Omega}$, corresponding to uniform rotation of the sphere (see \S{}20, Problem 1). In the opposite limiting case $R/\delta \gg 1$, we find
+\[M = \frac{4\sqrt{2}}{3} \pi R^4 \sqrt{(\eta\rho\omega)}(\ii -1)\bm{\Omega}.\]
+This expression can also be obtained directly: for $\delta \ll R$ each element of the surface of the sphere may be regarded as plane, and the frictional force acting on it is found by substituting $u = \Omega R \sin \theta$ in formula (24.6).
+
+\problem Determine the moment of the forces on a hollow sphere filled with viscous fluid and executing rotary oscillations about a diameter.
+
+\solution We seek the velocity in the same form as in Problem 10. For $f$ we take the solution $(a/r) \sin kr$, which is finite everywhere within the sphere, including the centre. Determining $a$ from the boundary condition, we have
+\[\mathbf{v} = (\bm{\Omega} \times \mathbf{r}) \left( \frac{R}{r} \right)^3 \frac{kr \cos kr - \sin kr}{kR \cos kR - \sin kR}.\]
+
+% Source PDF 101
+\origpage{92}%
+A calculation of the moment of the frictional forces gives the expression
+\[M = \frac{8}{3} \pi \eta R^3 \bm{\Omega} \frac{k^2 R^2 \sin kR + 3kR \cos kR - 3 \sin kR}{kR \cos kR - \sin kR}.\]
+The limiting value for $R/\delta \gg 1$ is of course the same as in the preceding problem. If $R/\delta \ll 1$ we have
+\[M = \frac{8}{15} \pi \rho \omega R^5 \bm{\Omega} \left( \ii - \frac{R^2 \omega}{35\nu} \right).\]
+The first term corresponds to the inertial forces occurring in the rigid rotation of the whole fluid.
+
+\section{Damping of gravity waves}
+
+Arguments similar to those given above can be advanced concerning the velocity distribution near the free surface of a fluid. Let us consider oscillatory motion occurring near the surface (for example, gravity waves). We suppose that the conditions (24.11) hold, the dimension $l$ being now replaced by the wavelength $\lambda$:
+\[\lambda^2 \omega \gg \nu, \quad a \ll \lambda;\tag{25.1}\]
+$a$ is the amplitude of the wave, and $\omega$ its frequency. Then we can say that the flow is rotational only in a thin surface layer, while throughout the rest of the fluid we have potential flow, just as we should for an ideal fluid.
+
+The motion of a viscous fluid must satisfy the boundary conditions (15.16) at the free surface; these require that certain combinations of the space derivatives of the velocity should vanish. The flow obtained by solving the equations of ideal-fluid dynamics does not satisfy these conditions, however. As in the discussion of $v_y$ in the previous section, we may conclude that the corresponding velocity derivatives decrease rapidly in a thin surface layer. It is important to notice that this does not imply a large velocity gradient as it does near a solid surface.
+
+Let us calculate the energy dissipation in a gravity wave. Here we must consider the dissipation, not of the kinetic energy alone, but of the mechanical energy $E_{\text{mech}}$, which includes both the kinetic energy and the potential energy in the gravitational field. It is clear, however, that the presence or absence of a gravitational field cannot affect the energy dissipation due to processes of internal friction in the fluid. Hence $\dot{E}_{\text{mech}}$ is given by the same formula (16.3):
+\[\dot{E}_{\text{mech}} = -\frac{1}{2} \eta \int \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2 \dd V.\]
+In calculating this integral for a gravity wave, it is to be noticed that, since the volume of the surface region of rotational flow is small, while the velocity gradient there is not large, the existence of this region may be ignored, unlike what was possible for oscillations of a solid surface. In other words, the integration is to be taken over the whole volume of fluid, which, as we have seen, moves as if it were an ideal fluid.
+
+The flow in a gravity wave for an ideal fluid, however, has already been determined in \S{}12. Since we have potential flow,
+\[\partial v_i / \partial x_k = \partial^2 \phi / \partial x_k \partial x_i = \partial v_k / \partial x_i,\]
+so that
+\[\dot{E}_{\text{mech}} = -2\eta \int \left( \frac{\partial^2 \phi}{\partial x_i \partial x_k} \right)^2 \dd V.\]
+
+% Source PDF 102
+\origpage{93}%
+The potential $\phi$ has the form
+\[\phi = \phi_0 \cos(kx - \omega t + \alpha)\e^{kz}.\]
+We are interested, of course, not in the instantaneous value of the energy dissipation, but in its mean value with respect to time. Noticing that the mean values of the squared sine and cosine are the same, we find
+\[\overline{\dot E}_{\text{mech}} = -8\eta k^4 \int \overline{\phi^2} \dd V.\tag{25.2}\]
+The energy $E_{\text{mech}}$ itself may be calculated for a gravity wave by using a theorem of mechanics that, in any system executing small oscillations (with small amplitude, that is), the mean kinetic and potential energies are equal. We can therefore write $\bar{E}_{\text{mech}}$ simply as twice the kinetic energy:
+\[\bar{E}_{\text{mech}} = \rho \int \overline{v^2} \dd V = \rho \int \overline{(\partial \phi / \partial x_i)^2} \dd V,\]
+whence
+\[\bar{E}_{\text{mech}} = 2\rho k^2 \int \overline{\phi^2} \dd V.\tag{25.3}\]
+The damping of the waves is conveniently characterized by the \emph{damping coefficient} $\gamma$, defined as
+\[\gamma = |\overline{\dot E}_{\text{mech}}| / 2\bar{E}_{\text{mech}}.\tag{25.4}\]
+In the course of time, the energy of the wave decreases according to the law $\bar{E}_{\text{mech}} = \text{constant} \times \e^{-2\gamma t}$; since the energy is proportional to the square of the amplitude, the latter decreases with time as $\e^{-\gamma t}$.
+
+Using (25.2), (25.3), we find
+\[\gamma = 2\nu k^2.\tag{25.5}\]
+Substituting here (12.7), we obtain the damping coefficient for gravity waves in the form
+\[\gamma = 2\nu \omega^4/g^2.\tag{25.6}\]
+\problems
+
+\problem Determine the damping coefficient for long gravity waves propagated in a channel with constant cross-section; the frequency is supposed so large that $\sqrt{(\nu/\omega)}$ is small compared with the depth of the fluid in the channel and the width of the channel.
+
+\solution The principal dissipation of energy occurs in the surface layer of fluid, where the velocity changes from zero at the boundary to the value $v = v_0 \e^{-\ii\omega t}$ which it has in the wave. The mean energy dissipation per unit length of the channel is by (24.14) $l|v_0|^2\sqrt{\eta\rho\omega/8}$, where $l$ is the perimeter of the part of the channel cross-section occupied by the fluid. The mean energy of the fluid (again per unit length) is $S\rho \overline{v^2} = \frac{1}{2}S\rho|v_0|^2$, where $S$ is the cross-sectional area of the fluid in the channel. The damping coefficient is $\gamma = l\sqrt{(\nu\omega/8S^2)}$. For a channel with rectangular section, therefore,
+\[\gamma = \frac{2h+a}{2\sqrt{2ah}} \sqrt{(\nu\omega)},\]
+where $a$ is the width and $h$ the depth of the fluid.
+
+\problem Determine the flow in a gravity wave on a very viscous fluid ($\nu \gtrsim \omega \lambda^2$).
+
+% Source PDF 103
+\origpage{94}%
+\solution The calculation of the damping coefficient as shown above is valid only when this coefficient is small ($\gamma \ll \omega$), so that the motion may be regarded as that of an ideal fluid to a first approximation. For arbitrary viscosity we seek a solution of the equations of motion
+\[\begin{aligned}\frac{\partial v_x}{\partial t} &= \nu \left( \frac{\partial^2 v_x}{\partial x^2} + \frac{\partial^2 v_x}{\partial z^2} \right) - \frac{1}{\rho} \frac{\partial p}{\partial x}, \\ \frac{\partial v_z}{\partial t} &= \nu \left( \frac{\partial^2 v_z}{\partial x^2} + \frac{\partial^2 v_z}{\partial z^2} \right) - \frac{1}{\rho} \frac{\partial p}{\partial z} - g, \\ \frac{\partial v_x}{\partial x} + \frac{\partial v_z}{\partial z} &= 0\end{aligned}\]
+which depends on $t$ and $x$ as $\e^{-\ii \omega t + \ii kx}$, and diminishes in the interior of the fluid ($z > 0$). We find
+\[\begin{aligned}v_x &= \e^{-\ii \omega t + \ii kx} (A\e^{kz} + B\e^{mz}), & v_z &= \e^{-\ii \omega t + \ii kx} \left( -\ii A\e^{kz} - \frac{\ii k}{m} B\e^{mz} \right), \\ p/\rho &= \e^{-\ii \omega t + \ii kx} \omega A\e^{kz}/k - gz, & \text{where } m &= \sqrt{(k^2 - \ii \omega/\nu)}.\end{aligned}\]
+The boundary conditions at the fluid surface are
+\[\sigma_{zz} = -p + 2\eta \partial v_z / \partial z = 0, \quad \sigma_{xz} = \eta \left( \frac{\partial v_x}{\partial z} + \frac{\partial v_z}{\partial x} \right) = 0 \text{ for } z = \zeta.\]
+In the second condition we can immediately put $z = 0$ instead of $z = \zeta$. The first condition, however, should be differentiated with respect to $t$, after which we replace $g\partial\zeta/\partial t$ by $gv_z$ and then put $z = 0$. The condition that the resulting two homogeneous equations for $A$ and $B$ be compatible gives
+\[\left( 2 - \frac{\ii \omega}{\nu k^2} \right)^2 + \frac{g}{\nu^2 k^3} = 4 \sqrt{\left( 1 - \frac{\ii \omega}{\nu k^2} \right)}.\tag{1}\]
+This equation gives $\omega$ as a function of the wave number $k$; $\omega$ is complex, its real part giving the frequency of the oscillations and its imaginary part the damping coefficient. The solutions of equation (1) that have a physical meaning are those whose imaginary parts are negative (corresponding to damping of the wave); only two roots of (1) meet this requirement. If $\nu k^2 \ll \sqrt{(gk)}$ (the condition (25.1)), then the damping coefficient is small, and (1) gives approximately $\omega = \pm \sqrt{gk}-2\ii\nu k^2$, a result which we already know. In the opposite limiting case $\nu k^2 \gg \sqrt{(gk)}$, equation (1) has two purely imaginary roots, corresponding to damped aperiodic flow. One root is $\omega = -\ii g/2\nu k$, while the other is much larger (of order $\nu k^2$), and therefore of no interest, since the corresponding motion is strongly damped.

@@ -1,0 +1,66 @@
+<div data-bbox="125 68 160 84" data-label="Page-Header">394</div>
+<div data-bbox="381 68 612 84" data-label="Page-Header">One-dimensional Gas Flow</div>
+<div data-bbox="826 68 876 84" data-label="Page-Header">§104</div>
+<div data-bbox="125 96 263 110" data-label="Text">
+<p>integrating, we find</p>
+</div>
+<div data-bbox="347 112 651 144" data-label="Equation-Block">
+<math display="block">x = -\frac{2}{\gamma-1} c_0 t + \frac{\gamma+1}{\gamma-1} c_0 t_0 \left(\frac{t}{t_0}\right)^{(3-\gamma)/(\gamma+1)},</math>
+</div>
+<div data-bbox="125 149 879 188" data-label="Text">
+<p>where the constant of integration has been chosen so that the characteristic <math>C_-</math> passes through the point <math>x = c_0 t_0</math>, <math>t = t_0</math> on the characteristic <math>C_+</math> (<math>x = c_0 t</math>) which is the boundary between the simple wave and the region at rest.</p>
+</div>
+<div data-bbox="142 187 554 201" data-label="Text">
+<p>The "streamlines" in the <math>xt</math>-plane are given by the equation</p>
+</div>
+<div data-bbox="407 205 589 235" data-label="Equation-Block">
+<math display="block">\frac{dx}{dt} = v = \frac{2}{\gamma+1} \left(\frac{x}{t} - c_0\right),</math>
+</div>
+<div data-bbox="125 241 356 256" data-label="Text">
+<p>whence, for the characteristic <math>C_0</math>,</p>
+</div>
+<div data-bbox="358 259 640 290" data-label="Equation-Block">
+<math display="block">x = -\frac{2}{\gamma-1} c_0 t + \frac{\gamma+1}{\gamma-1} c_0 t_0 \left(\frac{t}{t_0}\right)^{2/(\gamma+1)}.</math>
+</div>
+<div data-bbox="128 313 355 330" data-label="Section-Header">
+<h4>§104. Riemann invariants</h4>
+</div>
+<div data-bbox="126 338 879 388" data-label="Text">
+<p>An arbitrary small disturbance is in general propagated along all three characteristics <math>(C_+, C_-, C_0)</math> leaving a given point in the <math>xt</math>-plane. However, an arbitrary disturbance can be separated into parts each of which is propagated along only one characteristic.</p>
+</div>
+<div data-bbox="126 388 879 420" data-label="Text">
+<p>Let us first consider isentropic gas flow. We write the equation of continuity and Euler's equation in the form</p>
+</div>
+<div data-bbox="396 429 601 506" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial p}{\partial t} + v \frac{\partial p}{\partial x} + \rho c^2 \frac{\partial v}{\partial x} &amp;= 0, \\ \frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} &amp;= 0; \end{aligned}</math>
+</div>
+<div data-bbox="125 516 879 549" data-label="Text">
+<p>in the equation of continuity we have replaced the derivatives of the density by those of the pressure, using the formulae</p>
+</div>
+<div data-bbox="321 556 677 592" data-label="Equation-Block">
+<math display="block">\frac{\partial \rho}{\partial t} = \left(\frac{\partial \rho}{\partial p}\right)_s \frac{\partial p}{\partial t} = \frac{1}{c^2} \frac{\partial p}{\partial t}, \quad \frac{\partial \rho}{\partial x} = \frac{1}{c^2} \frac{\partial p}{\partial x}.</math>
+</div>
+<div data-bbox="125 600 773 617" data-label="Text">
+<p>Dividing the first equation by <math>\pm \rho c</math> and adding it to the second, we obtain</p>
+</div>
+<div data-bbox="335 623 879 660" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} \pm \frac{1}{\rho c} \frac{\partial p}{\partial t} + \left(\frac{\partial v}{\partial x} \pm \frac{1}{\rho c} \frac{\partial p}{\partial x}\right) (v \pm c) = 0. \quad (104.1)</math>
+</div>
+<div data-bbox="126 668 527 684" data-label="Text">
+<p>We now introduce as new unknown functions</p>
+</div>
+<div data-bbox="323 691 879 728" data-label="Equation-Block">
+<math display="block">J_+ = v + \int dp/\rho c, \quad J_- = v - \int dp/\rho c, \quad (104.2)</math>
+</div>
+<div data-bbox="125 735 879 784" data-label="Text">
+<p>which are called <i>Riemann invariants</i>. It should be remembered that, in isentropic flow, <math>\rho</math> and <math>c</math> are definite functions of <math>p</math>, and the integrals on the right-hand sides are therefore definite functions. For a polytropic gas</p>
+</div>
+<div data-bbox="310 791 879 808" data-label="Equation-Block">
+<math display="block">J_+ = v + 2c/(\gamma-1), \quad J_- = v - 2c/(\gamma-1). \quad (104.3)</math>
+</div>
+<div data-bbox="125 815 771 833" data-label="Text">
+<p>In terms of these quantities, the equations of motion take the simple form</p>
+</div>
+<div data-bbox="265 839 879 875" data-label="Equation-Block">
+<math display="block">\left[ \frac{\partial}{\partial t} + (v+c) \frac{\partial}{\partial x} \right] J_+ = 0, \quad \left[ \frac{\partial}{\partial t} + (v-c) \frac{\partial}{\partial x} \right] J_- = 0. \quad (104.4)</math>
+</div>

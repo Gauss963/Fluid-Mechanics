@@ -1,0 +1,39 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">62</div>
+<div data-bbox="435 67 561 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="834 67 875 84" data-label="Page-Header">§20</div>
+<div data-bbox="125 93 879 158" data-label="Text">
+<p>To find the velocity distribution at large distances from the body, we have to include the term <math>(\mathbf{v} \cdot \mathbf{grad})\mathbf{v}</math> omitted from (20.1). Since at these distances <math>\mathbf{v}</math> is almost the same as <math>\mathbf{u}</math>, we can approximately replace <math>\mathbf{v} \cdot \mathbf{grad}</math> by <math>\mathbf{u} \cdot \mathbf{grad}</math>. We then find for the velocity at large distances the linear equation</p>
+</div>
+<div data-bbox="354 166 879 183" data-label="Equation-Block">
+<math display="block">(\mathbf{u} \cdot \mathbf{grad})\mathbf{v} = -(1/\rho) \mathbf{grad} p + v\Delta\mathbf{v} \quad (20.17)</math>
+</div>
+<div data-bbox="125 190 879 257" data-label="Text">
+<p>(C. W. Oseen 1910). We shall not pause to give here the procedure for solving this equation for flow past a sphere, † but merely mention that the velocity distribution thus obtained can be used to derive a more accurate formula for the drag on the sphere, which includes the next term in the expansion of the drag in powers of the Reynolds number <math>R = uR/v</math>:</p>
+</div>
+<div data-bbox="390 264 879 281" data-label="Equation-Block">
+<math display="block">F = 6\pi\eta u R (1 + 3uR/8v). \quad (20.18)</math>
+</div>
+<div data-bbox="125 288 879 354" data-label="Text">
+<p>In solving the problem of flow past an infinite cylinder at right angles to its axis, Oseen's equation has to be used from the start; the equation (20.1) has in this case no solution satisfying the boundary conditions at the surface of the cylinder and also at infinity. The drag per unit length of the cylinder is found to be</p>
+</div>
+<div data-bbox="313 362 879 398" data-label="Equation-Block">
+<math display="block">F = \frac{4n\eta u}{\frac{1}{2} - C - \log(uR/4v)} = \frac{4\pi\eta u}{\log(3 \cdot 70v/uR)}, \quad (20.19)</math>
+</div>
+<div data-bbox="123 406 623 424" data-label="Text">
+<p>where <math>C = 0.577 \dots</math> is Euler's constant (H. Lamb 1911).‡</p>
+</div>
+<div data-bbox="123 423 879 554" data-label="Text">
+<p>Another comment should be made regarding the problem of flow past a sphere. The replacement of <math>\mathbf{v}</math> by <math>\mathbf{u}</math> in the non-linear term in (20.17) is valid at large distances from the sphere, <math>r \gg R</math>. It is therefore natural that Oseen's equation, while correctly refining the picture of flow at large distances, does not do the same at short distances. This is evident from the fact that the solution of (20.17) which satisfies the necessary conditions at infinity does not satisfy the exact condition that the velocity be zero on the surface of the sphere, which is met only by the zero-order term in the expansion of the velocity in powers of the Reynolds number and not even by the first-order term.</p>
+</div>
+<div data-bbox="123 554 879 668" data-label="Text">
+<p>It might therefore seem at first sight that the solution of Oseen's equation cannot be used for a valid calculation of the correction term in the drag. This is not so, however, for the following reason. The contribution to <math>\mathbf{F}</math> from the motion of the fluid at short distances (for which <math>u \ll v/r</math>) has to be expandable in powers of <math>\mathbf{u}</math>. The first non-zero correction term in the vector <math>\mathbf{F}</math> arising from this contribution therefore has to be proportional to <math>\mathbf{u}^2</math>, and gives a second-order correction relative to the Reynolds number; it thus does not affect the first-order correction in (20.18).</p>
+</div>
+<div data-bbox="123 668 879 750" data-label="Text">
+<p>Further corrections to Stokes' formula and a valid refinement of the flow pattern at short distances can not be obtained by a direct solution of (20.17). Although these refinements themselves are not very important, there is considerable methodological interest in deriving and analysing a consistent perturbation theory for solving problems of viscous flow at small Reynolds numbers (S. Kaplun and P. A. Lagerstrom 1957; I.</p>
+</div>
+<div data-bbox="125 777 879 817" data-label="Footnote">
+<p>† It is given by N. E. Kochin, I. A. Kibel' and N. V. Roze, <i>Theoretical Hydromechanics (Teoreticheskaya gidromekhanika)</i>, Part 2, chapter II, §25–26, Moscow 1963; H. Lamb, <i>Hydrodynamics</i>, 6th ed., §342–3, Cambridge 1932.</p>
+</div>
+<div data-bbox="123 815 879 878" data-label="Footnote">
+<p>‡ The impossibility of calculating the drag in the cylinder problem by means of (20.1) is evident from dimensional arguments. As already mentioned, the result would have to be expressed in terms of <math>\eta</math>, <math>u</math> and <math>R</math>, but in this case we are concerned with the force per unit length of the cylinder, and the only quantity having the right dimensions would be <math>\eta u</math>, which is independent of the size of the body and therefore does not vanish as <math>R \rightarrow 0</math>; this is physically absurd.</p>
+</div>

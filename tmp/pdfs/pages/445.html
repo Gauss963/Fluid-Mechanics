@@ -1,0 +1,60 @@
+<div data-bbox="127 69 163 84" data-label="Page-Header">436</div>
+<div data-bbox="384 69 617 84" data-label="Page-Header">Two-dimensional Gas Flow</div>
+<div data-bbox="829 69 880 85" data-label="Page-Header">§114</div>
+<div data-bbox="126 94 880 125" data-label="Text">
+<p>assume that we have potential flow behind the shock wave, the error being of a higher order of smallness.</p>
+</div>
+<div data-bbox="126 126 880 176" data-label="Text">
+<p>We shall now derive the general equation for the velocity potential in an arbitrary steady potential flow of a gas. To do so, we eliminate the density from the equation of continuity <math>\text{div}(\rho \mathbf{v}) \equiv \rho \text{div} \mathbf{v} + \mathbf{v} \cdot \mathbf{grad} \rho = 0</math>, using Euler's equation</p>
+</div>
+<div data-bbox="307 184 694 200" data-label="Equation-Block">
+<math display="block">(\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = -(1/\rho) \mathbf{grad} p = -(c^2/\rho) \mathbf{grad} \rho</math>
+</div>
+<div data-bbox="126 209 250 225" data-label="Text">
+<p>and obtaining</p>
+</div>
+<div data-bbox="382 232 618 249" data-label="Equation-Block">
+<math display="block">c^2 \text{div} \mathbf{v} - \mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = 0.</math>
+</div>
+<div data-bbox="126 257 880 289" data-label="Text">
+<p>Introducing the velocity potential by <math>\mathbf{v} = \mathbf{grad} \phi</math> and expanding in components, we obtain the equation</p>
+</div>
+<div data-bbox="303 296 880 339" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; (c^2 - \phi_x^2) \phi_{xx} + (c^2 - \phi_y^2) \phi_{yy} + (c^2 - \phi_z^2) \phi_{zz} - \\ &amp; - 2(\phi_x \phi_y \phi_{xy} + \phi_y \phi_z \phi_{yz} + \phi_z \phi_x \phi_{zx}) = 0, \end{aligned} \quad (114.2)</math>
+</div>
+<div data-bbox="126 347 880 379" data-label="Text">
+<p>where the suffixes here denote partial derivatives. In particular, for two-dimensional flow we have</p>
+</div>
+<div data-bbox="308 387 880 405" data-label="Equation-Block">
+<math display="block">(c^2 - \phi_x^2) \phi_{xx} + (c^2 - \phi_y^2) \phi_{yy} - 2\phi_x \phi_y \phi_{xy} = 0. \quad (114.3)</math>
+</div>
+<div data-bbox="126 412 880 478" data-label="Text">
+<p>In these equations, the velocity of sound must itself be expressed in terms of the velocity; this can in principle be done by means of Bernoulli's equation, <math>w + \frac{1}{2}v^2 = \text{constant}</math>, and the isentropic equation, <math>s = \text{constant}</math>. For a polytropic gas, <math>c</math> as a function of <math>v</math> is given by formula (83.18).</p>
+</div>
+<div data-bbox="126 478 880 527" data-label="Text">
+<p>Equation (114.2) is much simplified if the gas velocity nowhere differs greatly in magnitude or direction from that of the stream incident from infinity.† This implies that the shock waves (if any) are weak, and so the potential flow is not destroyed.</p>
+</div>
+<div data-bbox="126 527 880 609" data-label="Text">
+<p>We denote by <math>\mathbf{v}'</math> the small difference between the gas velocity <math>\mathbf{v}</math> at a given point and that of the main stream, <math>\mathbf{v}_1</math>. The potential <math>\phi</math> is replaced by that of the velocity <math>\mathbf{v}' = \mathbf{grad} \phi'</math>. The equation for this potential is obtained from (114.2) by substituting <math>\phi = \phi' + xv_1</math>; we take the <math>x</math>-axis in the direction of the vector <math>\mathbf{v}_1</math>. We then regard <math>\phi'</math> as a small quantity, and omit all terms of order higher than the first, obtaining the following linear equation:</p>
+</div>
+<div data-bbox="354 615 880 650" data-label="Equation-Block">
+<math display="block">(1 - \mathbf{M}_1^2) \frac{\partial^2 \phi'}{\partial x^2} + \frac{\partial^2 \phi'}{\partial y^2} + \frac{\partial^2 \phi'}{\partial z^2} = 0, \quad (114.4)</math>
+</div>
+<div data-bbox="126 659 816 677" data-label="Text">
+<p>where <math>\mathbf{M}_1 = v_1/c_1</math>; the velocity of sound is, of course, given its value at infinity.</p>
+</div>
+<div data-bbox="126 676 880 742" data-label="Text">
+<p>The pressure at any point is determined in terms of the velocity in the same approximation, by a formula which can be obtained as follows. We regard <math>p</math> as a function of <math>w</math> (for given <math>s</math>), and use the fact that <math>(\partial w/\partial p)_s = 1/\rho</math>, writing <math>p - p_1 \cong (\partial p/\partial w)_s(w - w_1) = \rho_1(w - w_1)</math>. From Bernoulli's equation we have</p>
+</div>
+<div data-bbox="269 748 730 766" data-label="Equation-Block">
+<math display="block">w - w_1 = -\frac{1}{2} [(\mathbf{v}_1 + \mathbf{v})^2 - \mathbf{v}_1^2] \cong -\frac{1}{2} (v_y^2 + v_z^2) - v_1 v_x,</math>
+</div>
+<div data-bbox="126 774 190 789" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="348 796 880 814" data-label="Equation-Block">
+<math display="block">p - p_1 = -\rho_1 v_1 v_x - \frac{1}{2} \rho_1 (v_y^2 + v_z^2). \quad (114.5)</math>
+</div>
+<div data-bbox="126 849 882 876" data-label="Footnote">
+<p>† One such case was discussed in §113 (flow past a narrow cone), and others will be found in connection with gas flow past arbitrary thin bodies.</p>
+</div>

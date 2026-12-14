@@ -1,0 +1,70 @@
+<div data-bbox="125 68 159 85" data-label="Page-Header">§18</div>
+<div data-bbox="360 68 634 84" data-label="Page-Header">Flow between rotating cylinders</div>
+<div data-bbox="848 68 877 84" data-label="Page-Header">55</div>
+<div data-bbox="119 96 872 124" data-label="Text">
+<p>At the free surface (<math>z = h</math>) we must have <math>\sigma_{xz} = \eta dv/dz = 0</math>, <math>\sigma_{zz} = -p = -p_0</math> (<math>p_0</math> being the atmospheric pressure). For <math>z = 0</math> we must have <math>v = 0</math>. The solution satisfying these conditions is</p>
+</div>
+<div data-bbox="321 129 667 158" data-label="Equation-Block">
+<math display="block">p = p_0 + \rho g (h - z) \cos \alpha, \quad v = \frac{\rho g \sin \alpha}{2\eta} z (2h - z).</math>
+</div>
+<div data-bbox="119 164 475 178" data-label="Text">
+<p>The discharge, per unit length in the y-direction, is</p>
+</div>
+<div data-bbox="398 183 589 230" data-label="Equation-Block">
+<math display="block">Q = \rho \int_0^h v dz = \frac{\rho g h^3 \sin \alpha}{3v}.</math>
+</div>
+<div data-bbox="119 235 874 274" data-label="Text">
+<p><b>PROBLEM 6.</b> Determine the way in which the pressure falls along a tube of circular cross-section in which a viscous perfect gas is flowing isothermally (bearing in mind that the dynamic viscosity <math>\eta</math> of a perfect gas is independent of the pressure).</p>
+</div>
+<div data-bbox="119 284 873 311" data-label="Text">
+<p><b>SOLUTION.</b> Over any short section of the pipe the gas may be supposed incompressible, provided that the pressure gradient is not too great, and we can therefore use formula (17.10), according to which</p>
+</div>
+<div data-bbox="440 318 549 347" data-label="Equation-Block">
+<math display="block">-\frac{dp}{dx} = \frac{8\eta Q}{\pi \rho R^4}.</math>
+</div>
+<div data-bbox="119 353 873 381" data-label="Text">
+<p>Over greater distances, however, <math>\rho</math> varies, and the pressure is not a linear function of <math>x</math>. According to the equation of state, the gas density <math>\rho = mp/T</math>, where <math>m</math> is the mass of a molecule, so that</p>
+</div>
+<div data-bbox="425 397 562 427" data-label="Equation-Block">
+<math display="block">-\frac{dp}{dx} = \frac{8\eta QT}{\pi m R^4} \cdot \frac{1}{p}.</math>
+</div>
+<div data-bbox="119 433 873 459" data-label="Text">
+<p>(The discharge <math>Q</math> of the gas through the tube is obviously the same, whether or not the gas is incompressible.) From this we find</p>
+</div>
+<div data-bbox="412 457 564 487" data-label="Equation-Block">
+<math display="block">p_2^2 - p_1^2 = \frac{16\eta QT}{\pi m R^4} l,</math>
+</div>
+<div data-bbox="119 492 675 508" data-label="Text">
+<p>where <math>p_2, p_1</math> are the pressures at the ends of a section of the tube with length <math>l</math>.</p>
+</div>
+<div data-bbox="121 532 449 548" data-label="Section-Header">
+<h3>§18. Flow between rotating cylinders</h3>
+</div>
+<div data-bbox="119 556 875 621" data-label="Text">
+<p>Let us now consider the motion of a fluid between two infinite coaxial cylinders with radii <math>R_1, R_2</math> (<math>R_2 &gt; R_1</math>), rotating about their axis with angular velocities <math>\Omega_1, \Omega_2</math>. We take cylindrical polar coordinates <math>r, \phi, z</math>, with the <math>z</math>-axis along the axis of the cylinders. It is evident from symmetry that</p>
+</div>
+<div data-bbox="325 630 664 646" data-label="Equation-Block">
+<math display="block">v_z = v_r = 0, \quad v_\phi = v(r), \quad p = p(r).</math>
+</div>
+<div data-bbox="119 653 873 687" data-label="Text">
+<p>The Navier-Stokes equation in cylindrical polar coordinates gives in this case two equations:</p>
+</div>
+<div data-bbox="428 679 876 696" data-label="Equation-Block">
+<math display="block">dp/dr = \rho v^2/r, \quad (18.1)</math>
+</div>
+<div data-bbox="406 704 876 737" data-label="Equation-Block">
+<math display="block">\frac{d^2 v}{dr^2} + \frac{1}{r} \frac{dv}{dr} - \frac{v}{r^2} = 0. \quad (18.2)</math>
+</div>
+<div data-bbox="121 744 846 762" data-label="Text">
+<p>The latter equation has solutions of the form <math>r^n</math>; substitution gives <math>n = \pm 1</math>, so that</p>
+</div>
+<div data-bbox="445 765 547 795" data-label="Equation-Block">
+<math display="block">v = ar + \frac{b}{r}.</math>
+</div>
+<div data-bbox="121 801 876 833" data-label="Text">
+<p>The constants <math>a</math> and <math>b</math> are found from the boundary conditions, according to which the fluid velocity at the inner and outer cylindrical surfaces must be equal to that of the</p>
+</div>
+<div data-bbox="121 852 875 879" data-label="Footnote">
+<p>† Flow between rotating cylinders is often called <i>Couette flow</i> in the literature (M. Couette 1890). In the limit <math>R_1 \rightarrow R_2</math>, it becomes the flow (17.1) between moving parallel planes, referred to as two-dimensional Couette flow.</p>
+</div>
+<div data-bbox="119 890 154 900" data-label="Page-Footer">PH-C*</div>

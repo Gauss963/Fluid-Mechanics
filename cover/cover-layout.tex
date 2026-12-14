@@ -1,0 +1,87 @@
+% Shared layout for the Landau & Lifshitz "Course of Theoretical Physics" covers.
+% Every cover \input's this file after defining its own colours and text, so
+% page size, positions, font sizes and the disc pattern are identical across the series.
+%
+% A book file must define, before \input{cover-layout}:
+%   \coColors  a macro that runs \definecolor for
+%            cText, cRule (rules + author band), cBg (graphic background),
+%            cLeft (left discs), cRight (right discs + bottom band)
+%   text     \coTitle \coEdition \coSeries \coCourse \coVolume \coAuthors \coInst \coTransl
+%            (leave one empty with \def\coSeries{} to omit that line)
+%
+% Pure TikZ, A4. Coordinates are in "layout pixels" of a 692 x 1000 grid mapped onto A4
+% (x to the right, y downwards); disc radii are in bp so they stay round.
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\defaultfontfeatures{Extension=.otf}
+\setmainfont{texgyreheros}[UprightFont=*-regular, BoldFont=*-bold]
+\newfontfamily\hbfont{texgyreheros}[UprightFont=*-bold]
+\newfontfamily\hrfont{texgyreheros}[UprightFont=*-regular]
+\coColors
+
+% A4 = 595.276bp x 841.890bp
+\newlength{\pxx}\setlength{\pxx}{0.860226bp}  % 595.276/692
+\newlength{\pxy}\setlength{\pxy}{0.841890bp}  % 841.890/1000
+
+% \slot{x}{baseline y}{font}{size in bp}{letter spacing}{text}
+\newcommand{\slot}[6]{%
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=cText]
+    at (#1,#2) {\fontsize{#4bp}{#4bp}#3\addfontfeature{LetterSpace=#5}#6\strut};}
+
+\begin{document}
+\begin{tikzpicture}[x=\pxx,y=-\pxy]
+  \useasboundingbox (0,0) rectangle (692,1000);
+  \fill[white] (0,0) rectangle (692,1000);
+
+  % ---------- title block ----------
+  \slot{69}{116.6}{\hbfont}{43.7}{2.5}{\coTitle}
+  \slot{67}{155.7}{\hbfont}{27.9}{4.3}{\coEdition}
+
+  \fill[cRule] (0,185) rectangle (692,193.5);
+
+  \slot{66}{214.8}{\hbfont}{19.0}{9.3}{\coSeries}
+  \slot{67}{249.5}{\hbfont}{28.8}{2.0}{\coCourse}
+  \slot{67}{276.8}{\hbfont}{18.3}{13.0}{\coVolume}
+
+  \fill[cRule] (0,289) rectangle (692,299);
+
+  % ---------- author band ----------
+  \fill[cRule] (0,327) rectangle (692,431);
+  \slot{64}{354.6}{\hbfont}{21.0}{2.0}{\coAuthors}
+  \slot{64}{373.0}{\hrfont}{11.3}{0}{\coInst}
+  \slot{64}{408.4}{\hbfont}{14.0}{2.1}{\coTransl}
+
+  % ---------- graphic ----------
+  \begin{scope}
+    \clip (0,433.5) rectangle (692,952.5);
+    \fill[cBg] (0,433.5) rectangle (692,952.5);
+
+    \def\r{23.6bp}
+    % small left discs
+    \foreach \x/\y in {52.6/495.8, 132.6/498.1, 212.7/497.6, 293.6/510.9,
+                       52.8/899.3, 133.3/901.8, 212.7/900.8, 291.7/886.7}
+      \fill[cLeft] (\x,\y) circle (\r);
+    % small right discs
+    \foreach \x/\y in {414.1/505.7, 492.9/491.9, 571.9/490.2, 653.7/490.1,
+                       412.1/881.0, 492.8/894.5, 572.8/894.1, 651.7/895.1}
+      \fill[cRight] (\x,\y) circle (\r);
+
+    % big discs, white lens where they overlap
+    \def\R{134.5bp}
+    \fill[cLeft]  (219,696.5) circle (\R);
+    \fill[cRight] (492,695.5) circle (\R);
+    \begin{scope}
+      \clip (219,696.5) circle (\R);
+      \fill[white] (492,695.5) circle (\R);
+    \end{scope}
+
+    % small white discs
+    \foreach \x/\y in {353.8/552.1, 310.0/617.7, 296.9/694.7, 312.2/772.7, 353.2/839.1,
+                       396.4/618.5, 410.1/696.6, 393.0/773.5}
+      \fill[white] (\x,\y) circle (\r);
+  \end{scope}
+
+  % bottom band (a thin white gap above it)
+  \fill[cRight] (0,953.5) rectangle (692,1000);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,27 @@
+<div data-bbox="123 69 159 87" data-label="Page-Header">§15</div>
+<div data-bbox="314 69 678 87" data-label="Page-Header">The equations of motion of a viscous fluid</div>
+<div data-bbox="849 69 880 85" data-label="Page-Header">49</div>
+<div data-bbox="121 95 698 112" data-label="Text">
+<p>In spherical polar coordinates <math>r</math>, <math>\phi</math>, <math>\theta</math> we have for the stress tensor</p>
+</div>
+<div data-bbox="314 119 878 373" data-label="Equation-Block">
+<math display="block">\begin{aligned}\sigma_{rr} &amp;= -p + 2\eta \frac{\partial v_r}{\partial r}, \\ \sigma_{\phi\phi} &amp;= -p + 2\eta \left( \frac{1}{r \sin \theta} \frac{\partial v_\phi}{\partial \phi} + \frac{v_r}{r} + \frac{v_\theta \cot \theta}{r} \right), \\ \sigma_{\theta\theta} &amp;= -p + 2\eta \left( \frac{1}{r} \frac{\partial v_\theta}{\partial \theta} + \frac{v_r}{r} \right), \\ \sigma_{r\theta} &amp;= \eta \left( \frac{1}{r} \frac{\partial v_r}{\partial \theta} + \frac{\partial v_\theta}{\partial r} - \frac{v_\theta}{r} \right), \\ \sigma_{\theta\phi} &amp;= \eta \left( \frac{1}{r \sin \theta} \frac{\partial v_\theta}{\partial \phi} + \frac{1}{r} \frac{\partial v_\phi}{\partial \theta} - \frac{v_\phi \cot \theta}{r} \right), \\ \sigma_{\phi r} &amp;= \eta \left( \frac{\partial v_\phi}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial v_r}{\partial \phi} - \frac{v_\phi}{r} \right).\end{aligned}\tag{15.20}</math>
+</div>
+<div data-bbox="121 390 456 407" data-label="Text">
+<p>while the Navier–Stokes equations are</p>
+</div>
+<div data-bbox="118 421 878 677" data-label="Equation-Block">
+<math display="block">\begin{aligned}\frac{\partial v_r}{\partial t} + (\mathbf{v} \cdot \mathbf{grad})v_r - \frac{v_\theta^2 + v_\phi^2}{r} \\ = -\frac{1}{\rho} \frac{\partial p}{\partial r} + v \left[ \Delta v_r - \frac{2}{r^2 \sin^2 \theta} \frac{\partial (v_\theta \sin \theta)}{\partial \theta} - \frac{2}{r^2 \sin \theta} \frac{\partial v_\phi}{\partial \phi} - \frac{2v_r}{r^2} \right], \\ \frac{\partial v_\theta}{\partial t} + (\mathbf{v} \cdot \mathbf{grad})v_\theta + \frac{v_r v_\theta}{r} - \frac{v_\phi^2 \cot \theta}{r} \\ = -\frac{1}{\rho r} \frac{\partial p}{\partial \theta} + v \left[ \Delta v_\theta - \frac{2 \cos \theta}{r^2 \sin^2 \theta} \frac{\partial v_\phi}{\partial \phi} + \frac{2}{r^2} \frac{\partial v_r}{\partial \theta} - \frac{v_\theta}{r^2 \sin^2 \theta} \right], \\ \frac{\partial v_\phi}{\partial t} + (\mathbf{v} \cdot \mathbf{grad})v_\phi + \frac{v_r v_\phi}{r} + \frac{v_\theta v_\phi \cot \theta}{r} \\ = -\frac{1}{\rho r \sin \theta} \frac{\partial p}{\partial \phi} + v \left[ \Delta v_\phi + \frac{2}{r^2 \sin \theta} \frac{\partial v_r}{\partial \phi} + \frac{2 \cos \theta}{r^2 \sin^2 \theta} \frac{\partial v_\theta}{\partial \phi} - \frac{v_\phi}{r^2 \sin^2 \theta} \right],\end{aligned}\tag{15.21}</math>
+</div>
+<div data-bbox="121 692 178 708" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="231 717 768 795" data-label="Equation-Block">
+<math display="block">\begin{aligned}(\mathbf{v} \cdot \mathbf{grad})f &amp;= v_r \frac{\partial f}{\partial r} + \frac{v_\theta}{r} \frac{\partial f}{\partial \theta} + \frac{v_\phi}{r \sin \theta} \frac{\partial f}{\partial \phi}, \\ \Delta f &amp;= \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial f}{\partial r} \right) + \frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial f}{\partial \theta} \right) + \frac{1}{r^2 \sin^2 \theta} \frac{\partial^2 f}{\partial \phi^2} = 0.\end{aligned}</math>
+</div>
+<div data-bbox="119 810 375 828" data-label="Text">
+<p>The equation of continuity is</p>
+</div>
+<div data-bbox="297 843 875 879" data-label="Equation-Block">
+<math display="block">\frac{1}{r^2} \frac{\partial (r^2 v_r)}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial (v_\theta \sin \theta)}{\partial \theta} + \frac{1}{r \sin \theta} \frac{\partial v_\phi}{\partial \phi} = 0.\tag{15.22}</math>
+</div>

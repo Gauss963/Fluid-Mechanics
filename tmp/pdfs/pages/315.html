@@ -1,0 +1,57 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">306</div>
+<div data-bbox="469 67 527 83" data-label="Page-Header">Sound</div>
+<div data-bbox="838 67 877 83" data-label="Page-Header">§80</div>
+<div data-bbox="125 93 879 158" data-label="Text">
+<p>The properties of acoustic streaming are most typically seen when the characteristic length in the problem (the size of the obstacles or of the flow region) is much less than the sound wavelength <math>\lambda</math>, but much greater than the penetration depth <math>\delta = \sqrt{(2v/\omega)}</math> for viscous waves (§24):</p>
+</div>
+<div data-bbox="456 165 877 182" data-label="Equation-Block">
+<math display="block">\lambda \gg l \gg \delta. \quad (80.1)</math>
+</div>
+<div data-bbox="125 190 879 273" data-label="Text">
+<p>In view of the second condition, we can distinguish in the flow region a narrow <i>acoustic boundary layer</i> in which the velocity decreases from its value in the sound wave to zero at the solid surface. Since the velocity in this layer, as in the sound wave itself, is much less than that of sound, and the characteristic dimension <math>\delta</math> is much less than <math>\lambda</math> according to (10.17), the flow there may be regarded as incompressible.</p>
+</div>
+<div data-bbox="125 272 879 354" data-label="Text">
+<p>Let us consider the acoustic boundary layer at a plane solid wall (the <math>xz</math>-plane), assuming two-dimensional flow in the <math>xy</math>-plane (H. Schlichting 1932). The approximations resulting from the thinness of the boundary layer have been described in §39 and remain valid for the non-steady flow under consideration. The non-steadiness simply means that Prandtl's equation (39.5) includes time-derivative terms:</p>
+</div>
+<div data-bbox="314 369 877 404" data-label="Equation-Block">
+<math display="block">\frac{\partial v_x}{\partial t} + v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} - v \frac{\partial^2 v_x}{\partial y^2} = U \frac{\partial U}{\partial x} + \frac{\partial U}{\partial t}; \quad (80.2)</math>
+</div>
+<div data-bbox="125 421 879 455" data-label="Text">
+<p>the derivative <math>dp/dx</math> is expressed in terms of the flow velocity <math>U(x, t)</math> outside the boundary layer by means of (9.3). In the present case,</p>
+</div>
+<div data-bbox="318 469 879 487" data-label="Equation-Block">
+<math display="block">U = v_0 \cos kx \cdot \cos \omega t = v_0 \cos kx \cdot re^{-i\omega t}, \quad (80.3)</math>
+</div>
+<div data-bbox="125 500 879 549" data-label="Text">
+<p>where <math>k = \omega/c</math>; this corresponds to a plane stationary sound wave with frequency <math>\omega</math>. The required velocity <math>v</math> in the boundary layer is expressed in terms of the stream function <math>\psi(x, y, t)</math> by</p>
+</div>
+<div data-bbox="369 557 633 573" data-label="Equation-Block">
+<math display="block">v_x = \partial \psi / \partial y, \quad v_y = -\partial \psi / \partial x,</math>
+</div>
+<div data-bbox="125 581 689 598" data-label="Text">
+<p>and the continuity equation (39.6) is then satisfied automatically.</p>
+</div>
+<div data-bbox="125 597 879 647" data-label="Text">
+<p>We shall solve equation (80.2) by successive approximations with respect to the small quantity <math>v_0</math>, the amplitude of the velocity fluctuations in the sound wave. In the first approximation, the quadratic terms are omitted altogether. The solution of the equation</p>
+</div>
+<div data-bbox="332 653 670 688" data-label="Equation-Block">
+<math display="block">\frac{\partial v^{(1)}_x}{\partial t} - v \frac{\partial^2 v^{(1)}_x}{\partial y^2} = -i\omega v_0 \cos kx \cdot e^{-i\omega t}</math>
+</div>
+<div data-bbox="125 697 666 715" data-label="Text">
+<p>which satisfies the necessary conditions at <math>y = 0</math> and <math>y = \infty</math> is</p>
+</div>
+<div data-bbox="337 721 666 739" data-label="Equation-Block">
+<math display="block">v^{(1)}_x = re \{ v_0 \cos kx \cdot e^{-i\omega t} (1 - e^{-\kappa y}) \},</math>
+</div>
+<div data-bbox="125 747 185 762" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="384 768 879 788" data-label="Equation-Block">
+<math display="block">\kappa = \sqrt{(-i\omega/v)} = (1 - i)/\delta. \quad (80.4)</math>
+</div>
+<div data-bbox="125 794 879 829" data-label="Text">
+<p>The corresponding stream function (satisfying the condition <math>\psi^{(1)} = 0</math> at <math>y = 0</math>, which is equivalent to <math>v^{(1)}_y = 0</math>) is</p>
+</div>
+<div data-bbox="357 833 879 876" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi^{(1)} &amp;= re \{ v_0 \cos kx \cdot \zeta^{(1)}(y) e^{-i\omega t} \}, \\ \zeta^{(1)}(y) &amp;= y + e^{-\kappa y}/\kappa. \end{aligned} \quad (80.5)</math>
+</div>

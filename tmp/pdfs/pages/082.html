@@ -1,0 +1,54 @@
+<div data-bbox="122 68 158 85" data-label="Page-Header">§22</div>
+<div data-bbox="375 68 617 85" data-label="Page-Header">The viscosity of suspensions</div>
+<div data-bbox="848 68 877 84" data-label="Page-Header">73</div>
+<div data-bbox="121 94 414 110" data-label="Section-Header">
+<h3>§22. The viscosity of suspensions</h3>
+</div>
+<div data-bbox="119 118 877 250" data-label="Text">
+<p>A fluid in which numerous fine solid particles are suspended (forming a <i>suspension</i>) may be regarded as a homogeneous medium if we are concerned with phenomena whose characteristic lengths are large compared with the dimensions of the particles. Such a medium has an effective viscosity <math>\eta</math> which is different from the viscosity <math>\eta_0</math> of the original fluid. The value of <math>\eta</math> can be calculated for the case where the concentration of the suspended particles is small (i.e. their total volume is small in comparison with that of the fluid). The calculations are relatively simple for the case of spherical particles (A. Einstein 1906).</p>
+</div>
+<div data-bbox="119 250 875 299" data-label="Text">
+<p>It is necessary to consider first the effect of a single solid globule, immersed in a fluid, on flow having a constant velocity gradient. Let the unperturbed flow be described by a linear velocity distribution</p>
+</div>
+<div data-bbox="443 294 876 310" data-label="Equation-Block">
+<math display="block">v_{0i} = \alpha_{ik} x_k, \quad (22.1)</math>
+</div>
+<div data-bbox="119 315 758 334" data-label="Text">
+<p>where <math>\alpha_{ik}</math> is a constant symmetrical tensor. The fluid pressure is constant:</p>
+</div>
+<div data-bbox="429 342 558 358" data-label="Equation-Block">
+<math display="block">p_0 = \text{constant},</math>
+</div>
+<div data-bbox="119 365 875 415" data-label="Text">
+<p>and in future we shall take <math>p_0</math> to be zero, i.e. measure only the deviation from this constant value. If the fluid is incompressible (<math>\text{div } \mathbf{v}_0 = 0</math>), the sum of the diagonal elements, or trace, of the tensor <math>\alpha_{ik}</math> must be zero:</p>
+</div>
+<div data-bbox="459 415 873 431" data-label="Equation-Block">
+<math display="block">\alpha_{ii} = 0. \quad (22.2)</math>
+</div>
+<div data-bbox="117 438 875 505" data-label="Text">
+<p>Now let a small sphere with radius <math>R</math> be placed at the origin. We denote the altered fluid velocity by <math>\mathbf{v} = \mathbf{v}_0 + \mathbf{v}_1</math>; <math>\mathbf{v}_1</math> must vanish at infinity, but near the sphere <math>\mathbf{v}_1</math> is not small compared with <math>\mathbf{v}_0</math>. It is clear from the symmetry of the flow that the sphere remains at rest, so that the boundary condition is <math>\mathbf{v} = 0</math> for <math>r = R</math>.</p>
+</div>
+<div data-bbox="117 505 875 586" data-label="Text">
+<p>The required solution of the equations of motion (20.1) to (20.3) may be obtained at once from the solution (20.4), with the function <math>f</math> given by (20.6), if we notice that the space derivatives of this solution are themselves solutions. In the present case we desire a solution depending on the components of the tensor <math>\alpha_{ik}</math> as parameters (and not on the vector <math>\mathbf{u}</math> as in §20). Such a solution is</p>
+</div>
+<div data-bbox="260 593 727 612" data-label="Equation-Block">
+<math display="block">\mathbf{v}_1 = \text{curl } \text{curl} [(\alpha \cdot \text{grad})f], \quad p = \eta_0 \alpha_{ik} \partial^2 \Delta f / \partial x_i \partial x_k,</math>
+</div>
+<div data-bbox="117 618 875 684" data-label="Text">
+<p>where <math>(\alpha \cdot \text{grad})f</math> denotes a vector whose components are <math>\alpha_{ik} \partial f / \partial x_k</math>. Expanding these expressions and determining the constants <math>a</math> and <math>b</math> in the function <math>f = ar + b/r</math> so as to satisfy the boundary conditions at the surface of the sphere, we obtain the following formulae for the velocity and pressure:</p>
+</div>
+<div data-bbox="324 689 875 727" data-label="Equation-Block">
+<math display="block">v_{1i} = \frac{5}{2} \left( \frac{R^5}{r^4} - \frac{R^3}{r^2} \right) \alpha_{kl} n_l n_k n_l - \frac{R^5}{r^4} \alpha_{ik} n_k, \quad (22.3)</math>
+</div>
+<div data-bbox="397 733 875 766" data-label="Equation-Block">
+<math display="block">p = -5\eta_0 \frac{R^3}{r^3} \alpha_{ik} n_i n_k, \quad (22.4)</math>
+</div>
+<div data-bbox="117 771 663 789" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector in the direction of the position vector.</p>
+</div>
+<div data-bbox="117 788 875 853" data-label="Text">
+<p>Returning now to the problem of determining the effective viscosity of a suspension, we calculate the mean value (over the volume) of the momentum flux density tensor <math>\Pi_{ik}</math>, which, in the linear approximation with respect to the velocity, is the same as the stress tensor <math>-\sigma_{ik}</math>:</p>
+</div>
+<div data-bbox="402 844 581 881" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{ik} = (1/V) \int \sigma_{ik} dV.</math>
+</div>

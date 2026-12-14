@@ -1,0 +1,80 @@
+<div data-bbox="127 68 154 84" data-label="Page-Header">46</div>
+<div data-bbox="437 68 563 84" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="838 68 879 85" data-label="Page-Header">§15</div>
+<div data-bbox="125 94 883 127" data-label="Text">
+<p>is zero. In discussing viscous fluids, we shall almost always regard them as incompressible, and accordingly use the equation of motion in the form†</p>
+</div>
+<div data-bbox="337 142 883 177" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \mathbf{grad})\mathbf{v} = -\frac{1}{\rho} \mathbf{grad} p + \frac{\eta}{\rho} \Delta \mathbf{v}. \quad (15.7)</math>
+</div>
+<div data-bbox="125 191 698 209" data-label="Text">
+<p>The stress tensor in an incompressible fluid takes the simple form</p>
+</div>
+<div data-bbox="371 223 881 259" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = -p \delta_{ik} + \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right). \quad (15.8)</math>
+</div>
+<div data-bbox="123 275 879 325" data-label="Text">
+<p>We see that the viscosity of an incompressible fluid is determined by only one coefficient. Since most fluids may be regarded as practically incompressible, it is this viscosity coefficient <math>\eta</math> which is generally of importance. The ratio</p>
+</div>
+<div data-bbox="462 341 881 358" data-label="Equation-Block">
+<math display="block">v = \eta / \rho \quad (15.9)</math>
+</div>
+<div data-bbox="125 373 879 407" data-label="Text">
+<p>is called the <i>kinematic viscosity</i> (while <math>\eta</math> itself is called the <i>dynamic viscosity</i>). We give below the values of <math>\eta</math> and <math>v</math> for various fluids, at a temperature of 20° C:</p>
+</div>
+<div data-bbox="237 438 740 536" data-label="Table">
+<table border="1">
+<thead>
+<tr>
+<th></th>
+<th><math>\eta</math> (g/cm sec)</th>
+<th><math>v</math> (cm<sup>2</sup>/sec)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Water</td>
+<td>0.010</td>
+<td>0.010</td>
+</tr>
+<tr>
+<td>Air</td>
+<td>0.00018</td>
+<td>0.150</td>
+</tr>
+<tr>
+<td>Alcohol</td>
+<td>0.018</td>
+<td>0.022</td>
+</tr>
+<tr>
+<td>Glycerine</td>
+<td>8.5</td>
+<td>6.8</td>
+</tr>
+<tr>
+<td>Mercury</td>
+<td>0.0156</td>
+<td>0.0012</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div data-bbox="125 565 883 615" data-label="Text">
+<p>It may be mentioned that the dynamic viscosity of a gas at a given temperature is independent of the pressure. The kinematic viscosity, however, is inversely proportional to the pressure.</p>
+</div>
+<div data-bbox="125 614 883 664" data-label="Text">
+<p>The pressure can be eliminated from equation (15.7) in the same way as from Euler's equation. Taking the curl of both sides, we obtain, instead of equation (2.11) as for an ideal fluid,</p>
+</div>
+<div data-bbox="325 664 680 697" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\mathbf{curl} \mathbf{v}) = \mathbf{curl} (\mathbf{v} \times \mathbf{curl} \mathbf{v}) + v \Delta (\mathbf{curl} \mathbf{v})</math>
+</div>
+<div data-bbox="125 706 883 741" data-label="Text">
+<p>Since the fluid is incompressible, the equation can be transformed by expanding the product in the first term on the right and using the equation <math>\text{div } \mathbf{v} = 0</math>:</p>
+</div>
+<div data-bbox="303 748 883 808" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial t} (\mathbf{curl} \cdot \mathbf{v}) + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{curl} \mathbf{v} - (\mathbf{curl} \cdot \mathbf{v} \cdot \mathbf{grad}) \mathbf{v} \\ = v \Delta \mathbf{curl} \mathbf{v}. \end{aligned} \quad (15.10)</math>
+</div>
+<div data-bbox="125 850 883 879" data-label="Footnote">
+<p>† Equation (15.7) was first stated as a result of studies on models by C. L. Navier (1827). A derivation, similar to the modern one, for equations (15.6) (without the <math>\zeta</math> term) and (15.7) was given by G. G. Stokes (1845).</p>
+</div>

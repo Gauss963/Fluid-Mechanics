@@ -1,0 +1,55 @@
+<div data-bbox="124 68 160 85" data-label="Page-Header">§20</div>
+<div data-bbox="348 68 647 85" data-label="Page-Header">Flow with small Reynolds numbers</div>
+<div data-bbox="848 68 878 84" data-label="Page-Header">63</div>
+<div data-bbox="121 94 878 127" data-label="Text">
+<p>Proudman and J. R. A. Pearson 1957). We shall describe the existing situation and give all expressions needed to illustrate it, without going through the calculations in detail.<sup>†</sup></p>
+</div>
+<div data-bbox="121 126 878 193" data-label="Text">
+<p>To show explicitly the small parameter <math>R</math>, the Reynolds number, we use the dimensionless velocity and position vector <math>\mathbf{v}' = \mathbf{v}/u</math>, <math>\mathbf{r}' = \mathbf{r}/R</math>, and in the rest of this section denote them by <math>\mathbf{v}</math> and <math>\mathbf{r}</math> without the primes. The exact solution of the equation of motion (which we take in the form (15.10) with the pressure eliminated) is then</p>
+</div>
+<div data-bbox="349 200 876 217" data-label="Equation-Block">
+<math display="block">\mathbf{R} \operatorname{curl} (\mathbf{v} \times \operatorname{curl} \mathbf{v}) + \Delta \operatorname{curl} \mathbf{v} = 0. \quad (20.20)</math>
+</div>
+<div data-bbox="120 225 878 274" data-label="Text">
+<p>We distinguish two regions of space around the sphere: the near region with <math>r \ll 1/R</math>, and the far region with <math>r \gg 1</math>. These together cover all space, overlapping in the intermediate range</p>
+</div>
+<div data-bbox="441 273 876 290" data-label="Equation-Block">
+<math display="block">1/R \gg r \gg 1. \quad (20.21)</math>
+</div>
+<div data-bbox="120 298 878 364" data-label="Text">
+<p>In a consistent perturbation theory, the initial approximation in the near region is the Stokes approximation, i.e. the solution of the equation <math>\Delta \operatorname{curl} \mathbf{v} = 0</math> obtained from (20.20) by neglecting the term which contains the factor <math>R</math>. This solution is given by formulae (20.10); in dimensionless variables, it is</p>
+</div>
+<div data-bbox="222 366 876 427" data-label="Equation-Block">
+<math display="block">v_r^{(1)} = \cos \theta \left( 1 - \frac{3}{2r} + \frac{1}{2r^3} \right), \quad v_\theta^{(1)} = -\sin \theta \left( 1 - \frac{3}{4r} - \frac{1}{4r^3} \right),</math>
+<math display="block">r \ll 1/R, \quad (20.22)</math>
+</div>
+<div data-bbox="120 435 573 452" data-label="Text">
+<p>the superscript (1) denoting the first approximation.</p>
+</div>
+<div data-bbox="120 451 876 501" data-label="Text">
+<p>The first approximation in the far region is simply the constant <math>\mathbf{v}^{(1)} = \mathbf{v}</math> corresponding to the unperturbed uniform incoming flow (<math>\mathbf{v}</math> being a unit vector in the direction of the flow). Substitution of <math>\mathbf{v} = \mathbf{v} + \mathbf{v}^{(2)}</math> in (20.20) gives for <math>\mathbf{v}^{(2)}</math> Oseen's equation</p>
+</div>
+<div data-bbox="335 508 876 525" data-label="Equation-Block">
+<math display="block">\mathbf{R} \operatorname{curl} (\mathbf{v} \times \operatorname{curl} \mathbf{v}^{(2)}) + \Delta \operatorname{curl} \mathbf{v}^{(2)} = 0. \quad (20.23)</math>
+</div>
+<div data-bbox="119 532 876 598" data-label="Text">
+<p>The solution must satisfy the condition that the velocity <math>\mathbf{v}^{(2)}</math> be zero at infinity and the condition for joining to the solution (20.22) in the intermediate range. The latter excludes, in particular, solutions that increase too rapidly with decreasing <math>r</math>.<sup>‡</sup> The appropriate solution is</p>
+</div>
+<div data-bbox="210 597 876 700" data-label="Equation-Block">
+<math display="block">v_r^{(1)} + v_r^{(2)} = \cos \theta + \frac{3}{2r^2 R} \{ 1 - [1 + \frac{1}{2} r R (1 + \cos \theta)] e^{-\frac{1}{2} r R (1 - \cos \theta)} \},</math>
+<math display="block">v_\theta^{(1)} + v_\theta^{(2)} = -\sin \theta + \frac{3}{4r} \sin \theta e^{-\frac{1}{2} r R (1 - \cos \theta)},</math>
+<math display="block">r \gg 1. \quad (20.24)</math>
+</div>
+<div data-bbox="120 714 876 766" data-label="Footnote">
+<p><sup>†</sup> These may be found in M. Van Dyke, <i>Perturbation Methods in Fluid Mechanics</i>, New York 1964. The calculations there are given not in terms of the velocity <math>\mathbf{v}(\mathbf{r})</math> but in the more compact, less visualizable, terminology of the stream function. For axially symmetrical flow, including flow past a sphere, the stream function <math>\psi(r, \theta)</math> in spherical polar coordinates is defined by</p>
+</div>
+<div data-bbox="403 770 584 834" data-label="Equation-Block">
+<math display="block">v_r = \frac{1}{r^2} \frac{\partial \psi}{\sin \theta \partial \theta},</math>
+<math display="block">v_\theta = -\frac{1}{r \sin \theta \partial r}, \quad v_\phi = 0.</math>
+</div>
+<div data-bbox="119 840 507 855" data-label="Footnote">
+<p>These satisfy identically the continuity equation (15.22).</p>
+</div>
+<div data-bbox="119 852 876 880" data-label="Footnote">
+<p><sup>‡</sup> To determine the numerical coefficients in the solution, we have also to take account of the condition that the total amount of fluid passing through any closed surface around the sphere must be zero.</p>
+</div>

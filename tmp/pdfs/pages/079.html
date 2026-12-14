@@ -1,0 +1,45 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">70</div>
+<div data-bbox="435 67 560 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="832 67 872 84" data-label="Page-Header">§21</div>
+<div data-bbox="125 92 877 125" data-label="Text">
+<p>longitudinal coordinate <math>x</math> in <math>\triangle \mathbf{v}</math> can be neglected in comparison with the transverse derivatives. We thus start from the equation</p>
+</div>
+<div data-bbox="336 132 877 169" data-label="Equation-Block">
+<math display="block">U \frac{\partial \mathbf{v}}{\partial x} = - \mathbf{grad} (p/\rho) + v \left( \frac{\partial^2 \mathbf{v}}{\partial y^2} + \frac{\partial^2 \mathbf{v}}{\partial z^2} \right). \quad (21.6)</math>
+</div>
+<div data-bbox="145 177 839 195" data-label="Text">
+<p>We seek the solution of this in the form <math>\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_2</math>, where <math>\mathbf{v}_1</math> is the solution of</p>
+</div>
+<div data-bbox="387 201 877 237" data-label="Equation-Block">
+<math display="block">U \frac{\partial \mathbf{v}_1}{\partial x} = v \left( \frac{\partial^2 \mathbf{v}_1}{\partial y^2} + \frac{\partial^2 \mathbf{v}_1}{\partial z^2} \right). \quad (21.7)</math>
+</div>
+<div data-bbox="125 244 877 327" data-label="Text">
+<p>The quantity <math>\mathbf{v}_2</math> arising from the term <math>-\mathbf{grad} (p/\rho)</math> in the initial equation (21.6) may be sought as the gradient of a scalar <math>\Phi</math>.† Since, far from the body, the derivatives with respect to <math>x</math> are small in comparison with those with respect to <math>y</math> and <math>z</math>, in the approximation considered we may neglect the term <math>\partial \Phi / \partial x</math>, i.e. take <math>v_x = v_{1x}</math>. We thus have for <math>v_x</math> the equation</p>
+</div>
+<div data-bbox="392 323 877 360" data-label="Equation-Block">
+<math display="block">U \frac{\partial v_x}{\partial x} = v \left( \frac{\partial^2 v_x}{\partial y^2} + \frac{\partial^2 v_x}{\partial z^2} \right). \quad (21.8)</math>
+</div>
+<div data-bbox="125 367 877 451" data-label="Text">
+<p>This is formally the same as the two-dimensional equation of heat conduction, with <math>x/U</math> in place of the time, and the viscosity <math>v</math> in place of the thermometric conductivity. The solution which decreases with increasing <math>y</math> and <math>z</math> (for fixed <math>x</math>) and gives an infinitely narrow wake as <math>x \rightarrow 0</math> (in this approximation the dimensions of the body are regarded as small) is (cf. §51)</p>
+</div>
+<div data-bbox="334 459 877 493" data-label="Equation-Block">
+<math display="block">v_x = - \frac{F_x}{4\pi\rho vx} \exp \{ -U(y^2 + z^2)/4vx \}. \quad (21.9)</math>
+</div>
+<div data-bbox="125 502 877 586" data-label="Text">
+<p>The constant coefficient in this formula is expressed in terms of the drag by means of formula (21.1), in which the integration may be extended over the whole <math>yz</math>-plane because of the rapid convergence. If the Cartesian coordinates are replaced by spherical polar coordinates <math>r</math>, <math>\theta</math>, <math>\phi</math> with the polar axis along the <math>x</math>-axis, then the region of the wake, <math>\sqrt{(y^2 + z^2)} \ll x</math>, corresponds to <math>\theta \ll 1</math>. In these coordinates, formula (21.9) becomes</p>
+</div>
+<div data-bbox="362 593 877 627" data-label="Equation-Block">
+<math display="block">v_x = - \frac{F_x}{4\pi\rho vr} \exp \{ -Ur\theta^2/4v \}. \quad (21.10)</math>
+</div>
+<div data-bbox="125 635 877 669" data-label="Text">
+<p>The term in <math>\partial \Phi / \partial x</math> (with <math>\Phi</math> given by formula (21.12) below), which we have omitted, would give a term in <math>v_x</math> which contains an additional small factor <math>\theta</math>.</p>
+</div>
+<div data-bbox="125 668 877 717" data-label="Text">
+<p>The form of <math>v_{1y}</math> and <math>v_{1z}</math> must be the same as (21.9) but with different coefficients. We take the direction of the lift as the <math>y</math>-axis (so that <math>F_z = 0</math>). According to (21.2) we have, since <math>\Phi = 0</math> at infinity,</p>
+</div>
+<div data-bbox="343 712 667 835" data-label="Equation-Block">
+<math display="block">\begin{aligned} \iint v_y dy dz &amp;= \iint (v_{1y} + \partial \Phi / \partial y) dy dz \\ &amp;= \iint v_{1y} dy dz = -F_y / \rho U, \\ \iint v_{1z} dy dz &amp;= 0. \end{aligned}</math>
+</div>
+<div data-bbox="125 853 877 880" data-label="Footnote">
+<p>† The velocity potential will be denoted in the rest of this section by <math>\Phi</math>, so as to distinguish it from the azimuthal angle <math>\phi</math> in spherical polar coordinates.</p>
+</div>

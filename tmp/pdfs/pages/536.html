@@ -1,0 +1,51 @@
+<div data-bbox="123 67 166 84" data-label="Page-Header">§141</div>
+<div data-bbox="326 67 668 86" data-label="Page-Header">The propagation of sound in superfluids</div>
+<div data-bbox="837 69 876 85" data-label="Page-Header">527</div>
+<div data-bbox="123 93 810 111" data-label="Text">
+<p>+ <math>\rho \text{ grad } \mu</math>. Substituting <math>\text{grad } p</math> from (141.3) and <math>\text{grad } \mu</math> from (141.4), we obtain</p>
+</div>
+<div data-bbox="366 119 623 151" data-label="Equation-Block">
+<math display="block">\rho_n \frac{\partial}{\partial t} (\mathbf{v}_n - \mathbf{v}_s) + \rho s \text{ grad } T = 0.</math>
+</div>
+<div data-bbox="120 162 874 196" data-label="Text">
+<p>We take the divergence of this equation, substituting for <math>\text{div}(\mathbf{v}_s - \mathbf{v}_n)</math> the expression <math>(\rho/s\rho_s)\partial s/\partial t</math>, which follows from the equation</p>
+</div>
+<div data-bbox="378 213 610 298" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial s}{\partial t} &amp;= \frac{1}{\rho} \frac{\partial(\rho s)}{\partial t} - \frac{s}{\rho} \frac{\partial \rho}{\partial t} \\ &amp;= -s \text{div } \mathbf{v}_n + (s/\rho) \text{div } \mathbf{j} \\ &amp;= (s\rho_s/\rho) \text{div} (\mathbf{v}_s - \mathbf{v}_n). \end{aligned}</math>
+</div>
+<div data-bbox="119 313 231 330" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="392 338 874 357" data-label="Equation-Block">
+<math display="block">\partial^2 s/\partial t^2 = (\rho_s s^2/\rho_n) \Delta T. \quad (141.6)</math>
+</div>
+<div data-bbox="118 363 874 398" data-label="Text">
+<p>Equations (141.5) and (141.6) determine the propagation of sound in a superfluid. Since there are two equations, we see that there are two velocities of propagation of sound.</p>
+</div>
+<div data-bbox="117 396 874 447" data-label="Text">
+<p>We write <math>s</math>, <math>p</math>, <math>\rho</math> and <math>T</math> as <math>s = s_0 + s'</math>, <math>p = p_0 + p'</math>, etc., where the primed letters are the small changes in the corresponding quantities in the sound wave, and those with the suffix zero (which we omit, for brevity) their constant equilibrium values. Then we can write</p>
+</div>
+<div data-bbox="315 469 669 503" data-label="Equation-Block">
+<math display="block">\rho' = \frac{\partial \rho}{\partial p} p' + \frac{\partial \rho}{\partial T} T', \quad s' = \frac{\partial s}{\partial p} p' + \frac{\partial s}{\partial T} T',</math>
+</div>
+<div data-bbox="119 519 515 536" data-label="Text">
+<p>and the equations (141.5) and (141.6) become</p>
+</div>
+<div data-bbox="347 552 641 632" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial \rho}{\partial p} \frac{\partial^2 p'}{\partial t^2} - \Delta p' + \frac{\partial \rho}{\partial T} \frac{\partial^2 T'}{\partial t^2} &amp;= 0, \\ \frac{\partial s}{\partial p} \frac{\partial^2 p'}{\partial t^2} + \frac{\partial s}{\partial T} \frac{\partial^2 T'}{\partial t^2} - \frac{\rho_s s^2}{\rho_n} \Delta T' &amp;= 0. \end{aligned}</math>
+</div>
+<div data-bbox="117 647 876 697" data-label="Text">
+<p>We seek a solution of these equations in the form of a plane wave, in which <math>p'</math> and <math>T'</math> are proportional to a factor <math>e^{-i\omega(t-x/u)}</math> (the velocity of sound being here denoted by <math>u</math>). The condition of compatibility of the two equations is</p>
+</div>
+<div data-bbox="315 711 673 748" data-label="Equation-Block">
+<math display="block">u^4 \frac{\partial(s, \rho)}{\partial(T, p)} - u^2 \left( \frac{\partial s}{\partial T} + \frac{\rho_s s^2}{\rho_n} \frac{\partial \rho}{\partial p} \right) + \frac{\rho_s s^2}{\rho_n} = 0,</math>
+</div>
+<div data-bbox="117 764 876 812" data-label="Text">
+<p>where <math>\partial(s, \rho)/\partial(T, p)</math> denotes the Jacobian of the transformation from <math>s</math>, <math>\rho</math> to <math>T</math>, <math>p</math>. By a simple transformation, using the thermodynamic relations, this equation can be reduced to</p>
+</div>
+<div data-bbox="299 819 874 857" data-label="Equation-Block">
+<math display="block">u^4 - u^2 \left[ \left( \frac{\partial p}{\partial \rho} \right)_s + \frac{\rho_s T s^2}{\rho_n c_v} \right] + \frac{\rho_s T s^2}{\rho_n c_v} \left( \frac{\partial p}{\partial \rho} \right)_T = 0, \quad (141.7)</math>
+</div>
+<div data-bbox="117 863 874 882" data-label="Text">
+<p><math>c_v</math> being the specific heat per unit mass. This quadratic equation in <math>u^2</math> gives the two</p>
+</div>

@@ -1,0 +1,57 @@
+<div data-bbox="125 67 141 82" data-label="Page-Header">8</div>
+<div data-bbox="445 66 550 82" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="845 66 874 83" data-label="Page-Header">§5</div>
+<div data-bbox="125 91 874 124" data-label="Text">
+<p>The majority of substances expand on heating, i.e. <math>(\partial V/\partial T)_p &gt; 0</math>. The condition that convection be absent then becomes</p>
+</div>
+<div data-bbox="452 132 874 148" data-label="Equation-Block">
+<math display="block">ds/dz &gt; 0, \quad (4.3)</math>
+</div>
+<div data-bbox="125 157 488 174" data-label="Text">
+<p>i.e. the entropy must increase with height.</p>
+</div>
+<div data-bbox="125 174 874 207" data-label="Text">
+<p>From this we easily find the condition that must be satisfied by the temperature gradient <math>dT/dz</math>. Expanding the derivative <math>ds/dz</math>, we have</p>
+</div>
+<div data-bbox="269 213 728 250" data-label="Equation-Block">
+<math display="block">\frac{ds}{dz} = \left( \frac{\partial s}{\partial T} \right)_p \frac{dT}{dz} + \left( \frac{\partial s}{\partial p} \right)_T \frac{dp}{dz} = \frac{c_p}{T} \frac{dT}{dz} - \left( \frac{\partial V}{\partial T} \right)_p \frac{dp}{dz} &gt; 0.</math>
+</div>
+<div data-bbox="125 257 623 274" data-label="Text">
+<p>Finally, substituting from (3.4) <math>dp/dz = -g/V</math>, we obtain</p>
+</div>
+<div data-bbox="417 281 874 299" data-label="Equation-Block">
+<math display="block">-dT/dz &lt; g\beta T/c_p, \quad (4.4)</math>
+</div>
+<div data-bbox="125 305 874 355" data-label="Text">
+<p>where <math>\beta = (1/V)(\partial V/\partial T)_p</math> is the thermal expansion coefficient. For a column of gas in equilibrium which can be taken as a thermodynamically perfect gas, <math>\beta T = 1</math> and (4.4) becomes</p>
+</div>
+<div data-bbox="431 363 874 381" data-label="Equation-Block">
+<math display="block">-dT/dz &lt; g/c_p. \quad (4.5)</math>
+</div>
+<div data-bbox="125 387 874 420" data-label="Text">
+<p>Convection occurs if these conditions are not satisfied, i.e. if the temperature decreases upwards with a gradient whose magnitude exceeds the value given by (4.4) and (4.5).†</p>
+</div>
+<div data-bbox="125 444 339 461" data-label="Section-Header">
+<h3>§5. Bernoulli's equation</h3>
+</div>
+<div data-bbox="123 469 874 533" data-label="Text">
+<p>The equations of fluid dynamics are much simplified in the case of steady flow. By <i>steady flow</i> we mean one in which the velocity is constant in time at any point occupied by fluid. In other words, <math>\mathbf{v}</math> is a function of the coordinates only, so that <math>\partial \mathbf{v}/\partial t = 0</math>. Equation (2.10) then reduces to</p>
+</div>
+<div data-bbox="359 532 874 551" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \mathbf{grad} v^2 - \mathbf{v} \times \mathbf{curl} \mathbf{v} = -\mathbf{grad} w. \quad (5.1)</math>
+</div>
+<div data-bbox="125 558 874 608" data-label="Text">
+<p>We now introduce the concept of <i>streamlines</i>. These are lines such that the tangent to a streamline at any point gives the direction of the velocity at that point; they are determined by the following system of differential equations:</p>
+</div>
+<div data-bbox="429 615 874 651" data-label="Equation-Block">
+<math display="block">\frac{dx}{v_x} = \frac{dy}{v_y} = \frac{dz}{v_z}. \quad (5.2)</math>
+</div>
+<div data-bbox="123 659 874 741" data-label="Text">
+<p>In steady flow the streamlines do not vary with time, and coincide with the paths of the fluid particles. In non-steady flow this coincidence no longer occurs: the tangents to the streamlines give the directions of the velocities of fluid particles at various points in space at a given instant, whereas the tangents to the paths give the directions of the velocities of given fluid particles at various times.</p>
+</div>
+<div data-bbox="123 740 874 820" data-label="Text">
+<p>We form the scalar product of equation (5.1) with the unit vector tangent to the streamline at each point; this unit vector is denoted by <math>\mathbf{1}</math>. The projection of the gradient on any direction is, as we know, the derivative in that direction. Hence the projection of <math>\mathbf{grad} w</math> is <math>\partial w/\partial l</math>. The vector <math>\mathbf{v} \times \mathbf{curl} \mathbf{v}</math> is perpendicular to <math>\mathbf{v}</math>, and its projection on the direction of <math>\mathbf{1}</math> is therefore zero.</p>
+</div>
+<div data-bbox="125 848 877 876" data-label="Footnote">
+<p>† For water at 20°C, the right-hand side of (4.4) is about one degree per 6.7 km; for air, the right-hand side of (4.5) is about one degree per 100 m.</p>
+</div>

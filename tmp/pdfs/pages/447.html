@@ -1,0 +1,40 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">
+<p>438</p>
+</div>
+<div data-bbox="382 67 614 83" data-label="Page-Header">
+<p>Two-dimensional Gas Flow</p>
+</div>
+<div data-bbox="826 67 876 84" data-label="Page-Header">
+<p>§115</p>
+</div>
+<div data-bbox="126 93 364 109" data-label="Section-Header">
+<p>§115. Steady simple waves</p>
+</div>
+<div data-bbox="123 117 879 363" data-label="Text">
+<p>Let us determine the general form of those solutions of the equations of steady two-dimensional supersonic gas flow which describe flows in which there is a uniform plane-parallel stream at infinity, which then turns through an angle as it flows round a curved profile. We have already met a particular case of such a solution in discussing the flow near an angle; the flow considered was essentially a plane-parallel one along one side of the angle, which turned at the vertex of the angle. In this particular solution all quantities (the two velocity components, the pressure and the density) were functions of only one variable, the angle <math>\phi</math>. Each of these quantities could therefore be expressed as a function of any other. Since this solution must be a particular case of the required general solution, it is natural to seek the latter on the assumption that each of the quantities <math>p, \rho, v_x, v_y</math> (the plane of the motion being taken as the <math>xy</math>-plane) can be expressed as a function of any other. This assumption is, of course, a very considerable restriction on the solution of the equations of motion, and the solution thus obtained is not the general integral of those equations. In the general case, each of the quantities <math>p, \rho, v_x, v_y</math>, which are functions of the two coordinates <math>x, y</math>, can be expressed as a function of any two of them.</p>
+</div>
+<div data-bbox="123 362 879 427" data-label="Text">
+<p>Since we have a uniform stream at infinity, in which all quantities, and in particular the entropy <math>s</math>, are constants, and since in steady flow of an ideal fluid the entropy is constant along the streamlines, it is clear that <math>s = \text{constant}</math> in all space if there are no shock waves in the gas, as we shall assume.</p>
+</div>
+<div data-bbox="144 427 600 444" data-label="Text">
+<p>Euler's equations and the equation of continuity are</p>
+</div>
+<div data-bbox="267 452 732 530" data-label="Equation-Block">
+<math display="block">v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} = -\frac{1}{\rho} \frac{\partial p}{\partial x}, \quad v_x \frac{\partial v_y}{\partial x} + v_y \frac{\partial v_y}{\partial y} = -\frac{1}{\rho} \frac{\partial p}{\partial y};</math>
+<math display="block">\frac{\partial}{\partial x} (\rho v_x) + \frac{\partial}{\partial y} (\rho v_y) = 0.</math>
+</div>
+<div data-bbox="124 539 878 556" data-label="Text">
+<p>Writing the partial derivatives as Jacobians, we can convert these equations to the form</p>
+</div>
+<div data-bbox="341 571 658 694" data-label="Equation-Block">
+<math display="block">v_x \frac{\partial(v_x, y)}{\partial(x, y)} - v_y \frac{\partial(v_x, x)}{\partial(x, y)} = -\frac{1}{\rho} \frac{\partial(p, y)}{\partial(x, y)},</math>
+<math display="block">v_x \frac{\partial(v_y, y)}{\partial(x, y)} - v_y \frac{\partial(v_y, x)}{\partial(x, y)} = \frac{1}{\rho} \frac{\partial(p, x)}{\partial(x, y)};</math>
+<math display="block">\frac{\partial(\rho v_x, y)}{\partial(x, y)} - \frac{\partial(\rho v_y, x)}{\partial(x, y)} = 0.</math>
+</div>
+<div data-bbox="124 708 879 791" data-label="Text">
+<p>We now take <math>x</math> and <math>p</math> as independent variables. In order to effect this transformation, we need only multiply the above equations by <math>\partial(x, y)/\partial(x, p)</math>, obtaining the same equations except that <math>\partial(x, p)</math> replaces <math>\partial(x, y)</math> in the denominator of each Jacobian. We now expand the Jacobians, bearing in mind that all the quantities <math>\rho, v_x, v_y</math> are assumed to be functions of <math>p</math> but not of <math>x</math>, so that their partial derivatives with respect to <math>x</math> are zero. We then obtain</p>
+</div>
+<div data-bbox="272 797 727 877" data-label="Equation-Block">
+<math display="block">\left( v_y - v_x \frac{\partial y}{\partial x} \right) \frac{dv_x}{dp} = \frac{1}{\rho} \frac{\partial y}{\partial x}, \quad \left( v_y - v_x \frac{\partial y}{\partial x} \right) \frac{dv_y}{dp} = -\frac{1}{\rho},</math>
+<math display="block">\left( v_y - v_x \frac{\partial y}{\partial x} \right) \frac{d\rho}{dp} + \rho \left( \frac{dv_y}{dp} - \frac{\partial y}{\partial x} \frac{dv_x}{dp} \right) = 0.</math>
+</div>

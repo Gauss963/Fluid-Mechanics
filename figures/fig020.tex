@@ -1,0 +1,23 @@
+\begin{tikzpicture}[mechanics,stable/.style={BodyBlue,thick},unstable/.style={ForceRed,dashed}]
+\begin{scope}[rotate=-6]
+ \draw[unstable] (0,0) ellipse (.91 and 2.8);
+ \draw[stable,postaction={decorate},decoration={markings,mark=at position .18 with {\arrow{Stealth}},mark=at position .54 with {\arrow{Stealth}},mark=at position .86 with {\arrow{Stealth}}}]
+ (-.23,2.96)..controls (-1.81,3.65) and (-1.8,-3.53)..(.02,-3.26)
+ ..controls (1.92,-3.04) and (1.97,3.95)..(.67,3.12)
+ ..controls (-.84,2.1) and (-.38,-3.12)..(.68,-2.54)
+ ..controls (1.56,-2.1) and (1.62,1.94)..(.34,2.64) ..controls (.19,2.81) and (-.03,2.95)..cycle;
+\end{scope}
+\node at (-1.87,-2.24) {(a)};
+\begin{scope}[shift={(5.35,.2)},rotate=12]
+ \draw[unstable] (0,0) ellipse (1.68 and 2.18);
+ \foreach \r/\c in {0/stable,.13/unstable,.26/stable}{
+  \draw[\c] (0,2.72-\r)
+    ..controls (-3.23+\r,2.72-\r) and (-3.43+\r,-2.88+\r)..(.1,-2.86+\r)
+    ..controls (3.41-\r,-2.85+\r) and (3.33-\r,2.21-\r)..(1.36,2.18-\r)
+    ..controls (-.49-\r,2.18-\r) and (-.49-\r,-1.52-\r)..(.96,-1.2-\r)
+    ..controls (2.48-\r,-.86-\r) and (2.53-\r,2.72-\r)..cycle;}
+\end{scope}
+\node at (2.56,-2.24) {(b)};
+\draw[stable] (1.64,-3.39)--(2.7,-3.39) node[right,text=black] {Stable cycles};
+\draw[unstable] (1.64,-3.88)--(2.7,-3.88) node[right,text=black] {Unstable cycles};
+\end{tikzpicture}

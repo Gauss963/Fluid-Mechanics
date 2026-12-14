@@ -1,0 +1,48 @@
+<div data-bbox="121 69 156 86" data-label="Page-Header">§27</div>
+<div data-bbox="394 69 596 86" data-label="Page-Header">Stability of rotary flow</div>
+<div data-bbox="847 69 877 84" data-label="Page-Header">99</div>
+<div data-bbox="119 96 879 124" data-label="Text">
+<p>all quantities are assumed to be brought to dimensionless form, as described in §19. Taking the scalar product of this equation with <math>v_1</math> and using the equations <math>\text{div } v_0 = 0</math>, <math>\text{div } v_1 = 0</math>, we obtain</p>
+</div>
+<div data-bbox="200 127 782 158" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \left( \frac{1}{2} v_1^2 \right) = -v_{1i} v_{1k} \frac{\partial v_{0i}}{\partial x_k} - \frac{1}{R} \frac{\partial v_{1i}}{\partial x_k} \frac{\partial v_{1i}}{\partial x_k} + \frac{\partial}{\partial x_k} \left\{ -\frac{1}{2} v_1^2 (v_{0k} + v_{1k}) - p_1 v_{1k} + \frac{1}{R} v_{1i} \frac{\partial v_{1i}}{\partial x_k} \right\}.</math>
+</div>
+<div data-bbox="119 164 877 191" data-label="Text">
+<p>The last term on the right gives zero on integration over the whole region of the flow, since <math>v_0 = v_1 = 0</math> on the boundary surfaces of the region or at infinity. This gives as the required relation</p>
+</div>
+<div data-bbox="470 196 877 212" data-label="Equation-Block">
+<math display="block">\dot{E}_1 = T - D/R, \quad (2)</math>
+</div>
+<div data-bbox="276 215 877 246" data-label="Equation-Block">
+<math display="block">E_1 = \int \frac{1}{2} v_1^2 dV, \quad T = - \int v_{1i} v_{1k} \frac{\partial v_{0i}}{\partial x_k} dV, \quad D = \int \left( \frac{\partial v_{1i}}{\partial x_k} \right)^2 dV. \quad (3)</math>
+</div>
+<div data-bbox="119 251 877 289" data-label="Text">
+<p>The functional <math>T</math> represents the energy exchange between the unperturbed flow and the perturbation, and may have either sign. The functional <math>D</math> is the dissipative energy loss, and <math>D &gt; 0</math> always. Note that the term in (1) nonlinear in <math>v_1</math> does not contribute to the relation (2).</p>
+</div>
+<div data-bbox="119 287 877 314" data-label="Text">
+<p>The relation (2) provides a lower limit of <math>R_{\text{cr}}</math> (O. Reynolds 1894; W. M'F. Orr 1907): the derivative <math>dE_1/dt</math> must be negative, i.e. the perturbation decreases with time, if <math>R &lt; R_E</math>, where</p>
+</div>
+<div data-bbox="432 318 877 333" data-label="Equation-Block">
+<math display="block">R_E = \min(D/T), \quad (4)</math>
+</div>
+<div data-bbox="119 337 877 401" data-label="Text">
+<p>the minimum of the functional being taken with respect to functions <math>v_1</math> (<math>r</math>) which satisfy the boundary conditions and the equation <math>\text{div } v_1 = 0</math>. The existence of a finite minimum arises mathematically from the fact that <math>T</math> and <math>D</math> are both second-order homogeneous functionals. This proves the existence of a lower limit of <math>R</math> for metastability, below which the unperturbed flow is stable with respect to any perturbations. The "energy estimate" given by (4) is, however, much too low in the majority of cases.</p>
+</div>
+<div data-bbox="119 435 372 451" data-label="Section-Header">
+<h3>§27. Stability of rotary flow</h3>
+</div>
+<div data-bbox="117 459 877 589" data-label="Text">
+<p>To investigate the stability of steady flow between two rotating cylinders (§18) in the limit of very large Reynolds numbers, we can use a simple method like that used in §4 to derive the condition for mechanical stability of a fluid at rest in a gravitational field (Rayleigh 1916). The principle of the method is to consider any small element of the fluid and to suppose that this element is displaced from the path which it follows in the flow concerned. As a result of this displacement, forces appear which act on the displaced element. If the original flow is stable, these forces must tend to return the element to its original position.</p>
+</div>
+<div data-bbox="117 589 877 784" data-label="Text">
+<p>Each fluid element in the unperturbed flow moves in a circle <math>r = \text{constant}</math> about the axis of the cylinders. Let <math>\mu(r) = mr^2 \dot{\phi}</math> be the angular momentum of an element with mass <math>m</math>, <math>\dot{\phi}</math> being the angular velocity. The centrifugal force acting on it is <math>\mu^2/mr^3</math>; this force is balanced by the radial pressure gradient in the rotating fluid. Let us now suppose that a fluid element at a distance <math>r_0</math> from the axis is slightly displaced from its path, being moved to a distance <math>r &gt; r_0</math> from the axis. The angular momentum of the element remains equal to its original value <math>\mu_0 = \mu(r_0)</math>. The centrifugal force acting on the element in its new position is therefore <math>\mu_0^2/mr^3</math>. In order that the element should tend to return to its initial position, this force must be less than the equilibrium value <math>\mu^2/mr^3</math> which is balanced by the pressure gradient at the distance <math>r</math>. Thus the necessary condition for stability is <math>\mu^2 - \mu_0^2 &gt; 0</math>. Expanding <math>\mu(r)</math> in powers of the positive difference <math>r - r_0</math>, we can write this condition in the form</p>
+</div>
+<div data-bbox="435 793 877 809" data-label="Equation-Block">
+<math display="block">\mu d\mu/dr &gt; 0. \quad (27.1)</math>
+</div>
+<div data-bbox="137 815 859 834" data-label="Text">
+<p>According to formula (18.3), the angular velocity <math>\dot{\phi}</math> of the moving fluid particles is</p>
+</div>
+<div data-bbox="296 839 687 876" data-label="Equation-Block">
+<math display="block">\dot{\phi} = \frac{\Omega_2 R_2^2 - \Omega_1 R_1^2}{R_2^2 - R_1^2} + \frac{(\Omega_1 - \Omega_2) R_1^2 R_2^2}{R_2^2 - R_1^2} \frac{1}{r^2}.</math>
+</div>

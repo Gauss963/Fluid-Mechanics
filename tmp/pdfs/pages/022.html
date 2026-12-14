@@ -1,0 +1,72 @@
+<div data-bbox="125 68 150 85" data-label="Page-Header">
+<p>§8</p>
+</div>
+<div data-bbox="363 68 631 85" data-label="Page-Header">
+<p><i>The conservation of circulation</i></p>
+</div>
+<div data-bbox="849 68 879 84" data-label="Page-Header">
+<p>13</p>
+</div>
+<div data-bbox="141 94 826 111" data-label="Text">
+<p>Since the velocity <math>\mathbf{v}</math> is just the time derivative of the position vector <math>\mathbf{r}</math>, we have</p>
+</div>
+<div data-bbox="352 119 640 151" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \frac{d\mathbf{r}}{dt} = \mathbf{v} \cdot \delta \frac{d\mathbf{r}}{dt} = \mathbf{v} \cdot \delta \mathbf{v} = \delta \left( \frac{1}{2} v^2 \right).</math>
+</div>
+<div data-bbox="120 162 877 196" data-label="Text">
+<p>The integral of a total differential along a closed contour, however, is zero. The second integral therefore vanishes, leaving</p>
+</div>
+<div data-bbox="402 202 587 239" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \oint \mathbf{v} \cdot \delta \mathbf{r} = \oint \frac{d\mathbf{v}}{dt} \cdot \delta \mathbf{r}.</math>
+</div>
+<div data-bbox="141 247 836 264" data-label="Text">
+<p>It now remains to substitute for the acceleration <math>d\mathbf{v}/dt</math> its expression from (2.9):</p>
+</div>
+<div data-bbox="415 272 574 289" data-label="Equation-Block">
+<math display="block">d\mathbf{v}/dt = - \mathbf{grad} w.</math>
+</div>
+<div data-bbox="120 297 442 314" data-label="Text">
+<p>Using Stokes' formula, we then have</p>
+</div>
+<div data-bbox="357 320 640 358" data-label="Equation-Block">
+<math display="block">\oint \frac{d\mathbf{v}}{dt} \cdot \delta \mathbf{r} = \oint \mathbf{curl} \left( \frac{d\mathbf{v}}{dt} \right) \cdot \delta \mathbf{f} = 0,</math>
+</div>
+<div data-bbox="120 365 770 383" data-label="Text">
+<p>since <math>\mathbf{curl} \mathbf{grad} w \equiv 0</math>. Thus, going back to our previous notation, we find <math>\dagger</math></p>
+</div>
+<div data-bbox="431 390 557 426" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \oint \mathbf{v} \cdot d\mathbf{l} = 0,</math>
+</div>
+<div data-bbox="120 427 145 441" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="411 440 877 478" data-label="Equation-Block">
+<math display="block">\oint \mathbf{v} \cdot d\mathbf{l} = \text{constant.} \tag{8.1}</math>
+</div>
+<div data-bbox="120 485 879 535" data-label="Text">
+<p>We have therefore reached the conclusion that, in an ideal fluid, the velocity circulation round a closed "fluid" contour is constant in time (<i>Kelvin's theorem</i> (1869) or the <i>law of conservation of circulation</i>).</p>
+</div>
+<div data-bbox="120 535 877 585" data-label="Text">
+<p>It should be emphasized that this result has been obtained by using Euler's equation in the form (2.9), and therefore involves the assumption that the flow is isentropic. The theorem does not hold for flows which are not isentropic. <math>\ddagger</math></p>
+</div>
+<div data-bbox="120 584 877 617" data-label="Text">
+<p>By applying Kelvin's theorem to an infinitesimal closed contour <math>\delta C</math> and transforming the integral according to Stokes' theorem, we get</p>
+</div>
+<div data-bbox="301 622 877 661" data-label="Equation-Block">
+<math display="block">\oint \mathbf{v} \cdot d\mathbf{l} = \int \mathbf{curl} \mathbf{v} \cdot d\mathbf{f} \cong \delta \mathbf{f} \cdot \mathbf{curl} \mathbf{v} = \text{constant,} \tag{8.2}</math>
+</div>
+<div data-bbox="120 668 877 718" data-label="Text">
+<p>where <math>d\mathbf{f}</math> is a fluid surface element spanning the contour <math>\delta C</math>. The vector <math>\mathbf{curl} \mathbf{v}</math> is often called the <i>vorticity</i> of the fluid flow at a given point. The constancy of the product (8.2) can be intuitively interpreted as meaning that the vorticity moves with the fluid.</p>
+</div>
+<div data-bbox="449 746 538 760" data-label="Section-Header">
+<p><b>PROBLEM</b></p>
+</div>
+<div data-bbox="120 770 877 798" data-label="Text">
+<p>Show that, in flow which is not isentropic, any moving particle carries with it a constant value of the product <math>(1/\rho) \mathbf{grad} s \cdot \mathbf{curl} \mathbf{v}</math> (H. Ertel 1942).</p>
+</div>
+<div data-bbox="136 826 750 842" data-label="Footnote">
+<p><math>\dagger</math> This result remains valid in a uniform gravitational field, since in that case <math>\mathbf{curl} \mathbf{g} \equiv 0</math>.</p>
+</div>
+<div data-bbox="120 839 879 879" data-label="Footnote">
+<p><math>\ddagger</math> Mathematically, it is necessary that there should be a one-to-one relation between <math>p</math> and <math>\rho</math> (which for isentropic flow is <math>s(p, \rho) = \text{constant}</math>); then <math>-(1/\rho) \mathbf{grad} p</math> can be written as the gradient of some function, a result which is needed in deriving Kelvin's theorem.</p>
+</div>

@@ -1,0 +1,51 @@
+<div data-bbox="125 68 160 84" data-label="Page-Header">284</div>
+<div data-bbox="470 68 527 83" data-label="Page-Header">Sound</div>
+<div data-bbox="838 68 877 84" data-label="Page-Header">§74</div>
+<div data-bbox="125 93 877 125" data-label="Text">
+<p>To calculate the velocity <math>\mathbf{v} = \mathbf{grad} \phi</math>, we need again differentiate only <math>\mathbf{A}</math>. Hence we have, by the familiar rules of vector analysis for differentiation with respect to a scalar argument,</p>
+</div>
+<div data-bbox="357 132 642 169" data-label="Equation-Block">
+<math display="block">\mathbf{v} = - \frac{\ddot{\mathbf{A}}(t-r/c) \cdot \mathbf{n}}{c^2 r} \mathbf{grad} \left( t - \frac{r}{c} \right),</math>
+</div>
+<div data-bbox="125 177 737 194" data-label="Text">
+<p>and, substituting <math>\mathbf{grad}(t-r/c) = -(1/c) \mathbf{grad} r = -\mathbf{n}/c</math>, we have finally</p>
+</div>
+<div data-bbox="428 200 877 218" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \mathbf{n}(\mathbf{n} \cdot \ddot{\mathbf{A}})/c^2 r. \quad (74.12)</math>
+</div>
+<div data-bbox="125 226 877 275" data-label="Text">
+<p>The intensity is now proportional to the squared cosine of the angle between the direction of emission (i.e. the direction of <math>\mathbf{n}</math>) and the vector <math>\ddot{\mathbf{A}}</math>; this is called <i>dipole emission</i>. The total emission is given by the integral</p>
+</div>
+<div data-bbox="411 283 587 321" data-label="Equation-Block">
+<math display="block">I = \frac{\rho}{c^3} \oint \frac{(\mathbf{n} \cdot \ddot{\mathbf{A}})^2}{r^2} df.</math>
+</div>
+<div data-bbox="125 329 877 379" data-label="Text">
+<p>We again take the surface of integration to be a sphere with radius <math>r</math>, and use spherical polar coordinates with the polar axis in the direction of the vector <math>\ddot{\mathbf{A}}</math>. A simple integration gives finally for the total emission per unit time</p>
+</div>
+<div data-bbox="443 388 877 420" data-label="Equation-Block">
+<math display="block">I = \frac{4\pi\rho}{3c^3} \overline{\ddot{\mathbf{A}}^2}. \quad (74.13)</math>
+</div>
+<div data-bbox="125 431 877 480" data-label="Text">
+<p>The components of the vector <math>\mathbf{A}</math> are linear functions of the components of the velocity <math>\mathbf{u}</math> of the body (see §11). Thus the intensity is here a quadratic function of the second time derivatives of the velocity components.</p>
+</div>
+<div data-bbox="125 480 877 561" data-label="Text">
+<p>If the body executes harmonic oscillations with frequency <math>\omega</math>, we conclude (reasoning as in the previous case) that the intensity is proportional to <math>\omega^4</math> for a given value of the velocity amplitude. For a given linear amplitude of the oscillations of the body, the velocity amplitude is proportional to the frequency, and therefore the intensity is proportional to <math>\omega^6</math>.</p>
+</div>
+<div data-bbox="125 561 877 611" data-label="Text">
+<p>In an entirely similar manner we can solve the problem of the emission of cylindrical sound waves by a cylinder with any cross-section pulsating or oscillating perpendicularly to its axis. We shall give here the corresponding formulae, with a view to later applications.</p>
+</div>
+<div data-bbox="125 610 877 660" data-label="Text">
+<p>Let us first consider small pulsations of a cylinder, and let <math>S = S(t)</math> be its (variable) cross-sectional area. At distances <math>r</math> from the axis of the cylinder such that <math>l \ll r \ll \lambda</math>, where <math>l</math> is the transverse dimension of the cylinder, we have similarly to (74.8)</p>
+</div>
+<div data-bbox="412 667 877 685" data-label="Equation-Block">
+<math display="block">\phi = [S(t)/2\pi] \log fr, \quad (74.14)</math>
+</div>
+<div data-bbox="125 692 877 758" data-label="Text">
+<p>where <math>f(t)</math> is a function of time, and the coefficient of <math>\log fr</math> is chosen so as to obtain the correct value for the mass flux through a coaxial cylindrical surface. In accordance with the formula for the potential of an outgoing cylindrical wave (the first term of formula (71.2)), we now conclude that at all distances <math>r \gg l</math> the potential is given by</p>
+</div>
+<div data-bbox="345 767 877 822" data-label="Equation-Block">
+<math display="block">\phi = - \frac{c}{2\pi} \int_{-\infty}^{t-r/c} \frac{\dot{S}(t') dt'}{\sqrt{[c^2(t-t')^2 - r^2]}}. \quad (74.15)</math>
+</div>
+<div data-bbox="125 829 877 879" data-label="Text">
+<p>As <math>r \rightarrow 0</math> the leading term of this expression is the same as (74.14), and the function <math>f(t)</math> in the latter equation is automatically determined (we suppose that the derivative <math>\dot{S}(t)</math> tends sufficiently rapidly to zero as <math>t \rightarrow -\infty</math>). For very large values of <math>r</math>, on the other hand (the</p>
+</div>

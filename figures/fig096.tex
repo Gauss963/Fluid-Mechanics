@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-1,0)--(7.06,0);
+\coordinate (P) at (34:4.55);
+\coordinate (X) at ($(P)+(-121:2.898)$);
+\draw[guide] (0,0)node[below]{$O$}--(P)--++(34:2.26)--++(124:1.15)--++(214:2.26)--(P)--(X);
+\draw[vec] (P)--++(34:2.26)node[right]{$v_r$};
+\draw[alt] (P)--++(124:1.15)node[left]{$v_\phi$};
+\draw[track,->] (P)--++(60.968:2.535)node[above]{$\mathbf v$};
+\draw[ang] (.9,0)arc(0:34:.9)node[midway,right]{$\phi$};
+\draw[ang] ($(X)+(.87,0)$)arc(0:61:.87)node[midway,right]{$\chi$};
+\end{tikzpicture}

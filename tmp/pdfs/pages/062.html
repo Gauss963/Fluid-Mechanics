@@ -1,0 +1,66 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§17</div>
+<div data-bbox="432 67 559 84" data-label="Page-Header">Flow in a pipe</div>
+<div data-bbox="845 67 875 84" data-label="Page-Header">53</div>
+<div data-bbox="118 93 268 109" data-label="Text">
+<p>Integration gives</p>
+</div>
+<div data-bbox="384 118 875 152" data-label="Equation-Block">
+<math display="block">v = -\frac{\Delta p}{4\eta l} r^2 + a \log r + b. \quad (17.8)</math>
+</div>
+<div data-bbox="118 161 875 211" data-label="Text">
+<p>The constant <math>a</math> must be put equal to zero, since the velocity must remain finite at the centre of the pipe. The constant <math>b</math> is determined from the requirement that <math>v = 0</math> for <math>r = R</math>, where <math>R</math> is the radius of the pipe. We then find</p>
+</div>
+<div data-bbox="415 220 875 252" data-label="Equation-Block">
+<math display="block">v = \frac{\Delta p}{4\eta l} (R^2 - r^2). \quad (17.9)</math>
+</div>
+<div data-bbox="118 262 624 279" data-label="Text">
+<p>Thus the velocity distribution across the pipe is parabolic.</p>
+</div>
+<div data-bbox="116 278 873 327" data-label="Text">
+<p>It is easy to determine the mass <math>Q</math> of fluid passing per unit time through any cross-section of the pipe (called the <i>discharge</i>). A mass <math>\rho \cdot 2\pi rv dr</math> passes per unit time through an annular element <math>2\pi r dr</math> of the cross-sectional area. Hence</p>
+</div>
+<div data-bbox="415 335 569 391" data-label="Equation-Block">
+<math display="block">Q = 2\pi \rho \int_0^R rv dr.</math>
+</div>
+<div data-bbox="116 398 321 415" data-label="Text">
+<p>Using (17.9), we obtain</p>
+</div>
+<div data-bbox="430 425 873 456" data-label="Equation-Block">
+<math display="block">Q = \frac{\pi \Delta p}{8vl} R^4. \quad (17.10)</math>
+</div>
+<div data-bbox="116 467 863 484" data-label="Text">
+<p>The mass of fluid is thus proportional to the fourth power of the radius of the pipe. †</p>
+</div>
+<div data-bbox="442 510 541 523" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="131 534 870 550" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the flow in a pipe of annular cross-section, the internal and external radii being <math>R_1, R_2</math>.</p>
+</div>
+<div data-bbox="114 555 870 582" data-label="Text">
+<p><b>SOLUTION.</b> Determining the constants <math>a</math> and <math>b</math> in the general solution (17.8) from the conditions that <math>v = 0</math> for <math>r = R_1</math> and <math>r = R_2</math>, we find</p>
+</div>
+<div data-bbox="349 586 632 616" data-label="Equation-Block">
+<math display="block">v = \frac{\Delta p}{4\eta l} \left[ R_2^2 - r^2 + \frac{R_2^2 - R_1^2}{\log(R_2/R_1)} \log \frac{r}{R_2} \right].</math>
+</div>
+<div data-bbox="114 621 231 636" data-label="Text">
+<p>The discharge is</p>
+</div>
+<div data-bbox="355 643 627 674" data-label="Equation-Block">
+<math display="block">Q = \frac{\pi \Delta p}{8vl} \left[ R_2^4 - R_1^4 - \frac{(R_2^2 - R_1^2)^2}{\log(R_2/R_1)} \right].</math>
+</div>
+<div data-bbox="131 695 672 710" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for a pipe of elliptical cross-section.</p>
+</div>
+<div data-bbox="114 715 872 766" data-label="Text">
+<p><b>SOLUTION.</b> We seek a solution of equation (17.7) in the form <math>v = Ay^2 + Bz^2 + C</math>. The constants <math>A, B, C</math> are determined from the requirement that this expression must satisfy the boundary condition <math>v = 0</math> on the circumference of the ellipse (i.e. <math>Ay^2 + Bz^2 + C = 0</math> must be the same as the equation <math>y^2/a^2 + z^2/b^2 = 1</math>, where <math>a</math> and <math>b</math> are the semi-axes of the ellipse). The result is</p>
+</div>
+<div data-bbox="383 771 598 801" data-label="Equation-Block">
+<math display="block">v = \frac{\Delta p}{2\eta l} \frac{a^2 b^2}{a^2 + b^2} \left( 1 - \frac{y^2}{a^2} - \frac{z^2}{b^2} \right).</math>
+</div>
+<div data-bbox="114 827 872 855" data-label="Footnote">
+<p>† The dependence of <math>Q</math> on <math>\Delta p</math> and <math>R</math> given by this formula was established empirically by G. Hagen (1839) and J. L. M. Poiseuille (1840) and theoretically justified by G. G. Stokes (1845).</p>
+</div>
+<div data-bbox="114 852 870 878" data-label="Footnote">
+<p>Parallel viscous flow between fixed walls is often called <i>Poiseuille flow</i> in the literature; equation (17.4) relates to two-dimensional Poiseuille flow.</p>
+</div>

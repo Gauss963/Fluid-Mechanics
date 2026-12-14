@@ -1,0 +1,45 @@
+<div data-bbox="127 67 163 83" data-label="Page-Header">
+<p>450</p>
+</div>
+<div data-bbox="384 67 617 83" data-label="Page-Header">
+<p>Two-dimensional Gas Flow</p>
+</div>
+<div data-bbox="828 67 877 83" data-label="Page-Header">
+<p>§118</p>
+</div>
+<div data-bbox="125 92 877 223" data-label="Text">
+<p>(118.7) that, near <math>\eta = 0</math>, <math>\Phi_k</math> can be expanded in integral powers of <math>\eta</math>, and from (118.8) the same is true of <math>\theta</math>). It is seen from the expression (118.6) that the characteristics, on the other hand, are singular lines of the general (i.e. containing the two constants <math>A</math> and <math>B</math>) homogeneous integral <math>\Phi_k</math> of the Euler–Tricomi equation: if <math>2k + \frac{1}{6}</math> is not an integer, the factor <math>(9\theta^2 - 4\eta^3)^{2k+1/6}</math> has branch points, while if <math>2k + \frac{1}{6}</math> is an integer, one term of (118.6) is meaningless <math>\dagger</math> (or degenerates to the other term if <math>2k + \frac{1}{6} = 0</math>), and must be replaced by the second independent solution of the hypergeometric equation, which in this case has a logarithmic singularity.</p>
+</div>
+<div data-bbox="146 223 838 239" data-label="Text">
+<p>The following relations hold between the integrals <math>\Phi_k</math> with different values of <math>k</math>:</p>
+</div>
+<div data-bbox="361 245 877 264" data-label="Equation-Block">
+<math display="block">\Phi_k = \Phi_{-k-1/6} (9\theta^2 - 4\eta^3)^{2k+1/6}, \quad (118.9)</math>
+</div>
+<div data-bbox="423 270 877 288" data-label="Equation-Block">
+<math display="block">\Phi_{k-1/2} = \partial\Phi_k/\partial\theta. \quad (118.10)</math>
+</div>
+<div data-bbox="125 296 877 361" data-label="Text">
+<p>The first of these follows immediately from (118.6), and the second from the fact that <math>\partial\Phi_k/\partial\theta</math> satisfies the Euler–Tricomi equation, and its degree of homogeneity is that of <math>\Phi_{k-1/2}</math>. In these formulae <math>\Phi_k</math> means, of course, the general expression, with two arbitrary constants.</p>
+</div>
+<div data-bbox="125 361 877 542" data-label="Text">
+<p>In investigating the solution near the point <math>\eta = \theta = 0</math>, we have to follow its variation along a contour round this point. For example, let the function <math>\Phi_k</math> (118.6) represent the solution at the point <math>A</math> near the characteristic <math>\theta = \frac{2}{3}\eta^{3/2}</math> (Fig. 119), and suppose that we require the form of the solution near the characteristic <math>\theta = -\frac{2}{3}\eta^{3/2}</math> (at the point <math>B</math>). The passage from <math>A</math> to <math>B</math> involves crossing the axis of abscissae, and <math>\theta = 0</math> is a singular line of the hypergeometric functions in the expression (118.6), so that their argument is infinite there. In order to go from <math>A</math> to <math>B</math>, therefore, it is necessary to transform the hypergeometric functions into functions of the reciprocal argument <math>9\theta^2/(9\theta^2 - 4\eta^3)</math>, for which <math>\theta = 0</math> is not a singularity, and then change the sign of <math>\theta</math>, finally returning to the original argument by repeating the transformation. In this way we obtain the following transformation formulae for the functions which appear in (118.6):</p>
+</div>
+<div data-bbox="240 549 877 637" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} F_1 &amp;\rightarrow \frac{F_1}{2 \sin(2k + \frac{1}{6})\pi} + F_2 \cdot 2^{-4k-1/3} \frac{\Gamma(-2k - \frac{1}{6}) \Gamma(-2k + \frac{5}{6})}{\Gamma(-2k) \Gamma(-2k + \frac{5}{6})}, \\ F_2 &amp;\rightarrow \frac{-F_2}{2 \sin(2k + \frac{1}{6})\pi} + F_1 \cdot 2^{4k+1/3} \frac{\Gamma(2k + \frac{1}{6}) \Gamma(2k + \frac{7}{6})}{\Gamma(2k+1) \Gamma(2k + \frac{1}{3})}, \end{aligned} \right\} \quad (118.11)</math>
+</div>
+<div data-bbox="125 645 338 662" data-label="Text">
+<p>where <math>F_1</math> and <math>F_2</math> signify</p>
+</div>
+<div data-bbox="181 668 877 750" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} F_1 &amp;= |\theta|^{2k} F\left(-k, -k + \frac{1}{2}; -2k + \frac{5}{6}; 1 - \frac{4\eta^3}{9\theta^2}\right), \\ F_2 &amp;= |\theta|^{2k} \left| 1 - \frac{4\eta^3}{9\theta^2} \right|^{2k+1/6} F\left(k + \frac{1}{6}, k + \frac{2}{3}; 2k + \frac{7}{6}; 1 - \frac{4\eta^3}{9\theta^2}\right), \end{aligned} \right\} \quad (118.12)</math>
+</div>
+<div data-bbox="125 755 877 788" data-label="Text">
+<p>in which the moduli of <math>\theta</math> and <math>1 - 4\eta^3/9\theta^2</math> are taken in the coefficients of the hypergeometric functions.</p>
+</div>
+<div data-bbox="125 789 877 838" data-label="Text">
+<p>We can similarly obtain transformation formulae for the passage from <math>A'</math> to <math>B'</math> (Fig. 119) round the origin in the opposite direction. The calculations are more involved, since we have to pass through three singularities of the hypergeometric function (one with <math>\theta = 0</math></p>
+</div>
+<div data-bbox="144 861 683 877" data-label="Footnote">
+<p>† We recall that the series <math>F(\alpha, \beta; \gamma; z)</math> is meaningless for <math>\gamma = 0, -1, -2, \dots</math></p>
+</div>

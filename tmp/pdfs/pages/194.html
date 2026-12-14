@@ -1,0 +1,36 @@
+<div data-bbox="121 68 156 85" data-label="Page-Header">§47</div>
+<div data-bbox="437 68 554 85" data-label="Page-Header">Induced drag</div>
+<div data-bbox="836 68 877 84" data-label="Page-Header">185</div>
+<div data-bbox="121 93 877 126" data-label="Text">
+<p>admits solutions for any given discontinuity of the potential. To obtain a unique result, we must require the fulfilment of another condition (S. A. Chaplygin 1909).</p>
+</div>
+<div data-bbox="121 125 877 288" data-label="Text">
+<p>This condition consists in requiring that the fluid velocity shall not become infinite at the sharp trailing edge of the wing; in this connection we may recall that, when an ideal fluid flows round an angle, the fluid velocity in general becomes infinite, according to a power law, at the vertex of the angle (§10, Problem 6). We can say that the condition stated implies that the jets coming from the two sides of the wing must meet smoothly without turning through an angle. When this condition is fulfilled, of course, the solution of the problem of potential flow gives a pattern very like the true one, where the velocity is everywhere finite and separation occurs only at the trailing edge. The solution now becomes unique and, in particular, the circulation <math>\Gamma</math> needed to calculate the lift force has a definite value.</p>
+</div>
+<div data-bbox="121 324 284 341" data-label="Section-Header">
+<h4>§47. Induced drag</h4>
+</div>
+<div data-bbox="119 349 875 398" data-label="Text">
+<p>An important part of the drag on a streamlined wing (with finite span) is formed by the drag due to the dissipation of energy in the thin turbulent wake. This is called the <i>induced drag</i>.</p>
+</div>
+<div data-bbox="119 397 875 497" data-label="Text">
+<p>It has been shown in §21 how we may calculate the drag force due to the wake by considering the flow far from the body. Formula (21.1), however, is not applicable in the present case. According to that formula, the drag is given by the integral of <math>v_x</math> over the cross-section of the wake, i.e. the discharge through the wake. On account of the thinness of the wake beyond a streamlined wing, however, the discharge is small in the present case, and may be neglected in the approximation used below.</p>
+</div>
+<div data-bbox="119 496 875 579" data-label="Text">
+<p>As in §21, we write the force <math>F_x</math> as the difference between the total fluxes of the <math>x</math>-component of momentum through the planes <math>x = x_1</math> and <math>x = x_2</math> passing respectively far behind and far in front of the body. Writing the three velocity components as <math>U + v_x</math>, <math>v_y</math>, <math>v_z</math>, we have for the component <math>\Pi_{xx}</math> of the momentum flux density the expression <math>\Pi_{xx} = p + \rho(U + v_x)^2</math>, so that the drag force is</p>
+</div>
+<div data-bbox="305 593 875 643" data-label="Equation-Block">
+<math display="block">F_x = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) [p + \rho(U + v_x)^2] dy dz. \quad (47.1)</math>
+</div>
+<div data-bbox="119 647 875 716" data-label="Text">
+<p>On account of the thinness of the wake, we can neglect, in the integral over the plane <math>x = x_1</math>, the integral over the cross-section of the wake, and so integrate only over the region outside the wake. In that region, however, we have potential flow, and Bernoulli's equation <math>p + \frac{1}{2}\rho(U + v)^2 = p_0 + \frac{1}{2}\rho U^2</math> holds, whence</p>
+</div>
+<div data-bbox="342 720 875 739" data-label="Equation-Block">
+<math display="block">p = p_0 - \rho U v_x - \frac{1}{2}\rho(v_x^2 + v_y^2 + v_z^2). \quad (47.2)</math>
+</div>
+<div data-bbox="119 745 875 795" data-label="Text">
+<p>Here we cannot neglect the quadratic terms as we did in §21, since it is these terms which determine the required drag force in the case under consideration. Substituting (47.2) in (47.1), we obtain</p>
+</div>
+<div data-bbox="209 809 780 860" data-label="Equation-Block">
+<math display="block">F_x = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) [p_0 + \rho U^2 + \rho U v_x + \frac{1}{2}\rho(v_x^2 - v_y^2 - v_z^2)] dy dz.</math>
+</div>

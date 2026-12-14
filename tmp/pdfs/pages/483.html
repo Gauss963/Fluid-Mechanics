@@ -1,0 +1,60 @@
+<div data-bbox="125 68 161 83" data-label="Page-Header">474</div>
+<div data-bbox="394 67 602 83" data-label="Page-Header">Flow Past Finite Bodies</div>
+<div data-bbox="826 67 876 84" data-label="Page-Header">§124</div>
+<div data-bbox="124 94 875 121" data-label="Text">
+<p>A simple calculation gives <math>V = \pi l^3 A_2 / 16</math>, i.e. the volume is determined by the coefficient <math>A_2</math> alone. The minimum <math>F_x</math> is therefore reached if <math>A_n = 0</math> for <math>n \geq 3</math>. The result is</p>
+</div>
+<div data-bbox="343 125 652 141" data-label="Equation-Block">
+<math display="block">C_{x, \min} = (128/\pi)(V/l^3)^2 = (9\pi/2)(S_{\max}/l^2)^2.</math>
+</div>
+<div data-bbox="124 144 876 173" data-label="Text">
+<p>The cross-sectional area of the body is <math>S = \frac{1}{4}l^2 A_2 \sin^3 \theta</math>, and the radius as a function of <math>x</math> is therefore <math>R(x) = \sqrt{2(8/\pi)(V/3l^4)^{1/2}[x(l-x)]^{3/4}}</math>. The body is symmetrical about the plane <math>x = \frac{1}{2}l</math>. †</p>
+</div>
+<div data-bbox="124 188 452 205" data-label="Section-Header">
+<h4>§124. Subsonic flow past a thin wing</h4>
+</div>
+<div data-bbox="123 213 875 278" data-label="Text">
+<p>Let us consider subsonic flow of a gas past a thin streamlined wing. As for an incompressible fluid, a wing which is streamlined for subsonic flow must be thin, pointed at the trailing edge, and rounded at the leading edge, and the angle of attack must be small. We take the direction of flow as the <math>x</math>-axis and the direction of the span as the <math>z</math>-axis.</p>
+</div>
+<div data-bbox="123 277 875 311" data-label="Text">
+<p>The gas velocity nowhere <math>\dagger</math> differs greatly from the velocity <math>v_1</math> of the incident stream, so that we can use the linearized equation (114.4) for the potential:</p>
+</div>
+<div data-bbox="353 317 875 353" data-label="Equation-Block">
+<math display="block">(1 - M_1^2) \frac{\partial^2 \phi}{\partial x^2} + \frac{\partial^2 \phi}{\partial y^2} + \frac{\partial^2 \phi}{\partial z^2} = 0. \quad (124.1)</math>
+</div>
+<div data-bbox="123 362 875 396" data-label="Text">
+<p>At the surface of the wing (which we call <math>C</math>), the velocity must be tangential; introducing a unit vector <math>\mathbf{n}</math> along the normal to the surface, we can write this condition as</p>
+</div>
+<div data-bbox="349 402 644 439" data-label="Equation-Block">
+<math display="block">\left( v_1 + \frac{\partial \phi}{\partial x} \right) n_x + \frac{\partial \phi}{\partial y} n_y + \frac{\partial \phi}{\partial z} n_z = 0.</math>
+</div>
+<div data-bbox="123 447 875 529" data-label="Text">
+<p>Since the wing is flattened and the angle of attack is small, the normal <math>\mathbf{n}</math> is almost parallel to the <math>y</math>-axis, so that <math>|n_y|</math> is almost unity, while <math>n_x</math> and <math>n_z</math> are small. We can therefore neglect the second-order terms <math>n_x \partial \phi / \partial x</math> and <math>n_z \partial \phi / \partial z</math>, and replace <math>n_y</math> by <math>\pm 1</math> (<math>+1</math> on the upper surface of the wing and <math>-1</math> on the lower surface). Thus the boundary condition on equation (124.1) is</p>
+</div>
+<div data-bbox="413 537 875 554" data-label="Equation-Block">
+<math display="block">v_1 n_x \pm \partial \phi / \partial y = 0. \quad (124.2)</math>
+</div>
+<div data-bbox="123 561 875 595" data-label="Text">
+<p>Since the wing is assumed thin, <math>\partial \phi / \partial y</math> on its surface can be taken as the limiting value for <math>y \rightarrow 0</math>.</p>
+</div>
+<div data-bbox="123 595 875 644" data-label="Text">
+<p>The solution of equation (124.1) with the condition (124.2) can easily be reduced to the solution of a problem of incompressible flow. To do so, we use instead of the coordinates <math>x, y, z</math> the variables</p>
+</div>
+<div data-bbox="266 650 875 670" data-label="Equation-Block">
+<math display="block">x' = x, \quad y' = y \sqrt{(1 - M_1^2)}, \quad z' = z \sqrt{(1 - M_1^2)}. \quad (124.3)</math>
+</div>
+<div data-bbox="123 676 506 693" data-label="Text">
+<p>In these variables, equation (124.1) becomes</p>
+</div>
+<div data-bbox="395 699 875 734" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \phi}{\partial x'^2} + \frac{\partial^2 \phi}{\partial y'^2} + \frac{\partial^2 \phi}{\partial z'^2} = 0, \quad (124.4)</math>
+</div>
+<div data-bbox="123 743 876 809" data-label="Text">
+<p>i.e. Laplace's equation. The surface of the body is replaced by another, <math>C'</math>, obtained by leaving unchanged the profiles of cross-sections by planes parallel to the <math>xy</math>-plane, but reducing in the ratio <math>\sqrt{(1 - M_1^2)}</math> all dimensions in the direction of the span (the <math>z</math>-direction).</p>
+</div>
+<div data-bbox="124 838 879 866" data-label="Footnote">
+<p>† Although <math>R(x)</math> vanishes at the ends of the body, <math>R'(x)</math> becomes infinite, i.e. the body is not pointed; the approximation underlying the method is therefore not strictly applicable near the ends.</p>
+</div>
+<div data-bbox="141 862 793 878" data-label="Footnote">
+<p>‡ Except in a small region near the leading edge of the wing, where there is a stagnation line.</p>
+</div>

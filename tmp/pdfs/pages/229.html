@@ -1,0 +1,75 @@
+<div data-bbox="125 68 160 83" data-label="Page-Header">220</div>
+<div data-bbox="370 67 627 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="838 67 877 83" data-label="Page-Header">§56</div>
+<div data-bbox="125 93 877 121" data-label="Text">
+<p>It follows from (3) and (4) that the boundary layer thickness <math>\delta \sim (xh^3/G)^{\frac{1}{4}}</math>. The condition <math>\delta \ll h</math> for the solution to be valid is satisfied when <math>G</math> is sufficiently large.</p>
+</div>
+<div data-bbox="143 120 470 133" data-label="Text">
+<p>The total heat flux per unit area of the wall is</p>
+</div>
+<div data-bbox="410 139 660 206" data-label="Equation-Block">
+<math display="block">\begin{aligned} q &amp;= -\frac{1}{h} \int_0^h \kappa \left( \frac{\partial T}{\partial y} \right)_y dx \\ &amp;= -\frac{4}{3} \kappa \theta' (0, P) (T_1 - T_0) (G/4h)^{\frac{1}{4}}. \end{aligned}</math>
+</div>
+<div data-bbox="125 211 287 224" data-label="Text">
+<p>The Nusselt number is</p>
+</div>
+<div data-bbox="452 227 547 243" data-label="Equation-Block">
+<math display="block">N = f(P)G^{\frac{1}{4}},</math>
+</div>
+<div data-bbox="125 249 504 263" data-label="Text">
+<p>where <math>f(P)</math> is determined by solving the equations (4).</p>
+</div>
+<div data-bbox="125 273 877 299" data-label="Text">
+<p><b>PROBLEM 2.</b> A hot turbulent submerged jet of gas is bent round by a gravitational field; find its shape (G. N. Abramovich 1938).</p>
+</div>
+<div data-bbox="125 310 877 373" data-label="Text">
+<p><b>SOLUTION.</b> Let <math>T'</math> be some mean value (over the cross-section of the jet) of the temperature difference between the jet and the surrounding gas, <math>u</math> some mean velocity of the gas in the jet, and <math>l</math> the distance along the jet from its point of entry; <math>l</math> is supposed large compared with the dimensions of the aperture by which the jet enters. The condition of constant heat flux <math>Q</math> along the jet is <math>Q \sim \rho c_p T' u R^2 = \text{constant}</math> and, since the radius of a turbulent jet is proportional to <math>l</math> (cf. §36), we have</p>
+</div>
+<div data-bbox="405 378 877 393" data-label="Equation-Block">
+<math display="block">T' u l^2 = \text{constant} \sim Q / \rho c_p; \quad (1)</math>
+</div>
+<div data-bbox="125 397 874 423" data-label="Text">
+<p>we notice that, in the absence of the gravitational field, <math>u \propto 1/l</math> (see (36.3)) and it then follows from (1) that <math>T' \propto 1/l</math>.</p>
+</div>
+<div data-bbox="125 422 877 449" data-label="Text">
+<p>The momentum flux vector through the cross-section of the jet is proportional to <math>\rho u^2 R^2 \mathbf{n} \sim \rho u^2 l^2 \mathbf{n}</math>, where <math>\mathbf{n}</math> is a unit vector along the jet. Its horizontal component is constant along the jet:</p>
+</div>
+<div data-bbox="423 453 877 467" data-label="Equation-Block">
+<math display="block">u^2 l^2 \cos \theta = \text{constant}, \quad (2)</math>
+</div>
+<div data-bbox="125 473 877 500" data-label="Text">
+<p>where <math>\theta</math> is the angle between <math>\mathbf{n}</math> and the horizontal, while the change in the vertical component is due to the "lift force" on the jet. This force is proportional to</p>
+</div>
+<div data-bbox="381 504 617 519" data-label="Equation-Block">
+<math display="block">\rho \beta g T' R^2 \sim \rho \beta g T'^2 \sim \beta g Q / \rho c_p u.</math>
+</div>
+<div data-bbox="125 523 233 536" data-label="Text">
+<p>Hence we have</p>
+</div>
+<div data-bbox="397 542 877 557" data-label="Equation-Block">
+<math display="block">d(l^2 u^2 \sin \theta) / dl \sim \beta g Q / \rho c_p u. \quad (3)</math>
+</div>
+<div data-bbox="125 561 724 576" data-label="Text">
+<p>It then follows from (2) that <math>d(\tan \theta) / dl = \text{constant} \times l \cos^{\frac{1}{2}} \theta</math>, whence we obtain finally</p>
+</div>
+<div data-bbox="405 582 877 629" data-label="Equation-Block">
+<math display="block">\int_{\theta_0}^{\theta} \frac{d\theta}{\cos^{5/2} \theta} = \text{constant} \times l^2, \quad (4)</math>
+</div>
+<div data-bbox="125 634 460 648" data-label="Text">
+<p>where <math>\theta_0</math> gives the direction of the emergent jet.</p>
+</div>
+<div data-bbox="125 646 877 673" data-label="Text">
+<p>In particular, if <math>\theta</math> does not vary appreciably along the jet, (4) gives <math>\theta - \theta_0 = \text{constant} \times l^2</math>. This means that the jet is a cubical parabola, in which the deviation <math>d</math> from a straight line is <math>d = \text{constant} \times l^3</math>.</p>
+</div>
+<div data-bbox="125 683 877 709" data-label="Text">
+<p><b>PROBLEM 3.</b> A turbulent jet of heated gas (i.e. one with a large Rayleigh number) rises from a fixed hot body. Determine the variation of the velocity and temperature in the jet with height (Ya. B. Zel'dovich 1937).</p>
+</div>
+<div data-bbox="125 724 877 774" data-label="Text">
+<p><b>SOLUTION.</b> As in the preceding case, the radius of the jet is proportional to the distance from its source, and we have, analogously to (1) of Problem 2, <math>T' u z^2 = \text{constant}</math>, and instead of (3) <math>d(z^2 u^2) / dz = \text{constant} / u</math>, where <math>z</math> is the height above the body, supposed large compared with the dimension of the body. Integrating, we find <math>u \propto z^{-\frac{1}{3}}</math>, and for the temperature <math>T' \propto z^{-\frac{5}{3}}</math>.</p>
+</div>
+<div data-bbox="143 791 866 805" data-label="Text">
+<p><b>PROBLEM 4.</b> The same as Problem 3, but for a laminar convective jet rising freely (Ya. B. Zel'dovich 1937).</p>
+</div>
+<div data-bbox="125 814 879 877" data-label="Text">
+<p><b>SOLUTION.</b> Together with the relation <math>T' u R^2 = \text{constant}</math>, which expresses the constancy of the heat flux, we have <math>u^2 / z \sim \nu u / R^2 \sim \beta g T'</math>, which follows from equation (56.6). From these relations we find the following variation of the radius, velocity and temperature with height: <math>R \propto \sqrt{z}</math>, <math>u = \text{constant}</math>, <math>T' \propto 1/z</math>. It may be noticed that the number <math>\theta \propto T' R^3 \propto \sqrt{z}</math>, i.e. increases with height, and the jet must therefore become turbulent at a certain altitude.</p>
+</div>

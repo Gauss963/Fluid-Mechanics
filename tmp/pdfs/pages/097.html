@@ -1,0 +1,75 @@
+<div data-bbox="125 67 150 82" data-label="Page-Header">88</div>
+<div data-bbox="436 67 561 82" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 67 875 83" data-label="Page-Header">§24</div>
+<div data-bbox="125 93 875 173" data-label="Text">
+<p>Thus we see that the energy dissipation arises only from the real part of <math>\beta</math>; the corresponding part of the drag (24.15), proportional to the velocity, may be called the <i>dissipative part</i>. The other part of the drag, proportional to the acceleration and determined by the imaginary part of <math>\beta</math>, does not involve the dissipation of energy and may be called the <i>inertial part</i>.</p>
+</div>
+<div data-bbox="125 174 875 205" data-label="Text">
+<p>Similar considerations hold for the moment of the forces on a body executing rotary oscillations in a viscous fluid.</p>
+</div>
+<div data-bbox="451 250 548 262" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="125 273 876 300" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the frictional force on each of two parallel solid planes, between which is a layer of viscous fluid, when one of the planes oscillates in its own plane.</p>
+</div>
+<div data-bbox="142 305 577 319" data-label="Text">
+<p><b>SOLUTION.</b> We seek a solution of equation (24.3) in the form <math>\dagger</math></p>
+</div>
+<div data-bbox="394 323 604 338" data-label="Equation-Block">
+<math display="block">v = (A \sin kx + B \cos kx) e^{-i\omega t},</math>
+</div>
+<div data-bbox="125 343 875 369" data-label="Text">
+<p>and determine <math>A</math> and <math>B</math> from the conditions <math>v = u = u_0 e^{-i\omega t}</math> for <math>x = 0</math> and <math>v = 0</math> for <math>x = h</math>, where <math>h</math> is the distance between the planes. The result is</p>
+</div>
+<div data-bbox="439 374 570 405" data-label="Equation-Block">
+<math display="block">v = u \frac{\sin k(h-x)}{\sin kh},</math>
+</div>
+<div data-bbox="125 409 520 424" data-label="Text">
+<p>The frictional force per unit area on the moving plane is</p>
+</div>
+<div data-bbox="377 429 621 443" data-label="Equation-Block">
+<math display="block">P_{1y} = \eta(\partial v / \partial x)_{x=0} = -\eta k u \cot kh,</math>
+</div>
+<div data-bbox="125 448 344 462" data-label="Text">
+<p>while that on the fixed plane is</p>
+</div>
+<div data-bbox="370 468 628 482" data-label="Equation-Block">
+<math display="block">P_{2y} = -\eta(\partial v / \partial x)_{x=h} = \eta k u \cot kh,</math>
+</div>
+<div data-bbox="125 486 463 500" data-label="Text">
+<p>the real parts of all quantities being understood.</p>
+</div>
+<div data-bbox="125 512 876 538" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the frictional force on an oscillating plane covered by a layer of fluid with thickness <math>h</math>, the upper surface being free.</p>
+</div>
+<div data-bbox="125 550 876 576" data-label="Text">
+<p><b>SOLUTION.</b> The boundary condition at the solid plane is <math>v = u</math> for <math>x = 0</math>, and that at the free surface is <math>\sigma_{xy} = \eta \partial v / \partial x = 0</math> for <math>x = h</math>. We find the velocity</p>
+</div>
+<div data-bbox="434 581 564 609" data-label="Equation-Block">
+<math display="block">v = u \frac{\cos k(h-x)}{\cos kh}.</math>
+</div>
+<div data-bbox="125 615 278 629" data-label="Text">
+<p>The frictional force is</p>
+</div>
+<div data-bbox="389 635 609 649" data-label="Equation-Block">
+<math display="block">P_y = \eta(\partial v / \partial x)_{x=0} = \eta k u \tan kh.</math>
+</div>
+<div data-bbox="125 659 876 696" data-label="Text">
+<p><b>PROBLEM 3.</b> A plane disk with large radius <math>R</math> executes rotary oscillations with small amplitude about its axis, the angle of rotation being <math>\theta = \theta_0 \cos \omega t</math>, where <math>\theta_0 \ll 1</math>. Determine the moment of the frictional forces acting on the disk.</p>
+</div>
+<div data-bbox="125 702 876 764" data-label="Text">
+<p><b>SOLUTION.</b> For oscillations with small amplitude the term <math>(v \cdot \mathbf{grad})v</math> in the equation of motion is always small compared with <math>\partial v / \partial t</math>, whatever the frequency <math>\omega</math>. If <math>R \gg \delta</math>, the disk may be regarded as infinite in determining the velocity distribution. We take cylindrical polar coordinates, with the <math>z</math>-axis along the axis of rotation, and seek a solution such that <math>v_r = v_z = 0</math>, <math>v_\phi = v = r\Omega(z, t)</math>. For the angular velocity <math>\Omega(z, t)</math> of the fluid we obtain the equation</p>
+</div>
+<div data-bbox="429 770 568 784" data-label="Equation-Block">
+<math display="block">\partial\Omega/\partial t = v\partial^2\Omega/\partial z^2.</math>
+</div>
+<div data-bbox="125 789 711 804" data-label="Text">
+<p>The solution of this equation which is <math>-\omega\theta_0 \sin \omega t</math> for <math>z = 0</math> and zero for <math>z = \infty</math> is</p>
+</div>
+<div data-bbox="393 808 606 822" data-label="Equation-Block">
+<math display="block">\Omega = -\omega\theta_0 e^{-z/\delta} \sin(\omega t - z/\delta).</math>
+</div>
+<div data-bbox="142 861 618 877" data-label="Footnote">
+<p><math>\dagger</math> In all the Problems to this section <math>k</math> and <math>\delta</math> are defined as in (24.4).</p>
+</div>

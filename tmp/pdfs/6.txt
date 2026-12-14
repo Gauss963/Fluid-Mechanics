@@ -1,0 +1,24 @@
+PREFACE TO THE FIRST ENGLISH EDITION 
+The present book deals with fluid mechanics, i.e. the theory of the motion of liquids and 
+gases. 
+The nature of the book is largely determined by the fact that it describes fluid mechanics 
+as a branch of theoretical physics, and it is therefore markedly different from other 
+textbooks on the same subject. We have tried to develop as fully as possible all matters of 
+physical interest, and to do so in such a way as to give the clearest possible picture of the 
+phenomena and their interrelation. Accordingly, we discuss neither approximate methods 
+of calculation in fluid mechanics, nor empirical theories devoid of physical significance. On 
+the other hand, accounts are given of some topics not usually found in textbooks on the 
+subject: the theory of heat transfer and diffusion in fluids; acoustics; the theory of 
+combustion; the dynamics of superfluids; and relativistic fluid dynamics. 
+In a field which has been so extensively studied as fluid mechanics it was inevitable that 
+important new results should have appeared during the several years since the last Russian 
+edition was published. Unfortunately, our preoccupation with other matters has 
+prevented us from including these results in the English edition. We have merely added 
+one further chapter, on the general theory of fluctuations in fluid dynamics. 
+We should like to express our sincere thanks to Dr Sykes and Dr Reid for their excellent 
+translation of the book, and to Pergamon Press for their ready agreement to our wishes in 
+various matters relating to its publication. 
+Moscow 1958 
+L. D. LANDAU 
+E. M. LIFSHITZ 
+x 

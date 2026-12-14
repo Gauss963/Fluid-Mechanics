@@ -1,0 +1,51 @@
+<div data-bbox="125 68 160 84" data-label="Page-Header">112</div>
+<div data-bbox="448 68 547 84" data-label="Page-Header">Turbulence</div>
+<div data-bbox="838 68 878 85" data-label="Page-Header">§30</div>
+<div data-bbox="125 93 880 126" data-label="Text">
+<p>the period <math>T_1 = 2\pi/\omega_1</math>. During one period, the perturbation with frequency <math>\omega_2</math> changes by a factor <math>\mu</math>, where</p>
+</div>
+<div data-bbox="389 134 609 150" data-label="Equation-Block">
+<math display="block">\mu = |\mu| \exp(-2\pi i \omega_2/\omega_1)</math>
+</div>
+<div data-bbox="125 158 880 241" data-label="Text">
+<p>is its multiplier; after an integral number <math>\tau</math> of such periods, <math>a_2</math> is multiplied by <math>\mu^\tau</math>. We assume that <math>\mathbf{R} - \mathbf{R}_{\text{cr}}</math> is small; the growth factor of the perturbation is then also small, and <math>|\mu| - 1</math> is positive but small, so that <math>a_2</math> changes only slightly during the period <math>T_1</math>; the phase <math>\phi_2</math> varies simply in proportion to <math>\tau</math>. We can thus treat the discrete variable <math>\tau</math> as if it were continuous and represent the variation of <math>a_2(\tau)</math> by a differential equation in <math>\tau</math>.</p>
+</div>
+<div data-bbox="125 240 880 290" data-label="Text">
+<p>The concept of the multiplier relates to very short time intervals after the onset of instability, when the perturbation is still describable by linear equations. In this range, <math>a_2(\tau)</math> varies as <math>\mu^\tau</math> according to the above discussion, and</p>
+</div>
+<div data-bbox="407 298 590 314" data-label="Equation-Block">
+<math display="block">da_2/d\tau = a_2(\tau) \log \mu;</math>
+</div>
+<div data-bbox="125 322 477 339" data-label="Text">
+<p>just above the critical Reynolds number,</p>
+</div>
+<div data-bbox="383 346 878 388" data-label="Equation-Block">
+<math display="block">\begin{aligned} \log \mu &amp;= \log |\mu| - 2\pi i \omega_2/\omega_1 \\ &amp;\cong |\mu| - 1 - 2\pi i \omega_2/\omega_1. \end{aligned} \quad (30.4)</math>
+</div>
+<div data-bbox="125 395 878 446" data-label="Text">
+<p>This is the first term in an expansion of <math>da_2/d\tau</math> in powers of <math>a_2</math> and <math>a_2^*</math>, and when <math>|a_2|</math> increases (still remaining small) the next term has to be taken into account. The term containing the same oscillatory factor is the third-order one <math>\propto a_2 |a_2|^2</math>. We thus have</p>
+</div>
+<div data-bbox="367 452 878 470" data-label="Equation-Block">
+<math display="block">da_2/d\tau = a_2 \log \mu - \beta_2 a_2 |a_2|^2, \quad (30.5)</math>
+</div>
+<div data-bbox="125 477 880 527" data-label="Text">
+<p>where <math>\beta_2</math>, like <math>\mu</math>, is a complex parameter depending on <math>\mathbf{R}</math>, with <math>\text{re } \beta_2 &gt; 0</math>; compare the corresponding discussion relating to (26.7). The real part of this equation gives immediately the steady value of the modulus:</p>
+</div>
+<div data-bbox="395 533 602 552" data-label="Equation-Block">
+<math display="block">|a_2^{(0)}|^2 = (|\mu| - 1)/\text{re } \beta_2.</math>
+</div>
+<div data-bbox="125 566 880 600" data-label="Text">
+<p>The imaginary part gives an equation for the phase <math>\phi_2(\tau)</math>; with the above steady value of the modulus, it is</p>
+</div>
+<div data-bbox="347 606 880 625" data-label="Equation-Block">
+<math display="block">d\phi_2/d\tau = 2\pi \omega_2/\omega_1 + |a_2^{(0)}|^2 \text{im } \beta_2. \quad (30.6)</math>
+</div>
+<div data-bbox="125 641 880 771" data-label="Text">
+<p>According to this, <math>\phi_2</math> rotates at a constant rate, a property which is, however, valid only in the approximation considered: as <math>\mathbf{R} - \mathbf{R}_{\text{cr}}</math> increases, the rotation is no longer uniform, and the rate of rotation on the torus is itself a function of <math>\phi_2</math>. To take account of this, we add on the right-hand side of (30.6) a small perturbation <math>\Phi(\phi_2)</math>; since all the physically different values of <math>\phi_2</math> lie in the range from 0 to <math>2\pi</math>, <math>\Phi(\phi_2)</math> is periodic with period <math>2\pi</math>. Next, we approximate the irrational ratio <math>\omega_2/\omega_1</math> by a rational fraction (which can be done with any desired degree of accuracy): <math>\omega_2/\omega_1 = m_2/m_1 + \Delta/2\pi</math>, where <math>m_1</math> and <math>m_2</math> are integers. The equation then becomes</p>
+</div>
+<div data-bbox="294 777 878 796" data-label="Equation-Block">
+<math display="block">d\phi_2/d\tau = 2\pi m_2/m_1 + \Delta + |a_2^{(0)}|^2 \text{im } \beta_2 + \Phi(\phi_2). \quad (30.7)</math>
+</div>
+<div data-bbox="125 810 878 876" data-label="Text">
+<p>We shall now consider phase values only at times that are a multiple of <math>m_1 T_1</math>, i.e. for values of <math>\tau = m_1 \bar{\tau}</math>, where <math>\bar{\tau}</math> is an integer. The first term on the right of (30.7) causes in a time <math>m_1 T_1</math> a change in phase by <math>2\pi m_2</math>, that is, by an integral multiple of <math>2\pi</math>, which can simply be omitted. The whole right-hand side is then a small quantity, so that the change in the</p>
+</div>

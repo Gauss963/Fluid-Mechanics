@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\path[section hatch] (3.25,1.8) arc(90:270:3.25 and 1.8) -- ++(0,.19)
+ arc(270:90:3.25 and 1.61) -- cycle;
+\draw[track] (3.25,1.8) arc(90:270:3.25 and 1.8);
+\draw[FieldTeal,thick] (-3.25,0)--(0,0) node[above left,text=black] {$O$};
+\foreach \s in {1,-1}{
+ \begin{scope}[yscale=\s]
+ \foreach \y/\h/\m in {.56/1.94/.37,1.1/2.13/.40,1.6/2.4/.43,2.12/2.72/.46,2.64/3.1/.49}
+  \draw[track,motion=\m] (-3.25,\y) .. controls (.64,\y-.14) and (-.83,\h-.09) .. (3.25,\h);
+ \end{scope}}
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics]
+\begin{loglogaxis}[width=10.8cm,height=8.25cm,xmin=.1,xmax=1e6,ymin=.1,ymax=100,
+ grid=both,major grid style={Guide!50,thin},minor grid style={Guide!22,very thin},
+ xtick={.1,1,10,100,1000,10000,100000,1000000},ytick={.1,1,10,100},
+ extra y ticks={.3,.6,1.5,2,4,8,20,60},extra y tick labels={0.3,0.6,1.5,2,4,8,20,60},
+ yticklabels={0.1,1,10,100},tick style={Guide},tick label style={font=\footnotesize},
+ xlabel={$\mathrm R$},ylabel={$C$},ylabel style={rotate=-90}]
+% Coordinates estimated from the printed logarithmic plot.
+\addplot[BodyBlue,very thick,smooth] coordinates {
+(.26,100) (.5,54) (1,28) (2,15.1) (5,7.2) (10,4.3)
+(20,2.65) (50,1.52) (100,1.04) (200,.78) (500,.56)
+(1000,.459) (2000,.398) (4000,.374) (7000,.38) (15000,.43)
+(30000,.478) (60000,.49) (130000,.477) (185000,.454) (232000,.411)};
+\addplot[BodyBlue,very thick] coordinates {(232000,.411) (247000,.32) (260000,.184) (273000,.143) (300000,.148) (400000,.166) (600000,.183) (800000,.19) (1000000,.19)};
+\end{loglogaxis}
+\end{tikzpicture}

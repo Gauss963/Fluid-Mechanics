@@ -1,0 +1,57 @@
+<div data-bbox="126 68 162 83" data-label="Page-Header">400</div>
+<div data-bbox="384 67 616 83" data-label="Page-Header">One-dimensional Gas Flow</div>
+<div data-bbox="828 67 877 84" data-label="Page-Header">§105</div>
+<div data-bbox="126 93 288 110" data-label="Text">
+<p>equation (105.5) is</p>
+</div>
+<div data-bbox="229 117 763 150" data-label="Equation-Block">
+<math display="block">\chi = \frac{\partial^n}{\partial w^n} \{ f_1 [\sqrt{2(2n+1)w}] + v ] + f_2 [\sqrt{2(2n+1)w}] - v ] \},</math>
+</div>
+<div data-bbox="126 162 150 176" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="213 183 879 222" data-label="Equation-Block">
+<math display="block">\chi = \frac{\partial^{n-1}}{\partial w^{n-1}} \left\{ \frac{F_1 [\sqrt{2(2n+1)w}] + v ] + F_2 [\sqrt{2(2n+1)w}] - v ]}{\sqrt{w}} \right\}, \quad (105.8)</math>
+</div>
+<div data-bbox="126 229 572 246" data-label="Text">
+<p>where <math>F_1</math> and <math>F_2</math> are again two arbitrary functions.</p>
+</div>
+<div data-bbox="126 245 879 278" data-label="Text">
+<p>If we express <math>w</math> in terms of the velocity of sound by <math>w = c^2/(\gamma-1) = \frac{1}{2}(2n+1)c^2</math>, the solution (105.8) becomes</p>
+</div>
+<div data-bbox="260 285 879 322" data-label="Equation-Block">
+<math display="block">\chi = \left( \frac{\partial}{c\partial c} \right)^{n-1} \left\{ \frac{1}{c} F_1 \left( c + \frac{v}{2n+1} \right) + \frac{1}{c} F_2 \left( c - \frac{v}{2n+1} \right) \right\}. \quad (105.9)</math>
+</div>
+<div data-bbox="126 328 879 378" data-label="Text">
+<p>The expressions <math>c \pm v/(2n+1) = c \pm \frac{1}{2}(\gamma-1)v</math> which are the arguments of the arbitrary functions are just the Riemann invariants (104.3), which are constant along the characteristics.</p>
+</div>
+<div data-bbox="126 379 879 412" data-label="Text">
+<p>In applications it is often necessary to calculate the values of the function <math>\chi(v, c)</math> on a characteristic. The following formula† is useful for this purpose:</p>
+</div>
+<div data-bbox="252 418 879 456" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial}{c\partial c} \right)^{n-1} \left\{ \frac{1}{c} F \left( c \pm \frac{v}{2n+1} \right) \right\} = \frac{1}{2^{n-1}} \left( \frac{\partial}{\partial c} \right)^{n-1} \frac{F(2c+a)}{c^n}, \quad (105.10)</math>
+</div>
+<div data-bbox="126 464 618 481" data-label="Text">
+<p>with <math>\pm v/(2n+1) = c + a</math> (<math>a</math> being an arbitrary constant).</p>
+</div>
+<div data-bbox="124 480 879 595" data-label="Text">
+<p>Let us now ascertain the relation between the general solution just found and the solution of the equations of gas dynamics which describes a simple wave. The latter is distinguished by the property that in it <math>v</math> is a definite function of <math>w</math>: <math>v = v(w)</math>, and therefore the Jacobian <math>\Delta = \partial(v, w)/\partial(x, t)</math> vanishes identically. In transforming to the variables <math>v</math> and <math>w</math>, however, we divided the equation of motion by this Jacobian, and the solution for which <math>\Delta \equiv 0</math> is therefore “lost”. Thus a simple wave cannot be directly obtained from the general integral of the equations of motion, but is a special integral of these equations.</p>
+</div>
+<div data-bbox="126 595 879 661" data-label="Text">
+<p>To understand the nature of this special integral, we must observe that it can be obtained from the general integral by a certain passage to a limit, which is closely related to the physical significance of the characteristics as the paths of propagation of small disturbances. Let us suppose that the region of the <math>vw</math>-plane in which the function <math>\chi(v, w)</math> is</p>
+</div>
+<div data-bbox="126 685 879 713" data-label="Footnote">
+<p>† It is most simply derived by using Cauchy’s theorem in the theory of functions of a complex variable. For an arbitrary function <math>F(c+u)</math> we have</p>
+</div>
+<div data-bbox="339 715 708 782" data-label="Equation-Block">
+<math display="block">\begin{aligned} \left( \frac{\partial}{c\partial c} \right)^{n-1} \frac{F(c+u)}{c} &amp;= 2^{n-1} \left( \frac{\partial}{\partial c^2} \right)^{n-1} \frac{F(c+u)}{c} \\ &amp;= 2^{n-1} \frac{(n-1)!}{2\pi i} \oint \frac{F(\sqrt{z+u})}{\sqrt{z(z-c^2)^n}} dz, \end{aligned}</math>
+</div>
+<div data-bbox="126 786 879 814" data-label="Text">
+<p>where the integral is taken along a contour in the complex <math>z</math>-plane which encloses the point <math>z = c^2</math>. Putting now <math>u = c + a</math> and substituting in the integral <math>\sqrt{z} = 2\zeta - c</math>, we obtain</p>
+</div>
+<div data-bbox="396 816 605 847" data-label="Equation-Block">
+<math display="block">\frac{1}{2^{n-1}} \frac{(n-1)!}{2\pi i} \oint \frac{F(2\zeta + a)}{\zeta^n (\zeta - c)^n} d\zeta,</math>
+</div>
+<div data-bbox="126 852 879 879" data-label="Text">
+<p>where the contour of integration encloses the point <math>\zeta = c</math>; again applying Cauchy’s theorem, we have the result (105.10).</p>
+</div>

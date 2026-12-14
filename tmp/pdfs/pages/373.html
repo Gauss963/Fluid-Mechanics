@@ -1,0 +1,57 @@
+<div data-bbox="125 69 161 85" data-label="Page-Header">364</div>
+<div data-bbox="382 68 613 84" data-label="Page-Header">One-dimensional Gas Flow</div>
+<div data-bbox="838 68 879 84" data-label="Page-Header">§98</div>
+<div data-bbox="125 96 880 124" data-label="Text">
+<p>For supersonic flow, this expression is always positive, and the gas temperature is increased; for subsonic flow, however, <math>\Delta T</math> may be either positive or negative.</p>
+</div>
+<div data-bbox="129 153 450 170" data-label="Section-Header">
+<h3>§98. Flow of a viscous gas in a pipe</h3>
+</div>
+<div data-bbox="127 178 885 243" data-label="Text">
+<p>Let us consider the flow of a gas in a pipe (with constant cross-section) so long that the friction of the gas against the walls, i.e. the viscosity of the gas, cannot be neglected. We shall suppose the walls to be thermally insulated, so that there is no heat exchange between the gas and the surrounding medium.</p>
+</div>
+<div data-bbox="127 243 885 374" data-label="Text">
+<p>For gas velocities of the order of or exceeding the velocity of sound (the only case we shall discuss here), the gas flow in the pipe is, of course, turbulent if the radius of the pipe is not small. The turbulence of the flow is important, as regards our problem, only in one respect: we have seen in §43 that, in turbulent flow, the (mean) velocity is practically the same almost everywhere in the cross-section of the pipe, and falls rapidly to zero very close to the walls. We shall therefore suppose that the gas velocity <math>v</math> is a constant over the cross-section, and define it so that the product <math>S\rho v</math> (<math>S</math> being the cross-sectional area) is equal to the total discharge through the cross-section.</p>
+</div>
+<div data-bbox="127 374 885 407" data-label="Text">
+<p>Since the total discharge <math>S\rho v</math> is constant along the pipe, and <math>S</math> is assumed constant, the mass flux density must also be constant:</p>
+</div>
+<div data-bbox="419 415 885 432" data-label="Equation-Block">
+<math display="block">j = \rho v = \text{constant}. \quad (98.1)</math>
+</div>
+<div data-bbox="127 439 885 473" data-label="Text">
+<p>Next, since the pipe is thermally insulated, the total energy flux carried by the gas through any cross-section must also be constant. This flux is <math>S\rho v(w + \frac{1}{2}v^2)</math>, and by (98.1) we have</p>
+</div>
+<div data-bbox="357 479 885 497" data-label="Equation-Block">
+<math display="block">w + \frac{1}{2}v^2 = w + \frac{1}{2}j^2 V^2 = \text{constant}. \quad (98.2)</math>
+</div>
+<div data-bbox="127 505 885 555" data-label="Text">
+<p>The entropy <math>s</math> of the gas does not, of course, remain constant, but increases as the gas moves along the pipe, because of the internal friction. If <math>x</math> is the coordinate along the pipe, with <math>x</math> increasing downstream, we can write</p>
+</div>
+<div data-bbox="453 562 885 579" data-label="Equation-Block">
+<math display="block">ds/dx &gt; 0. \quad (98.3)</math>
+</div>
+<div data-bbox="147 587 823 604" data-label="Text">
+<p>We now differentiate (98.2) with respect to <math>x</math>. Since <math>dw = Tds + Vdp</math>, we have</p>
+</div>
+<div data-bbox="379 611 625 644" data-label="Equation-Block">
+<math display="block">T \frac{ds}{dx} + V \frac{dp}{dx} + j^2 V \frac{dV}{dx} = 0.</math>
+</div>
+<div data-bbox="127 655 284 672" data-label="Text">
+<p>Next, substituting</p>
+</div>
+<div data-bbox="365 678 885 715" data-label="Equation-Block">
+<math display="block">\frac{dV}{dx} = \left( \frac{\partial V}{\partial p} \right)_s \frac{dp}{dx} + \left( \frac{\partial V}{\partial s} \right)_p \frac{ds}{dx}, \quad (98.4)</math>
+</div>
+<div data-bbox="127 724 217 738" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="288 745 885 783" data-label="Equation-Block">
+<math display="block">\left[ T + j^2 V \left( \frac{\partial V}{\partial s} \right) \right] \frac{ds}{dx} = - V \left[ 1 + j^2 \left( \frac{\partial V}{\partial p} \right)_s \right] \frac{dp}{dx}. \quad (98.5)</math>
+</div>
+<div data-bbox="127 789 885 856" data-label="Text">
+<p>By a well-known formula of thermodynamics, <math>(\partial V/\partial s)_p = (T/c_p)(\partial V/\partial T)_p</math>. The coefficient of thermal expansion is positive for gases. We therefore conclude, using (98.3), that the left-hand side of (98.5) is positive. The sign of the derivative <math>dp/dx</math> is therefore that of <math>-[1 + j^2(\partial V/\partial p)_s] = (v/c)^2 - 1</math>. We see that</p>
+</div>
+<div data-bbox="395 861 885 879" data-label="Equation-Block">
+<math display="block">dp/dx \geqslant 0 \quad \text{for } v \geqslant c. \quad (98.6)</math>
+</div>

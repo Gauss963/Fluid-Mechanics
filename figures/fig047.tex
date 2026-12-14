@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[track] (-4,0)--(-3.05,0) arc(180:0:.2)--(-1.65,0) arc(180:0:.2)--(-.2,0) arc(180:0:.2)--(1.25,0) arc(180:360:.2)--(2.65,0) arc(180:360:.2)--(4.17,0) node[right] {$C$};
+\foreach \x/\j in {-2.85/2,-1.45/1}{
+\fill (\x,0) circle (1.1pt) node[below=2pt] {$-k_{\j}$};
+\fill (-\x,0) circle (1.1pt) node[below=8pt,xshift=6pt] {$k_{\j}$};
+}
+\fill (0,0) circle (1.1pt) node[below=2pt] {$0$};
+\draw[ForceRed,thick] (-4,1.64)--(-1.85,1.64).. controls (-.68,1.64) and (-.5,1.2)..(.7,0)--(1.91,-1.21)..controls (2.45,-1.75) and (2.96,-1.75)..(4.12,-1.75) node[right] {$C'$};
+\fill (.7,0) circle(1.5pt) node[above right] {$k_1\sin\theta$};
+\draw[ang] (.39,.31) arc(135:180:.438) node[pos=.6,above left=5pt and 13pt] {$\frac{\pi}{4}$};
+\end{tikzpicture}

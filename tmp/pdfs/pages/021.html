@@ -1,0 +1,42 @@
+<div data-bbox="125 69 150 85" data-label="Page-Header">12</div>
+<div data-bbox="442 69 548 85" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="845 69 875 86" data-label="Page-Header">§8</div>
+<div data-bbox="125 95 880 194" data-label="Text">
+<p>amount of momentum flowing out through the bounding surface in unit time. Consequently, <math>\Pi_{ik} df_k</math> is the <math>i</math>th component of the momentum flowing through the surface element <math>df</math>. If we write <math>df_k</math> in the form <math>n_k df</math>, where <math>df</math> is the area of the surface element, and <math>\mathbf{n}</math> is a unit vector along the outward normal, we find that <math>\Pi_{ik} n_k</math> is the flux of the <math>i</math>th component of momentum through unit surface area. We may notice that, according to (7.2), <math>\Pi_{ik} n_k = p n_i + \rho v_i v_k n_k</math>. This expression can be written in vector form</p>
+</div>
+<div data-bbox="439 201 880 218" data-label="Equation-Block">
+<math display="block">p \mathbf{n} + \rho \mathbf{v} (\mathbf{v} \cdot \mathbf{n}). \quad (7.4)</math>
+</div>
+<div data-bbox="125 229 880 296" data-label="Text">
+<p>Thus <math>\Pi_{ik}</math> is the <math>i</math>th component of the amount of momentum flowing in unit time through unit area perpendicular to the <math>x_k</math>-axis. The tensor <math>\Pi_{ik}</math> is called the <i>momentum flux density tensor</i>. The energy flux is determined by a vector, energy being a scalar; the momentum flux, however, is determined by a tensor of rank two, the momentum itself being a vector.</p>
+</div>
+<div data-bbox="125 295 880 394" data-label="Text">
+<p>The vector (7.4) gives the momentum flux in the direction of <math>\mathbf{n}</math>, i.e. through a surface perpendicular to <math>\mathbf{n}</math>. In particular, taking the unit vector <math>\mathbf{n}</math> to be directed parallel to the fluid velocity, we find that only the longitudinal component of momentum is transported in this direction, and its flux density is <math>p + \rho v^2</math>. In a direction perpendicular to the velocity, only the transverse component (relative to <math>\mathbf{v}</math>) of momentum is transported, its flux density being just <math>p</math>.</p>
+</div>
+<div data-bbox="128 431 436 447" data-label="Section-Header">
+<h3>§8. The conservation of circulation</h3>
+</div>
+<div data-bbox="146 456 256 472" data-label="Text">
+<p>The integral</p>
+</div>
+<div data-bbox="446 479 553 517" data-label="Equation-Block">
+<math display="block">\Gamma = \oint \mathbf{v} \cdot d\mathbf{l},</math>
+</div>
+<div data-bbox="125 523 874 541" data-label="Text">
+<p>taken along some closed contour, is called the <i>velocity circulation</i> round that contour.</p>
+</div>
+<div data-bbox="125 540 880 606" data-label="Text">
+<p>Let us consider a closed contour drawn in the fluid at some instant. We suppose it to be a “fluid contour”, i.e. composed of the fluid particles that lie on it. In the course of time these particles move about, and the contour moves with them. Let us investigate what happens to the velocity circulation. In other words, let us calculate the time derivative</p>
+</div>
+<div data-bbox="453 612 544 649" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \oint \mathbf{v} \cdot d\mathbf{l}.</math>
+</div>
+<div data-bbox="125 657 880 705" data-label="Text">
+<p>We have written here the total derivative with respect to time, since we are seeking the change in the circulation round a “fluid contour” as it moves about, and not round a contour fixed in space.</p>
+</div>
+<div data-bbox="125 705 880 835" data-label="Text">
+<p>To avoid confusion, we shall temporarily denote differentiation with respect to the coordinates by the symbol <math>\delta</math>, retaining the symbol <math>d</math> for differentiation with respect to time. Next, we notice that an element <math>d\mathbf{l}</math> of the length of the contour can be written as the difference <math>\delta \mathbf{r}</math> between the position vectors <math>\mathbf{r}</math> of the points at the ends of the element. Thus we write the velocity circulation as <math>\oint \mathbf{v} \cdot \delta \mathbf{r}</math>. In differentiating this integral with respect to time, it must be borne in mind that not only the velocity but also the contour itself (i.e. its shape) changes. Hence, on taking the time differentiation under the integral sign, we must differentiate not only <math>\mathbf{v}</math> but also <math>\delta \mathbf{r}</math>:</p>
+</div>
+<div data-bbox="359 841 636 879" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \oint \mathbf{v} \cdot \delta \mathbf{r} = \oint \frac{d\mathbf{v}}{dt} \cdot \delta \mathbf{r} + \oint \mathbf{v} \cdot \frac{d\delta \mathbf{r}}{dt}.</math>
+</div>

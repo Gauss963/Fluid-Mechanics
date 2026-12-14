@@ -1,0 +1,51 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">
+<p>204</p>
+</div>
+<div data-bbox="370 67 627 83" data-label="Page-Header">
+<p><i>Thermal Conduction in Fluids</i></p>
+</div>
+<div data-bbox="838 67 877 83" data-label="Page-Header">
+<p>§52</p>
+</div>
+<div data-bbox="125 92 879 125" data-label="Text">
+<p>relative to it. At the initial instant, the temperature distribution throughout the medium is given, as before. The boundary and initial conditions are therefore</p>
+</div>
+<div data-bbox="227 132 879 149" data-label="Equation-Block">
+<math display="block">T = 0 \text{ for } x = 0; \quad T = T_0(x, y, z) \text{ for } t = 0 \text{ and } x &gt; 0. \quad (52.1)</math>
+</div>
+<div data-bbox="125 161 880 244" data-label="Text">
+<p>The solution of the thermal conduction equation with these conditions can, by means of the following device, be reduced to the solution for a medium infinite in all directions. We imagine the medium to extend on both sides of the plane <math>x = 0</math>, the temperature distribution for <math>t = 0</math> and <math>x &lt; 0</math> being given by <math>-T_0</math>. That is, the temperature distribution at the initial instant is given in all space by an odd function of <math>x</math>:</p>
+</div>
+<div data-bbox="375 251 879 268" data-label="Equation-Block">
+<math display="block">T_0(-x, y, z) = -T_0(x, y, z). \quad (52.2)</math>
+</div>
+<div data-bbox="125 277 879 328" data-label="Text">
+<p>It follows from equation (52.2) that <math>T_0(0, y, z) = -T_0(0, y, z) = 0</math>, i.e. the necessary boundary condition (52.1) is automatically satisfied for <math>t = 0</math>, and it is evident from symmetry that it will continue to be satisfied for all <math>t</math>.</p>
+</div>
+<div data-bbox="125 327 879 408" data-label="Text">
+<p>Thus the problem is reduced to the solution of equation (50.4) in an infinite medium with an initial function <math>T_0(x, y, z)</math> which satisfies (52.2), and without boundary conditions. Hence we can use the general formula (51.2). We divide the range of integration over <math>x'</math> in (51.2) into two parts, from <math>-\infty</math> to 0 and from 0 to <math>\infty</math>. Using the relation (52.2), we then have</p>
+</div>
+<div data-bbox="244 417 879 522" data-label="Equation-Block">
+<math display="block">\begin{aligned} T(\mathbf{r}, t) = &amp; \frac{1}{8(\pi\chi t)^{\frac{3}{2}}} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \int_0^{\infty} T_0(\mathbf{r}') \times \\ &amp; \times \{ \exp [ -(x - x')^2 / 4\chi t ] - \exp [ -(x + x')^2 / 4\chi t ] \} \times \\ &amp; \times \exp \{ - [ (y - y')^2 + (z - z')^2 ] / 4\chi t \} dx' dy' dz'. \end{aligned} \quad (52.3)</math>
+</div>
+<div data-bbox="125 529 879 563" data-label="Text">
+<p>This formula gives the solution of the problem, since it determines the temperature throughout the medium.</p>
+</div>
+<div data-bbox="145 562 879 580" data-label="Text">
+<p>If the initial temperature distribution is a function of <math>x</math> only, formula (52.3) becomes</p>
+</div>
+<div data-bbox="171 588 879 658" data-label="Equation-Block">
+<math display="block">T(x, t) = \frac{1}{2\sqrt{(\pi\chi t)}} \int_0^{\infty} T_0(x') \{ \exp [ -(x - x')^2 / 4\chi t ] - \exp [ -(x + x')^2 / 4\chi t ] \} dx'. \quad (52.4)</math>
+</div>
+<div data-bbox="125 666 879 764" data-label="Text">
+<p>As an example, let us consider the case where the initial temperature is a given constant everywhere except at <math>x = 0</math>. Without loss of generality, this constant may be taken as <math>-1</math>. The temperature on the plane <math>x = 0</math> is always zero. The appropriate solution is obtained at once by substituting <math>T_0(x) = -1</math> in (52.4). The integral in (52.4) is the sum of two integrals, in each of which we change the variables as in <math>\xi = (x' - x)/2\sqrt{(\chi t)}</math>. We then obtain for <math>T(x, t)</math> the expression</p>
+</div>
+<div data-bbox="298 769 703 789" data-label="Equation-Block">
+<math display="block">T(x, t) = \frac{1}{2} \{ \text{erf} [ -x/2\sqrt{(\chi t)} ] - \text{erf} [ x/2\sqrt{(\chi t)} ] \},</math>
+</div>
+<div data-bbox="125 796 455 812" data-label="Text">
+<p>where the function <math>\text{erf}</math> <math>x</math> is defined as</p>
+</div>
+<div data-bbox="403 820 879 873" data-label="Equation-Block">
+<math display="block">\text{erf } x = \frac{2}{\sqrt{\pi}} \int_0^x e^{-\xi^2} d\xi, \quad (52.5)</math>
+</div>

@@ -1,0 +1,52 @@
+<div data-bbox="125 66 160 82" data-label="Page-Header">142</div>
+<div data-bbox="449 66 547 82" data-label="Page-Header">Turbulence</div>
+<div data-bbox="838 66 877 83" data-label="Page-Header">§34</div>
+<div data-bbox="123 90 877 224" data-label="Text">
+<p>For <math>t &gt; 0</math>, <math>b_{rr}(r, t)</math> decreases at infinity at least as <math>r^{-6}</math>, and perhaps exponentially. Loïtsyanskii's integral is therefore convergent. The decrease of <math>b_{rr,r}</math> is only as <math>r^{-4}</math>, and <math>\Lambda</math> is therefore not conserved. Its time derivative is some non-zero negative (since <math>b_{rr,r}</math> is found empirically to be negative) function of time. This function is entirely governed by inertial forces. It is reasonable to suppose that, as the turbulence decays, these forces become less important, and in the final stage they may be neglected in comparison with the viscous forces. Thus <math>\Lambda</math> decreases (the angular momentum "spreads" uniformly through infinite space), tending to a constant limit which it reaches in the final stage of turbulence.</p>
+</div>
+<div data-bbox="123 223 877 338" data-label="Text">
+<p>It is therefore possible to determine for this stage the law of time variation of the fundamental scale <math>l</math> and characteristic velocity <math>v</math> of the turbulence. An estimate of the integral (34.25) gives <math>\Lambda \sim v^2 l^5 = \text{constant}</math>. Another relation is obtained by estimating the rate of energy decrease by viscous dissipation. The dissipation <math>\varepsilon</math> is proportional to the square of the velocity gradients; estimating these as <math>v/l</math>, we find <math>\varepsilon \sim v(v/l)^2</math>. Equating it to the derivative <math>\partial(v^2)/\partial t \sim v^2/t</math>, where <math>t</math> is reckoned from the start of the final stage of turbulence, we have <math>l \sim (vt)^{1/2}</math> and so</p>
+</div>
+<div data-bbox="409 344 877 362" data-label="Equation-Block">
+<math display="block">v = \text{constant} \times t^{-5/4} \quad (34.26)</math>
+</div>
+<div data-bbox="123 370 389 387" data-label="Text">
+<p>(M. D. Millionshchikov 1939).</p>
+</div>
+<div data-bbox="123 396 411 411" data-label="Section-Header">
+<h4>CORRELATION FUNCTION SPECTRUM</h4>
+</div>
+<div data-bbox="123 411 877 461" data-label="Text">
+<p>As well as the coordinate representation of the correlation functions discussed above, there is a spectral (wave vector) representation of these functions that has methodological and physical interest. It is obtained by expansion as a Fourier space integral:</p>
+</div>
+<div data-bbox="359 467 629 548" data-label="Equation-Block">
+<math display="block">B_{ik}(\mathbf{r}) = \int B_{ik}(\mathbf{k}) e^{i\mathbf{k} \cdot \mathbf{r}} d^3k / (2\pi)^3,</math>
+<math display="block">B_{ik}(\mathbf{k}) = \int B_{ik}(\mathbf{r}) e^{-i\mathbf{k} \cdot \mathbf{r}} d^3x;</math>
+</div>
+<div data-bbox="123 556 877 606" data-label="Text">
+<p>the spectral correlation function is denoted by the same symbol <math>B_{ik}</math> with a different independent variable, the wave vector <math>\mathbf{k}</math>. Since in isotropic turbulence <math>B_{ik}(-\mathbf{r}) = B_{ik}(\mathbf{r})</math>, we have <math>B_{ik}(\mathbf{k}) = B_{ik}(-\mathbf{k}) = B_{ik}^*(\mathbf{k})</math>, and the spectral functions <math>B_{ik}(\mathbf{k})</math> are therefore real.</p>
+</div>
+<div data-bbox="123 604 877 639" data-label="Text">
+<p>As <math>r \rightarrow \infty</math>, the functions <math>B_{ik}(\mathbf{r})</math> tend to a finite limit given by the first term in (34.4). Accordingly, their Fourier components contain a delta function:</p>
+</div>
+<div data-bbox="347 644 877 663" data-label="Equation-Block">
+<math display="block">B_{ik}(\mathbf{k}) = \frac{2}{3} (2\pi)^3 \delta(\mathbf{k}) \langle v^2 \rangle - 2b_{ik}(\mathbf{k}). \quad (34.27)</math>
+</div>
+<div data-bbox="123 670 771 688" data-label="Text">
+<p>The components with <math>\mathbf{k} \neq 0</math> are the same for the functions <math>B_{ik}</math> and <math>-2b_{ik}</math>.</p>
+</div>
+<div data-bbox="123 686 877 752" data-label="Text">
+<p>Differentiation with respect to the coordinates <math>x_i</math> in the coordinate representation is equivalent to multiplication by <math>ik_i</math> in the spectral representation. The continuity equation <math>\partial b_{ik}(\mathbf{r})/\partial x_i = 0</math> therefore reduces in the spectral representation to the condition that the tensor <math>b_{ik}(\mathbf{k})</math> be transverse to the wave vector:</p>
+</div>
+<div data-bbox="444 759 877 776" data-label="Equation-Block">
+<math display="block">k_i b_{ik}(\mathbf{k}) = 0. \quad (34.28)</math>
+</div>
+<div data-bbox="123 783 877 833" data-label="Text">
+<p>Because of the isotropy, the tensor <math>b_{ik}(\mathbf{k})</math> must be expressible in terms of <math>\mathbf{k}</math> and the unit tensor <math>\delta_{ik}</math> only. The general form of such a symmetrical tensor satisfying the condition (34.28) is</p>
+</div>
+<div data-bbox="365 839 877 857" data-label="Equation-Block">
+<math display="block">b_{ik}(\mathbf{k}) = F^{(2)}(k) (\delta_{ik} - k_i k_k / k^2), \quad (34.29)</math>
+</div>
+<div data-bbox="123 863 580 882" data-label="Text">
+<p>where <math>F^{(2)}(k)</math> is a real function of the wave number.</p>
+</div>

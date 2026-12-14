@@ -1,0 +1,1024 @@
+% Source PDF 322
+\chapter{Shock Waves}
+\origpage{313}%
+\section{Propagation of disturbances in a moving gas}
+
+When the velocity of a fluid in motion becomes comparable with or exceeds that of sound, effects due to the compressibility of the fluid become of prime importance. Such motions are in practice met with in gases. The dynamics of high-speed flow is therefore usually called \emph{gas dynamics}.
+
+It should be mentioned first of all that, in gas dynamics, the Reynolds numbers involved are almost always very large. For the kinematic viscosity of a gas is, as we know from the kinetic theory of gases, of the order of the mean free path $l$ of the molecules multiplied by the mean velocity of their thermal motion; the latter is of the same order as the velocity of sound, so that $v \sim cl$. If the characteristic velocity in a problem of gas dynamics is also of the order of $c$, then the Reynolds number $R \sim Lu/v \sim Lu/lc$, i.e.~it is determined by the ratio of the dimension $L$ to the mean free path $l$, which we know is very large.\fn{We shall not consider the problem of the motion of bodies in very rarefied gases, where the mean free path of the molecules is comparable with the dimension of the body. The problem is in essence not one of fluid dynamics, and must be examined by means of the kinetic theory of gases.} As always occurs when $R$ is very large, the viscosity has an important effect on the motion of the gas only in a very small region, and in what follows we shall (except where the contrary is specifically stated) regard the gas as an ideal fluid.
+
+The flow of a gas is entirely different in nature according as it is \emph{subsonic} or \emph{supersonic}, i.e.~the velocity is less than or greater than that of sound. One of the most important distinctive features of supersonic flow is the fact that there can occur in it what are called \emph{shock waves}, whose properties we shall examine in detail in the following sections. Here we shall consider another characteristic property of supersonic flow, relating to the manner of propagation of small disturbances in the gas.
+
+If a gas in steady motion receives a slight perturbation at any point, the effect of the perturbation is subsequently propagated through the gas with the velocity of sound (relative to the gas itself). The rate of propagation of the disturbance relative to a fixed system of coordinates is composed of two parts: firstly, the perturbation is ``carried along'' by the gas flow with velocity $\mathbf{v}$ and, secondly, it is propagated relative to the gas with velocity $c$ in any direction $\mathbf{n}$. Let us consider, for simplicity, a uniform flow of gas with constant velocity $\mathbf{v}$, subjected to a small perturbation at some point $O$ (fixed in space). The velocity $\mathbf{v} + c\mathbf{n}$ with which the perturbation is propagated from $O$ (relative to the fixed system of coordinates) has different values for different directions of the unit vector $\mathbf{n}$. We obtain all its possible values by placing one end of the vector $\mathbf{v}$ at the point $O$ and drawing a sphere with radius $c$ centred at the other end. The vectors from $O$ to points on this sphere give the possible magnitudes and directions of the velocity of propagation of the
+% Source PDF 323
+\origpage{314}%
+perturbation. Let us first suppose that $v < c$. Then the vector $\mathbf{v} + \mathbf{cn}$ can have any direction in space (Fig.~50a). That is, a disturbance which starts from any point in a subsonic flow will eventually reach every point in the gas. If, on the other hand, $v > c$, the direction of the vector $\mathbf{v} + \mathbf{cn}$ can lie, as we see from Fig.~50b, only in a cone with its vertex at $O$, which touches the sphere with its centre at the other end of the vector $\mathbf{v}$. If the aperture angle of the cone is $2\alpha$, then, as is seen from the figure,
+\[\sin \alpha = c/v.\tag{82.1}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig050}
+  \caption{}\label{fig:50}
+\end{figure}
+
+Thus a disturbance starting from any point in a supersonic flow is propagated only downstream within a cone whose aperture angle decreases with the ratio $c/v$. A disturbance starting from $O$ does not affect the flow outside this cone.
+
+The angle $\alpha$ determined by equation (82.1) is called the \emph{Mach angle}. The ratio $v/c$ itself, which often occurs in gas dynamics, is the \emph{Mach number} $\mathrm{M}$:
+\[\mathrm{M} = v/c.\tag{82.2}\]
+The surface bounding the region reached by a disturbance starting from a given point is called the \emph{Mach surface} or \emph{characteristic surface}.
+
+In the general case of an arbitrary steady flow, the Mach surface is not a cone throughout the volume. However, it can be asserted that, as before, this surface cuts the streamline through any point on it at the Mach angle. The value of the Mach angle varies from point to point with the velocities $v$ and $c$. It should be emphasized here, incidentally, that, in flow with high velocities, the velocity of sound is different at different points: it varies with the thermodynamic quantities (pressure, density, etc.) of which it is a function.\fn{In the discussion of sound waves given in Chapter VIII, the velocity of sound could be regarded as constant.} The velocity of sound as a function of the coordinates is called the \emph{local velocity of sound}.
+
+The properties of supersonic flow described above give it a character quite different from that of subsonic flow. If a subsonic gas flow meets any obstacle (if, for instance, it flows past a body), the presence of this obstacle affects the flow in all space, both upstream and downstream; the effect of the obstacle is zero only asymptotically at an infinite distance from it. A supersonic flow, however, is incident ``blindly'' on an obstacle; the effect of the latter extends only downstream,\fn{To avoid misunderstanding, we should mention that, if a shock wave is formed in front of the obstacle, this region is somewhat enlarged (see \S{}122).} and in all the remaining part of space upstream the gas flows as if the obstacle were absent.
+
+In the case of steady two-dimensional flow of a gas, the characteristic surfaces can be replaced by \emph{characteristic lines} (or simply \emph{characteristics}) in the plane of the flow. Through
+% Source PDF 324
+\origpage{315}%
+any point $O$ in this plane there pass two characteristics ($AA'$ and $BB'$ in Fig.~51), which intersect the streamline through this point at the Mach angle. The downstream branches $OA$ and $OB$ of the characteristics may be said to \emph{leave} the point $O$; they bound the region $AOB$ of the flow where perturbations starting from $O$ can take effect. The branches $B'O$ and $A'O$ may be said to \emph{reach} the point $O$; the region $A'OB'$ between them is that which can affect the flow at $O$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig051}
+  \caption{}\label{fig:51}
+\end{figure}
+
+The concept of characteristics (surfaces in the three-dimensional case) has also a somewhat different aspect. They are rays along which disturbances are propagated which satisfy the conditions of geometrical acoustics. If, for example, a steady supersonic gas flow meets a fairly small obstacle, then a steady perturbation of the gas flow will be found along the characteristics which leave this obstacle. The same result was reached in \S{}68 from a study of the geometrical acoustics of moving media.
+
+When we speak of a perturbation of the state of the gas, we mean a slight change in any of the quantities characterizing its state: the velocity, pressure, density, etc. The following remark should be made on this point. Perturbations in the values of the entropy of the gas (for constant pressure) and of its vorticity are not propagated with the velocity of sound. These perturbations, once having arisen, do not move relative to the gas; relative to a fixed system of coordinates they move with the gas at the velocity appropriate to each point. For the entropy, this is an immediate consequence of the law of conservation (in an ideal fluid), which states that the entropy of any given volume element in the gas remains constant as the element moves about. The same result for the vorticity follows from the conservation of circulation.
+
+Thus we can say that, for perturbations of entropy and vorticity, the characteristics are the streamlines. This, of course, does not affect the general validity of the statements made above about regions of influence, since they were based only on the existence of a maximum velocity of propagation (that of sound) of disturbances relative to the gas itself.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the relations between small changes in the velocity and in the thermodynamic quantities when there is an arbitrary small perturbation in a uniform gas flow.
+
+% Source PDF 325
+\origpage{316}%
+\solution We denote the small changes in quantities during the perturbation by a prefixed $\delta$ (instead of a prime as in \S{}64). In the approximation linear in these quantities, Euler's equation becomes
+\[\partial\delta\mathbf{v}/\partial t + (\mathbf{v} \cdot \nabla )\delta\mathbf{v} + (1/\rho)\nabla \delta\rho = 0\tag{1}\]
+where $\mathbf{v}$ is the constant unperturbed velocity; the equation of conservation of entropy is
+\[\partial\delta s/\partial t + \mathbf{v} \cdot \nabla \delta s = 0;\tag{2}\]
+the equation of continuity is
+\[\partial\delta p/\partial t + \mathbf{v} \cdot \nabla \delta p + \rho c^2 \nabla\cdot \delta\mathbf{v} = 0.\tag{3}\]
+Here we have substituted $\delta\rho = \delta p/c^2 + (\partial\rho/\partial s)_p\delta s$; the terms in $\delta s$ disappear in accordance with (2). For a perturbation having the form $\e^{\ii \mathbf{k} \cdot \mathbf{r} - \ii \omega t}$ we get the algebraic equations
+\[\begin{aligned} (\mathbf{v} \cdot \mathbf{k} - \omega)\delta s &= 0, & (\mathbf{v} \cdot \mathbf{k} - \omega)\delta\mathbf{v} + \mathbf{k} \cdot \delta p/\rho &= 0, \\ (\mathbf{v} \cdot \mathbf{k} - \omega)\delta p + \rho c^2 \mathbf{k} \cdot \delta\mathbf{v} &= 0. \end{aligned}\]
+These show that there are two possible types of perturbation.
+
+In one type (entropy-vortex wave),
+\[\omega = \mathbf{v} \cdot \mathbf{k}, \quad \delta s \neq 0, \quad \delta p = 0, \quad \delta\rho = (\partial\rho/\partial s)_p\delta s, \quad \mathbf{k} \cdot \delta\mathbf{v} = 0;\]
+the vorticity $\nabla\times \delta\mathbf{v} = \ii \mathbf{k} \times \delta\mathbf{v}$ is also not zero. The perturbations $\delta s$ and $\delta\mathbf{v}$ in this wave are independent. The equation $\omega = \mathbf{v} \cdot \mathbf{k}$ signifies that the perturbation is carried along by the gas flow.
+
+In the other type,
+\[\begin{aligned} (\omega - \mathbf{v} \cdot \mathbf{k})^2 &= c^2 k^2, & \delta s &= 0, & \delta p &= c^2 \delta\rho, \\ (\omega - \mathbf{v} \cdot \mathbf{k})\delta p &= \rho c^2 \mathbf{k} \cdot \delta\mathbf{v}, & \mathbf{k} \times \delta\mathbf{v} &= 0. \end{aligned}\]
+This is a sound wave whose frequency is shifted by the Doppler effect. When the perturbation of one quantity in this wave is specified, those of all others are determined.
+
+\section{Steady flow of a gas}
+
+We can obtain immediately from Bernoulli's equation a number of general results concerning adiabatic steady flow of a gas. The equation is, for steady flow, $w + \frac{1}{2}v^2 = \text{constant}$ along each streamline; if we have potential flow, then the constant is the same for every streamline, i.e.~at every point in the fluid. If there is a point on some streamline at which the gas velocity is zero, then we can write Bernoulli's equation as
+\[w + \frac{1}{2}v^2 = w_0,\tag{83.1}\]
+where $w_0$ is the value of the heat function at the point where $v = 0$.
+
+The equation of conservation of entropy for steady flow is $\mathbf{v} \cdot \nabla s = v\partial s/\partial l = 0$, i.e.~$s$ is constant along each streamline. We can write this in a form analogous to (83.1):
+\[s = s_0.\tag{83.2}\]
+We see from equation (83.1) that the velocity $v$ is greater at points where the heat function $w$ is smaller. The maximum value of the velocity (on the streamline considered) is found at the point where $w$ is least. For constant entropy, however, we have $\dd w = \dd p/\rho$; since $\rho > 0$, the differentials $\dd w$ and $\dd p$ have like signs, and so $w$ and $p$ vary in the same sense. We can therefore say that the velocity increases along a streamline when the pressure decreases, and vice versa.
+
+The smallest possible values of the pressure and the heat function (in adiabatic flow) are obtained when the absolute temperature $T = 0$. The corresponding pressure is $p = 0$, and the value of $w$ for $T = 0$ can be arbitrarily taken as the zero of energy; then $w = 0$ for $T = 0$. We can now deduce from (83.1) that the greatest possible value of the velocity (for given
+% Source PDF 326
+\origpage{317}%
+values of the thermodynamic quantities at the point where $v = 0$) is
+\[v_{\max} = \sqrt{(2w_0)}.\tag{83.3}\]
+This velocity can be attained when a gas flows steadily out into a vacuum.\fn{In reality, of course, when there is a sharp fall in temperature the gas must condense and form a two-phase ``fog''.}
+
+Let us now consider how the mass flux density $j = \rho v$ varies along a streamline. From Euler's equation $(\mathbf{v} \cdot \nabla )\mathbf{v} = -(1/\rho)\nabla  p$, we find that the relation $v \dd v = -\dd p/\rho$ between the differentials $\dd v$ and $\dd p$ holds along a streamline. Putting $\dd p = c^2 \dd \rho$, we have
+\[\dd \rho/\dd v = -\rho v/c^2\tag{83.4}\]
+and, substituting in $\dd (\rho v) = \rho \dd v + v \dd \rho$, we obtain
+\[\dd (\rho v)/\dd v = \rho(1 - v^2/c^2).\tag{83.5}\]
+From this we see that, as the velocity increases along a streamline, the mass flux density increases as long as the flow remains subsonic. In the supersonic range, however, the mass flux density diminishes with increasing velocity, and vanishes together with $\rho$ when $v = v_{\max}$ (Fig.~52). This important difference between subsonic and supersonic steady flows can be simply interpreted as follows. In a subsonic flow, the streamlines approach in the direction of increasing velocity. In a supersonic flow, however, they diverge in that direction.
+
+The flux $j$ has its maximum value $j_*$ at the point where the gas velocity is equal to the local velocity of sound:
+\[j_* = \rho_* c_*,\tag{83.6}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig052}
+  \caption{}\label{fig:52}
+\end{figure}
+
+where the asterisk suffix indicates values corresponding to this point. The velocity $v_* = c_*$ is called the \emph{critical velocity}. In the general case of an arbitrary gas, the critical values of quantities can be expressed in terms of their values at the point $v = 0$, by solving the simultaneous equations
+\[s_* = s_0, \quad w_* + \frac{1}{2}c_*^2 = w_0.\tag{83.7}\]
+% Source PDF 327
+\origpage{318}%
+It is evident that, whenever $\mathrm{M} = v/c < 1$, we have also $v/c_* < 1$, and if $\mathrm{M} > 1$ then $v/c_* > 1$. Hence the ratio $M_* = v/c_*$ serves in this case as a criterion analogous to $\mathrm{M}$, and is more convenient, since $c_*$ is a constant, unlike $c$, which varies along the stream.
+
+In applications of the general equations of gas dynamics, the case of a perfect gas is of particular importance. For a perfect gas we shall always assume (except where otherwise specified) that the specific heat is a constant independent of temperature in the range considered. Such a gas is often called a \emph{polytropic} gas, and we shall use this term in order to emphasize that the assumption made goes much further than that of a perfect gas. The relations between the thermodynamic quantities for a polytropic gas are given by very simple formulae, and this often allows a complete solution of the equations of gas dynamics. We shall give here, for reference, the formulae in question, since they will be needed several times in what follows.
+
+The equation of state for a perfect gas is
+\[pV = p/\rho = RT/\mu,\tag{83.8}\]
+where $R = 8.314 \times 10^7$ erg/deg mol is the gas constant, and $\mu$ the molecular weight of the gas. The velocity of sound in a perfect gas is, as shown in \S{}64, given by
+\[c^2 = \gamma RT/\mu = \gamma p/\rho,\tag{83.9}\]
+where $\gamma = c_p/c_v$ is the ratio of specific heats, which always exceeds unity; for a polytropic gas it is constant. For monatomic gases $\gamma = 5/3$, and for diatomic gases $\gamma = 7/5$, at ordinary temperatures.\fn{The name ``polytropic'' is derived from ``polytropic process'', i.e.~one in which the pressure varies inversely as some power of the volume. For a gas with constant specific heats, such a process may be either isothermal, or adiabatic with $pV^\gamma = \text{constant}$ (Poisson adiabatic). The specific-heat ratio $\gamma$ is called the \emph{adiabatic index}.}
+
+The internal energy of a polytropic gas is, apart from an unimportant additive constant,
+\[\varepsilon = c_v \mathcal{T} = pV/(\gamma - 1) = c^2/\gamma(\gamma - 1).\tag{83.10}\]
+For the heat function we have the analogous formulae
+\[w = c_p \mathcal{T} = \gamma pV/(\gamma - 1) = c^2/(\gamma - 1).\tag{83.11}\]
+Here we have used the well-known relation $c_p - c_v = R/\mu$. Finally, the entropy of the gas is
+\[s = c_v \log(p/\rho^\gamma) = c_p \log(p^{1/\gamma}/\rho).\tag{83.12}\]
+Let us now investigate steady flow, applying the general relations previously obtained to the case of a polytropic gas. Substituting (83.11) in (83.3), we find that the maximum velocity of steady flow is
+\[v_{\max} = c_0 \sqrt{[2/(\gamma - 1)]}.\tag{83.13}\]
+For the critical velocity we obtain from the second equation (83.7)
+\[\frac{c_*^2}{\gamma - 1} + \frac{1}{2} c_*^2 = w_0 = \frac{c_0^2}{\gamma - 1},\]
+% Source PDF 328
+\origpage{319}%
+whence\fn{Figure 52 shows the ratio $j/j_*$ as a function of $v/c_*$ for air ($\gamma = 1.4$, $v_{\max} = 2.45c_*$).}
+\[c_* = c_0 \sqrt{[2/(\gamma + 1)]}.\tag{83.14}\]
+Bernoulli's equation (83.1), after substitution of the expression (83.11) for the heat function, gives the relation between the temperature and the velocity at any point on the streamline; similar relations for the pressure and density can then be obtained directly by means of the Poisson adiabatic equation:
+\[\rho = \rho_0 (T/T_0)^{1/(\gamma-1)}, \quad p = p_0 (\rho/\rho_0)^\gamma.\tag{83.15}\]
+Thus we obtain the important results
+\[\left. \begin{aligned} T &= T_0 \left[ 1 - \frac{1}{2}(\gamma - 1) \frac{v^2}{c_0^2} \right] = T_0 \left( 1 - \frac{\gamma - 1}{\gamma + 1} \frac{v^2}{c_*^2} \right), \\ \rho &= \rho_0 \left[ 1 - \frac{1}{2}(\gamma - 1) \frac{v^2}{c_0^2} \right]^{1/(\gamma-1)} = \rho_0 \left( 1 - \frac{\gamma - 1}{\gamma + 1} \frac{v}{c_*^2} \right)^{1/(\gamma-1)}, \\ p &= p_0 \left[ 1 - \frac{1}{2}(\gamma - 1) \frac{v^2}{c_0^2} \right]^{\gamma/(\gamma-1)} = p_0 \left( 1 - \frac{\gamma - 1}{\gamma + 1} \frac{v^2}{c_*^2} \right)^{\gamma/(\gamma-1)}. \end{aligned} \right\}\tag{83.16}\]
+It is sometimes convenient to use these relations in a form which gives the velocity in terms of other quantities:
+\[v^2 = \frac{2\gamma}{\gamma - 1} \frac{p_0}{\rho_0} \left[ 1 - \left( \frac{p}{p_0} \right)^{\gamma-1/\gamma} \right] = \frac{2\gamma}{\gamma - 1} \frac{p_0}{\rho_0} \left[ 1 - \left( \frac{\rho}{\rho_0} \right)^{\gamma-1} \right].\tag{83.17}\]
+We may also give the relation between the velocity of sound and the velocity $v$:
+\[c^2 = c_0^2 - \frac{1}{2}(\gamma - 1)v^2 = \frac{1}{2}(\gamma + 1)c_*^2 - \frac{1}{2}(\gamma - 1)v^2.\tag{83.18}\]
+Hence we find that the numbers $\mathrm{M}$ and $M_*$ are related by
+\[M_*^2 = \frac{\gamma + 1}{\gamma - 1 + 2/\mathrm{M}^2};\tag{83.19}\]
+when $\mathrm{M}$ varies from 0 to $\infty$, $M_*^2$ varies from 0 to $(\gamma + 1)/(\gamma - 1)$.
+
+Finally, we may give expressions for the critical temperature, pressure and density: they are obtained by putting $v = c_*$ in formulae (83.16)\fn{For air, e.g., ($\gamma = 1.4$)
+\[c_* = 0.913c_0, \quad p_* = 0.528p_0, \quad \rho_* = 0.634\rho_0, \quad T_* = 0.833T_0.\]}:
+\[\left. \begin{aligned} T_* &= 2T_0/(\gamma + 1), \\ p_* &= p_0 \left( \frac{2}{\gamma + 1} \right)^{\gamma/(\gamma-1)}, \\ \rho_* &= \rho_0 \left( \frac{2}{\gamma + 1} \right)^{1/(\gamma-1)}. \end{aligned} \right\}\tag{83.20}\]
+In conclusion, it should be emphasized that the results derived above are valid only for flow in which shock waves do not occur. When shock waves are present, equation (83.2)
+% Source PDF 329
+\origpage{320}%
+does not hold; the entropy of the gas increases when a streamline passes through a shock wave. We shall see, however, that Bernoulli's equation (83.1) remains valid even when there are shock waves, since $w + \frac{1}{2}v^2$ is a quantity which is conserved across a surface of discontinuity (\S{}85); formula (83.14), for example, therefore remains valid also.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Express the temperature, pressure and density along a streamline in terms of the Mach number.
+
+\solution Using the formulae obtained above, we find
+\[T_0/T = 1 + \frac{1}{2}(\gamma - 1)\mathrm{M}^2, \quad \rho_0/p = [1 + \frac{1}{2}(\gamma - 1)\mathrm{M}^2]^{\gamma/(\gamma - 1)},\]
+\[\rho_0/\rho = [1 + \frac{1}{2}(\gamma - 1)\mathrm{M}^2]^{1/(\gamma - 1)}.\]
+\section{Surfaces of discontinuity}
+
+In the preceding chapters we have considered only flows such that all quantities (velocity, pressure, density, etc.) vary continuously. Flows are also possible, however, for which discontinuities in the distribution of these quantities occur.
+
+A discontinuity in a gas flow occurs over one or more surfaces; the quantities concerned change discontinuously as we cross such a surface, which is called a \emph{surface of discontinuity}. In non-steady gas flow the surfaces of discontinuity do not in general remain fixed; here it should be emphasized, however, that the rate of motion of these surfaces bears no relation to the velocity of the gas flow itself. The gas particles in their motion may cross a surface of discontinuity.
+
+Certain boundary conditions must be satisfied on surfaces of discontinuity. To formulate these conditions, we consider an element of the surface and use a coordinate system fixed to this element, with the \emph{x}-axis along the normal.\fn{If the flow is not steady, we consider an element of the surface during a short interval of time.}
+
+Firstly, the mass flux must be continuous: the mass of gas coming from one side must equal the mass leaving the other side. The mass flux through the surface element considered is $\rho v_x$ per unit area. Hence we must have $\rho_1 v_{1x} = \rho_2 v_{2x}$, where the suffixes 1 and 2 refer to the two sides of the surface of discontinuity.
+
+The difference between the values of any quantity on the two sides of the surface will be denoted by enclosing it in square brackets; for example, $[\rho v_x] \equiv \rho_1 v_{1x} - \rho_2 v_{2x}$, and the condition just derived can be written
+\[[\rho v_x] = 0.\tag{84.1}\]
+Next, the energy flux must be continuous. It is given by (6.3). We therefore obtain the condition
+\[[\rho v_x(\frac{1}{2}v^2 + w)] = 0.\tag{84.2}\]
+Finally, the momentum flux must be continuous, i.e.~the forces exerted on each other by the gases on the two sides of the surface of discontinuity must be equal. The momentum flux per unit area is (see \S{}7) $pn_i + \rho v_i v_k n_k$. The normal vector $\mathbf{n}$ is along the \emph{x}-axis. The continuity of the \emph{x}-component of the momentum flux therefore gives the condition
+\[[p + \rho v_x^2] = 0,\tag{84.3}\]
+% Source PDF 330
+\origpage{321}%
+while that of the $y$ and $z$ components gives
+\[[\rho v_x v_y] = 0, \quad [\rho v_x v_z] = 0.\tag{84.4}\]
+Equations (84.1)--(84.4) form a complete system of boundary conditions at a surface of discontinuity. From them we can immediately deduce the possibility of two types of surface of discontinuity.
+
+In the first type, there is no mass flux through the surface. This means that $\rho_1 v_{1x} = \rho_2 v_{2x} = 0$. Since $\rho_1$ and $\rho_2$ are not zero, it follows that $v_{1x} = v_{2x} = 0$. The conditions (84.2) and (84.4) are then satisfied, and the condition (84.3) gives $p_1 = p_2$. Thus the normal velocity component and the gas pressure are continuous at the surface of discontinuity:
+\[v_{1x} = v_{2x} = 0, \quad [p] = 0,\tag{84.5}\]
+while the tangential velocities $v_y$, $v_z$ and the density (as well as the other thermodynamic quantities except the pressure) may be discontinuous by any amount. We call this a \emph{tangential discontinuity}.
+
+In the second type, the mass flux is not zero, and $v_{1x}$ and $v_{2x}$ are therefore also not zero. We then have from (84.1) and (84.4)
+\[[v_y] = 0, \quad [v_z] = 0,\tag{84.6}\]
+i.e.~the tangential velocity is continuous at the surface of discontinuity. The pressure, the density (and the other thermodynamic quantities) and the normal velocity, however, are discontinuous, their discontinuities being related by (84.1)--(84.3). In the condition (84.2) we can cancel $\rho v_x$ by (84.1), and replace $v^2$ by $v_x^2$ since $v_y$ and $v_z$ are continuous. Thus the following conditions must hold at the surface of discontinuity in this case:
+\[\left. \begin{aligned} [\rho v_x] &= 0, \\ [\frac{1}{2} v_x^2 + w] &= 0, \\ [p + \rho v_x^2] &= 0. \end{aligned} \right\}\tag{84.7}\]
+A discontinuity of this kind is called a \emph{shock wave}, or simply a \emph{shock}.
+
+If we now return to the fixed coordinate system, we must everywhere replace $v_x$ by the difference between the gas velocity component $v_n$ normal to the surface of discontinuity and the velocity $u$ of the surface itself, which is defined to be normal to the surface:
+\[v_x = v_n - u.\tag{84.8}\]
+The velocities $v_n$ and $u$ are taken in the fixed system. The velocity $v_x$ is the velocity of the gas relative to the surface of discontinuity; we can also say that $-v_x = u - v_n$ is the rate of propagation of the surface relative to the gas. It should be noticed that, if $v_x$ is discontinuous, this velocity has different values relative to the gas on the two sides of the surface.
+
+We have already discussed (in \S{}29) tangential discontinuities, at which the tangential velocity component is discontinuous, and we showed that, in an incompressible fluid, such discontinuities are unstable and must spread to form a turbulent region. A similar investigation for a compressible fluid shows that the same instability occurs, for any velocities (see Problem 1).
+
+A particular case of tangential discontinuity is that of a \emph{contact discontinuity}, where the velocity is continuous, but not the density (and therefore the other thermodynamic
+% Source PDF 331
+\origpage{322}%
+quantities, except the pressure). The above remarks on instability do not relate to discontinuities of this kind.
+
+\problems
+
+\problem Investigate the stability (with respect to infinitesimal perturbations) of tangential discontinuities in a homogeneous compressible medium (gas or liquid).
+
+\solution The calculations are similar to those in \S{}29 for an incompressible fluid. As there, the $z$-axis is taken to be normal to the surface.
+
+In medium 2 (velocity $v_2 = 0$, $z < 0$), the pressure satisfies the equation
+\[\bar{p}'_2 - c^2 \Delta p'_2 = 0\]
+instead of Laplace's equation (29.2) for an incompressible fluid. We seek $p'_2$ in the form
+\[p'_2 = \text{constant} \times \exp(-\ii \omega t + iqx + i\kappa_2 z),\]
+where the wave number of the surface ``ripples'' is denoted by $q$, instead of $k$ as in \S{}29; if $\kappa_2$ is complex, it must be chosen so that $\text{im } \kappa_2 < 0$. The wave equation gives
+\[\omega^2 = c^2(q^2 + \kappa_2^2).\tag{1}\]
+Instead of (29.7), we now find by the same procedure
+\[p'_2 = \zeta \rho \omega^2 / i\kappa_2.\]
+In medium 1, moving with velocity $v_1 = v$ ($z > 0$), we seek $p'_1$ in the form
+\[p'_1 = \text{constant} \times \exp(-\ii \omega t + iqx - i\kappa_1 z).\]
+To simplify the derivations, we first assume that $v$ also is in the $x$-direction. The relation between $\omega$, $q$ and $\kappa_1$ is
+\[(\omega - vq)^2 = c^2(q^2 + \kappa_1^2);\tag{2}\]
+cf.~(68.1). Instead of (29.6), we now have
+\[p'_1 = -\zeta(\omega - qv)^2 \rho / i\kappa_1,\]
+and the condition $p'_1 = p'_2$ gives
+\[\frac{\kappa_1}{(\omega - qv)^2} + \frac{\kappa_2}{\omega^2} = 0.\tag{3}\]
+The assumption made above concerning the direction of $v$ can be avoided if we note that the unperturbed velocity appears in the original linearized continuity equation and Euler's equation only as $v \cdot \nabla  p'$ and $(v \cdot \nabla  v)'$ respectively. Hence, to change to an arbitrary direction of $v$ (in the $xy$-plane) it is sufficient to replace $v$ in (1)--(3) by $v \cos \phi$, where $\phi$ is the angle between $v$ and $q$; see the second footnote to \S{}29.
+
+Eliminating $\kappa_1$ and $\kappa_2$ from (1)--(3), we get the following dispersion relation for the perturbation frequency $\omega$ in terms of the wave number $q$:
+\[\left[ \frac{1}{\omega^2} - \frac{1}{(\omega - qv \cos \phi)^2} \right] \left[ \frac{1}{c^2 q^2} - \frac{1}{\omega^2} - \frac{1}{(\omega - qv \cos \phi)^2} \right] = 0.\tag{4}\]
+The zero of the first factor,
+\[\omega = \frac{1}{2} qv \cos \phi,\tag{5}\]
+is always real. The zeros of the second factor are
+\[\omega = \frac{1}{2} qv \cos \phi \pm q \sqrt{[\frac{1}{2}v^2 \cos^2 \phi + c^2 \pm c\sqrt{(c^2 + v^2 \cos^2 \phi)}]};\tag{6}\]
+they are real only if $v \cos \phi > v_k$, where
+\[v_k = c \sqrt{8}.\tag{7}\]
+Thus, when $v \cos \phi < v_k$, the dispersion relation has a pair of complex conjugate roots, one of which has $\text{im } \omega > 0$; the corresponding perturbations cause instability. When $v < v_k$, these are perturbations with any angle $\phi$; when $v > v_k$, only those with $\cos \phi < v_k/k$ are unstable. The tangential discontinuity is therefore always unstable. The fact of instability (though not the perturbations which cause it) is evident from that which occurs in an incompressible fluid, coupled with the fact that $v$ appears in the dispersion relation only in the combination
+% Source PDF 332
+\origpage{323}%
+$v \cos \phi$: whatever the value of $v$, there must be angles $\phi$ for which $v \cos \phi \ll c$, and the fluid therefore behaves like an incompressible one with respect to such perturbations.\fn{The value (7) was derived by L. D. Landau (1944). The need to allow for the non-collinearity of $v$ and $q$ in this problem was noted by S. I. Syrovat'ski\textsuperscript{ii} (1954).}
+
+\problem A plane sound wave is incident on a tangential discontinuity in a homogeneous compressible medium. Determine the intensity of the waves reflected and refracted by the discontinuity (J. W. Miles 1957; H. S. Ribner 1957).
+
+\solution We take the coordinate axes as in Problem 1, the velocity $v$ (in medium 1; $z > 0$) being in the $x$-direction. Let the sound wave be incident from the medium at rest (medium 2; $z < 0$), the direction of its wave vector $\mathbf{k}$ being specified by the angle $\theta$ between $\mathbf{k}$ and the $z$-axis and the angle $\phi$ between the projection $\mathbf{q}$ of $\mathbf{k}$ on the $xy$-plane and the velocity $v$:
+\[k_x = q \cos \phi, \quad k_y = q \sin \phi, \quad k_z = (\omega/c) \cos \theta, \\ q = (\omega/c) \sin \theta = k \sin \theta,\]
+with $0 < \theta < \frac{1}{2}\pi$ (the wave is incident in the positive $z$-direction). In medium 2, we seek the pressure in the form
+\[p'_2 = \exp(ik_x x + ik_y y - \ii \omega t) [\exp(ik_z z + A \exp(-ik_z z))],\]
+where $A$ is the reflected wave amplitude, the incident wave amplitude being arbitrarily taken as unity. In medium 1, there is just the refracted wave
+\[p'_1 = B \exp(ik_x x + ik_y y + i\kappa z - \ii \omega t),\]
+where $\kappa$ satisfies the equation
+\[(\omega - vk_x)^2 = c^2 (k_x^2 + k_y^2 + \kappa^2);\]
+cf.~(2). The amplitudes $A$ and $B$ are found from the continuity conditions for the pressure and the vertical displacement of the fluid particles on either side of the discontinuity: $p'_1 = p'_2$ for $z = 0$, $\zeta_1 = \zeta_2 \equiv \zeta$. This gives two equations:
+\[1 + A = B, \quad \frac{\kappa}{(\omega - vk_x)^2} B = \frac{k_z}{\omega^2} (1 - A),\]
+whence
+\[A = \frac{(\omega - vk_x)^2/\kappa - \omega^2/k_z}{(\omega - vk_x)^2/\kappa + \omega^2/k_z}, \quad B = \frac{2(\omega - vk_x)^2/\kappa}{(\omega - vk_x)^2/\kappa + \omega^2/k_z},\tag{8}\]
+and the problem is thus solved. The sign of $\kappa$,
+\[\kappa^2 = (\omega/c)^2 [(1 - \mathrm{M} \sin \theta \cos \phi)^2 - \sin^2 \theta], \quad \mathrm{M} = v/c,\]
+must be chosen in accordance with the limiting conditions for $z \rightarrow \infty$: the velocity of the refracted wave is away from the discontinuity, i.e.
+\[U_z = \partial \omega / \partial \kappa = c^2 \kappa / (\omega - vk_x) > 0.\tag{9}\]
+These formulae show that three types of reflection are possible.
+
+(1) When $\mathrm{M} \cos \phi < \cos \theta - 1$, $\kappa$ is real, and since $\omega - vk_x > 0$ it follows from (9) that $\kappa > 0$. Then, from (8), $|A| < 1$, and the reflected wave is weaker.
+
+(2) When $\cos \theta - 1 < \mathrm{M} \cos \phi < \cos \theta + 1$, $\kappa$ is imaginary and $|A| = 1$; there is total internal reflection of the sound wave.
+
+(3) When $\mathrm{M} \cos \phi > \cos \theta + 1$, which can occur only if $\mathrm{M} > 2$, $\kappa$ is again real, but we must now take $\kappa < 0$. Then, from (8), $|A| > 1$, and the reflected wave is stronger. Moreover, the denominator of the expressions (8) may be zero for certain angles of incidence; the reflection coefficient then becomes infinite. Since this denominator is, apart from the notation, the same as the left-hand side of (3) in Problem 1, we can conclude immediately that the ``resonance'' angles of incidence are given by equations (5) and (6), the latter for $\mathrm{M} > \sqrt{8}$. In turn the infinite reflection (and transmission) coefficient, i.e.~the non-zero amplitude of the reflected wave when the incident wave amplitude tends to zero, signifies that there can be spontaneous emission of sound by a surface of discontinuity: a perturbation (ripples) once formed on it will continue to emit sound waves indefinitely, being neither damped nor amplified; the energy carried away by the emitted sound is drawn from the whole of the medium in motion.
+
+The energy flux density (averaged over time) in the refracted wave is
+\[\bar{q}_2 = U_2 \bar{E}_2 = \frac{c^2 \kappa}{\omega - vk_x} \frac{\omega}{\omega - vk_x} \frac{|B|^2}{2\rho c^2},\]
+% Source PDF 333
+\origpage{324}%
+with $E_2$ from (68.3). In case 3 we have $\kappa < 0$ and therefore $\bar{q}_2 < 0$: energy reaches the discontinuity from the moving medium, which acts as a source of amplification. When sound is spontaneously emitted, this incoming energy is equal to the energy carried away by the wave into the medium at rest.
+
+In the solution given here, the instability of the surface of discontinuity is not taken into account. The fact that this statement of the problem is formally correct is the result of the linear independence of the sound waves and the unstable surface waves (which are damped as $z \rightarrow \pm\infty$). Physical correctness demands compliance with certain special (e.g.~initial) conditions such that the surface waves are sufficiently weak.
+
+\section{The shock adiabatic}
+
+Let us now investigate shock waves in detail.\fn{One comment on terminology is needed. The shock wave is the discontinuity surface itself. Some authors, however, call this the shock front, while by the shock wave they mean the surface together with the gas flow behind it.} We have seen that, in this type of discontinuity, the tangential component of the gas velocity is continuous. We can therefore take a coordinate system in which the surface element considered is at rest, and the tangential component of the gas velocity is zero on both sides.\fn{This coordinate system is used everywhere in this chapter except \S{}92.
+A shock wave at rest is often called a \emph{compression discontinuity}. If the shock is perpendicular to the direction of flow, we have a \emph{normal shock}, otherwise an \emph{oblique shock}.} Then we can write the normal component $v_x$ as $v$ simply, and the conditions (84.7) take the form
+\[\rho_1 v_1 = \rho_2 v_2 \equiv j,\tag{85.1}\]
+\[p_1 + \rho_1 v_1^2 = p_2 + \rho_2 v_2^2,\tag{85.2}\]
+\[w_1 + \frac{1}{2} v_1^2 = w_2 + \frac{1}{2} v_2^2,\tag{85.3}\]
+where $j$ denotes the mass flux density at the surface of discontinuity. In what follows we shall always take $j$ positive, with the gas going from side 1 to side 2. That is, we call gas 1 the one into which the shock wave moves, and gas 2 that which remains behind the shock. We call the side of the shock wave towards gas 1 the \emph{front} of the shock, and that towards gas 2 the \emph{back}.
+
+We shall derive a series of relations which follow from the above conditions. Using the specific volumes $V_1 = 1/\rho_1$, $V_2 = 1/\rho_2$, we obtain from (85.1)
+\[v_1 = jV_1, \quad v_2 = jV_2\tag{85.4}\]
+and, substituting in (85.2),
+\[p_1 + j^2 V_1 = p_2 + j^2 V_2,\tag{85.5}\]
+or
+\[j^2 = (p_2 - p_1)/(V_1 - V_2).\tag{85.6}\]
+This formula, together with (85.4), relates the rate of propagation of a shock wave to the pressures and densities of the gas on the two sides of the surface.
+
+Since $j^2$ is positive, we see that either $p_2 > p_1$, $V_1 > V_2$, or $p_2 < p_1$, $V_1 < V_2$; we shall see below that only the former case can actually occur.
+
+We may note the following useful formula for the velocity difference $v_1 - v_2$. Substituting (85.6) in $v_1 - v_2 = j(V_1 - V_2)$, we obtain\fn{Here we write the positive square root, since, as we shall see later (\S{}87), we must have $v_1 - v_2 > 0$.}
+\[v_1 - v_2 = \sqrt{[(p_2 - p_1)(V_1 - V_2)]}.\tag{85.7}\]
+% Source PDF 334
+\origpage{325}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig053}
+  \caption{}\label{fig:53}
+\end{figure}
+
+Next, we write (85.3) in the form
+\[w_1 + \frac{1}{2}j^2V_1^2 = w_2 + \frac{1}{2}j^2V_2^2\tag{85.8}\]
+and, substituting $j^2$ from (85.6), obtain
+\[w_1 - w_2 + \frac{1}{2}(V_1 + V_2)(p_2 - p_1) = 0.\tag{85.9}\]
+If we replace the heat function $w$ by $\varepsilon + pV$, where $\varepsilon$ is the internal energy, we can write this relation as
+\[\varepsilon_1 - \varepsilon_2 + \frac{1}{2}(V_1 - V_2)(p_1 + p_2) = 0.\tag{85.10}\]
+These relations hold between the thermodynamic quantities on the two sides of the surface of discontinuity.
+
+For given $p_1, V_1$, equation (85.9) or (85.10) gives the relation between $p_2$ and $V_2$. This relation is called the \emph{shock adiabatic} or the \emph{Hugoniot adiabatic} (W. J. M. Rankine 1870; H. Hugoniot 1885). It is represented graphically in the $pV$-plane (Fig.~53) by a curve passing through the given point $(p_1, V_1)$ corresponding to the state of gas 1 in front of the shock wave, which we shall call the \emph{initial point}. It should be noted that the shock adiabatic cannot intersect the vertical line $V = V_1$ except at the initial point. For the existence of another intersection would mean that two different pressures satisfying (85.10) correspond to the same volume. For $V_1 = V_2$, however, we have from (85.10) also $\varepsilon_1 = \varepsilon_2$, and when the volumes and energies are the same the pressures must be the same. Thus the line $V = V_1$ divides the shock adiabatic into two parts, each of which lies entirely on one side of the line. Similarly, the shock adiabatic meets the horizontal line $p = p_1$ only at the point $(p_1, V_1)$.
+
+Let $aa'$ (Fig.~54) be the shock adiabatic through the point $(p_1, V_1)$ as initial point. We take any point $(p_2, V_2)$ on it and draw through that point another adiabatic $bb'$, for which $(p_2, V_2)$ is an initial point. It is evident that the pair of values $(p_1, V_1)$ satisfies the equation of this adiabatic also. The adiabatics $aa'$ and $bb'$ therefore intersect at the two points $(p_1, V_1)$ and $(p_2, V_2)$. It must be emphasized that the adiabatics are not identical, as would happen for Poisson adiabatics through a given point. This is a consequence of the fact that the equation of the shock adiabatic cannot be written in the form $f(p, V) = \text{constant}$, where $f$ is some function, whereas the Poisson adiabatic, for example, can be written $s(p, V) = \text{constant}$. The Poisson adiabatics for a given gas form a one-parameter family of curves, but the shock adiabatic is determined by two parameters, the initial values $p_1$ and $V_1$. This has also the following important result: if two (or more) successive shock waves
+% Source PDF 335
+\origpage{326}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig054}
+  \caption{}\label{fig:54}
+\end{figure}
+
+take a gas from state 1 to state 2 and from there to state 3, the transition from state 1 to state 3 cannot in general be effected by the passage of any one shock wave.
+
+For a given initial thermodynamic state of the gas (i.e.~for given $p_1$ and $V_1$), the shock wave is defined by only one parameter; for instance, if the pressure $p_2$ behind the shock is given, then $V_2$ is determined by the Hugoniot adiabatic, and the flux density $j$ and the velocities $v_1$ and $v_2$ are then given by formulae (85.4) and (85.6). It should be mentioned, however, that we are here considering the shock wave in a coordinate system in which the gas is moving normal to the surface. If the shock wave may be situated obliquely to the direction of flow, another parameter is needed; for example, the value of the velocity component tangential to the surface.
+
+The following convenient graphical interpretation of formula (85.6) may be mentioned. If the point $(p_1, V_1)$ on the shock adiabatic (Fig.~53) is joined by a chord to any other point $(p_2, V_2)$ on it, then $(p_2 - p_1)/(V_2 - V_1) = -j^2$ is just the slope of this chord relative to the axis of abscissae. Thus $j$, and therefore the velocity of the shock wave, are determined at each point of the shock adiabatic by the slope of the chord joining that point to the initial point.
+
+Like the other thermodynamic quantities, the entropy is discontinuous at a shock wave. By the law of increase of entropy, the entropy of a gas can only increase during its motion. Hence the entropy $s_2$ of the gas which has passed through the shock wave must exceed its initial entropy $s_1$:
+\[s_2 > s_1.\tag{85.11}\]
+We shall see below that this condition places very important restrictions on the manner of variation of all quantities in a shock wave.
+
+The following fact should be emphasized. The presence of shock waves results in an increase in entropy in those flows which can be regarded as motions of an ideal fluid in all space, the viscosity and thermal conductivity being zero. The increase in entropy signifies that the motion is irreversible, i.e.~energy is dissipated. Thus the discontinuities are a means by which energy can be dissipated in the motion of an ideal fluid. It follows that d'Alembert's paradox (\S{}11) does not arise when bodies move in an ideal fluid in such a way as to cause shock waves. In such cases there is a drag force.
+
+The true mechanism by which the entropy increases in shock waves lies, of course, in dissipative processes occurring in the very thin layers which actual shock waves are (see \S{}93). It should be noticed, however, that the amount of this dissipation is entirely determined by the laws of conservation of mass, energy and momentum, when they are
+% Source PDF 336
+\origpage{327}%
+applied to the two sides of such layers; the width of the layers is just such as to give the increase in entropy required by these conservation laws.
+
+The increase in entropy in a shock wave has another important effect on the motion: even if we have potential flow in front of the shock wave, the flow behind it is in general rotational. We shall return to this matter in \S{}114.
+
+\section{Weak shock waves}
+
+Let us consider a shock wave in which the discontinuity in every quantity is small; we call this a \emph{weak shock wave}. We transform the relation (85.9) by expanding in powers of the small differences $s_2 - s_1$ and $p_2 - p_1$. We shall see that the first- and second-order terms in $p_2 - p_1$ then cancel; we must therefore carry the expansion with respect to $p_2 - p_1$ as far as the third order. In the expansion with respect to $s_2 - s_1$, only the first-order terms need be retained. We have
+\[w_2 - w_1 = (\partial w / \partial s_1)_p (s_2 - s_1) + (\partial w / \partial p_1)_s (p_2 - p_1) + \frac{1}{2} (\partial^2 w / \partial p_1^2)_s (p_2 - p_1)^2 + \frac{1}{6} (\partial^3 w / \partial p_1^3)_s (p_2 - p_1)^3.\]
+By the thermodynamic relation $\dd w = T \dd s + V \dd p$ we have for the derivatives
+\[(\partial w / \partial s)_p = T, \quad (\partial w / \partial p)_s = V.\]
+Hence
+\[w_2 - w_1 = T_1 (s_2 - s_1) + V_1 (p_2 - p_1) + \frac{1}{2} (\partial V / \partial p_1)_s (p_2 - p_1)^2 + \frac{1}{6} (\partial^2 V / \partial p_1^2)_s (p_2 - p_1)^3.\]
+The volume $V_2$ need be expanded only with respect to $p_2 - p_1$, since the second term of equation (85.9) already contains the small difference $p_2 - p_1$, and an expansion with respect to $s_2 - s_1$ would give a term of the form $(s_2 - s_1)(p_2 - p_1)$, which is of no interest. Thus
+\[V_2 - V_1 = (\partial V / \partial p_1)_s (p_2 - p_1) + \frac{1}{2} (\partial^2 V / \partial p_1^2)_s (p_2 - p_1)^2.\]
+Substituting this expansion in (85.9), we obtain
+\[s_2 - s_1 = \frac{1}{12T_1} \left( \frac{\partial^2 V}{\partial p_1^2} \right)_s (p_2 - p_1)^3.\tag{86.1}\]
+Thus the discontinuity of entropy in a weak shock wave is of the third order of smallness relative to the discontinuity of pressure.
+
+The adiabatic compressibility $-(\partial V / \partial p)_s$ almost always decreases with increasing pressure, i.e.~the second derivative\fn{For a polytropic gas $(\partial^2 V / \partial p^2)_s = (\gamma + 1)V/\gamma^2 p^2$. This expression can be most simply obtained by differentiating the Poisson adiabatic equation $pV^\gamma = \text{constant}$.}
+\[(\partial^2 V / \partial p^2)_s > 0.\tag{86.2}\]
+It should be emphasized, however, that this is not a thermodynamic relation, and it is therefore possible in principle that the derivative might be negative.\fn{This may be true, for instance, near a gas-liquid critical point. The case where (86.2) does not hold can also be simulated by the shock adiabatic for a medium which has a phase transition (and for which the adiabatic therefore has a kink); see Ya. B. Zel'dovich and Yu. P. Raizer, \emph{Physics of Shock Waves and High-Temperature Hydrodynamic Phenomena}, New York 1966, 1967, Chapter 1 \S{}19, Chapter XI \S{}20.} We shall find several
+% Source PDF 337
+\origpage{328}%
+times in what follows that the sign of the derivative $(\partial^2 V/\partial p^2)_s$ is very important in gas dynamics. In future we shall assume it to be positive.
+
+Let us draw through the point 1 ($p_1, V_1$) in the $pV$-plane two curves, the shock adiabatic and the Poisson adiabatic. The equation of the latter is $s_2 - s_1 = 0$. By comparing this with the equation (86.1) of the shock adiabatic near the point 1, we see that the two curves have contact of the second order at this point, both the first and the second derivatives being equal. In order to decide the relative position of the two curves near the point 1, we use the fact that, according to (86.1) and (86.2), we must have $s_2 > s_1$ on the shock adiabatic for $p_2 > p_1$, while on the Poisson adiabatic $s_2 = s_1$. The abscissa of a point on the shock adiabatic must therefore exceed that of a point on the Poisson adiabatic having the same ordinate $p_2$. This follows at once from the fact that, by the well-known thermodynamic formula $(\partial V/\partial s)_p = (T/c_p)(\partial V/\partial T)_p$, the entropy increases with the volume at constant pressure for all substances which expand on heating, i.e.~which have $(\partial V/\partial T)_p$ positive. We can similarly deduce that, for $p_2 < p_1$, the abscissa of a point on the Poisson adiabatic exceeds that of the corresponding point on the shock adiabatic. Thus, near the point of contact, the two curves lie as shown in Fig.~55 ($HH'$ being the shock adiabatic and $PP'$ the Poisson adiabatic)\fn{If $(\partial V/\partial T)_p$ is negative, the relative position is reversed.}, both being concave upwards, by (86.2).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig055}
+  \caption{}\label{fig:55}
+\end{figure}
+
+For small $p_2 - p_1$ and $V_2 - V_1$, formula (85.6) can be written, in the first approximation, as $j^2 = -(\partial p/\partial V)_s$ (we take the derivative for constant entropy, since the tangents to the two adiabatics at the point 1 coincide). The velocities $v_1$ and $v_2$ are, in the same approximation, equal:
+\[v_1 = v_2 = v = jV = \sqrt{[-V^2(\partial p/\partial V)_s]} = \sqrt{(\partial p/\partial p)_s}.\]
+This is just the velocity of sound $c$. Thus the rate of propagation of weak shock waves is, in the first approximation, the velocity of sound:
+\[v = c.\tag{86.3}\]
+From the properties of the shock adiabatic near the point 1 derived above we can deduce a number of important consequences. Since we must have $s_2 > s_1$ in a shock wave, it follows that $p_2 > p_1$, i.e.~the point 2 ($p_2, V_2$) must lie above the point 1. Moreover, since the chord 12 has a greater slope than the tangent to the adiabatic at the point 1 (Fig.~53), and
+% Source PDF 338
+\origpage{329}%
+the slope of the tangent is equal to the derivative $(\partial p / \partial V_1)_{s_1}$, we have $j^2 > -(\partial p / \partial V_1)_{s_1}$. Multiplying both sides of this inequality by $V_1^2$, we find
+\[j^2 V_1^2 = v_1^2 > -V_1^2(\partial p / \partial V_1)_{s_1} = (\partial p / \partial \rho_1)_{s_1} = c_1^2,\]
+where $c_1$ is the velocity of sound corresponding to the point 1. Thus $v_1 > c_1$. Finally, from the fact that the chord 12 has a smaller slope than the tangent at the point 2, it follows in like manner that $v_2 < c_2$.\fn{This argument is valid only near point 1, where the slope of the tangent to the shock adiabatic at point 2 differs from the derivative $(\partial p_2 / \partial V_2)_{s_2}$ only by second-order small quantities.}
+
+When the derivative $(\partial^2 V / \partial p^2)_s$ is negative, the condition $s_2 > s_1$ for weak shock waves implies that $p_2 < p_1$, while the velocities again satisfy $v_1 > c_1$, $v_2 < c_2$.
+
+\section{The direction of variation of quantities in a shock wave}
+
+The results of \S{}86 show that, if the derivative $(\partial^2 V / \partial p^2)_s$ is assumed positive, it can be demonstrated very simply that for weak shocks the condition of increasing entropy ($s_2 > s_1$) necessarily means that
+\[p_2 > p_1, \tag{87.1}\]
+\[v_1 > c_1, \quad v_2 < c_2. \tag{87.2}\]
+From the remark made concerning (85.6) it follows that, if $p_2 > p_1$, then
+\[V_1 > V_2, \tag{87.3}\]
+and, since $v_1/V_1 = v_2/V_2 = j$, also\fn{If we change to a frame of reference in which gas 1 (in front of the shock wave) is at rest, and the shock is moving, then the inequality $v_1 > v_2$ means that the gas behind the shock wave moves (with velocity $v_1 - v_2$) in the same direction as the shock itself.}
+\[v_1 > v_2. \tag{87.4}\]
+The inequalities (87.1) and (87.3) signify that, when the gas passes through the shock wave, it is compressed, the pressure and density increasing. The inequality $v_1 > c_1$ means that the shock wave moves supersonically relative to the gas ahead of it; clearly, therefore, no perturbations starting from the shock wave can penetrate into that gas. In other words, the presence of the shock has no effect on the state of gas in front of it.
+
+We shall now show that all the inequalities (87.1)--(87.4) hold for shock waves with any intensity, if it is again assumed that $(\partial^2 V / \partial p^2)_s$ is positive.\fn{These inequalities were derived for shock waves with any intensity in a polytropic gas by E. Jouguet (1904) and G. Zemplén (1905). The proof given below for any medium is due to L. D. Landau (1944).}
+
+The quantity $j^2$ gives the slope of the chord from the initial point 1 on the shock adiabatic to any point 2 ($-j^2$ is the slope of this chord to the $V$-axis). We shall show first that the direction of variation of $j^2$ as the point 2 moves along the adiabatic is in a definite relation to that of the entropy $s_2$.
+
+We differentiate the relations (85.5) and (85.8) with respect to the quantities pertaining to gas 2, assuming the state of gas 1 to be unchanged. This means that $p_1$, $V_1$ and $w_1$ are regarded as constants, while $p_2$, $V_2$, $w_2$ and $j$ are differentiated. From (85.5) we obtain
+\[\dd p_2 + j^2 \dd V_2 = (V_1 - V_2) \dd (j^2), \tag{87.5}\]
+% Source PDF 339
+\origpage{330}%
+and from (85.8)
+\[\dd w_2 + j^2 V_2 \dd V_2 = \frac{1}{2}(V_1^2 - V_2^2) \dd (j^2),\]
+or, expanding the differential $\dd w_2$,
+\[T_2 \dd s_2 + V_2 (\dd p_2 + j^2 \dd V_2) = \frac{1}{2}(V_1^2 - V_2^2) \dd (j^2).\]
+Substituting in this equation from (87.5), we obtain
+\[T_2 \dd s_2 = \frac{1}{2}(V_1 - V_2)^2 \dd (j^2).\tag{87.6}\]
+Hence we see that
+\[\dd (j^2)/\dd s_2 > 0,\tag{87.7}\]
+i.e.~$j^2$ increases with $s_2$.
+
+We now show that there can be no point on the shock adiabatic at which it touches any line drawn from the point 1 (such as the point $O$ is in Fig.~56). At such a point the slope of the chord from the point 1 is a minimum, and $j^2$ has a corresponding maximum, so that $\dd (j^2)/\dd p_2 = 0$. We see from (87.6) that in this case we also have $\dd s_2/\dd p_2 = 0$. Next, we calculate $\dd (j^2)/\dd p_2$ at any point on the shock adiabatic; substituting in (87.5) the differential $\dd V_2$ in the form $\dd V_2 = (\partial V_2 / \partial p_2)_{s_2} \dd p_2 + (\partial V_2 / \partial s_2)_{p_2} \dd s_2$ and $\dd s_2$ in the form given by (87.6), and dividing by $\dd p_2$, we obtain
+\[\frac{\dd (j^2)}{\dd p_2} = \frac{1 + j^2(\partial V_2 / \partial p_2)_{s_2}}{(V_1 - V_2)[1 - \frac{1}{2}(j^2/T_2)(V_1 - V_2)(\partial V_2 / \partial s_2)_{p_2}]}.\tag{87.8}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig056}
+  \caption{}\label{fig:56}
+\end{figure}
+
+Hence it follows that, for this to be zero, we must have
+\[1 + j^2(\partial V_2 / \partial p_2)_{s_2} = 1 - v_2^2/c_2^2 = 0,\]
+i.e.~$v_2 = c_2$; conversely, if $v_2 = c_2$, it follows that $\dd (j^2)/\dd p_2 = 0$; the only other possibility would be for both the numerator and the denominator in (87.8) to vanish, but these are two different functions of the point 2 on the shock adiabatic, and so their simultaneous vanishing would be an improbable accident.\fn{It should be emphasized, to avoid misunderstanding, that $\dd (j^2)/\dd p_2$ itself is not a further independent function of the point 2, since it is determined by (87.8).}
+
+% Source PDF 340
+\origpage{331}%
+Thus, of the three equations
+\[\dd (j^2)/\dd p_2 = 0, \quad \dd s_2/\dd p_2 = 0, \quad v_2 = c_2,\tag{87.9}\]
+each implies the other two and all three would hold at the point $O$ (Fig.~56). On account of the third equation, $O$ will be called an \emph{acoustic point}. Finally, we have for the derivative of $v_2^2/c_2^2$ at the point $O$
+\[\frac{\dd }{\dd p_2} \left( \frac{v_2^2}{c_2^2} \right) = - \frac{\dd }{\dd p_2} \left[ j^2 \left( \frac{\partial V_2}{\partial p_2} \right)_{s_2} \right] = -j^2 \left( \frac{\partial^2 V_2}{\partial p_2^2} \right)_{s_2}.\]
+In view of the assumption that $(\partial^2 V / \partial p^2)_s$ is positive, we therefore have at the acoustic point
+\[\dd (v_2/c_2)/\dd p_2 < 0.\tag{87.10}\]
+It is now easy to show that such a point cannot exist on the shock adiabatic. At points just above the initial point 1, $v_2/c_2 < 1$ (see the end of \S{}86). The equation $v_2/c_2 = 1$ can therefore be satisfied only by an increase in $v_2/c_2$; that is, at the acoustic point we should necessarily have $\dd (v_2/c_2)/\dd p_2 > 0$, whereas by (87.10) the converse is true. In a similar manner, we can show that the ratio $v_2/c_2$ also cannot become equal to unity on the part of the shock adiabatic below the point 1.
+
+From the impossibility of the existence of acoustic points, which has just been demonstrated, we can at once deduce from the graph of the shock adiabatic that the slope of the chord from the point 1 $(p_1, V_1)$ to the point 2 $(p_2, V_2)$ decreases as point 2 moves up the curve, and $j^2$ correspondingly increases. From this property of the shock adiabatic and the inequality (87.7) it follows immediately that $s_2$ likewise increases, and the necessary condition $s_2 > s_1$ implies that $p_2 > p_1$ also.
+
+It is also easy to see that, on the upper part of the shock adiabatic, the inequalities $v_2 < c_2, v_1 > c_1$ hold. The former follows at once from the fact that it holds near the point 1, and the ratio $v_2/c_2$ can never become equal to unity. The second inequality follows from the fact that every chord from the point 1 to a point 2 above it is steeper than the tangent to the adiabatic at the point 1, since the curve cannot behave as shown in Fig.~56.
+
+The condition $s_2 > s_1$ and all three inequalities (87.1), (87.2) are therefore satisfied on the upper part of the shock adiabatic. On the lower part, however, none of these conditions holds. They are consequently equivalent, and if one is satisfied so are all the others.
+
+In the preceding discussion we have everywhere assumed that the derivative $(\partial^2 V / \partial p^2)_s$ is positive. If this derivative could change sign, it would no longer be possible to draw from the necessity of $s_2 > s_1$ any general conclusions concerning inequalities for the other quantities.
+
+\section{Evolutionary shock waves}
+
+The derivation of the inequalities (87.1)--(87.4) in \S{}\S{}86 and 87 involved a particular assumption concerning the thermodynamic properties of the medium, namely that $(\partial^2 V / \partial p^2)_s$ is positive. It is most important, however, to note that the inequalities
+\[v_1 > c_1, \quad v_2 < c_2\tag{88.1}\]
+for the velocities can be obtained by quite different arguments, which show that shock waves in which the inequalities (88.1) do not hold cannot exist, even if their existence would
+% Source PDF 341
+\origpage{332}%
+not be disproved by the purely thermodynamic arguments given above.\fn{It should be mentioned at the same time that (at least for weak shock waves) these thermodynamic arguments lead to the conditions (88.1) also when $(\partial^2 V / \partial p^2)_x < 0$ and the shock wave is a rarefaction wave, not a compression wave, as has been noted at the end of \S{}86.}
+
+The point is that we have still to discuss the subject of the stability of shock waves. The most general necessary condition for stability is that any infinitesimal perturbation of the initial state (at some instant $t = 0$) should cause only a quite definite infinitesimal change in the flow, at least during a sufficiently short interval $t$. The latter restriction means that the condition in question is not a sufficient one. For example, if an initial small perturbation grows, even exponentially as $\e^{\gamma t}$ with a positive constant $\gamma$, it remains small for a time $t \lesssim 1/\gamma$, although ultimately it will disrupt the flow pattern concerned. A perturbation that does not satisfy the necessary condition stated is the splitting of a shock wave into two or more surfaces of discontinuity. It is evident that the change in the flow here is immediately not small, although for small $t$ (when the two discontinuities have not moved far apart) it occupies only a short range of distances $\delta x$.
+
+Any initial small perturbation is defined by some number of independent parameters. Its subsequent development is governed by a set of linearized boundary conditions which must be satisfied at the surface of discontinuity. The necessary condition for stability stated above will be satisfied if the number of these equations is the same as the number of unknown parameters in them; the boundary conditions then determine the subsequent development of the perturbation, which remains small for small $t > 0$. If the number of equations is greater or less than the number of independent parameters, then the problem of the small perturbation has either no solution or an infinity of solutions. Either case would show that the initial assumption (that the perturbation is small if $t$ is small) is incorrect, and would therefore contradict the condition imposed. The condition thus formulated is called the condition for the flow to be \emph{evolutionary}.
+
+Let us suppose that a shock wave is subjected to an infinitesimal displacement in a direction perpendicular to its plane.\fn{The following proof of the inequalities (88.1) is due to L.D. Landau (1944).} The displacement is accompanied by infinitesimal perturbations in the gas pressure, velocity, etc. on both sides of the surface of discontinuity. These perturbations near the shock are then propagated away from it with the velocity of sound (relative to the gas); this, however, does not apply to the perturbation in the entropy, which is transmitted only with the gas itself. Thus an arbitrary perturbation of the type in question can be regarded as consisting of sound disturbances propagated in gases 1 and 2 on both sides of the shock wave, and a perturbation of the entropy; the latter, which moves with the gas, will evidently occur only in gas 2 behind the shock. In each of the sound disturbances, the changes in the various quantities are related by certain formulae which follow from the equations of motion (as in any sound wave, \S{}64), and therefore any such disturbance is specified by only one parameter.
+
+Let us now compute the number of possible sound disturbances. It depends on the relative magnitudes of the gas velocities $v_1, v_2$ and the sound velocities $c_1, c_2$. We take the direction of motion of the gas (from 1 to 2) as the positive direction of the $x$-axis. The rate of propagation of the disturbance in gas 1 relative to the stationary shock wave is $u_1 = v_1 \pm c_1$, and in gas 2 it is $u_2 = v_2 \pm c_2$. Since these disturbances must be propagated away from the shock wave, it follows that $u_1 < 0, u_2 > 0$.
+
+Let us suppose that $v_1 > c_1, v_2 < c_2$. Then it is clear that both values $u_1 = v_1 \pm c_1$ are positive, while only $v_2 + c_2$ of the two values of $u_2$ is positive. This means that the sound
+% Source PDF 342
+\origpage{333}%
+disturbances in which we are interested cannot exist in gas 1, while in gas 2 there can be only one, which is propagated relative to the gas with velocity $c_2$. The calculation in other cases is similar.
+
+The result is shown in Fig.~57, where each arrow corresponds to one sound disturbance, propagated relative to the gas in the direction shown by the arrow. Each sound disturbance is defined, as stated above, by one parameter. Furthermore, in all four cases there are two other parameters, one determining the entropy perturbation propagated in gas 2 and one determining the displacement of the shock wave. For each of the four cases in Fig.~57, the number in a circle shows the total number of parameters, thus obtained, which define an arbitrary perturbation arising from the displacement of the shock wave.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig057}
+  \caption{}\label{fig:57}
+\end{figure}
+
+The number of boundary conditions which must be satisfied by a perturbation on the surface of discontinuity is three (the continuity of the mass, energy and momentum fluxes). In all except the first of the cases shown in Fig.~57, the number of independent parameters available exceeds the number of equations. It is seen that only the shock waves which satisfy the conditions (88.1) are evolutionary. These conditions are therefore necessary ones for the existence of shock waves, whatever the thermodynamic properties of the gas. An artificially created discontinuity that did not satisfy these conditions would immediately disintegrate into other discontinuities.\fn{For each of the non-evolutionary cases shown in Fig.~57, the perturbation is under-determined: the number of arbitrary parameters exceeds the number of equations. In magnetohydrodynamics, shock waves may be non-evolutionary because the perturbation is either under- or over-determined (see \emph{ECM}, \S{}73).}
+
+An evolutionary shock wave is stable with respect to the perturbation type considered and in the ordinary sense of the word. If the movement of the shock (and therefore the perturbation of all other quantities) is sought in a form proportional to $\e^{-\ii \omega t}$, then it is evident a priori that the value of $\omega$ uniquely determined by the boundary conditions can only be zero, since the problem involves no parameters having the dimension of reciprocal time which might determine a non-zero value of $\omega$.
+
+We shall return in \S{}90 to the question of shock wave stability.
+
+\section{Shock waves in a polytropic gas}
+
+Let us apply the general relations obtained in the previous sections to shock waves in a polytropic gas. The heat function of such a gas is given by the simple formula (83.11).
+
+% Source PDF 343
+\origpage{334}%
+Substituting this expression in (85.9), we have after a simple transformation
+\[\frac{V_2}{V_1} = \frac{(\gamma + 1)p_1 + (\gamma - 1)p_2}{(\gamma - 1)p_1 + (\gamma + 1)p_2}.\tag{89.1}\]
+Using this formula, we can determine any of the quantities $p_1$, $V_1$, $p_2$, $V_2$ from the other three. The ratio $V_2/V_1$ is a monotonically decreasing function of the ratio $p_2/p_1$, tending to the finite limit $(\gamma - 1)(\gamma + 1)$. The curve showing $p_2$ as a function of $V_2$ for given $p_1$, $V_1$ (the shock adiabatic) is represented in Fig.~58. It is a rectangular hyperbola with asymptotes $V_2/V_1 = (\gamma - 1)/(\gamma + 1)$, $p_2/p_1 = -(\gamma - 1)/(\gamma + 1)$. As we know, only the upper part of the curve, above the point $V_2/V_1 = p_2/p_1 = 1$, has any real significance; it is shown in Fig.~58 (for $\gamma = 1.4$) by a continuous line.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig058}
+  \caption{}\label{fig:58}
+\end{figure}
+
+For the ratio of the temperatures on the two sides of the discontinuity we find, from the equation of state for a perfect gas $T_2/T_1 = p_2 V_2/p_1 V_1$, that
+\[\frac{T_2}{T_1} = \frac{p_2}{p_1} \frac{(\gamma + 1)p_1 + (\gamma - 1)p_2}{(\gamma - 1)p_1 + (\gamma + 1)p_2}.\tag{89.2}\]
+For the flux density $j$ we obtain from (85.6) and (89.1)
+\[j^2 = \{(\gamma - 1)p_1 + (\gamma + 1)p_2\}/2 V_1,\tag{89.3}\]
+and then for the velocities of propagation of the shock wave relative to the gas before and behind it
+\[\left. \begin{aligned} v_1^2 &= \frac{1}{2} V_1 \{(\gamma - 1)p_1 + (\gamma + 1)p_2\} = \frac{1}{2} (c_1^2/\gamma) [\gamma - 1 + (\gamma + 1)p_2/p_1], \\ v_2^2 &= \frac{1}{2} V_1 \{(\gamma + 1)p_1 + (\gamma - 1)p_2\}^2 / \{(\gamma - 1)p_1 + (\gamma + 1)p_2\} \\ &= \frac{1}{2} (c_2^2/\gamma) [\gamma - 1 + (\gamma + 1)p_1/p_2], \end{aligned} \right\}\tag{89.4}\]
+their difference being
+\[v_1 - v_2 = \sqrt{(2 V_1)(p_2 - p_1)/\sqrt{[(\gamma - 1)p_1 + (\gamma + 1)p_2]}}.\tag{89.5}\]
+% Source PDF 344
+\origpage{335}%
+There are some formulae useful in applications, which express the ratios of densities, pressures and temperatures in a shock wave in terms of the Mach number $M_1 = v_1/c_1$. These formulae are easily derived from the foregoing results:
+\[\rho_2/\rho_1 = v_1/v_2 = (\gamma + 1)M_1^2/\{(\gamma - 1)M_1^2 + 2\},\tag{89.6}\]
+\[p_2/p_1 = 2\gamma M_1^2/(\gamma + 1) - (\gamma - 1)/(\gamma + 1),\tag{89.7}\]
+\[T_2/T_1 = \{2\gamma M_1^2 - (\gamma - 1)\}\{(\gamma - 1)M_1^2 + 2\}/(\gamma + 1)^2M_1.\tag{89.8}\]
+The Mach number $M_2$ is given in terms of $M_1$ by
+\[M_2^2 = \{2 + (\gamma - 1)M_1^2\}/\{2\gamma M_1^2 - (\gamma - 1)\}.\tag{89.9}\]
+This is symmetrical in $M_1$ and $M_2$: it may be written in the form $2\gamma M_1^2 M_2^2 - (\gamma - 1)(M_1^2 + M_2^2) = 2$.
+
+We can give limiting results for very strong shock waves, in which $(\gamma - 1)p_2$ is very large compared with $(\gamma + 1)p_1$. From (89.1) and (89.2) we have
+\[V_2/V_1 = \rho_1/\rho_2 = (\gamma - 1)/(\gamma + 1), \quad T_2/T_1 = (\gamma - 1)p_2/(\gamma + 1)p_1.\tag{89.10}\]
+The ratio $T_2/T_1$ increases to infinity with $p_2/p_1$, i.e.~the temperature discontinuity in a shock wave, like the pressure discontinuity, can be arbitrarily great. The density ratio, however, tends to a constant limit; e.g., for a monatomic gas the limit is $\rho_2 = 4\rho_1$, and for a diatomic gas $\rho_2 = 6\rho_1$. The velocities of propagation of a strong shock wave are
+\[v_1 = \sqrt{\{\frac{1}{2}(\gamma + 1)p_2 V_1\}}, \quad v_2 = \sqrt{\{\frac{1}{2}(\gamma - 1)^2 p_2 V_1/(\gamma + 1)\}}.\tag{89.11}\]
+They increase as the square root of the pressure $p_2$.
+
+Lastly, there are relations for weak shock waves, which are the leading terms in expansions in powers of the small quantity $z \equiv (p_2 - p_1)/p_1$:
+\[M_1 - 1 = 1 - M_2 = (\gamma + 1)z/4\gamma, \quad c_2/c_1 = 1 + (\gamma - 1)z/2\gamma, \quad \} \\ \rho_2/\rho_1 = 1 + z/\gamma - (\gamma - 1)z^2/2\gamma. \quad \}\tag{89.12}\]
+These are the terms giving the first correction to the acoustic approximation.
+
+\problems
+
+\problem Derive the formula $v_1 v_2 = c_*^2$, where $c_*$ is the critical velocity (L. Prandtl).
+
+\solution Since $w + \frac{1}{2}v^2$ is continuous at a shock wave, we can define a critical velocity which is the same for gases 1 and 2 by
+\[\frac{\gamma p_1}{(\gamma - 1)\rho_1} + \frac{1}{2}v_1^2 = \frac{\gamma p_2}{(\gamma - 1)\rho_2} + \frac{1}{2}v_2^2 = \frac{\gamma + 1}{2(\gamma - 1)} c_*^2,\]
+cf.~(83.7). Determining $p_2/\rho_2$ and $p_1/\rho_1$ from these equations and substituting in
+\[v_1 - v_2 = \frac{p_2}{\rho_2 v_2} - \frac{p_1}{\rho_1 v_1}\]
+(obtained by combining (85.1) and (85.2)), we obtain
+\[\frac{\gamma + 1}{2\gamma}(v_1 - v_2)\left(1 - \frac{c_*^2}{v_1 v_2}\right) = 0.\]
+Since $v_1 \neq v_2$, this gives the required relation.
+
+% Source PDF 345
+\origpage{336}%
+\problem Determine the value of the ratio $p_2/p_1$, for given temperatures $T_1, T_2$ at a shock wave in a perfect gas with a variable specific heat.
+
+\solution For such a gas, we can say only that $w$ (like $\varepsilon$) is a function of temperature alone, and that $p, V$ and $T$ are related by the equation of state $pV = RT/\mu$. Solving equation (85.9) for $p_2/p_1$, we obtain
+\[\frac{p_2}{p_1} = \frac{\mu}{RT_1} (w_2 - w_1) - \frac{T_2 - T_1}{2T_1} + \sqrt{\left[ \frac{\mu(w_2 - w_1)}{RT_1} - \frac{T_2 - T_1}{2T_1} \right]^2 + \frac{T_2}{T_1}},\]
+where $w_1 = w(T_1), w_2 = w(T_2)$.
+
+\section{Corrugation instability of shock waves}
+
+The conditions for a shock wave to be evolutionary are necessary, but not sufficient, to ensure that it is stable. It may be unstable with respect to perturbations having periodicity on the surface of discontinuity and thus forming ``ripples'' or ``corrugations'' on that surface; such perturbations have already been discussed in \S{}29 for the case of tangential discontinuities.\fn{Instability with respect to such perturbations is called \emph{corrugation instability}.} We shall show how this topic may be investigated for shock waves in any medium (S. P. D'yakov 1954).
+
+Let a shock wave be at rest on the plane $x = 0$, with the fluid passing through it from left to right, in the positive $x$-direction. Let the surface of discontinuity undergo a perturbation in which the points on the surface are displaced in the $x$-direction by a small amount
+\[\zeta = \zeta_0 \exp(ik_y y - \ii \omega t),\tag{90.1}\]
+where $k_y$ is the wave number of the ripple. This surface ripple perturbs the flow behind the shock wave in the region $x > 0$; that in front of the discontinuity, in $x < 0$, is not perturbed, because of its supersonic velocity.
+
+Any perturbation of the flow is composed of an entropy-vortex wave and a sound wave (see \S{}82, Problem). In each, the dependence of quantities on time and coordinates is given by a factor having the form $\exp(\ii \mathbf{k} \cdot \mathbf{r} - \ii \omega t)$ with the same frequency $\omega$ as in (90.1). It is evident from symmetry that the wave vector $\mathbf{k}$ is in the $xy$-plane; its $y$-component is the same as $k_y$ in (90.1), but the $x$-component is different for the two types of perturbation.
+
+In the entropy-vortex wave, $\mathbf{k} \cdot \mathbf{v}_2 = \omega$, so that $k_x = \omega/v_2$, where $v_2$ is the unperturbed gas velocity beyond the discontinuity. In this wave there is no pressure perturbation; the specific volume perturbation arises from the entropy perturbation, $\delta V^{(\text{ent})} = (\partial V / \partial s)_p \delta s$, and the velocity perturbation satisfies the condition
+\[\mathbf{k} \cdot \delta \mathbf{v}^{(\text{ent})} = (\omega/v_2) \delta v_x^{(\text{ent})} + k_y \delta v_y^{(\text{ent})} = 0.\tag{90.2}\]
+In the sound wave in the moving gas, the relation between the frequency and the wave vector is $(\omega - \mathbf{k} \cdot \mathbf{v})^2 = c^2 k^2$ (see (68.1)); $k_x$ in this wave is therefore given by
+\[(\omega - k_x v_2)^2 = c_2^2 (k_x^2 + k_y^2).\tag{90.3}\]
+The perturbations of the pressure, the specific volume, and the velocity are related by
+\[\delta p^{(s)} = -(c_2/V_2)^2 \delta V^{(s)},\tag{90.4}\]
+\[(\omega - v_2 k_x) \delta \mathbf{v}^{(s)} = V_2 \mathbf{k} \delta p^{(s)}.\tag{90.5}\]
+The total perturbation is a linear combination of perturbations of each type:
+\[\delta v = \delta v^{(\text{ent})} + \delta v^{(s)}, \quad \delta V = \delta V^{(\text{ent})} + \delta V^{(s)}, \quad \delta p = \delta p^{(s)}.\tag{90.6}\]
+% Source PDF 346
+\origpage{337}%
+It has to satisfy certain boundary conditions on the perturbed surface of discontinuity.
+
+Firstly, the tangential velocity component must be continuous on this surface, and the discontinuity of the normal component must be expressible in terms of the perturbed pressure and density by (85.7). These conditions are
+\[\mathbf{v}_1 \cdot \mathbf{t} = (\mathbf{v}_2 + \delta \mathbf{v}) \cdot \mathbf{t},\]
+\[\mathbf{v}_1 \cdot \mathbf{n} - (\mathbf{v}_2 + \delta \mathbf{v}) \cdot \mathbf{n} = \sqrt{[(p_2 - p_1 + \delta p)(V_1 - V_2 - \delta V)]},\]
+where $\mathbf{t}$ and $\mathbf{n}$ are unit vectors along the tangent and normal to the surface of discontinuity (Fig.~59). As far as first-order small quantities, the components of these vectors in the $xy$-plane are $\mathbf{t}(ik\zeta, 1)$ and $\mathbf{n}(1, -ik\zeta)$; the expression $ik\zeta$ arises as the derivative $\partial\zeta/\partial y$. To the same accuracy, the boundary conditions for the velocity are
+\[\delta v_y = ik\zeta(v_1 - v_2), \quad \delta v_x = \frac{1}{2}(v_2 - v_1) \left[ \frac{\delta p}{p_2 - p_1} - \frac{\delta V}{V_1 - V_2} \right].\tag{90.7}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig059}
+  \caption{}\label{fig:59}
+\end{figure}
+
+Next, the perturbed values $p_2 + \delta p$ and $V_2 + \delta V$ must satisfy the same Hugoniot adiabatic equation as the unperturbed $p_2$ and $V_2$. This gives the relation between $\delta p$ and $\delta V$:
+\[\delta p = (\dd p_2/\dd V_2) \dd V,\tag{90.8}\]
+the derivative being taken along the adiabatic.
+
+Lastly, one further relation arises from that between the mass flux through the surface of discontinuity and the pressure and density discontinuities there. For the unperturbed surface, this relation is given by (85.6); for the perturbed surface, the corresponding one is
+\[\frac{1}{V_1^2} (\mathbf{v}_1 \cdot \mathbf{n} - \mathbf{u} \cdot \mathbf{n})^2 = \frac{p_2 - p_1 + \delta p}{V_1 - V_2 - \delta V},\]
+where $\mathbf{u}$ is the velocity of points on the surface. In the first approximation with respect to
+% Source PDF 347
+\origpage{338}%
+small quantities we have $\mathbf{u} \cdot \mathbf{n} = -\ii \omega\zeta$; expanding the equation also in powers of $\delta p$ and $\delta V$, we find
+\[\frac{2\ii \omega}{v_1}\zeta = \frac{\delta p}{p_2 - p_1} + \frac{\delta V}{V_1 - V_2}.\tag{90.9}\]
+The equations (90.2), (90.4), (90.5), and (90.7)--(90.9) form a set of eight linear algebraic equations for the eight quantities $\zeta$, $\delta p$, $\delta V^{(\text{ent})}$, $\delta V^{(\text{s})}$, $\delta v_{x,y}^{(\text{ent})}$ and $\delta v_{x,y}^{(\text{s})}$. The compatibility condition of these equations (expressed by the vanishing of the determinant of their coefficients) is
+\[\frac{2\omega v_2}{v_1} \left( k_y^2 + \frac{\omega^2}{v_2^2} \right) - \left( \frac{\omega^2}{v_1 v_2} + k_x^2 \right) (\omega - v_2 k_y)(1+h) = 0,\tag{90.10}\]
+where for brevity $h = j^2(\dd V_2/\dd p_2)$ and $j$ as usual denotes $v_1/V_1 = v_2/V_2$. In (90.10) $k_x$ is to be taken as the function of $k_y$ and $\omega$ that is determined by (90.3).
+
+The instability condition is that perturbations exist which grow exponentially with time, and they must decay exponentially away from the surface of discontinuity (i.e.~as $x \rightarrow \infty$); the latter condition means that the perturbation source is the shock wave itself, and not something outside it. The wave is thus unstable if (90.10) has solutions for which
+\[\text{im } \omega > 0, \quad \text{im } k_x > 0.\tag{90.11}\]
+The analysis of equation (90.10) to ascertain the conditions for such solutions to exist is fairly laborious. We shall not give it here, but mention only the final result. The corrugation instability of a shock wave occurs if
+\[j^2 \dd V_2/\dd p_2 < -1,\tag{90.12}\]
+or
+\[j^2 \dd V_2/\dd p_2 > 1 + 2v_2/c_2;\tag{90.13}\]
+the derivative is, as already stated, taken along the shock adiabatic for given $p_1$ and $V_1$.\fn{All these equations are taken for $x = 0$, and the enumerated quantities in them may be regarded as the constant amplitudes, without the variable exponential factors.}
+
+The conditions (90.12) and (90.13) correspond to the existence of complex roots of (90.10), satisfying (90.11). Under certain conditions, however, this equation may also have roots with real $\omega$ and $k_x$, corresponding to actual undamped sound and entropy waves leaving the discontinuity, i.e.~to the spontaneous emission of sound by the surface of discontinuity. This will be referred to as a special form of shock wave instability, although there is here no instability in the literal sense: the perturbation (ripples), once created on the surface, continues indefinitely to emit waves without being either damped or amplified; the energy carried away by the emitted waves is drawn from the whole of the medium in motion.\fn{The analysis is reported by S. P. D'yakov, \emph{Zhurnal eksperimental'noй i teoreticheskoй fiziki} 27, 288, 1954. In \S{}91, a less rigorous but more easily understandable derivation of the conditions (90.12) and (90.13) is given.}
+
+To determine the conditions for this phenomenon to occur, we transform (90.10) by using the angle $\theta$ between $\mathbf{k}$ and the $x$-axis; then
+\[\left. \begin{aligned} c_2 k_x &= \omega_0 \cos \theta, & c_2 k_y &= \omega_0 \sin \theta, & \omega &= \omega_0 [1 + (v_2/c_2) \cos \theta], \\ \omega_0^2 &= c_2^2 (k_x^2 + k_y^2), \end{aligned} \right\}\tag{90.14}\]\fn{The derivation of (90.12) and (90.13) uses only the obligatory condition (88.1), not the inequality $p_2 > p_1$. These instability conditions therefore apply also to rarefaction shocks, which can exist if $(\partial^2 V / \partial p^2)_x < 0$.}\fn{Compare the analogous situation for tangential discontinuities (\S{}84, Problem 2).}
+
+% Source PDF 348
+\origpage{339}%
+where $\omega_0$ is the sound frequency in coordinates moving with the gas behind the shock wave, and we obtain an equation quadratic in $\cos \theta$:
+\[\begin{aligned} & \frac{v_2^2}{c_2^2} \left[ \frac{4}{1+h} + \frac{v_1}{v_2} - 1 \right] \cos^2 \theta + \frac{2v_2}{c_2} \left[ \frac{3 + (v_2/c_2)^2}{1+h} - 1 \right] \cos \theta + \\ & + \frac{2[1 + (v_2/c_2)^2]}{1+h} - \left( 1 + \frac{v_1 v_2}{c^2} \right) = 0. \end{aligned}\tag{90.15}\]
+The velocity of the sound wave in the gas moving with velocity $v_2$, relative to the discontinuity surface at rest, is $v_2 + c_2 \cos \theta$. The sound wave leaves the surface if this sum is positive, i.e.~if
+\[-v_2/c_2 < \cos \theta < 1\tag{90.16}\]
+(values of $\cos \theta < 0$ correspond to cases where $\mathbf{k}$ is towards the discontinuity but the transport of the sound wave by the moving gas makes it still a wave that leaves the discontinuity). The spontaneous emission of sound by the shock wave occurs if (90.15) has a root in this range. A simple analysis yields the following inequalities determining the range of the instability:\fn{This instability also was noted by S. P. D'yakov (1954); the correct value of the lower limit in (90.17) was given by V. M. Kontorovich (1957).}
+\[\frac{1 - v_2^2/c_2^2 - v_1 v_2/c_2^2}{1 - v_2^2/c_2^2 + v_1 v_2/c_2^2} < j^2 \frac{\dd V_2}{\dd p_2} < 1 + 2v_2/c_2;\tag{90.17}\]
+the lower and upper limits here correspond almost exactly to those in (90.16). The range (90.17) is adjacent to and extends the instability range (90.13).
+
+The origin of shock wave instability in the range (90.17) can also be approached from a somewhat different standpoint by considering the reflection from the discontinuity surface of sound incident on it from the compressed-gas side. Since the shock is moving with supersonic velocity relative to the gas in front of it, the sound does not penetrate into that gas. In the gas behind the shock, we have not only the incident sound wave but also a reflected sound wave and an entropy-vortex wave (and ripples are formed on the discontinuity surface itself). The problem of determining the reflection coefficient is formulated similarly to the instability problem. The only difference is that the boundary conditions contain, as well as the amplitudes to be determined for the (reflected) waves leaving the discontinuity, the specified amplitude of the incident sound wave. Instead of a set of homogeneous algebraic equations, we now have a set of inhomogeneous equations in which the inhomogeneous terms involve the incident wave amplitude. The solution is given by expressions whose denominators contain the determinant of the homogeneous equations, whose vanishing gives the dispersion relation (90.10) for spontaneous perturbations. The fact that in the range (90.17) this equation has real roots for $\cos \theta$ means that there are certain values of the reflection angle (and therefore of the incidence angle) at which the reflection coefficient becomes infinite. This is another way of stating the possibility of spontaneous emission of sound, i.e.~emission with no externally incident sound wave.
+
+The same applies to the transmission coefficient for sound incident from the front on the surface of discontinuity. Here, there is no reflected wave; behind the surface, there are
+% Source PDF 349
+\origpage{340}%
+transmitted sound and entropy-vortex waves. In the range (90.17), the transmission coefficient can become infinite.\fn{The calculation of the sound reflection and transmission coefficients at a shock wave for any direction of incidence and in any media is given by S. P. D'yakov, \emph{Soviet Physics JETP} 6, 729, 739, 1958; V. M. Kontorovich, \emph{ibid.} 1180; \emph{Soviet Physics Acoustics} 5, 320, 1959.}
+
+A few words may be said about some types of shock adiabatic, possible in principle, which have instability regions as discussed above.\fn{In a polytropic gas $h = -(c_1/v_1)^2$, as is easily seen from the expressions derived in \S{}89. None of the conditions (90.12), (90.13), and (90.17) is then satisfied, and so the shock wave is stable. Of course, weak shock waves in any medium are also stable.}
+
+The condition (90.12) requires the derivative $\dd p_2/\dd V_2$ to be negative, and the shock adiabatic at point 2 must be inclined to the abscissa axis less steeply than the chord 12 through that point; this is the opposite of the usual case (Fig.~53, \S{}85). For this to be possible, the adiabatic must have the form shown in Fig.~60. The instability condition (90.12) is satisfied on the section \emph{ab}.
+
+The condition (90.13) requires $\dd p_2/\dd V_2$ to be positive, and the slope of the adiabatic must be sufficiently small. In Fig.~60, this is true on certain sections of the adiabatic immediately adjacent to the points \emph{a} and \emph{b}, thus extending the instability range. The condition (90.13) may also be satisfied on a section (\emph{cd} in Fig.~61) of an adiabatic that does not have a section of the type \emph{ab}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig060}
+  \caption{}\label{fig:60}
+\end{figure}
+
+The condition (90.17) is even less stringent than (90.13), and further extends the instability range on Hugoniot adiabatics having $\dd p_2/\dd V_2 > 0$. Moreover, the lower limit in (90.17) may be negative, so that instability of this type can in principle occur also on some sections of ordinary-type adiabatics having $\dd p_2/\dd V_2 < 0$ everywhere.
+
+The ultimate behaviour of shock waves having corrugation instability is closely related to the following noteworthy fact. When the condition (90.12) or (90.13) is satisfied, the equations of fluid dynamics have more than one solution (C. S. Gardner 1963). For two states 1 and 2 of the medium, related by (85.1)--(85.3), the shock wave is usually the only solution of the (one-dimensional) problem of a flow which takes the medium from state 1 to state 2. It is found that, if one of the conditions (90.12) and (90.13) is satisfied, the solution of the problem is not unique: the transition from state 1 to state 2 can be brought
+% Source PDF 350
+\origpage{341}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig061}
+  \caption{}\label{fig:61}
+\end{figure}
+
+about not only in a shock wave but also through a more complex system of waves. This second or decay solution consists of a weaker shock wave, a following contact discontinuity, and an isentropic non-steady rarefaction wave (see \S{}99 below) propagated in the opposite direction relative to the gas behind the shock; in the shock wave, the entropy increases from $s_1$ to a value $s_3 < s_2$, and the further increase to $s_2$ takes place abruptly in the contact discontinuity. This is the picture for the type shown in Fig.~78b (\S{}100); the inequality (86.2) is assumed satisfied.\fn{This is shown for the range (90.13) in Gardner's paper (\emph{Physics of Fluids} 6, 1366, 1963). A more general treatment including the range (90.12) has been given by N. M. Kuznetsov (\emph{Soviet Physics JETP} 61, 275, 1985), who also discusses shock adiabatics for which $(\partial^2 V/\partial p^2)_s$ is not positive and the decay solutions are made up of other sets of waves.}
+
+The question of what determines the choice of one of the two solutions in specific problems of fluid dynamics is not yet resolved. If the decay solution is chosen, this would mean that the instability of the shock wave with spontaneous amplification of surface ripples does not occur at all. It appears, however, that the choice may not be related to this instability, since the non-uniqueness of the solution is not limited by the conditions (90.12) and (90.13).\fn{It seems that the non-uniqueness range extends on the shock adiabatic somewhat beyond the limits of the instability range given by these conditions; see Kuznetsov's paper cited in the last footnote.}
+
+\problems
+
+\problem A plane sound wave is incident normally from the rear (the compressed-gas side) on a shock wave. Determine the sound reflection coefficient.
+
+\solution We consider the process in coordinates for which the shock wave is at rest and the gas moves through it in the positive $x$-direction; the incident sound wave is propagated in the negative $x$-direction. For normal incidence (and therefore normal reflection) the velocity in the reflected entropy wave is $\delta v^{(\text{ent})} = 0$. The pressure perturbation is $\delta p = \delta p^{(s)} + \delta p^{(0)}$, where the superscripts 0 and $s$ refer to the incident and reflected sound waves respectively. The velocity $\delta v_x \equiv \delta v$ is
+\[\delta v = (V_2/c_2)(\delta p^{(s)} - \delta p^{(0)});\]
+the difference appears instead of the sum, because of the opposite directions of propagation of the two waves. The second boundary condition (90.7) has its previous form (but now with $\delta V = \delta V^{(0)} + \delta V^{(s)} + \delta V^{(\text{ent})}$, with (90.8) and (85.6), it can be written as
+\[\delta v = -\frac{1-h}{2j}(\delta p^{(s)} + \delta p^{(0)}).\]
+
+% Source PDF 351
+\origpage{342}%
+Equating the two expressions for $\delta v$, we obtain as the required ratio of the pressure amplitudes in the reflected and incident sound waves
+\[\frac{\delta p^{(s)}}{\delta p^{(0)}} = - \frac{1 - 2M_2 - h}{1 + 2M_2 - h},\tag{1}\]
+where $M_2 = v_2/c_2$. This becomes infinite at the upper boundary of the range (90.17).
+
+For a polytropic gas, $h = -1/M_1^2$. When the shock wave is weak ($p_2 - p_1 \ll p_1$), the ratio (1) tends to zero as $(p_2 - p_1)^2$, and in the opposite case of a strong shock it tends to a constant,
+\[\frac{\delta p^{(s)}}{\delta p^{(0)}} \cong - \frac{\sqrt{\gamma} - \sqrt{(2\gamma - 2)}}{\sqrt{\gamma} + (2\gamma - 2)}.\]
+\problem A plane sound wave is incident normally from the front on a shock wave. Determine the sound transmission coefficient.\fn{This problem was discussed for a polytropic gas by D. I. Blokhintsev (1945) and J. M. Burgers (1946).}
+
+\solution The perturbation in gas 1 in front of the shock wave is
+\[\delta p_1 = \delta p^{(0)}, \quad \delta V_1 = \delta V^{(0)} = -(V_1^2/c_1^2)\delta p_1, \quad \delta v_1 = (V_1/c_1)\delta p_1,\]
+and in gas 2 behind it
+\[\delta p_2 = \delta p^{(s)}, \quad \delta V_2 = \delta V^{(s)} + \delta V^{(\text{ent})}, \quad \delta v_2 = (V_2/c_2)\delta p_2;\]
+the superscripts 0, s and ent refer to the incident sound wave, the transmitted sound wave, and the transmitted entropy wave. The perturbations $\delta p_2$ and $\delta V_2$ are related in a way which follows from the equation of the shock adiabatic: if this equation is written as $V_2 = V_2(p_2; p_1, V_1)$, then
+\[\begin{aligned} \delta V_1 &= \left( \frac{\partial V_2}{\partial p_2} \right)_H \delta p_2 + \left( \frac{\partial V_2}{\partial V_1} \right)_H \delta V_1 + \left( \frac{\partial V_2}{\partial p_1} \right)_H \delta p_1 \\ &= \left( \frac{\partial V_2}{\partial p_2} \right)_H \delta p_2 + \left[ - \frac{V_1^2}{c_1^2} \left( \frac{\partial V_2}{\partial V_1} \right)_H + \left( \frac{\partial V_2}{\partial p_1} \right)_H \right] \delta p_1, \end{aligned}\]
+where the suffix $H$ to the derivatives means that they are taken along the Hugoniot adiabatic.\fn{The derivative $(\partial V_2 / \partial p_2)_H$ is what was previously denoted by $\dd V_2/\dd p_2$ simply, it being implied that the derivative is taken at constant $p_1$ and $V_1$.} The boundary condition (90.7) is now replaced by
+\[\begin{aligned} \delta v_2 - \delta v_1 &= -\frac{1}{2}(v_1 - v_2) \left[ \frac{\delta p_2 - \delta p_1}{p_2 - p_1} - \frac{\delta V_2 - \delta V_1}{V_1 - V_2} \right] \\ &= -\frac{1}{2j} [\delta p_2 - \delta p_1 - j^2(\delta V_2 - \delta V_1)]. \end{aligned}\]
+Equating the two expressions for $\delta v_2 - \delta v_1$, we obtain as the required ratio of amplitudes in the transmitted and incident sound waves
+\[\frac{\delta p^{(s)}}{\delta p^{(0)}} = \frac{(1 + M_1)^2 + q}{1 + 2M_2 - h},\tag{2}\]
+where $h$ is as before and
+\[q = j^2 [-(V_1/c_1)^2 (\partial V_2 / \partial V_1)_H + (\partial V_2 / \partial p_1)_H].\]
+For a polytropic gas,
+\[q = - \frac{\gamma - 1}{\gamma + 1} \frac{(M_1^2 - 1)^2}{M_1^2}\]
+and the transmission coefficient is
+\[\frac{\delta p^{(s)}}{\delta p^{(0)}} = \frac{(1 + M_1)^2}{1 + 2M_2 + 1/M_1^2} \left[ 1 - \frac{\gamma - 1}{\gamma + 1} \left( 1 - \frac{1}{M_1} \right)^2 \right].\]
+
+% Source PDF 352
+\origpage{343}%
+For a weak shock, this gives
+\[\frac{\delta p^{(s)}}{\delta p^{(0)}} \cong 1 + \frac{\gamma + 1}{2\gamma} \frac{p_2 - p_1}{p_1},\]
+and in the opposite case of a strong shock
+\[\frac{\delta p^{(s)}}{\delta p^{(0)}} \cong \frac{1}{\gamma + \sqrt{[2\gamma(\gamma - 1)]} p_1}.\]
+In either case, the pressure amplitude in the transmitted sound wave is greater than in the incident wave.
+
+\section{Shock wave propagation in a pipe}
+
+Let us consider the propagation of a shock wave in a medium occupying a long pipe with variable cross-section. The aim is to ascertain the influence of the changing area of the shock wave on its velocity (G. B. Whitham 1958).
+
+We shall assume that the area $S(x)$ of the pipe cross-section varies only slowly along its length (in the $x$-direction), i.e.~only slightly over distances of the order of the pipe width. This enables us to apply the \emph{hydraulic approximation} already used in \S{}77: all quantities in the flow may be assumed constant over any cross-section of the tube, and the velocity axial; the flow is thus regarded as quasi-one-dimensional. Such a flow is described by the equations
+\[\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} = 0, \tag{91.1}\]
+\[\frac{\partial p}{\partial t} + v \frac{\partial p}{\partial x} - c^2 \left( \frac{\partial \rho}{\partial t} + v \frac{\partial \rho}{\partial x} \right) = 0, \tag{91.2}\]
+\[S \frac{\partial \rho}{\partial t} + \frac{\partial}{\partial x} (\rho v S) = 0. \tag{91.3}\]
+The first is Euler's equation, the second is the adiabatic equation, and the third is the continuity equation in the form (77.1).
+
+To elucidate the question raised, it is sufficient to consider a pipe in which the variation of $S(x)$ not only is slow but also remains relatively small in magnitude over the whole length. Then the flow perturbations due to the non-constancy of the cross-section will also be small, and equations (91.1)--(91.3) can be linearized. Lastly, initial conditions are to be imposed, which exclude the occurrence of any extraneous perturbations that might influence the motion of the shock wave, since we are interested only in the perturbations due to the change in $S(x)$. This can be achieved by assuming that the shock wave moves originally with constant velocity along a pipe with constant cross-section, which begins to vary only to the right of a certain point taken as $x = 0$.
+
+The linearized equations (91.1)--(91.3) are
+\[\begin{aligned} \frac{\partial \delta v}{\partial t} + v \frac{\partial \delta v}{\partial x} + \frac{1}{\rho} \frac{\partial \delta p}{\partial x} &= 0, \\ \frac{\partial \delta p}{\partial t} + v \frac{\partial \delta p}{\partial x} - c^2 \left( \frac{\partial \delta \rho}{\partial t} + v \frac{\partial \delta \rho}{\partial x} \right) &= 0, \\ \frac{\partial \delta \rho}{\partial t} + v \frac{\partial \delta \rho}{\partial x} + \rho \frac{\partial \delta v}{\partial x} + \frac{\rho v}{S} \frac{\partial \delta S}{\partial x} &= 0, \end{aligned}\]
+where the letters without prefix denote the constant values in the homogeneous flow in the
+% Source PDF 353
+\origpage{344}%
+uniform part of the pipe, and $\delta$ denotes the changes in these quantities in the pipe with variable cross-section. Multiplying the first and third equations by $\rho c$ and $c^2$ respectively, and then adding all three, we can write
+\[\left[ \frac{\partial}{\partial t} + (v + c) \frac{\partial}{\partial x} \right] (\delta p + \rho c \delta v) = - \frac{\rho v c^2}{S} \frac{\partial \delta S}{\partial x}.\tag{91.4}\]
+The general solution of this equation is given by the sum of the general solution of the homogeneous equation and a particular solution of the equation as it stands. The former is $F(x - vt - ct)$, where $F$ is any function; this describes sound disturbances coming from the left. In the uniform part $x < 0$, however, there are none, and we must therefore put $F \equiv 0$. The solution is then the integral of the inhomogeneous equation
+\[\delta p + \rho c \delta v = - \frac{\rho v c^2}{v + c} \frac{\delta S}{S}.\tag{91.5}\]
+The shock wave moves from left to right with velocity $v_1 > c_1$ in the medium at rest with specified values of $p_1$ and $\rho_1$. The motion behind the shock in medium 2 is given by the solution (91.5) throughout the part of the pipe to the left of the point reached by the discontinuity at a given instant. After the shock has passed, all quantities in each cross-section of the pipe remain constant in time and equal to the values they had at the moment of passage: the pressure $p_2$, the density $\rho_2$, and the velocity $v_1 - v_2$ (in accordance with the notation used in this chapter, $v_2$ denotes the gas relative to the moving shock wave; its velocity relative to the pipe walls is then $v_1 - v_2$). With this notation, and again separating the variable parts of these quantities, the equation (91.5) can be written
+\[\frac{\delta S}{S} = - \frac{v_1 - v_2 + c_2}{\rho_2(v_1 - v_2)c_2} [\delta p_2 + \rho_2 c_2 (\delta v_1 - \delta v_2)].\tag{91.6}\]
+All the quantities $\delta v_1$, $\delta v_2$, $\delta p_2$ can be expressed in terms of one of them, say $\delta v_1$. For this purpose, we write the varied relations (85.1), (85.2) at the discontinuity (for given $p_1$ and $\rho_1$):
+\[\rho_1 \delta v_1 = v_2 \delta \rho_2 + \rho_2 \delta v_2, \quad 2j(\delta v_1 - \delta v_2) = \delta p_2 + v_2^2 \delta \rho_2,\]
+where $j = \rho_1 v_1 = \rho_2 v_2$ is the unperturbed mass flux; and we use also the relation
+\[\delta p_2 = (\dd p_2/\dd \rho_2) \delta \rho_2,\]
+where the derivative is taken along the Hugoniot adiabatic. The calculation gives the following final relation between the change $\delta v_1$ in the shock wave velocity relative to the gas at rest in front of it and the change $\delta S$ in the cross-sectional area of the pipe:
+\[- \frac{1}{S} \frac{\delta S}{\delta v_1} = \frac{v_1 - v_2 + c_2}{v_1 c_2} \left[ \frac{1 + 2v_2/c_2 - h}{1 + h} \right],\tag{91.7}\]
+again with the notation
+\[h = - (j/\rho_2)^2 \dd \rho_2/\dd p_2 = j^2 \dd V_2/\dd p_2.\tag{91.8}\]
+The coefficient of the square brackets in (91.7) is positive. The sign of $\delta v_1/\delta S$ is therefore determined by that of the expression in the brackets. For all stable shocks it is positive, and so $\delta v_1/\delta S < 0$. When either of the conditions (90.12), (90.13) for corrugation instability is satisfied, however, the expression in the brackets becomes negative, and so $\delta v_1/\delta S > 0$.
+
+% Source PDF 354
+\origpage{345}%
+This leads to an intuitive interpretation of the origin of the instability. Figure 62 shows the corrugated surface of the shock wave, moving to the right; the arrows show schematically the direction of the streamlines. As the shock moves, the area $\delta S$ increases on the parts of the surface that project forwards, and decreases on those that lag behind. When $\delta v_1/\delta S < 0$, this retards the forward projections and accelerates the lagging parts, so that the surface tends to smooth out. When $\delta v_1/\delta S > 0$, on the other hand, the perturbation of the surface is intensified, the forward projections moving further forward, and the lagging parts being left further behind.\fn{The expression (91.7) for any (not polytropic) medium and its relationship to the conditions for corrugation instability of shock waves were noted by S. G. Sugak, V. E. Fortov, and A. L. Ni (1981).}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig062}
+  \caption{}\label{fig:62}
+\end{figure}
+
+\section{Oblique shock waves}
+
+Let us consider a steady shock wave, and abandon the system of coordinates used hitherto, in which the gas velocity is perpendicular to the shock surface element considered. The streamlines can intersect the surface of such a shock wave at any angle, and in so doing are refracted: the tangential component of the gas velocity is unchanged, while the normal component is, according to (87.4), diminished: $v_{1t} = v_{2t}$, $v_{1n} > v_{2n}$. It is therefore clear that the streamlines approach the shock wave as they pass through it (cf.~Fig.~63). Thus the streamlines are always refracted in a definite direction in passing through the shock wave.
+
+We take as the $x$-axis the direction of the gas velocity $\mathbf{v}_1$ in front of the shock wave; let $\phi$ be the angle between the surface of discontinuity and the $x$-axis (Fig.~63). The possible values of $\phi$ are restricted only by the condition that the normal component of $\mathbf{v}_1$ be greater than the velocity of sound $c_1$. Since $v_{1n} = v \sin \phi$, it follows that $\phi$ can have any value in the range between $\frac{1}{2}\pi$ and the Mach angle $\alpha_1$:
+\[\alpha_1 < \phi < \frac{1}{2}\pi, \quad \sin \alpha_1 = c_1/v_1 \equiv 1/M_1.\]
+
+% Source PDF 355
+\origpage{346}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig063}
+  \caption{}\label{fig:63}
+\end{figure}
+
+The motion behind a shock wave may be either subsonic or supersonic (only the normal velocity component need be less than the velocity of sound $c_2$); the motion in front of it is necessarily supersonic. If the gas flow on both sides is supersonic, every disturbance must be propagated along the surface in the direction of the tangential component of the gas velocity. In this sense we can speak of the ``direction'' of a shock wave, and distinguish shock waves leaving and reaching any point (as we did for characteristics, the motion near which is always supersonic; see \S{}82). If the motion behind the shock is subsonic, there is strictly no meaning in speaking of its ``direction'', since disturbances can be propagated in all directions on its surface.
+
+We shall derive a relation between the two components of the gas velocity after it has passed through an oblique shock wave, supposing that we have a polytropic gas. The continuity of the velocity component tangential to the shock means that $v_1 \cos \phi = v_{2x} \cos \phi + v_{2y} \sin \phi$, or
+\[\tan \phi = (v_1 - v_{2x})/v_{2y}.\tag{92.1}\]
+Next we use formula (89.6), in which $v_1$ and $v_2$ denote the velocity components normal to the plane of the shock wave and must be replaced by $v_1 \sin \phi$ and $v_{2x} \sin \phi - v_{2y} \cos \phi$, so that
+\[\frac{v_{2x} \sin \phi - v_{2y} \cos \phi}{v_1 \sin \phi} = \frac{\gamma - 1}{\gamma + 1} + \frac{2c_1^2}{(\gamma + 1)v_1^2 \sin^2 \phi}.\tag{92.2}\]
+We can eliminate the angle $\phi$ from these two relations. After some simple transformations, we obtain the following formula which determines the relation between $v_{2x}$ and $v_{2y}$ (for given $v_1$ and $c_1$):
+\[v_{2y}^2 = (v_1 - v_{2x})^2 \frac{2(v_1 - c_1^2/v_1)/(\gamma + 1) - (v_1 - v_{2x})}{v_1 - v_{2x} + 2c_1^2/(\gamma + 1)v_1}.\tag{92.3}\]
+This formula can be more intelligibly written by introducing the critical velocity. According to Bernoulli's equation and the definition of the critical velocity, we have $w_1 + \frac{1}{2}v_1^2 = \frac{1}{2}v_1^2 + c_1^2/(\gamma - 1) = (\gamma + 1)c_*^2/2(\gamma - 1)$ (see \S{}89, Problem 1), whence
+\[c_*^2 = [(\gamma - 1)v_1^2 + 2c_1^2]/(\gamma + 1).\tag{92.4}\]
+Using this in (92.3), we obtain
+\[v_{2y}^2 = (v_1 - v_{2x})^2 \frac{v_1 v_{2x} - c_*^2}{2v_1^2/(\gamma + 1) - v_1 v_{2x} + c_*^2}.\tag{92.5}\]
+% Source PDF 356
+\origpage{347}%
+Equation (92.5) is called the equation of the \emph{shock polar} (A. Busemann 1931). Figure 64 shows a graph of the function $v_{2y}(v_{2x})$; it is a cubic curve, called a strophoid. It crosses the axis of abscissae at the points $P$ and $Q$, corresponding to $v_{2x} = c_*^2/v_1$ and $v_{2x} = v_1$.\fn{The strophoid actually continues in two branches from the point $v_{2x} = v_1$ (which is a double point) to infinite $|v_{2y}|$; these are not shown in Fig.~64. They have a common vertical asymptote
+\[v_{2x} = c_*^2/v_1 + 2v_1/(\gamma + 1).\]
+The points on these branches have no physical significance; they would give values for $v_{2x}$ and $v_{2y}$ such that $v_{2n}/v_{1n} > 1$, which is impossible.} A line (\emph{OB} in Fig.~64) drawn from the origin at an angle $\chi$ to the axis of abscissae gives, by the length of the segment between $O$ and the point where it intersects the shock polar, the gas velocity behind a discontinuity which turns the stream through an angle $\chi$. There are two such intersections ($A, B$), i.e.~two different shock waves correspond to a given value of $\chi$. The direction of the shock wave also can be immediately determined from the shock polar: it is given by the direction of the perpendicular from the origin to the line $QB$ or $QA$ (Fig.~64) shows the angle $\phi$ for a shock corresponding to the point $B$. As $\chi$ decreases, the point $A$ approaches $P$, corresponding to a normal shock ($\phi = \frac{1}{2}\pi$) with $v_2 = c_*^2/v_1$. The point $B$ approaches $Q$; the intensity of the shock (velocity discontinuity) tends to zero, and the angle $\phi$ tends, as it should, to the Mach angle $\alpha_1$; the tangent to the shock polar at $Q$ makes an angle $\frac{1}{2}\pi + \alpha_1$ with the axis of abscissae.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig064}
+  \caption{}\label{fig:64}
+\end{figure}
+
+From the shock polar we can immediately derive the important result that the angle of deviation $\chi$ of the stream at the shock wave cannot exceed a certain maximum value $\chi_{\max}$, corresponding to the tangent from $O$ to the curve. This quantity is, of course, a function of the Mach number $M_1 = v_1/c_1$, but we shall not give the expression for it, which is very cumbersome. For $M_1 = 1$, $\chi_{\max} = 0$; as $M_1$ increases, $\chi_{\max}$ increases monotonically, and tends to a finite limit as $M_1 \rightarrow \infty$. It is easy to discuss the two limiting cases. If the velocity $v_1$ is near to $c_*$, then $v_2$ is so also, and the angle $\chi$ is small; the equation (92.5) of the shock polar can then be written in the approximate form\fn{It is easily seen that equation (92.6) holds also for any (non-polytropic) gas, provided that $(\gamma + 1)$ is replaced by $2\alpha_*$ from (102.2).}
+\[\chi^2 = (\gamma + 1)(v_1 - v_2)^2(v_1 + v_2 - 2c_*)/2c_*^3,\tag{92.6}\]
+% Source PDF 357
+\origpage{348}%
+where we have put $v_{2x} \cong v_2, v_{2y} \cong c_* \chi$ in view of the smallness of $\chi$. Hence we easily find\fn{It may be noted that this dependence of $\chi_{\max}$ on $M_1 - 1$ is in agreement with the general similarity law (126.7) for transonic flow.}
+\[\chi_{\max} = \frac{4\sqrt{(\gamma+1)}}{3\sqrt{3}} \left( \frac{v_1}{c_*} - 1 \right)^{\frac{1}{2}} = \frac{8\sqrt{2}}{3\sqrt{3}(\gamma+1)} (M_1 - 1)^{\frac{1}{2}}\tag{92.7}\]
+In the opposite limiting case $M_1 \rightarrow \infty$, the shock polar degenerates to a circle
+\[v_{2y}^2 = (v_1 - v_{2x}) \left( v_{2x} - \frac{\gamma-1}{\gamma+1} v_1 \right).\]
+It is easy to see that we then have
+\[\chi_{\max} = \sin^{-1}(1/\gamma).\tag{92.8}\]
+Figure 65 shows a graph of $\chi_{\max}$ as a function of $M_1$ for air ($\gamma = 1.4$); the broken horizontal line gives the limiting value $\chi_{\max}(\infty) = 45.6^\circ$. The upper curve is a similar graph for flow past a cone (see \S{}113).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig065}
+  \caption{}\label{fig:65}
+\end{figure}
+
+The circle $v_2 = c_*$ cuts the axis of abscissae between the points $P$ and $Q$ (Fig.~64), and therefore divides the shock polar into two parts corresponding to subsonic and supersonic gas velocities behind the discontinuity. The point where this circle crosses the polar lies to the right of, but very close to, the point $C$; the whole segment $PC$ therefore corresponds to transitions to subsonic velocities, while $CQ$ (except for a very small segment near $C$) corresponds to transitions to supersonic velocities.
+
+The pressure and density changes in an oblique shock wave depend only on the velocity components normal to it. The ratios $p_2/p_1$ and $\rho_2/\rho_1$ for given $M_1$ and $\phi$ are therefore obtained from (89.6) and (89.7) on simply replacing $M_1$ by $M_1 \sin \phi$:
+\[\frac{p_2 - p_1}{p_1} = \frac{2\gamma}{\gamma+1} (M_1^2 \sin^2 \phi - 1),\tag{92.9}\]
+\[\frac{\rho_2 - \rho_1}{\rho_1} = \frac{2(M_1^2 \sin^2 \phi - 1)}{(\gamma-1)M_1^2 \sin^2 \phi + 2}.\tag{92.10}\]
+% Source PDF 358
+\origpage{349}%
+These increase monotonically when $\phi$ increases from $\alpha_1$ (for which $p_2/p_1 = \rho_2/\rho_1 = 1$) to $\frac{1}{2}\pi$, i.e.~as we move along the shock polar from $Q$ to $P$.
+
+We may state for reference the formula giving the angle of deviation $\chi$ of the velocity in terms of $M_1$ and $\phi$:
+\[\cot \chi = \tan \phi \left[ \frac{(\gamma + 1)M_1^2}{2(M_1^2 \sin^2 \phi - 1)} - 1 \right],\tag{92.11}\]
+and the formula giving the number $M_2 = v_2/c_2$ in terms of $M_1$ and $\phi$:
+\[M_2^2 = \frac{2 + (\gamma - 1)M_1^2}{2\gamma M_1^2 \sin^2 \phi - (\gamma - 1)} + \frac{2M_1^2 \cos^2 \phi}{2 + (\gamma - 1)M_1^2 \sin^2 \phi};\tag{92.12}\]
+when $\phi = \frac{1}{2}\pi$, the latter becomes (89.9).
+
+The two shock waves determined by the shock polar for a given deviation angle $\chi$ are said to belong to the \emph{weak} and \emph{strong} families. A shock wave of the strong family (the segment $PC$ of the polar) is strong (the ratio $p_2/p_1$ is large), makes a large angle $\phi$ with the direction of the velocity $v_1$, and converts the flow from supersonic to subsonic. A shock wave of the weak family (the segment $QC$) is weak, is inclined at a smaller angle to the stream, and almost always leaves the flow supersonic.
+
+As an illustration, Fig.~66 shows the deviation angle $\chi$ as a function of the angle $\phi$ of the discontinuity surface for air ($\gamma = 1.4$), for several values of $M_1$, including the limit $M_1 \rightarrow \infty$. The branches shown as continuous curves correspond to shock waves of the weak family, and the broken curves to those of the strong family. The broken line $\chi = \chi_{\max}$ is the locus of the points with the maximum deviation angle for each $M_1$; the continuous line $M_2 = 1$ divides the regions of supersonic and subsonic flow behind the discontinuity. The narrow region between these two lines corresponds to shock waves which belong to
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig066}
+  \caption{}\label{fig:66}
+\end{figure}
+
+% Source PDF 359
+\origpage{350}%
+the weak family but nevertheless convert the flow from supersonic to subsonic. The difference between the values of $\phi$ on $\chi = \chi_{\max}$ and $M_2 = 1$ (for a given $M_1$) nowhere exceeds $4.5^\circ$; that between $\chi_{\max}$ and the value $\chi_s$ on the line $M_2 = 1$ (again for a given $M_1$) does not exceed $0.5^\circ$.\fn{Detailed graphs and diagrams for the shock polar (with $\gamma = 1.4$) are given by H. W. Liepmann and A. Roshko, \emph{Elements of Gasdynamics}, New York 1957; K. Oswatitsch, \emph{Gas Dynamics}, New York 1956.}
+
+\section{The thickness of shock waves}
+
+Hitherto we have regarded shock waves as geometrical surfaces with zero thickness. We shall now consider the structure of actual surfaces of discontinuity, and we shall see that shock waves in which the discontinuities are small are in reality transition layers with finite thickness, the thickness diminishing as the magnitude of the discontinuities increases. If the discontinuities are not small, the change occurs so sharply that the concept of thickness is meaningless in the macroscopic theory.
+
+To determine the structure and thickness of the transition layer we must take account of the viscosity and thermal conductivity of the gas, which we have hitherto neglected.
+
+The relations (85.1)--(85.3) for a shock wave were obtained from the constancy of the fluxes of mass, momentum and energy. If we consider a surface of discontinuity as a layer with finite thickness, these conditions must be written, not as the equality of the quantities concerned on the two sides of the discontinuity, but as their constancy throughout the thickness of the layer. The first condition, (85.1), is unchanged:
+\[\rho v \equiv j = \text{constant.}\tag{93.1}\]
+In the other two conditions additional fluxes of momentum and energy, due to internal friction and thermal conduction, must be taken into account.
+
+The momentum flux density (in the $x$-direction) due to internal friction is given by the component $-\sigma'_{xx}$ of the viscous stress tensor; according to the general expression (15.3) for this tensor, we have $\sigma'_{xx} = (\frac{4}{3}\eta + \zeta)\dd v/\dd x$. The condition (85.2) then becomes\fn{The positive $x$-direction is the direction of motion of the gas through the shock wave at rest. If we use a frame of reference in which the gas in front of the shock is at rest, the shock wave itself moves in the negative $x$-direction.}
+\[p + \rho v^2 - (\frac{4}{3}\eta + \zeta)\dd v/\dd x = \text{constant.}\]
+As in \S{}85, we introduce the specific volume $V$ in place of the velocity $v = jV$. The constant on the right can be expressed in terms of the limiting values of the quantities at large distances in front of the shock (side 1). Then
+\[p - p_1 + j^2(V - V_1) - (\frac{4}{3}\eta + \zeta)jdV/\dd x = 0.\tag{93.2}\]
+Next, the energy flux density due to thermal conduction is $-\kappa \dd T/\dd x$. That due to internal friction is $-\sigma'_{xi}v_i = -\sigma'_{xx}v = -(\frac{4}{3}\eta + \zeta)vdv/\dd x$. Thus the condition (85.3) can be written
+\[\rho v(w + \frac{1}{2}v^2) - (\frac{4}{3}\eta + \zeta)vdv/\dd x - \kappa \dd T/\dd x = \text{constant.}\]
+Again putting $v = jV$, and expressing the constant in terms of quantities with the suffix 1, we can obtain the final form
+\[w - w_1 + \frac{1}{2}j^2(V^2 - V_1^2) - j(\frac{4}{3}\eta + \zeta)V\,\dd V/\dd x - (\kappa/j)\dd T/\dd x = 0.\tag{93.3}\]
+We shall here consider shock waves in which all the discontinuities are small. Then all the differences $V - V_1$, $p - p_1$, etc. between the values inside and outside the transition
+% Source PDF 360
+\origpage{351}%
+layer are also small. It is seen from the relations obtained below that $1/\delta$ (where $\delta$ is the thickness of the discontinuity) is of the first order in the small quantity $p_2 - p_1$. Thus differentiation with respect to $x$ increases the order of smallness by one; for example, $\dd p/\dd x$ is a second-order small quantity.
+
+We multiply (93.2) by $\frac{1}{2}(V + V_1)$ and subtract it from (93.3). The result is
+\[(w - w_1) - \frac{1}{2}(p - p_1)(V + V_1) = (\kappa/j)\dd T/\dd x;\tag{93.4}\]
+the third-order term in $(V - V_1)\dd V/\dd x$ is omitted. We expand the left-hand side of (93.4) in powers of $p - p_1$ and $s - s_1$, taking the pressure and the entropy as the basic independent variables. The terms of first and second order in $p - p_1$ are zero (cf.~the derivation of (86.1)), and omitting the higher-order terms gives just $T(s - s_1)$. We write
+\[\frac{\dd T}{\dd x} = \left( \frac{\partial T}{\partial p} \right)_s \frac{\dd p}{\dd x} + \left( \frac{\partial T}{\partial s} \right)_p \frac{\dd s}{\dd x}.\]
+The $\dd s/\dd x$ term can be omitted, being a third-order small quantity (see below), and we thus obtain an expression for $s(x)$ in terms of $p(x)$:
+\[T(s - s_1) = (\kappa/j) (\partial T / \partial p)_s \dd p/\dd x.\tag{93.5}\]
+Note that $s - s_1$ in the transition layer is a second-order small quantity, whereas the total discontinuity $s_2 - s_1$ is (as shown in \S{}86) third-order with respect to the pressure discontinuity $p_2 - p_1$. The reason is that, as we shall show below, the pressure in the transition layer varies monotonically from $p_1$ to $p_2$, whereas the entropy $s(x)$, which is determined by the derivative $\dd p/\dd x$, has a maximum within the layer.
+
+An equation for $p(x)$ could be obtained by making a similar expansion of (93.2) and (93.3) and then combining the two. We will, however, use a different and more instructive method, which allows a clearer understanding of the origin of the various terms in the equation.
+
+It has been shown in \S{}79 that a monochromatic weak disturbance of the state of the gas (a sound wave) is damped in the course of propagation, at a rate proportional to the square of the frequency: $\gamma = a\omega^2$. The positive coefficient $a$ can be expressed in terms of the viscosity and the thermal conductivity by (79.6). It was also shown that (for any plane sound wave) this damping can be described by including an extra term in the linearized equation of motion; see (79.9). In this equation, we replace the second time derivative by the second coordinate derivative and change the sign of $\partial p' / \partial x$ (corresponding to wave propagation in the negative $x$-direction\fn{This direction propagation is chosen in accordance with the comment in the last footnote.}), and write it as
+\[\frac{\partial p'}{\partial t} - c \frac{\partial p'}{\partial x} = ac^3 \frac{\partial^2 p'}{\partial x^2},\tag{93.6}\]
+where $p'$ is the variable part of the pressure.
+
+To take account of the slight non-linearity, we have to include a term in $p' \partial p' / \partial x$:
+\[\frac{\partial p'}{\partial t} - c \frac{\partial p'}{\partial x} - \alpha_p p' \frac{\partial p'}{\partial x} = ac^3 \frac{\partial^2 p'}{\partial x^2}.\tag{93.7}\]
+The coefficient $\alpha_p$ in the non-linear term is found by an appropriate expansion of the
+% Source PDF 361
+\origpage{352}%
+equations of fluid dynamics for an ideal (dissipationless) fluid; the result is
+\[\alpha_p = \frac{1}{2}(c^3/V^2)(\partial^2 V/\partial p^2)_s\tag{93.8}\]
+(see the Problem).\fn{With a new unknown function $u = -p'\alpha_p$, a new independent variable (instead of $x$) $\zeta = x + ct$, and the notation $\mu = ac^3$, the equation (93.7) can be brought to the form
+\[\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial \zeta} = \mu \frac{\partial^2 u}{\partial \zeta^2},\tag{93.7a}\]
+known as \emph{Burgers' equation} (J. M. Burgers 1940).}
+
+Equation (93.7) describes the propagation of disturbances in a medium with slight dissipation and slight non-linearity. In the case of a weak shock wave, it describes the propagation in a frame of reference where the unperturbed gas (in front of the shock) is at rest. We need to find a solution with a steady (time-independent) profile in which the pressure far from the wave ($x \rightarrow \pm\infty$) has limiting values $p_2$ and $p_1$; the difference $p_2 - p_1$ is the pressure discontinuity.\fn{It will be seen later (\S{}102) that in the absence of dissipation the non-linear effects distort the profile as propagation proceeds, the front becoming gradually steeper. This in turn enhances the dissipative effects, which tend to make the profile less steep (to reduce the gradients of the variable quantities). The mutual compensation of these opposite tendencies makes possible the propagation with a steady profile in a non-linear dissipative medium.}
+
+A steady profile is described by a solution having the form
+\[p'(x, t) = p'(x + v_1 t),\tag{93.9}\]
+where $v_1$ is the velocity. Substitution in (93.7) gives
+\[\frac{\dd }{\dd \xi} \left[ (v_1 - c)p' - \frac{1}{2}\alpha_p p'^2 - ac^3 \frac{\dd p'}{\dd \xi} \right] = 0, \quad \xi = x + v_1 t,\]
+whose first integral is
+\[ac^3 \dd p'/\dd \xi = -\frac{1}{2}\alpha_p p'^2 + (v_1 - c)p' + \text{constant}.\tag{93.10}\]
+The quadratic trinomial on the right must be zero for the values of $p'$ which correspond to the limiting conditions at infinity, where $\dd p'/\dd \xi = 0$. These values are $p_2 - p_1$ and 0, if $p'$ is measured from the unperturbed value $p_1$ in front of the shock. The trinomial must therefore be representable as
+\[-\frac{1}{2}\alpha_p [p' - (p_2 - p_1)] p',\]
+the constant $v_1$ being given in terms of $p_1$ and $p_2$ by
+\[v_1 = c + \frac{1}{2}\alpha_p (p_2 - p_1).\tag{93.11}\]
+Equation (93.10) takes the following form for the pressure $p$ itself:
+\[ac^3 \dd p/\dd \xi = -\frac{1}{2}\alpha_p (p - p_1)(p - p_2).\]
+The solution of this equation satisfying the necessary conditions is
+\[p = \frac{1}{2}(p_1 + p_2) + \frac{1}{2}(p_2 - p_1) \tanh \frac{(p_2 - p_1)(x + v_1 t)}{4ac^3/\alpha_p}.\]
+This solves the problem. Returning to the frame of reference in which the shock wave is at
+% Source PDF 362
+\origpage{353}%
+rest, we have as the formula for the pressure variation in it
+\[p - \frac{1}{2}(p_2 + p_1) = \frac{1}{2}(p_2 - p_1) \tanh(x/\delta),\tag{93.12}\]
+where
+\[\delta = 8aV^2/(p_2 - p_1)(\partial^2 V/\partial p^2)_s.\tag{93.13}\]
+Almost the whole change from $p_1$ to $p_2$ occurs over a distance of the order of $\delta$, which may be called the \emph{thickness} of the shock wave. We see that this is less for stronger shocks, i.e.~greater pressure discontinuities.\fn{For a shock wave propagated in a mixture there is also a contribution to the thickness from diffusion processes in the transition layer, calculated by S. P. D'yakov, \emph{Zhurnal eksperimental' noi'i teoreticheskoi'fiziki} 27, 283, 1954.
+Weak shock waves remain stable with respect to transverse modulation (see the eighth footnote to \S{}90) even when their dissipative structure is taken into account (M. D. Spektor, \emph{JETP Letters} 35, 221, 1983).}
+
+The variation of the entropy across the discontinuity is obtained from (93.5) and (93.12):
+\[s - s_1 = \frac{\kappa}{16caVT} \left( \frac{\partial T}{\partial p} \right)_s \left( \frac{\partial^2 V}{\partial p^2} \right)_s (p_2 - p_1)^2 \frac{1}{\cosh^2(x/\delta)}.\tag{93.14}\]
+From this we see that the entropy does not vary monotonically, but has a maximum inside the shock, at $x = 0$. For $x = \pm \infty$ this formula gives $s = s_1$ in either case; this is because the total entropy change $s_2 - s_1$ is of the third order in $p_2 - p_1$ (cf.~(86.1)), whereas $s - s_1$ is of the second order.
+
+Formula (93.12) is quantitatively valid only for sufficiently small differences $p_2 - p_1$. We can, however, use (93.13) qualitatively to determine the order of magnitude of the thickness in cases where the difference $p_2 - p_1$ is of the same order of magnitude as $p_1$ and $p_2$ themselves. The velocity of sound in the gas is of the same order as the thermal velocity $v$ of the molecules. The kinematic viscosity is, as we know from the kinetic theory of gases, $v \sim lv \sim lc$, where $l$ is the mean free path of the molecules. Hence $a \sim l/c^2$; an estimate of the thermal-conduction term gives the same result. Finally, $(\partial^2 V/\partial p^2)_s \sim V/p^2$, and $pV \sim c^2$. Using these relations in (93.13), we obtain
+\[\delta \sim l.\tag{93.15}\]
+Thus the thickness of a strong shock is of the same order of magnitude as the mean free path of the gas molecules.\fn{A strong shock wave causes a considerable increase in temperature; $l$ denotes the mean free path for some mean temperature of the gas in the shock.} In macroscopic gas dynamics, however, where the gas is treated as a continuous medium, the mean free path must be taken as zero. It follows that the methods of gas dynamics cannot strictly be used alone to investigate the internal structure of strong shock waves.
+
+\problems
+
+\problem Determine the non-linearity coefficient $\alpha_p$ in (93.7) for sound wave propagation in a gas.
+
+\solution The exact equations of one-dimensional gas flow without dissipation are
+\[\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} = -\frac{1}{\rho} \frac{\partial p}{\partial x}, \quad \frac{\partial \rho}{\partial t} + \frac{\partial}{\partial x} (\rho v) = 0.\tag{1}\]
+We expand these as far as second-order small terms, putting
+\[p = p_0 + p', \quad \rho = \rho_0 + p'/c^2 + \frac{1}{2}p'^2 (\partial^2 p/\partial p^2)_s.\tag{2}\]
+% Source PDF 363
+\origpage{354}%
+The second-order terms can be simplified by bringing all of them to a form containing the product $p' \partial p' / \partial x$. To do so, we note that, for a wave propagated in the negative $x$-direction with velocity $c$, differentiations with respect to $t$ and $x/c$ are equivalent, and $v = -p'/c\rho_0$. Then equations (1) and (2) become
+\[\frac{\partial v}{\partial t} + \frac{1}{\rho} \frac{\partial p'}{\partial x} = 0,\tag{3}\]
+\[\frac{\partial v}{\partial x} + \frac{1}{\rho c^2} \frac{\partial p'}{\partial t} = c\rho \left( \frac{\partial^2 V}{\partial p^2} \right)_s p' \frac{\partial p'}{\partial x};\tag{4}\]
+the suffix zero in the constant equilibrium values has been omitted. We have used also the relation
+\[\left( \frac{\partial^2 \rho}{\partial p^2} \right)_s = \frac{2}{\rho c^4} - \rho^2 \left( \frac{\partial^2 V}{\partial p^2} \right)_s,\tag{5}\]
+where $V = 1/\rho$ is the specific volume. Differentiation of (3) with respect to $x$ and (5) with respect to $t$, followed by subtraction, gives
+\[\left( \frac{1}{c} \frac{\partial}{\partial t} - \frac{\partial}{\partial x} \right) \left( \frac{1}{c} \frac{\partial}{\partial t} + \frac{\partial}{\partial x} \right) p' = c^2 \rho^2 \left( \frac{\partial^2 V}{\partial p^2} \right)_s \frac{\partial}{\partial x} \left( p' \frac{\partial p'}{\partial x} \right).\]
+To the same accuracy, we replace $\partial/\partial x + (1/c) \partial/\partial t$ on the left by $2\partial/\partial x$. Lastly, cancelling $\partial/\partial x$ on each side and comparing the result with (93.7), we get $\alpha_v$ in accordance with (93.8).
+
+An equation for $v$ can be obtained directly from (93.7) without repeating calculations similar to the above. The sum of the first-order terms on the left of (93.7) contains the operator $\partial/\partial t - c\partial/\partial x$, which is to be regarded as a first-order term; it gives zero when applied to $p'(x, t)$ in the linear approximation. We thus obtain an equation for $v(x, t)$ in the required approximation on simply replacing $p'$ in (93.7) according to the linear relation $p' = -\rho cv$:
+\[\frac{\partial v}{\partial t} - c \frac{\partial v}{\partial x} + \alpha_v v \frac{\partial v}{\partial x} = a c^3 \frac{\partial^2 v}{\partial x^2},\tag{6}\]
+where
+\[\alpha_v = \frac{1}{2} (c^4 / V^3) (\partial^2 V / \partial p^2)_s.\]
+This $\alpha_v$ is dimensionless; for a polytropic gas, $\alpha_v = \frac{1}{2}(\gamma + 1)$.
+
+\problem Use a non-linear substitution to convert Burgers' equation (93.7a) to a linear thermal-conduction equation (E. Hopf 1950).
+
+\solution By the substitution
+\[u(\zeta, t) = -2\mu \frac{\partial}{\partial \zeta} \log \phi(\zeta, t),\tag{1}\]
+equation (93.7a) is brought to the form
+\[2\mu \frac{\partial}{\partial \zeta} \left[ \frac{1}{\phi} \left( -\frac{\partial \phi}{\partial t} + \mu \frac{\partial^2 \phi}{\partial \zeta^2} \right) \right] = 0,\]
+whence
+\[\frac{\partial \phi}{\partial t} - \mu \frac{\partial^2 \phi}{\partial \zeta^2} = \phi \frac{\dd f(t)}{\dd t},\tag{2}\]
+where $\dd f/\dd t$ is an arbitrary function of $t$. By making the change $\phi \rightarrow \phi \e^f$ (which does not affect the function $u(\zeta, t)$ sought), we convert this equation to the required form
+\[\partial \phi / \partial t = \mu \partial^2 \phi / \partial \zeta^2.\tag{3}\]
+The solution with the initial condition $\phi(\zeta, 0) = \phi_0(\zeta)$ is given by (51.3):
+\[\phi(\zeta, t) = \frac{1}{2} \frac{1}{\sqrt{(\pi \mu t)}} \int_{-\infty}^{\infty} \phi_0(\zeta') \exp[-(\zeta' - \zeta)^2/4\mu t] \dd \zeta'.\tag{4}\]
+The initial function $\phi_0(\zeta)$ is related to the initial value of $u(\zeta, t)$ by
+\[\log \phi_0(\zeta) = -\frac{1}{2\mu} \int_0^\zeta u_0(\zeta') \dd \zeta',\tag{5}\]
+the lower limit of the integral being chosen arbitrarily.
+
+% Source PDF 364
+\origpage{355}%
+\section{Shock waves in a relaxing medium}
+
+A considerable increase in the thickness of a shock wave may be caused by the presence in the gas of comparatively slow relaxation processes (slow chemical reactions, a slow energy transfer between different degrees of freedom of the molecule, and so on (Ya. B Zel'dovich 1946)).\fn{For example, in diatomic gases, for temperatures behind the shock wave $\sim 1000\text{-}3000\text{ K}$, the excitation of intramolecular vibrations is a slow relaxation process. At higher temperatures, the role of such a process falls to thermal dissociation of molecules into their constituent atoms.}
+
+Let $\tau$ be a time of the order of magnitude of the relaxation time. Both the initial and the final state of the gas must be states of complete equilibrium; it is therefore immediately clear that the total thickness of the shock wave will be of the order of $\tau v_1$, the distance traversed by the gas in the time $\tau$. It is also found that, if the shock strength is above a certain limit, its structure becomes more complex; this may be seen as follows.
+
+In Fig.~67 the continuous curve shows the shock adiabatic drawn through a given initial point 1, on the assumption that the final states of the gas are states of complete equilibrium; the slope of the tangent at the point 1 is given by the ``equilibrium'' velocity of sound, denoted in \S{}81 by $c_0$. The dashed curve shows the shock adiabatic through the same point 1, on the assumption that the relaxation processes are ``frozen'' and do not occur. The slope of the tangent to this curve at the point 1 depends on the velocity of sound denoted in \S{}81 by $c_\infty$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig067}
+  \caption{}\label{fig:67}
+\end{figure}
+
+If the velocity of the shock wave is such that $c_0 < v_1 < c_\infty$, the chord 12 lies as shown in Fig.~67 (the lower chord). In this case we have a simple increase in the shock thickness, all intermediate states between the initial state 1 and the final state 2 being represented in the $pV$-plane by points on the segment 12. This follows from the fact that (neglecting ordinary viscosity and thermal conduction) all the states through which the gas passes satisfy the equations of conservation of mass, $\rho v = j = \text{constant}$, and of momentum, $p + j^2 V = \text{constant}$ (cf.~the similar but more detailed discussion in \S{}129).
+
+If, however, $v_1 > c_\infty$, the chord takes the position 11'2'. No point lying between 1 and 1' corresponds to any actual state of the gas; the first real point (after 1) is 1', which corresponds to a state in which the relaxation equilibrium is no different from that in state 1. The compression of the gas from state 1 to state 1' occurs discontinuously, and afterwards (over distances $\sim v_1 \tau$) it is gradually compressed to the final state 2'.
+
+% Source PDF 365
+\origpage{356}%
+If the equilibrium and non-equilibrium shock adiabatics intersect (Fig.~68), there can exist shock waves of a further type: if the shock velocity is such that the chord 12 meets the adiabatics above their intersection, as in Fig.~68, the relaxation is accompanied by a pressure decrease from the value corresponding to the point 1' to that for point 2 (S.P. D'yakov 1954).\fn{Such a case might in principle occur in a dissociating polyatomic gas if in the equilibrium state sufficiently complete dissociation of the molecules into smaller parts occurs behind the shock wave. The dissociation increases the specific-heat ratio $\gamma$ and therefore reduces the limiting compression in the shock wave, if it is so complete that heating the gas does not require any appreciable expenditure of energy on continuing the dissociation.}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig068}
+  \caption{}\label{fig:68}
+\end{figure}
+
+\section{The isothermal discontinuity}
+
+The discussion of the structure of a shock wave in \S{}93 involves the assumption that the viscosity and thermal conductivity are of the same order of magnitude, as is usually the case. The case where $\chi \gg v$ is also possible, however. If the temperature is sufficiently high, additional heat is transferred by thermal radiation in equilibrium with the matter. Radiation has a much smaller effect on the viscosity (i.e.~the momentum transfer), and so $v$ may be small compared with $\chi$. We shall now see that this inequality leads to a very important difference in the structure of the shock wave.
+
+Neglecting terms which contain the viscosity, we can write equations (93.2) and (93.3), which determine the structure of the transition layer, as
+\[p + j^2 V = p_1 + j^2 V_1,\tag{95.1}\]
+\[\frac{\kappa \dd T}{j \dd x} = w + \frac{1}{2} j^2 V^2 - w_1 - \frac{1}{2} j^2 V_1^2.\tag{95.2}\]
+The right-hand side of (95.2) is zero only at the boundaries of the layer. Since the temperature behind the shock wave must be higher than that in front of it, it follows that
+% Source PDF 366
+\origpage{357}%
+we have
+\[\dd T/\dd x > 0\tag{95.3}\]
+everywhere in the transition layer, i.e.~the temperature increases monotonically.
+
+All quantities in the layer are functions of a single variable, the coordinate $x$, and therefore are functions of one another. Differentiating (95.1) with respect to $V$, we obtain
+\[\left( \frac{\partial p}{\partial T} \right)_v \frac{\dd T}{\dd V} + \left( \frac{\partial p}{\partial V} \right)_T + j^2 = 0.\]
+The derivative $(\partial p / \partial T)_v$ is always positive in gases. The sign of the derivative $\dd T/\dd V$ is therefore the reverse of that of the sum $(\partial p / \partial V)_T + j^2$. In state 1 we have $j^2 > -(\partial p_1 / \partial V_1)_s$ (since $v_1 > c_1$), and, since the adiabatic compressibility is always less than the isothermal compressibility, $j^2 > -(\partial p_1 / \partial V_1)_T$. On side 1, therefore, $\dd T_1/\dd V_1 < 0$. If this derivative remains negative everywhere in the transition layer, then, as the gas is compressed ($V$ decreasing), the temperature increases monotonically, in accordance with (95.3), from side 1 to side 2. In other words, we have a shock wave whose thickness is much increased by the high thermal conductivity (possibly to such an extent that even to call it a shock wave is mere convention).
+
+If, however, the shock is so strong (see (95.7)) that
+\[j^2 < -(\partial p_2 / \partial V_2)_T,\tag{95.4}\]
+then we have in state 2 $\dd T_2/\dd V_2 > 0$, so that the function $T(V)$ has a maximum somewhere between $V_1$ and $V_2$ (Fig.~69). It is clear that the transition from state 1 to state 2, with $V$ changing continuously, then becomes impossible, since the inequality (95.3) cannot be satisfied everywhere.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig069}
+  \caption{}\label{fig:69}
+\end{figure}
+
+Consequently, we have the following pattern of transition from the initial state 1 to the final state 2. First comes a region where the gas is gradually compressed from the specific volume $V_1$ to some $V'$ (the value for which $T(V') = T_2$ for the first time; see Fig.~69); the thickness of this region is determined by the thermal conductivity, and may be considerable. The compression from $V'$ to $V_2$ then occurs discontinuously, the temperature remaining constant at $T_2$. This may be called an \emph{isothermal discontinuity}.
+
+Let us determine the variation of the pressure and density in an isothermal discontinuity, assuming that we have a perfect gas. The condition of continuity of
+% Source PDF 367
+\origpage{358}%
+momentum flux (95.1), applied to the two sides of the discontinuity, gives $p' + j^2 V' = p_2 + j^2 V_2$. For a perfect gas $V = RT/\mu p$; since $T' = T_2$, we have
+\[p' + \frac{j^2 RT_2}{\mu p'} = p_2 + \frac{j^2 RT_2}{\mu p_2}.\]
+This quadratic equation for $p'$ has the solutions $p' = p_2$ (trivial) and
+\[p' = j^2 RT_2 / \mu p_2 = j^2 V_2.\tag{95.5}\]
+We can express $j^2$ in the form (85.6), obtaining $p' = (p_2 - p_1)V_2/(V_1 - V_2)$, and, substituting $V_2/V_1$ from (89.1), we have for a polytropic gas
+\[p' = \frac{1}{2}[(\gamma + 1)p_1 + (\gamma - 1)p_2].\tag{95.6}\]
+Since we must have $p_2 > p'$, we find that an isothermal discontinuity occurs only when the ratio of the pressures $p_2$ and $p_1$ satisfies
+\[p_2/p_1 > (\gamma + 1)/(3 - \gamma)\tag{95.7}\]
+(Rayleigh 1910). This condition can, of course, be obtained directly from (95.4).
+
+Since, for a given temperature, the gas density is proportional to the pressure, the density ratio in an isothermal discontinuity is equal to the pressure ratio;
+\[\rho'/\rho_2 = V_2/V' = p'/p_2,\tag{95.8}\]
+and tends to $\frac{1}{2}(\gamma - 1)$ as $p_2$ increases.
+
+\section{Weak discontinuities}
+
+Besides surface discontinuities, at which the quantities $\rho, p, v$ etc. are discontinuous, we can also have surfaces at which these quantities, though remaining continuous, are not regular functions of the coordinates. The irregularity may be of various kinds. For example, the first spatial derivatives of $\rho, p, v$ etc. may be discontinuous on a surface, or these derivatives may become infinite; or higher derivatives may behave in the same manner. We call such surfaces \emph{weak discontinuities}, in contrast to the strong discontinuities (shock waves and tangential discontinuities), in which the quantities $\rho, p, v, \dots$ themselves are discontinuous. Since these are continuous at a weak discontinuity, so are their tangential derivatives; only the normal derivatives are discontinuous.
+
+It is easy to see from simple considerations that weak discontinuities are propagated relative to the gas (on either side of the surface) with the velocity of sound. For, since the functions $\rho, p, v, \dots$ themselves are continuous, they can be ``smoothed'' by modifying them only near the surface of discontinuity, and only by arbitrarily small amounts, in such a way that the smoothed functions have no singularity. The true distribution of the pressure, say, can thus be represented as a superposition of a perfectly smooth function $p_0$, free from all singularities, and a very small perturbation $p'$ of this distribution near the surface of discontinuity; and the latter, like any small perturbation, is propagated, relative to the gas, with the velocity of sound.
+
+It must be emphasized that, for a shock wave, the smoothed functions would differ from the true ones by quantities which in general are not small, and the foregoing arguments are therefore invalid. If, however, the discontinuities in the shock wave are sufficiently small, those arguments are again applicable, and such a shock wave is propagated with the velocity of sound, a result which was obtained by another method in \S{}86.
+
+If the flow is steady in a given coordinate system, then the surface of discontinuity is at
+% Source PDF 368
+\origpage{359}%
+rest in that system, and the gas flows through it. The gas velocity component normal to the surface must equal the velocity of sound. If we denote by $\alpha$ the angle between the direction of the gas velocity and the tangent plane to the surface, then $v_n = v \sin \alpha = c$, or $\sin \alpha = c/v$, i.e.~a surface of weak discontinuity intersects the streamlines at the Mach angle. In other words, a surface of weak discontinuity is one of the characteristic surfaces, a result which is entirely reasonable if we recall the physical significance of the latter: they are surfaces along which small perturbations are propagated (see \S{}82). It is clear that, in steady flow of a gas, weak discontinuities can occur only at velocities not less than that of sound.
+
+Weak discontinuities differ fundamentally from strong ones in the manner of their occurrence. We shall see that shock waves can be formed as a direct result of the gas flow, the boundary conditions being continuous (for instance, the formation of shock waves in a sound wave, \S{}102). In contrast to this, weak discontinuities cannot occur spontaneously; they are always the result of some singularity of the initial or boundary conditions of the flow. These singularities may be of various kinds, like the weak discontinuities themselves. For example, a weak discontinuity may occur on account of the presence of angles on the surface of a body past which the flow takes place; in this case the first spatial derivatives of the velocity are discontinuous. A weak discontinuity is also formed when the curvature of the surface of the body is discontinuous, without there being an angle; in this case the second spatial derivatives of the velocity are discontinuous, and so on. Finally, any singularity in the time variation of the flow results in a non-steady weak discontinuity.
+
+The gas velocity component tangential to the surface of a weak discontinuity is always directed away from the point (e.g.~an angle on the surface of a body) from which the perturbation begins which causes the discontinuity; we shall say that the discontinuity starts from this point. This is an example of the fact that, in a supersonic flow, perturbations are propagated downstream.
+
+The presence of viscosity and thermal conduction results in a finite thickness of a weak discontinuity, which is therefore in reality a transition layer, like a shock wave. The thickness of the latter, however, depends only on its strength and is constant in time, whereas the thickness of a weak discontinuity increases with time after its formation. It is easy to determine the qualitative law governing this increase. To do so, we use the fact that the motion of a weak discontinuity follows the same equations as the propagation of any weak sound disturbance. When viscosity and thermal conduction occur, a perturbation which is initially concentrated in a small volume (a wave packet) expands as it moves in the course of time; the manner of this expansion has been determined in \S{}79. We can therefore conclude that the thickness $\delta$ of a weak discontinuity is
+\[\delta \sim \sqrt{(ac^3 t)},\tag{96.1}\]
+where $t$ is the time from the formation of the discontinuity and $a$ the coefficient of the squared frequency in the sound absorption coefficient (79.6). If the discontinuity is at rest, then the time $t$ must be replaced by $l/c$, where $l$ is the distance from the point where the discontinuity starts (e.g.~for a weak discontinuity starting from an angle on the surface of a body, $l$ is the distance from the vertex of the angle); consequently $\delta \sim \sqrt{(ac^2 l)}$.\fn{We must emphasize, however, that the analogy with sound would not suffice for a quantitative determination of the structure of a weak discontinuity. The reason is that, to determine the law of sound damping, the amplitude may be assumed infinitesimal and the linearized equations of motion may be used. For weak discontinuities, as for weak shock waves (\S{}93), the non-linearity of the equations has to be taken into account, since otherwise there would be no discontinuities. An example of such an analysis is given in \S{}99, Problem 6.}
+
+% Source PDF 369
+\origpage{360}%
+To conclude this section, we should make the following remark, analogous to the one at the end of \S{}82. We stated there that, among the various perturbations of the state of a gas in motion, perturbations of entropy (at constant pressure) and vorticity are distinct in their properties. Such perturbations do not move relative to the gas, and are not propagated with the velocity of sound. Hence the surfaces at which the entropy and vorticity\fn{A weak discontinuity of the vorticity implies a weak discontinuity of the velocity component tangential to the surface of discontinuity; for example, the normal derivatives of the tangential velocity may be discontinuous.} are weakly discontinuous are at rest relative to the gas, and move with it relative to a fixed system of coordinates. Such discontinuities may be called \emph{weak tangential discontinuities}; they pass through streamlines, and are in this respect entirely analogous to the strong tangential discontinuities.

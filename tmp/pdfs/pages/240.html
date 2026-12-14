@@ -1,0 +1,57 @@
+<div data-bbox="124 67 158 84" data-label="Page-Header">§59</div>
+<div data-bbox="283 67 713 85" data-label="Page-Header">Coefficients of mass transfer and thermal diffusion</div>
+<div data-bbox="838 67 877 84" data-label="Page-Header">231</div>
+<div data-bbox="119 93 877 159" data-label="Text">
+<p>In the problem under consideration we take as the <math>\dot{x}_a</math> the components of the vectors <math>\mathbf{i}</math> and <math>\mathbf{q} - \mu\mathbf{i}</math>. Then we see from a comparison of (58.7) and (59.4) that the <math>X_a</math> are respectively the components of the vectors <math>(1/T) \mathbf{grad} \mu</math> and <math>(1/T^2) \mathbf{grad} T</math>. The kinetic coefficients <math>\gamma_{ab}</math> are the coefficients of these vectors in the equations</p>
+</div>
+<div data-bbox="286 170 661 251" data-label="Equation-Block">
+<math display="block">\begin{aligned}\mathbf{i} &amp;= -\alpha T \left( \frac{\mathbf{grad} \mu}{T} \right) - \beta T^2 \left( \frac{\mathbf{grad} T}{T^2} \right), \\ \mathbf{q} - \mu\mathbf{i} &amp;= -\delta T \left( \frac{\mathbf{grad} \mu}{T} \right) - \gamma T^2 \left( \frac{\mathbf{grad} T}{T^2} \right).\end{aligned}</math>
+</div>
+<div data-bbox="119 265 876 299" data-label="Text">
+<p>By the symmetry of the kinetic coefficients, we must have <math>\beta T^2 = \delta T</math>, or <math>\delta = \beta T</math>. This is the required relation.</p>
+</div>
+<div data-bbox="142 298 524 315" data-label="Text">
+<p>We can therefore write the fluxes <math>\mathbf{i}</math> and <math>\mathbf{q}</math> as</p>
+</div>
+<div data-bbox="377 321 876 364" data-label="Equation-Block">
+<math display="block">\begin{aligned}\mathbf{i} &amp;= -\alpha \mathbf{grad} \mu - \beta \mathbf{grad} T, \\ \mathbf{q} &amp;= -\beta T \mathbf{grad} \mu - \gamma \mathbf{grad} T + \mu\mathbf{i}, \end{aligned} \quad (59.5)</math>
+</div>
+<div data-bbox="119 379 876 414" data-label="Text">
+<p>with only three independent coefficients <math>\alpha, \beta, \gamma</math>. It is convenient to eliminate <math>\mathbf{grad} \mu</math> from the expression for the heat flux, replacing it by <math>\mathbf{i}</math> and <math>\mathbf{grad} T</math>. Then we have</p>
+</div>
+<div data-bbox="377 425 876 468" data-label="Equation-Block">
+<math display="block">\begin{aligned}\mathbf{i} &amp;= -\alpha \mathbf{grad} \mu - \beta \mathbf{grad} T, \\ \mathbf{q} &amp;= (\mu + \beta T/\alpha)\mathbf{i} - \kappa \mathbf{grad} T, \end{aligned} \quad (59.6)</math>
+</div>
+<div data-bbox="119 476 177 491" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="377 500 876 516" data-label="Equation-Block">
+<math display="block">\kappa = \gamma - \beta^2 T/\alpha. \quad (59.7)</math>
+</div>
+<div data-bbox="119 529 878 645" data-label="Text">
+<p>If the diffusion flux <math>\mathbf{i}</math> is zero, we have <i>pure thermal conduction</i>. For this <math>\mathbf{i}</math> be so, <math>T</math> and <math>\mu</math> must satisfy the equation <math>\alpha \mathbf{grad} \mu + \beta \mathbf{grad} T = 0</math>, or <math>\alpha d\mu + \beta dT = 0</math>. The integration of this equation gives a relation of the form <math>f(c, T) = 0</math> which does not contain the coordinates explicitly. (The chemical potential is a function of the pressure, as well as of <math>c</math> and <math>T</math>, but in equilibrium the pressure is constant.) This relation determines the dependence of the concentration on the temperature which must hold if there is no diffusion flux. Moreover, for <math>\mathbf{i} = 0</math> we have from (59.7)</p>
+</div>
+<div data-bbox="425 657 567 674" data-label="Equation-Block">
+<math display="block">\mathbf{q} = -\kappa \mathbf{grad} T,</math>
+</div>
+<div data-bbox="119 685 483 702" data-label="Text">
+<p>so that <math>\kappa</math> is just the thermal conductivity.</p>
+</div>
+<div data-bbox="142 701 682 719" data-label="Text">
+<p>Let us now change to the usual variables <math>p, T</math> and <math>c</math>. We have</p>
+</div>
+<div data-bbox="212 732 778 752" data-label="Equation-Block">
+<math display="block">\mathbf{grad} \mu = (\partial \mu / \partial c)_{p,T} \mathbf{grad} c + (\partial \mu / \partial T)_{c,p} \mathbf{grad} T + (\partial \mu / \partial p)_{c,T} \mathbf{grad} p.</math>
+</div>
+<div data-bbox="119 766 563 783" data-label="Text">
+<p>In the last term we use the thermodynamic relation</p>
+</div>
+<div data-bbox="377 797 877 814" data-label="Equation-Block">
+<math display="block">d\phi = -s dT + V dp + \mu dc, \quad (59.8)</math>
+</div>
+<div data-bbox="119 829 878 848" data-label="Text">
+<p>where <math>\phi</math> is the Gibbs free energy per unit mass, and <math>V</math> is the specific volume, obtaining</p>
+</div>
+<div data-bbox="340 860 654 880" data-label="Equation-Block">
+<math display="block">(\partial \mu / \partial p)_{c,T} = \partial^2 \phi / \partial p \partial c = (\partial V / \partial c)_{p,T}.</math>
+</div>

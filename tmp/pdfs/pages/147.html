@@ -1,0 +1,75 @@
+<div data-bbox="124 69 159 85" data-label="Page-Header">138</div>
+<div data-bbox="447 69 545 85" data-label="Page-Header">Turbulence</div>
+<div data-bbox="837 69 880 86" data-label="Page-Header">§34</div>
+<div data-bbox="124 94 877 127" data-label="Text">
+<p>whence <math>a = \varepsilon/15v</math>.<sup>†</sup> We thus obtain the following final expressions for the correlation functions in terms of the energy dissipation:</p>
+</div>
+<div data-bbox="355 134 877 152" data-label="Equation-Block">
+<math display="block">B_{ii} = 2\varepsilon r^2/15v, \quad B_{rr} = \varepsilon r^2/15v \quad (34.8)</math>
+</div>
+<div data-bbox="126 159 354 176" data-label="Text">
+<p>(A. N. Kolmogorov 1941).</p>
+</div>
+<div data-bbox="145 177 466 193" data-label="Text">
+<p>We next define the rank-three tensor</p>
+</div>
+<div data-bbox="338 201 878 219" data-label="Equation-Block">
+<math display="block">B_{ikl} = \langle (v_{2i} - v_{1i})(v_{2k} - v_{1k})(v_{2l} - v_{1l}) \rangle \quad (34.9)</math>
+</div>
+<div data-bbox="124 226 333 243" data-label="Text">
+<p>and the auxiliary tensor</p>
+</div>
+<div data-bbox="337 250 879 268" data-label="Equation-Block">
+<math display="block">b_{ik,l} = \langle v_{1i}v_{1k}v_{2l} \rangle = - \langle v_{2i}v_{2k}v_{1l} \rangle. \quad (34.10)</math>
+</div>
+<div data-bbox="124 274 879 375" data-label="Text">
+<p>The latter is symmetrical in the first pair of suffixes; the second equation (34.10) results from the fact that interchanging points 1 and 2 is equivalent to changing the sign of <math>\mathbf{r}</math>, i.e. inverting the coordinates, and therefore changes the sign of the rank-three tensor. When <math>r = 0</math> and the points 1 and 2 coincide, <math>b_{ik,l}(0) = 0</math>; the mean value of the product of an odd number of fluctuating velocity components is zero. Expanding the parentheses in the definition (34.9) gives <math>B_{ikl}</math> in terms of <math>b_{ik,l}</math>:</p>
+</div>
+<div data-bbox="386 381 879 398" data-label="Equation-Block">
+<math display="block">B_{ikl} = 2(b_{ik,l} + b_{il,k} + b_{ik,i}). \quad (34.11)</math>
+</div>
+<div data-bbox="124 405 619 424" data-label="Text">
+<p>As <math>r \rightarrow \infty</math>, the tensor <math>b_{ik,l}</math> and therefore <math>B_{ikl}</math> tend to zero.</p>
+</div>
+<div data-bbox="124 421 879 471" data-label="Text">
+<p>Isotropy shows that <math>b_{ik,l}</math> must be expressible in terms of the unit tensor <math>\delta_{ik}</math> and the components of the unit tensor <math>\mathbf{n}</math>. The general form of such a tensor symmetrical in the first pair of suffixes is</p>
+</div>
+<div data-bbox="288 474 879 491" data-label="Equation-Block">
+<math display="block">b_{ik,l} = C(r)\delta_{ik}n_l + D(r)(\delta_{il}n_k + \delta_{kl}n_i) + F(r)n_in_kn_l. \quad (34.12)</math>
+</div>
+<div data-bbox="124 500 880 532" data-label="Text">
+<p>Differentiating this with respect to the coordinates of point 2 and using the equation of continuity, we find</p>
+</div>
+<div data-bbox="344 531 655 549" data-label="Equation-Block">
+<math display="block">\partial b_{ik,l}/\partial x_{2l} = \langle v_{1i}v_{1k}\partial v_{2l}/\partial x_{2l} \rangle = 0.</math>
+</div>
+<div data-bbox="124 556 788 573" data-label="Text">
+<p>Substitution of (34.12) leads, after a simple calculation, to the two equations</p>
+</div>
+<div data-bbox="284 579 715 597" data-label="Equation-Block">
+<math display="block">[r^2(3C + 2D + F')]' = 0, \quad C' + 2(C + D)/r = 0.</math>
+</div>
+<div data-bbox="124 604 396 622" data-label="Text">
+<p>Integration of the former gives</p>
+</div>
+<div data-bbox="378 628 620 645" data-label="Equation-Block">
+<math display="block">3C + 2D + F = \text{constant}/r^2.</math>
+</div>
+<div data-bbox="124 653 879 687" data-label="Text">
+<p>When <math>r = 0</math>, <math>C</math>, <math>D</math> and <math>F</math> must be zero; the constant is therefore zero, and <math>3C + 2D + F = 0</math>. The two equations found then give</p>
+</div>
+<div data-bbox="355 692 880 711" data-label="Equation-Block">
+<math display="block">D = -C - \frac{1}{2}rC', \quad F = rC' - C. \quad (34.13)</math>
+</div>
+<div data-bbox="124 718 879 768" data-label="Text">
+<p>Substitution of these in (34.12) and thence in (34.11) gives <math>B_{ikl} = -2(rC' + C)(\delta_{ik}n_l + \delta_{il}n_k + \delta_{kl}n_i) + 6(rC' - C)n_in_kn_l</math>. Again taking one of the coordinate axes to be parallel to <math>\mathbf{n}</math>, we find as the components of <math>B_{ikl}</math></p>
+</div>
+<div data-bbox="275 774 880 792" data-label="Equation-Block">
+<math display="block">B_{rrr} = -12C, \quad B_{rrl} = -2(C + rC'), \quad B_{rrl} = B_{ill} = 0. \quad (34.14)</math>
+</div>
+<div data-bbox="145 820 883 837" data-label="Footnote">
+<p><sup>†</sup> For isotropic turbulence, the mean dissipation is related to the mean square vorticity by the simple formula</p>
+</div>
+<div data-bbox="361 837 648 873" data-label="Equation-Block">
+<math display="block">\langle (\text{curl } \mathbf{v})^2 \rangle = \frac{1}{2} \left\langle \left( \frac{\partial v_i}{\partial x_k} - \frac{\partial v_k}{\partial x_i} \right)^2 \right\rangle = \varepsilon/v.</math>
+</div>

@@ -1,0 +1,42 @@
+<div data-bbox="125 69 170 85" data-label="Page-Header">§140</div>
+<div data-bbox="347 69 647 87" data-label="Page-Header">Dissipative processes in superfluids</div>
+<div data-bbox="838 69 879 85" data-label="Page-Header">525</div>
+<div data-bbox="119 95 177 109" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="221 118 877 176" data-label="Equation-Block">
+<math display="block">2R = \frac{1}{2} \eta \left( \frac{\partial v_{ni}}{\partial x_k} + \frac{\partial v_{nk}}{\partial x_i} - \frac{2}{3} \delta_{ik} \operatorname{div} \mathbf{v}_n \right)^2 + 2\zeta_1 \operatorname{div} \mathbf{v}_n \operatorname{div} \rho_s \mathbf{w} + \zeta_2 (\operatorname{div} \mathbf{v}_n)^2 + \zeta_3 (\operatorname{div} \rho_s \mathbf{w})^2 + (\kappa/T) (\mathbf{grad} T)^2; \quad (140.10)</math>
+</div>
+<div data-bbox="119 193 879 308" data-label="Text">
+<p><math>R</math> is called the <i>dissipative function</i>. This is analogous to the general equation (49.5) of heat transfer in ordinary fluid dynamics. † The right-hand side determines the rate of increase of the entropy of the fluid and must be positive definite. It follows that all the coefficients <math>\eta, \zeta_1, \zeta_2, \zeta_3, \kappa</math> are positive, and also <math>\zeta_1^2 \leq \zeta_2 \zeta_3</math>. The first viscosity <math>\eta</math>, related to the normal flow, is analogous to the viscosity of an ordinary fluid; <math>\kappa</math> is formally analogous to the thermal conductivity of an ordinary fluid. The second viscosity coefficients here are three in number (<math>\zeta_1, \zeta_2, \zeta_3</math>), instead of one as in ordinary fluid dynamics.</p>
+</div>
+<div data-bbox="119 307 879 439" data-label="Text">
+<p>One further remark is, however, necessary regarding these results. The energy dissipated in the fluid is, of course, invariant under a Galilean transformation of the reference frame. The derivatives of the velocity satisfy this condition, of course, but in a superfluid the velocity difference <math>\mathbf{w} = \mathbf{v}_n - \mathbf{v}_s</math> is also a Galilean invariant. The dissipative fluxes in a superfluid may therefore depend not only on the gradients of the velocities and thermodynamic quantities, but also on <math>\mathbf{w}</math> itself. As already noted in §139, this difference must in practice be regarded as small, and in that sense the expressions (140.5) and (140.6) contain not all the terms that are in principle possible, but only the largest terms. ‡</p>
+</div>
+<div data-bbox="450 491 540 504" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="119 516 879 543" data-label="Text">
+<p>Separate the equations for normal and superfluid flow in an incompressible superfluid (assuming not only the total density <math>\rho</math> but also <math>\rho_s</math> and <math>\rho_n</math> separately to be constant).</p>
+</div>
+<div data-bbox="119 541 879 591" data-label="Text">
+<p><b>SOLUTION.</b> The dissipative terms in the entropy equation are second-order small quantities and can be omitted here; then <math>s = \text{constant}</math> also, and from equations (139.3) and (139.5) we have <math>\operatorname{div} \mathbf{v}_s = \operatorname{div} \mathbf{v}_n = 0</math>. In the momentum flux density tensor, we retain the term linear in the velocity gradients which arises from the viscosity of the normal flow:</p>
+</div>
+<div data-bbox="403 608 583 639" data-label="Equation-Block">
+<math display="block">\Pi'_{ik} = -\eta \left( \frac{\partial v_{ni}}{\partial x_k} + \frac{\partial v_{nk}}{\partial x_i} \right).</math>
+</div>
+<div data-bbox="119 659 464 674" data-label="Text">
+<p>Substitution of this, with <math>\Pi_{ik}</math> from (139.12), gives</p>
+</div>
+<div data-bbox="322 687 670 723" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho_s \partial \mathbf{v}_s / \partial t + \rho_n \partial \mathbf{v}_n / \partial t + \rho_s (\mathbf{v}_s \cdot \mathbf{grad}) \mathbf{v}_s + \rho_n (\mathbf{v}_n \cdot \mathbf{grad}) \mathbf{v}_n \\ = -\mathbf{grad} p + \eta \operatorname{div} \mathbf{v}_n, \end{aligned}</math>
+</div>
+<div data-bbox="119 757 879 784" data-label="Footnote">
+<p>† The comments at the end of §49 about the definition of the entropy in a state close to thermodynamic equilibrium remain valid here.</p>
+</div>
+<div data-bbox="119 781 879 844" data-label="Footnote">
+<p>‡ If we ignore this condition, the variety of admissible terms in the dissipative fluxes becomes much greater (and the kinetic coefficients themselves are then, in general, functions of <math>w</math>); for example, <math>\phi'</math> contains terms in <math>\mathbf{w} \cdot \mathbf{grad} T</math> and <math>w_1 w_k \partial v_{ni} / \partial x_k</math>. The total number of unknown kinetic coefficients which describe the dissipation in helium II is then 13 (A. Clark 1963). See S. J. Putterman, <i>Superfluid Hydrodynamics</i>, Amsterdam 1974, Appendix VI.</p>
+</div>
+<div data-bbox="119 842 879 881" data-label="Footnote">
+<p>It may be noted here that the terms in <math>\operatorname{div} (\rho_s \mathbf{w})</math> have been included in (140.5) and (140.6) because this combination of derivatives arises naturally in the exact equations. To the accuracy used, it would be correct to write <math>\rho_s \operatorname{div} \mathbf{w}</math>.</p>
+</div>

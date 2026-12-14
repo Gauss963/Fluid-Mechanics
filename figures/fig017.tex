@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (0,5.5) node[left] {$\omega$}--(0,0)--(7,0) node[below] {$\mathrm R$};
+\draw[guide] (1.4,4.18)--(1.4,0) node[below] {$\mathrm R_{\rm cr}$};
+\def\neutral{(6.3,.19) .. controls (3,.71) and (1.4,2.42) .. (1.4,4.18)
+ .. controls (1.4,5.18) and (1.77,5.23) .. (2.22,4.5)
+ .. controls (3.53,2.35) and (4.34,1.54) .. (6.3,.86)}
+\path[fill=ForceRed!9] \neutral--cycle;
+\path[pattern=horizontal lines,pattern color=ForceRed!40] \neutral--cycle;
+\draw[track] \neutral;
+\end{tikzpicture}

@@ -1,0 +1,60 @@
+<div data-bbox="121 68 157 85" data-label="Page-Header">§10</div>
+<div data-bbox="404 68 586 85" data-label="Page-Header">Incompressible fluids</div>
+<div data-bbox="845 68 876 84" data-label="Page-Header">17</div>
+<div data-bbox="118 95 494 111" data-label="Text">
+<p>Writing Euler's equation in the form (2.10)</p>
+</div>
+<div data-bbox="321 117 667 136" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + \frac{1}{2} \mathbf{grad} v^2 - \mathbf{v} \times \mathbf{curl} \mathbf{v} = - \mathbf{grad} w</math>
+</div>
+<div data-bbox="117 144 441 160" data-label="Text">
+<p>and substituting <math>\mathbf{v} = \mathbf{grad} \phi</math>, we have</p>
+</div>
+<div data-bbox="379 167 608 204" data-label="Equation-Block">
+<math display="block">\mathbf{grad} \left( \frac{\partial \phi}{\partial t} + \frac{1}{2} v^2 + w \right) = 0,</math>
+</div>
+<div data-bbox="117 213 187 228" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="392 225 876 242" data-label="Equation-Block">
+<math display="block">\partial \phi / \partial t + \frac{1}{2} v^2 + w = f(t), \quad (9.3)</math>
+</div>
+<div data-bbox="117 250 876 316" data-label="Text">
+<p>where <math>f(t)</math> is an arbitrary function of time. This equation is a first integral of the equations of potential flow. The function <math>f(t)</math> in equation (9.3) can be put equal to zero without loss of generality, because the potential is not uniquely defined: since the velocity is the space derivative of <math>\phi</math>, we can add to <math>\phi</math> any function of the time.</p>
+</div>
+<div data-bbox="115 314 876 349" data-label="Text">
+<p>For steady flow we have (taking the potential <math>\phi</math> to be independent of time) <math>\partial \phi / \partial t = 0</math>, <math>f(t) = \text{constant}</math>, and (9.3) becomes Bernoulli's equation:</p>
+</div>
+<div data-bbox="406 355 876 374" data-label="Equation-Block">
+<math display="block">\frac{1}{2} v^2 + w = \text{constant}. \quad (9.4)</math>
+</div>
+<div data-bbox="117 381 876 463" data-label="Text">
+<p>It must be emphasized here that there is an important difference between the Bernoulli's equation for potential flow and that for other flows. In the general case, the "constant" on the right-hand side is a constant along any given streamline, but is different for different streamlines. In potential flow, however, it is constant throughout the fluid. This enhances the importance of Bernoulli's equation in the study of potential flow.</p>
+</div>
+<div data-bbox="118 500 353 515" data-label="Section-Header">
+<h3>§10. Incompressible fluids</h3>
+</div>
+<div data-bbox="117 522 876 588" data-label="Text">
+<p>In a great many cases of the flow of liquids (and also of gases), their density may be supposed invariable, i.e. constant throughout the volume of the fluid and throughout its motion. In other words, there is no noticeable compression or expansion of the fluid in such cases. We then speak of <i>incompressible flow</i>.</p>
+</div>
+<div data-bbox="117 588 876 638" data-label="Text">
+<p>The general equations of fluid dynamics are much simplified for an incompressible fluid. Euler's equation, it is true, is unchanged if we put <math>\rho = \text{constant}</math>, except that <math>\rho</math> can be taken under the gradient operator in equation (2.4):</p>
+</div>
+<div data-bbox="340 644 876 681" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = - \mathbf{grad} \left( \frac{p}{\rho} \right) + \mathbf{g}. \quad (10.1)</math>
+</div>
+<div data-bbox="117 688 854 705" data-label="Text">
+<p>The equation of continuity, on the other hand, takes for constant <math>\rho</math> the simple form</p>
+</div>
+<div data-bbox="448 712 876 729" data-label="Equation-Block">
+<math display="block">\text{div} \mathbf{v} = 0. \quad (10.2)</math>
+</div>
+<div data-bbox="117 737 876 803" data-label="Text">
+<p>Since the density is no longer an unknown function as it was in the general case, the fundamental system of equations in fluid dynamics for an incompressible fluid can be taken to be equations involving the velocity only. These may be the equation of continuity (10.2) and equation (2.11):</p>
+</div>
+<div data-bbox="373 805 876 837" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\mathbf{curl} \mathbf{v}) = \mathbf{curl} (\mathbf{v} \times \mathbf{curl} \mathbf{v}). \quad (10.3)</math>
+</div>
+<div data-bbox="118 847 876 881" data-label="Text">
+<p>Bernoulli's equation too can be written in a simpler form for an incompressible fluid. Equation (10.1) differs from the general Euler's equation (2.9) in that it has <math>\mathbf{grad} (p/\rho)</math> in</p>
+</div>

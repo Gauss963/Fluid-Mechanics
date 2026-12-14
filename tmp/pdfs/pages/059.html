@@ -1,0 +1,54 @@
+<div data-bbox="127 67 153 83" data-label="Page-Header">50</div>
+<div data-bbox="437 67 563 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="838 67 877 84" data-label="Page-Header">§16</div>
+<div data-bbox="127 93 567 109" data-label="Section-Header">
+<h3>§16. Energy dissipation in an incompressible fluid</h3>
+</div>
+<div data-bbox="125 117 877 166" data-label="Text">
+<p>The presence of viscosity results in the dissipation of energy, which is finally transformed into heat. The calculation of the energy dissipation is especially simple for an incompressible fluid.</p>
+</div>
+<div data-bbox="146 166 606 183" data-label="Text">
+<p>The total kinetic energy of an incompressible fluid is</p>
+</div>
+<div data-bbox="422 190 577 227" data-label="Equation-Block">
+<math display="block">E_{\text{kin}} = \frac{1}{2}\rho \int v^2 dV.</math>
+</div>
+<div data-bbox="125 233 877 268" data-label="Text">
+<p>We take the time derivative of this energy, writing <math>\partial(\frac{1}{2}\rho v^2)/\partial t = \rho v_i \partial v_i / \partial t</math> and substituting for <math>\partial v_i / \partial t</math> the expression for it given by the Navier–Stokes equation:</p>
+</div>
+<div data-bbox="358 275 639 310" data-label="Equation-Block">
+<math display="block">\frac{\partial v_i}{\partial t} = -v_k \frac{\partial v_i}{\partial x_k} - \frac{1}{\rho} \frac{\partial p}{\partial x_i} + \frac{1}{\rho} \frac{\partial \sigma'_{ik}}{\partial x_k}.</math>
+</div>
+<div data-bbox="125 318 237 334" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="293 335 707 414" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 \right) &amp;= -\rho \mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} - \mathbf{v} \cdot \mathbf{grad} p + v_i \frac{\partial \sigma'_{ik}}{\partial x_k} \\ &amp;= -\rho (\mathbf{v} \cdot \mathbf{grad}) \left( \frac{1}{2} v^2 + \frac{p}{\rho} \right) + \text{div} (\mathbf{v} \cdot \sigma') - \sigma'_{ik} \frac{\partial v_i}{\partial x_k}. \end{aligned}</math>
+</div>
+<div data-bbox="123 422 876 456" data-label="Text">
+<p>Here <math>\mathbf{v} \cdot \sigma'</math> denotes the vector whose components are <math>v_i \sigma'_{ik}</math>. Since <math>\text{div} \mathbf{v} = 0</math> for an incompressible fluid, we can write the first term on the right as a divergence:</p>
+</div>
+<div data-bbox="282 463 876 500" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 \right) = -\text{div} \left[ \rho \mathbf{v} \left( \frac{1}{2} v^2 + \frac{p}{\rho} \right) - \mathbf{v} \cdot \sigma' \right] - \sigma'_{ik} \frac{\partial v_i}{\partial x_k}. \quad (16.1)</math>
+</div>
+<div data-bbox="123 507 877 607" data-label="Text">
+<p>The expression in brackets is just the energy flux density in the fluid: the term <math>\rho \mathbf{v} \left( \frac{1}{2} v^2 + p / \rho \right)</math> is the energy flux due to the actual transfer of fluid mass, and is the same as the energy flux in an ideal fluid (see (10.5)). The second term, <math>\mathbf{v} \cdot \sigma'</math>, is the energy flux due to processes of internal friction. For the presence of viscosity results in a momentum flux <math>\sigma'_{ik}</math>; a transfer of momentum, however, always involves a transfer of energy, and the energy flux is clearly equal to the scalar product of the momentum flux and the velocity.</p>
+</div>
+<div data-bbox="144 605 608 622" data-label="Text">
+<p>If we integrate (16.1) over some volume <math>V</math>, we obtain</p>
+</div>
+<div data-bbox="236 628 876 666" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \frac{1}{2} \rho v^2 dV = -\oint \left[ \rho \mathbf{v} \left( \frac{1}{2} v^2 + \frac{p}{\rho} \right) - \mathbf{v} \cdot \sigma' \right] \cdot d\mathbf{f} - \int \sigma'_{ik} \frac{\partial v_i}{\partial x_k} dV. \quad (16.2)</math>
+</div>
+<div data-bbox="123 673 877 724" data-label="Text">
+<p>The first term on the right gives the rate of change of the kinetic energy of the fluid in <math>V</math> owing to the energy flux through the surface bounding <math>V</math>. The integral in the second term is consequently the decrease per unit time in the kinetic energy owing to dissipation.</p>
+</div>
+<div data-bbox="123 723 877 770" data-label="Text">
+<p>If the integration is extended to the whole volume of the fluid, the surface integral vanishes (since the velocity vanishes at infinity†), and we find the energy dissipated per unit time in the whole fluid to be</p>
+</div>
+<div data-bbox="282 771 714 809" data-label="Equation-Block">
+<math display="block">\dot{E}_{\text{kin}} = -\int \sigma'_{ik} \frac{\partial v_i}{\partial x_k} dV = -\frac{1}{2} \int \sigma'_{ik} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) dV,</math>
+</div>
+<div data-bbox="127 826 879 877" data-label="Footnote">
+<p>† We are considering the motion of the fluid in a system of coordinates such that the fluid is at rest at infinity. Here, and in similar cases, we speak, for the sake of definiteness, of an infinite volume of fluid, but this implies no loss of generality. For a fluid enclosed in a finite volume, the surface integral again vanishes, because the velocity at the surface vanishes.</p>
+</div>

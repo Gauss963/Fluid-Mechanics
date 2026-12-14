@@ -1,0 +1,346 @@
+% Source PDF 524
+\chapter{Dynamics of Superfluids}
+\origpage{515}%
+\section{Principal properties of superfluids}
+
+At temperatures close to absolute zero, quantum effects begin to be of primary importance in the properties of fluids, which are then called \emph{quantum fluids}. In reality, only helium remains a fluid down to absolute zero; all other liquids solidify well before quantum effects become noticeable in them. There are, however, two helium isotopes, $\text{He}^4$ and $\text{He}^3$, whose atoms obey different statistics. The $\text{He}^4$ nucleus has no spin, and the spin of the whole atom is therefore also zero; these atoms obey Bose--Einstein statistics. The $\text{He}^3$ atoms have a spin $\frac{1}{2}$ due to the nucleus, and obey Fermi--Dirac statistics. This difference has a fundamental effect on the properties of the corresponding quantum liquids, which are called \emph{Bose liquids} and \emph{Fermi liquids} respectively. Only the former will be discussed in this chapter.
+
+At 2.19 K, liquid $\text{He}^4$ has a second-order phase transition at the $\lambda$-point.\fn{Such points form a curve in the phase diagram of helium in the $pT$-plane. The temperature 2.19 K is the intersection of this curve with the liquid--vapour equilibrium curve.} Below this point, liquid helium (there called helium II) has several remarkable properties, the most significant of which is \emph{superfluidity} (discovered by P. L. Kapitza in 1938), the property of flowing without viscosity in narrow capillaries or gaps.
+
+The theory of superfluidity was developed by L. D. Landau (1941). The microscopic theory is given in SP 2, Chapter III. Here we shall consider only macroscopic superfluid dynamics, which can be derived from the principles of the microscopic theory.\fn{The $\text{He}^3$ Fermi liquid also becomes superfluid, but at much lower temperatures, $\sim 10^{-3}$ K. The dynamics of this superfluid is more complex, on account of the complexity of the order parameter which describes its state (cf.~SP 2, \S{}54).}
+
+The basis of the dynamics of helium II is the following fundamental result of the microscopic theory. At temperatures other than zero, helium II behaves as if it were a mixture of two different liquids. One of these is a superfluid, and moves with zero viscosity along a solid surface. The other is a normal viscous fluid. It is of great importance that no friction occurs between these two parts of the liquid in their relative motion, i.e.~no momentum is transferred from one to the other.
+
+It should, however, be most decidedly emphasized that regarding the liquid as a mixture of normal and superfluid parts is no more than a convenient description of the phenomena which occur in a quantum fluid. Like any description of quantum phenomena in classical terms, it falls short of adequacy. In reality, we ought to say that a quantum fluid, such as helium II, can execute two motions at once, each of which involves its own effective mass (the sum of the two effective masses being equal to the actual total mass of the fluid). One of these motions is normal, i.e.~has the same properties as the motion of an ordinary viscous fluid, but the other is the motion of a superfluid. The two motions occur without any
+% Source PDF 525
+\origpage{516}%
+transfer of momentum from one to the other. We can, in a certain sense, speak of the superfluid and normal parts of the fluid mass, but this does not mean that the fluid can actually be separated into two such parts.\fn{Independently of Landau's work, the qualitative idea of macroscopically describing helium II by separating its density into two parts and using two velocity distributions was put forward by L. Tisza (1940), and it enabled him to predict also the existence of two kinds of sound waves in helium II (see \S{}141 below). However, the basic microscopic ideas were incorrect, and Tisza's papers do not contain a consistent theory of superfluidity or superfluid dynamics.}
+
+With careful note taken of these reservations concerning the true nature of the phenomena in helium II, we can use the terms \emph{superfluid part} and \emph{normal part} of the fluid to give a convenient concise description of these phenomena. We shall, however, prefer to use the more exact terms \emph{superfluid flow} and \emph{normal flow}, without associating them with the components of a ``mixture of two parts'' of the fluid.
+
+The concept of two kinds of flow enables us to give a simple explanation of the main observed dynamical properties of helium II. The absence of viscosity when helium II flows in a narrow passage is the result of frictionless superfluid flow in the passage; we can say that the normal part remains in the vessel, flowing much more slowly through the passage at a velocity in accordance with its viscosity and the passage width. The measurement of the viscosity of helium II from the damping of torsional oscillations of a disk immersed in it, on the other hand, gives non-zero values; the rotation of the disk causes a normal flow near it, which brings the disk to rest by virtue of the viscosity pertaining to that flow. Thus, in experiments on flow through a capillary or gap, the superfluid flow is observed, whereas in experiments on the rotation of a disk in helium II the normal flow is observed.
+
+Besides the absence of viscosity, the superfluid flow has two other important properties: it does not involve heat transfer, and it is always potential flow. Both these properties also follow from the microscopic theory, according to which the normal flow is actually the flow of an ``excitation gas'' (we may recall that the collective thermal motion of the atoms in a quantum fluid can be regarded as a system of excitations, which behave like quasi-particles moving in the volume occupied by the fluid and have definite momenta and energies).
+
+The entropy of helium II is determined by the statistical distribution of the elementary excitations. In any flow, therefore, in which the excitation gas is at rest, there is no macroscopic transfer of entropy. This means that the superfluid flow involves no entropy transfer, and therefore no heat transfer. Hence it follows that a superfluid flow of helium II is thermodynamically reversible.
+
+The transfer of heat by the normal flow is the only mechanism of heat transfer in helium II. It is therefore of the nature of convection, and is fundamentally different from ordinary thermal conduction. Any difference of temperature in helium II causes internal flow, both normal and superfluid; the two flows may balance as regards mass transfer, so that no macroscopic mass transfer occurs in the fluid.
+
+In what follows we shall denote by $v_s$ and $v_n$ the velocities of the superfluid and normal flow respectively. The heat-transfer mechanism described above means that the entropy flux density is the product $v_n\rho s$ of the velocity $v_n$ and the entropy per unit volume ($s$ being the entropy per unit mass). The heat flux density is obtained by multiplying the entropy flux density by $T$, i.e.~it is
+\[\mathbf{q} = \rho T s \mathbf{v}_n.\tag{137.1}\]
+% Source PDF 526
+\origpage{517}%
+The potential flow of the superfluid part corresponds to the equation
+\[\nabla\times  \mathbf{v}_s = 0,\tag{137.2}\]
+which must hold at any instant throughout the volume of the fluid. This property is the macroscopic expression of the property of the helium II energy spectrum which underlies the microscopic theory of superfluidity: the elementary excitations which have long wavelengths (i.e.~small momenta and energies) are sound quanta or \emph{phonons}. Hence the macroscopic superfluid dynamics can include only sound vibrations, a result which follows from the condition (137.2).\fn{A more complete microscopic proof is given in SP 2, \S{}26.}
+
+Since it is potential flow, a steady superfluid flow exerts no force on a solid body (d'Alembert's paradox; see \S{}11). The normal flow, on the other hand, exerts a drag force. If the flow is such that the superfluid and normal mass transfers balance, we have a very unusual flow: a force acts on a body immersed in helium II, but there is no net mass transfer.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+A small temperature difference $\Delta T$ is set up between the ends of a capillary containing helium II. Determine the heat flux along the capillary.
+
+\solution According to (138.3), the pressure difference between the two ends of the capillary is $\Delta p = \rho s \Delta T$. This difference produces in the capillary a normal flow whose velocity averaged over the cross-section is $\bar{v}_n = R^2 \Delta p / 8\eta l$, where $R$ and $l$ are the radius and length of the capillary, $\eta$ the viscosity for normal flow (cf.~(17.10)). The total heat flux is $T \rho s \bar{v}_n \pi R^2 = T \pi R^4 \rho^2 s^2 \Delta T / 8\eta l$. There is a superfluid flow in the opposite direction, whose velocity is determined by the condition that there be no net mass transfer: $v_s = -\bar{v}_n \rho_n / \rho_s$.
+
+\section{The thermo-mechanical effect}
+
+The \emph{thermo-mechanical effect} in helium II is as follows: when helium flows out of a vessel through a narrow capillary, a rise in temperature occurs in the vessel, and a cooling where the helium flows out of the capillary into another vessel.\fn{A very slight thermo-mechanical effect must, strictly speaking, occur for any fluid; the anomaly in helium II is the magnitude of the effect. The effect in ordinary fluids is an irreversible phenomenon similar to the thermo-electric Peltier effect (and is actually observed in rarefied gases; see PK, \S{}14, Problem 1). Such an effect occurs in helium II also, but is masked by another considerably larger effect described below, which occurs only in helium II and is not an irreversible phenomenon like the Peltier effect.} This phenomenon has the natural explanation that the flow into a capillary is mainly superfluid, and therefore transfers no heat, so that the heat remaining in the vessel is distributed over a smaller quantity of helium II. In flow out of a capillary the opposite effect is seen.
+
+It is easy to find the quantity of heat $Q$ absorbed when unit mass of helium enters a vessel through a capillary. The incoming fluid transfers no entropy. If the helium in the vessel were to remain at its initial temperature $T$, an amount of heat $Ts$ would be needed, to compensate the decrease in entropy per unit mass due to the addition of unit mass of helium with zero entropy. This means that, when unit mass of helium enters a vessel containing helium at temperature $T$, an amount of heat
+\[Q = Ts\tag{138.1}\]
+is absorbed. Conversely when unit mass of helium leaves a vessel containing helium at temperature $T$, an amount of heat $Ts$ is evolved.
+
+% Source PDF 527
+\origpage{518}%
+Let us now consider two vessels containing helium II at temperatures $T_1$ and $T_2$, connected by a narrow capillary. Since the superfluid can flow freely along the capillary, mechanical equilibrium is rapidly established. The superfluid, however, does not transfer heat, and so thermal equilibrium (in which the temperature of the helium in the two vessels is the same) is established considerably more slowly.
+
+The condition of mechanical equilibrium is easily written down by using the fact that this equilibrium is established for constant entropies $s_1, s_2$ of the helium in the two vessels. If $\varepsilon_1, \varepsilon_2$ are the internal energies per unit mass of helium at temperatures $T_1, T_2$, the condition of mechanical equilibrium (minimum energy) effected by superfluid flow is $(\partial \varepsilon_1/\partial N)_{s_1} = (\partial \varepsilon_2/\partial N)_{s_2}$, where $N$ is the number of atoms in unit mass of helium. The derivative $(\partial \varepsilon_1/\partial N)_s$ is the chemical potential $\mu$. We therefore obtain the equilibrium condition
+\[\mu(p_1, T_1) = \mu(p_2, T_2),\tag{138.2}\]
+where $p_1$ and $p_2$ are the pressures in the two vessels.
+
+In what follows we shall understand by the chemical potential $\mu$ not the usual thermodynamic potential (Gibbs free energy) per particle (atom), but the thermodynamic potential per unit mass of helium. These differ only by a constant factor, the mass of a helium atom.
+
+If the pressures $p_1, p_2$ are small, then, expanding in powers of the pressures and recalling that $(\partial \mu/\partial p)_T$ is the specific volume (which depends only slightly on the temperature), we obtain
+\[\frac{\Delta p}{\rho} = \mu(0, T_1) - \mu(0, T_2) = \int_{T_1}^{T_2} s \, \dd T,\]
+where $\Delta p = p_2 - p_1$. If the temperature difference $\Delta T = T_2 - T_1$ is also small, then, expanding in powers of $\Delta T$ and recalling that $(\partial \mu/\partial T)_p = -s$, we obtain
+\[\Delta p/\Delta T = \rho s\tag{138.3}\]
+(H. London 1939). Since $s > 0$, $\Delta p/\Delta T > 0$.
+
+\section{The equations of superfluid dynamics}
+
+We shall now derive a complete system of equations describing macroscopically (phenomenologically) the flow of helium II. From the above discussion, we are concerned with equations of motion which involve at every point two velocities $v_s$ and $v_n$, and not one as in ordinary fluid dynamics. It is found that the required system of equations can be uniquely determined simply from the requirements imposed by Galileo's relativity principle and by the necessary conservation laws (using also the properties of the flow expressed by equations (137.1) and (137.2)).
+
+It should be borne in mind that helium II actually ceases to be superfluid at high velocities. This phenomenon of \emph{critical velocities} means that the equations of superfluid dynamics for helium are physically significant only when the velocities $v_s$ and $v_n$ are not too
+% Source PDF 528
+\origpage{519}%
+large.\fn{The existence of a limiting velocity for superfluid flow follows from the microscopic theory: the specific form of the elementary excitation energy spectrum in helium II means that the Landau condition is not satisfied at high velocities (see \emph{SP} 2, \S{}23). The observed critical velocities, however, are well below this limit, and depend on the particular conditions of the flow, e.g.~they are higher for flow in narrow passages than in large volumes. Physically, these phenomena involve the formation of quantized vortices; similar (but straight) vortex filaments are formed when liquid helium rotates in a cylindrical vessel (see \emph{SP} 2, \S{}29). Such effects will not be considered in the present chapter.} Nevertheless, we shall first derive these equations without making any assumptions concerning the velocities $\mathbf{v}_s$ and $\mathbf{v}_n$, since, if higher powers of the velocities are neglected, the equations cannot be consistently derived from the conservation laws. The transition to the physically significant case of small velocities will be made in the final equations.
+
+We denote by $\mathbf{j}$ the mass flux density; this quantity is also the momentum of unit volume (cf.~the footnote to \S{}49). We write
+\[\mathbf{j} = \rho_s \mathbf{v}_s + \rho_n \mathbf{v}_n\tag{139.1}\]
+as a sum of the fluxes pertaining to the superfluid and normal flows. The coefficients $\rho_s$ and $\rho_n$ may be called the superfluid and normal densities. Their sum is the actual density $\rho$ of helium II:
+\[\rho = \rho_s + \rho_n.\tag{139.2}\]
+The quantities $\rho_s$ and $\rho_n$ are, of course, functions of the temperature; $\rho_n$ vanishes at absolute zero, where helium II becomes wholly superfluid,\fn{If the helium II contains an admixture (of the isotope $\text{He}^3$), then $\rho_n$ is not zero even at 0 K.} while $\rho_s$ vanishes at the $\lambda$-point, where the liquid becomes wholly normal.
+
+The density $\rho$ and the flux $\mathbf{j}$ must satisfy the equation of continuity
+\[\partial \rho / \partial t + \nabla\cdot  \mathbf{j} = 0,\tag{139.3}\]
+which expresses the law of conservation of mass. The law of conservation of momentum gives an equation
+\[\frac{\partial j_i}{\partial t} + \frac{\partial \Pi_{ik}}{\partial x_k} = 0,\tag{139.4}\]
+where $\Pi_{ik}$ is the momentum flux density tensor.
+
+We shall not at present consider dissipative processes. Then the flow is reversible, and the entropy of the fluid is also conserved. Since the entropy flux is $\rho s \mathbf{v}_n$, we can write the law of conservation of entropy as
+\[\partial(\rho s) / \partial t + \nabla\cdot (\rho s \mathbf{v}_n) = 0.\tag{139.5}\]
+Equations (139.3)--(139.5) must be supplemented by an equation which gives the time derivative of the velocity $\mathbf{v}_s$. This equation must be such that we have potential flow at all times; this means that the derivative of $\mathbf{v}_s$ must be the gradient of a scalar. We can write the equation as
+\[\frac{\partial \mathbf{v}_s}{\partial t} + \nabla  \left( \frac{1}{2} v_s^2 + \mu \right) = 0,\tag{139.6}\]
+where $\mu$ is some scalar.
+
+Equations (139.4) and (139.6) become significant, of course, only when we obtain values for the still undefined quantities $\Pi_{ik}$ and $\mu$. To do so, we must use the law of conservation of
+% Source PDF 529
+\origpage{520}%
+energy and arguments based on Galileo's relativity principle. The equations (139.3)--(139.6) must imply the law of conservation of energy, which is expressed by an equation of the form
+\[\partial E / \partial t + \nabla\cdot  \mathbf{Q} = 0,\tag{139.7}\]
+where $E$ is the energy in unit volume of the fluid and $\mathbf{Q}$ the energy flux density. Galileo's relativity principle enables us to determine all quantities as functions of one velocity ($\mathbf{v}_s$) and the given relative velocity $\mathbf{v}_n - \mathbf{v}_s$ of the two simultaneous flows.
+
+We use both the original coordinate system $K$ and a system $K_0$ in which the velocity of the superfluid flow of a given fluid element is zero. The system $K_0$ moves relative to $K$ with a velocity equal to the superfluid velocity $\mathbf{v}_s$ in the original system. The values of all quantities in $K$ are related to their values in $K_0$ (which we distinguish by the suffix 0) by the following transformation formulae of mechanics:\fn{These formulae are a direct consequence of Galileo's relativity principle, and therefore hold for any system. They can be derived by considering, for instance, an ordinary fluid. The momentum flux density tensor in ordinary fluid dynamics is $\Pi_{ik} = \rho v_i v_k + p \delta_{ik}$. The fluid velocity $\mathbf{v}$ in the system $K$ is related to the velocity $\mathbf{v}_0$ in $K_0$ by $\mathbf{v} = \mathbf{v}_0 + \mathbf{u}$, where $\mathbf{u}$ is the relative velocity of the two systems. Substituting in $\Pi_{ik}$, we have
+\[\Pi_{ik} = p \delta_{ik} + \rho v_{0i} v_{0k} + \rho v_{0i} u_k + \rho u_i v_{0k} + \rho u_i u_k.\]
+Putting $\Pi_{0ik} = p \delta_{ik} + p v_{0i} v_{0k}$ and $\mathbf{j}_0 = \rho \mathbf{v}_0$, we obtain the transformation formula for the tensor $\Pi_{ik}$ given in (139.8). The remaining formulae are obtained similarly.}
+\[\left. \begin{aligned} \mathbf{j} &= \rho \mathbf{v}_s + \mathbf{j}_0, \\ E &= \frac{1}{2} \rho \mathbf{v}_s^2 + \mathbf{j}_0 \cdot \mathbf{v}_s + E_0, \\ \mathbf{Q} &= \left( \frac{1}{2} \rho \mathbf{v}_s^2 + \mathbf{j}_0 \cdot \mathbf{v}_s + E_0 \right) \mathbf{v}_s + \frac{1}{2} \mathbf{v}_s^2 \mathbf{j}_0 + \Pi_0 \cdot \mathbf{v}_s + \mathbf{Q}_0, \\ \Pi_{ik} &= \rho v_{si} v_{sk} + v_{si} j_{0i} + v_{sk} j_{0i} + \Pi_{0ik} \end{aligned} \right\}\tag{139.8}\]
+Here $\Pi_0 \cdot \mathbf{v}_s$ denotes the vector whose components are $\Pi_{0ik} v_{sk}$.
+
+In the system $K_0$, the fluid element considered executes only one motion, a normal flow with velocity $\mathbf{v}_n - \mathbf{v}_s$. Hence the quantities $\mathbf{j}_0$, $E_0$, $\mathbf{Q}_0$ and $\Pi_{0ik}$ can depend only on the difference $\mathbf{v}_n - \mathbf{v}_s$, and not on $\mathbf{v}_n$ and $\mathbf{v}_s$ separately; in particular, the vectors $\mathbf{j}_0$ and $\mathbf{Q}_0$ must be parallel to the vector $\mathbf{v}_n - \mathbf{v}_s$. Thus formulae (139.8) give the dependence of the quantities concerned on $\mathbf{v}_s$ for given $\mathbf{v}_n - \mathbf{v}_s$.
+
+The energy $E_0$, as a function of $\rho$, $s$ and the momentum $\mathbf{j}_0$ per unit volume, satisfies the thermodynamic relation
+\[\dd E_0 = \mu \dd \rho + T \dd (\rho s) + (\mathbf{v}_n - \mathbf{v}_s) \cdot \dd \mathbf{j}_0,\tag{139.9}\]
+where $\mu$ is the chemical potential (thermodynamic potential per unit mass). The first two terms correspond to the usual thermodynamic relation for a fluid at rest with constant volume (in this case unity), and the last term shows that the derivative of the energy with respect to the momentum is the velocity.
+
+The momentum $\mathbf{j}_0$ (the mass flux density in $K_0$) is evidently just $\mathbf{j}_0 = \rho_n (\mathbf{v}_n - \mathbf{v}_s)$; the first of (139.8) is then the same as (139.1).
+
+The subsequent calculations are as follows in general outline. In the equation of conservation of energy (139.7) we substitute $E$ and $\mathbf{Q}$ from (139.8), calculating the derivative $\partial E_0 / \partial t$ in terms of $\rho$, $\rho s$ and $\mathbf{j}_0$ by means of the identity (139.9). We then eliminate
+% Source PDF 530
+\origpage{521}%
+all the time derivatives ($\dot{\rho}$, $\dot{\mathbf{v}}_s$, etc.) by means of the equations (139.3)--(139.6). The fairly laborious calculations lead, after considerable cancelling of terms, to the result
+\[\begin{aligned} & -\Pi_{0ik} \frac{\partial v_{si}}{\partial x_k} + w_i \frac{\partial}{\partial x_k} \Pi_{0ik} + p \nabla\cdot  \mathbf{v}_s - \mathbf{w} \cdot \nabla  p + \rho_n \mathbf{w} \cdot (\mathbf{w} \cdot \nabla ) \mathbf{v}_n + \\ & + \nabla\cdot [\mathbf{w}(T\rho s + \rho_n \mu)] + (\rho_n - \rho s) \mathbf{w} \cdot \nabla (\phi - \mu) = \nabla\cdot  \mathbf{Q}_0; \end{aligned}\]
+the scalar in (139.6) is here temporarily denoted by $\phi$ in place of $\mu$, and for brevity $\mathbf{w} = \mathbf{v}_n - \mathbf{v}_s$; also,
+\[p = -E_0 + T\rho s + \mu\rho + \rho_n(\mathbf{v}_n - \mathbf{v}_s)^2\tag{139.10}\]
+(the significance of this quantity will appear later). This equation of energy conservation must be satisfied identically, with $\mathbf{Q}_0$, $\Pi_0$ and $\phi$ depending only on the thermodynamic variables and on the velocity $\mathbf{w}$, not on any of their gradients (since dissipative processes are not being considered). These conditions uniquely determine the choice of expressions for $\mathbf{Q}_0$, $\Pi_0$ and $\phi$.
+
+First, we must put $\phi = \mu$; that is, the scalar in (139.6) is the same as the chemical potential of the fluid defined by (139.9) (and has therefore been denoted by the same letter). The other quantities are
+\[\begin{aligned} \mathbf{Q}_0 &= (T\rho s + \rho_n \mu) \mathbf{w} + \rho_n w^2 \mathbf{w}, \\ \Pi_{0ik} &= p \delta_{ik} + \rho_n w_i w_k. \end{aligned}\]
+Substituting these expressions in formulae (139.8), we obtain the following final expressions for the energy flux density and the momentum flux density tensor:
+\[\mathbf{Q} = (\mu + \frac{1}{2} v_s^2) \mathbf{j} + T\rho s \mathbf{v}_n + \rho_n \mathbf{v}_n (\mathbf{v}_n^2 - \mathbf{v}_n \cdot \mathbf{v}_s),\tag{139.11}\]
+\[\Pi_{ik} = \rho_n v_{ni} v_{nk} + \rho_s v_{si} v_{sk} + p \delta_{ik}.\tag{139.12}\]
+The expression (139.12) is in form a natural generalization of the formula $\Pi_{ik} = \rho v_i v_k + p \delta_{ik}$ in ordinary fluid dynamics. The quantity $p$ defined by (139.10) may naturally be regarded as the fluid pressure; in a fluid entirely at rest, (139.10) is of course the same as is usually defined, since $\Phi = \mu\rho$ becomes the ordinary thermodynamic potential per unit volume of fluid.\fn{The usual thermodynamic definition of the pressure as the mean force acting on unit area relates to a medium at rest. In ordinary fluid dynamics, however, there is no ambiguity in the definition of pressure (dissipative processes being neglected), since we can always take a coordinate system in which the fluid volume element concerned is at rest. In superfluid dynamics, however, we can eliminate only one of the two simultaneous motions by a suitable choice of the coordinate system, and so the usual definition of pressure cannot be applied.
+The expression (139.10) corresponds to defining the pressure as $p = -\partial(E_0 V)/\partial V$, the derivative of the total energy of the fluid with given values of its total mass $\rho V$, total entropy $\rho s V$ and total momentum $\rho w V$ of the relative motion.}
+
+Equations (139.3)--(139.6), with $\mathbf{j}$ and $\Pi_{ik}$ defined by (139.1) and (139.12), form the required complete equations of fluid dynamics. They are very complicated, mainly because the quantities $\rho_s$, $\rho_n$, $\mu$ and $s$ in them are functions not only of the thermodynamic variables $p$ and $T$ but also of $w^2 = (\mathbf{v}_n - \mathbf{v}_s)^2$, the squared relative velocity of the two flows. The latter is a scalar invariant under Galilean transformations of the reference frame and under rotation of the fluid as a whole; it is specific to a superfluid, need not be zero in thermodynamic equilibrium, and must appear in the equation of state of the fluid along with $p$ and $T$.
+
+% Source PDF 531
+\origpage{522}%
+The equations are, however, much simplified in the physically interesting case where the velocities are small (compared with that of second sound; see \S{}141).
+
+In this case, firstly, we can neglect the dependence of $\rho_s$ and $\rho_n$ on $\mathbf{w}$; the expression (139.1) for $\mathbf{j}$ is then essentially the first terms in an expansion in powers of $\mathbf{v}_n$ and $\mathbf{v}_s$. A similar expansion is needed for the other thermodynamic quantities which appear in the equations.
+
+Differentiating (139.10) and using (139.9), we obtain the following expression for the differential of the chemical potential:
+\[\dd \mu = -s \dd T + \frac{1}{\rho} \dd p - (\rho_n/\rho) \mathbf{w} \cdot \dd \mathbf{w}.\tag{139.13}\]
+This shows that the first two terms in the expansion of $\mu$ in powers of $\mathbf{w}$ are
+\[\mu(p, T, \mathbf{w}) \cong \mu(p, T) - \frac{1}{2}(\rho_n/\rho) w^2,\tag{139.14}\]
+where the right-hand side involves the ordinary chemical potential $\mu(p, T)$ and density $\rho(p, T)$ of the fluid at rest. Differentiating this with respect to temperature and pressure, we find the corresponding expansions for the entropy and the density:
+\[\left. \begin{aligned} s(p, T, \mathbf{w}) &\cong s(p, T) + \frac{1}{2} w^2 \frac{\partial}{\partial T} (\rho_n/\rho), \\ \rho(p, T, \mathbf{w}) &\cong \rho(p, T) + \frac{1}{2} \rho^2 w^2 \frac{\partial}{\partial p} (\rho_n/\rho). \end{aligned} \right\}\tag{139.15}\]
+These are to be substituted in the equations of fluid dynamics, which will then be valid as far as terms of the second order in the velocities. The inclusion in $\mathbf{j}$ of the $w^2$ dependence of $\rho_s$ and $\rho_n$ would give third-order terms.\fn{Note that the equations of fluid dynamics with $\rho_s$ regarded as a given function of $p$ and $T$ may become unsuitable near the $\lambda$-point. The reason is that, as this point (or any second-order phase transition) is approached, there is an unlimited increase in the relaxation time to establish the equilibrium value of the order parameter and in the correlation length of its fluctuations; but in superfluid $\text{He}^4$ the order parameter is the condensate wave function, whose squared modulus determines $\rho_s$; see SP 2, \S{}26, 28, and PK \S{}103 regarding relaxation in superfluids. The fluid dynamics equations with a given $\rho_s(p, T)$ are valid only so long as the characteristic distances and times of the flow are much larger than the correlation length and the relaxation time respectively. Otherwise, the complete equations must include also those which determine $\rho_s$; see V. L. Ginzburg and A. A. Sobyanin, \emph{Soviet Physics Uspekhi} 19, 773, 1977; \emph{Journal of Low Temperature Physics} 49, 507, 1982.}
+
+The inclusion in the dynamical equations of terms which take account of dissipative processes in superfluids will be dealt with in \S{}140. Here, we shall formulate the boundary conditions on these equations.
+
+Firstly, the perpendicular component of the mass flux $\mathbf{j}$ must vanish at any solid surface at rest. To determine the conditions on $\mathbf{v}_n$, we must recall that the normal flow is actually a flow of a thermal excitation gas. In flow along a solid surface, the excitation quanta interact with the surface, and this must be described macroscopically as the ``adhesion'' of the normal fluid to the surface, as in ordinary viscous fluids. In other words, the tangential component of the velocity $\mathbf{v}_n$ must be zero at a solid surface.
+
+The component of $\mathbf{v}_n$ perpendicular to the surface need not vanish, since the excitation quanta can be absorbed or emitted by the surface, corresponding simply to heat transfer between the fluid and the surface. The boundary condition requires only that the heat flux perpendicular to the surface be continuous. The temperature itself has a discontinuity at
+% Source PDF 532
+\origpage{523}%
+the boundary which is proportional to the heat flux: $\Delta T = Kq$, with a proportionality coefficient which depends on the properties of both the fluid and the solid. The occurrence of this discontinuity is due to the peculiar nature of heat transfer in helium II. All the resistance to heat transfer between the solid and the fluid is in the fluid adjoining the surface, since the convective propagation of heat in the fluid meets with almost no resistance. Consequently, the whole of the temperature drop which causes the heat transfer occurs at the surface itself.
+
+An interesting property of these boundary conditions is that the heat exchange between the solid surface and the moving fluid results in tangential forces on the surface. If the $x$-axis is perpendicular to the surface, and the $y$-axis tangential, the tangential force per unit area is equal to the component $\Pi_{xy}$ of the momentum flux tensor. Since we must have $j_x = \rho_n v_{nx} + \rho_s v_{sx} = 0$ on the surface, we find for this surface the non-zero expression $\Pi_{xy} = \rho_s v_{sx} v_{sy} + \rho_n v_{nx} v_{ny} = \rho_n v_{nx} (v_{ny} - v_{sy})$. We can write this in terms of the heat flux $\mathbf{q} = \rho s T \mathbf{v}_n$ as
+\[\Pi_{xy} = (\rho_n / \rho s T) q_x (v_{ny} - v_{sy}),\tag{139.16}\]
+where $q_x$ is the heat flux from the solid surface to the fluid, which is continuous at the surface.
+
+In the absence of heat transfer between the solid surface and the fluid, the component of $\mathbf{v}_n$ perpendicular to the surface is also zero. The boundary conditions $j_x = 0$ and $\mathbf{v}_n = 0$ (with the $x$-axis perpendicular to the surface) are equivalent to $v_{sx} = 0$ and $\mathbf{v}_n = 0$. In this case, therefore, we obtain the usual boundary conditions for an ideal fluid for $\mathbf{v}_s$, and those for a viscous fluid for $\mathbf{v}_n$.
+
+Finally, let us say a few words about the dynamics of liquid $\text{He}^4$ containing some other substance (in practice, the isotope $\text{He}^3$). In addition to the equations expressing the conservation of mass, momentum, entropy and the potential flow, the complete equations for the fluid dynamics of the mixture must include one which expresses the conservation of each of the two substances separately. This is
+\[\partial(\rho c) / \partial t + \nabla\cdot  \mathbf{i} = 0,\]
+where $c$ is the mass content of $\text{He}^3$ in the mixture and $\mathbf{i}$ its mass flux density. However, the requirements imposed by the conservation laws and by Galilean invariance are sufficient to establish the form of all the equations only if an expression for $\mathbf{i}$ is known. This is given by the statement that the $\text{He}^3$ impurity takes part only in the normal flow, i.e.~$\mathbf{i} = \rho c \mathbf{v}_n$.\fn{The full derivation of the equations of fluid dynamics for mixtures is given by I. M. Khalatnikov, \emph{Theory of Superfluidity (Teoriya sverkhtekuchesti)}, Moscow 1971, chapter XIII. These equations cease to be valid at very low temperatures, when the elementary excitations due to the impurity atoms show quantum degeneracy.}
+
+\section{Dissipative processes in superfluids}
+
+To take account of dissipative processes in the equations of superfluid dynamics we must, as with ordinary fluids, include additional terms linear in the spatial derivatives of the velocities and the temperature. The form of these terms can be established with certainty from the requirements imposed by the law of increase of entropy and Onsager's principle of the symmetry of the kinetic coefficients (I. M. Khalatnikov 1952).
+
+As before, $\rho$ and $\mathbf{j}$ are the mass and momentum of unit volume of the fluid. The
+% Source PDF 533
+\origpage{524}%
+continuity condition is again (139.3). In equations (139.4), (139.6) and (139.7), we must add terms on the right:
+\[\frac{\partial j_i}{\partial t} + \frac{\partial \Pi_{ik}}{\partial x_k} = -\frac{\partial \Pi'_{ik}}{\partial x_k},\tag{140.1}\]
+\[\partial \mathbf{v}_s / \partial t + \nabla  \left( \frac{1}{2} \mathbf{v}_s^2 + \mu \right) = -\nabla  \phi',\tag{140.2}\]
+\[\partial E / \partial t + \nabla\cdot  \mathbf{Q} = -\nabla\cdot  \mathbf{Q}'.\tag{140.3}\]
+The entropy equation no longer has the form of the conservation equation (139.5); on the contrary, $\Pi'$, $\phi'$ and $\mathbf{Q}'$ must be determined so as to ensure that the entropy increases. To do so, we again substitute in the energy conservation equation (140.3) the derivative $\partial E_0 / \partial t$ expressed by means of (139.9), and then eliminate the derivatives $\dot{\rho}$, $\partial \mathbf{j} / \partial t$, $\dot{\mathbf{v}}_s$ by means of (139.3), (140.1) and (140.2). Here it is assumed that $\mathbf{Q}$ and $\Pi$ are given by the known equations (139.11) and (139.12); consequently, all terms cancel except those involving the entropy or the dissipative quantities $\Pi'$, $\mathbf{Q}'$ and $\phi'$. The result is
+\[T \left\{ \frac{\partial (\rho s)}{\partial t} + \nabla\cdot  (\rho s \mathbf{v}_n) \right\} = -\nabla\cdot  \{ \mathbf{Q}' + \rho_s \mathbf{w} \phi' - (\Pi' \mathbf{v}_n) + \phi' \nabla\cdot  (\rho_s \mathbf{w}) - \Pi'_{ik} \partial v_{ni} / \partial x_k \},\tag{140.4}\]
+where again $\mathbf{w} = \mathbf{v}_n - \mathbf{v}_s$.
+
+The expressions linear in the gradients for $\Pi'$, $\phi'$ and $\mathbf{Q}'$ which ensure the increase of the entropy are\fn{Here we also use the condition that rotation of the normal part of the fluid as a whole, with $\mathbf{v}_n = \Omega \times \mathbf{r}$, should not cause any dissipation; cf.~\S{}15.}
+\[\Pi'_{ik} = -\eta \left( \frac{\partial v_{ni}}{\partial x_k} + \frac{\partial v_{nk}}{\partial x_i} - \frac{2}{3} \delta_{ik} \nabla\cdot  \mathbf{v}_n \right) - \delta_{ik} \zeta_1 \nabla\cdot  (\rho_s \mathbf{w}) - \delta_{ik} \zeta_2 \nabla\cdot  \mathbf{v}_n,\tag{140.5}\]
+\[\phi' = \zeta_3 \nabla\cdot  (\rho_s \mathbf{w}) + \zeta_4 \nabla\cdot  \mathbf{v}_n,\tag{140.6}\]
+\[\mathbf{Q}' = -\phi' \rho_s \mathbf{w} + (\Pi' \cdot \mathbf{v}_n) - \kappa \nabla  T;\tag{140.7}\]
+$\Pi'_{ik}$ includes a combination of derivatives of $\mathbf{v}_n$ with zero trace, as in ordinary fluid dynamics. From Onsager's principle,
+\[\zeta_1 = \zeta_4,\tag{140.8}\]
+leaving five independent kinetic coefficients.\fn{We shall not give here in full the arguments entirely similar to those in \S{}59, for example, but merely note that $\zeta_1$ is the coefficient of $\nabla\cdot  (\rho_s \mathbf{w})$ in $\Pi'$, and on the right of (140.4) this term appears multiplied by $\nabla\cdot  \mathbf{v}_n$; conversely, $\zeta_4$ is the coefficient of $\nabla\cdot  \mathbf{v}_n$ in $\phi'$, and on the right of (140.4) this is multiplied by $\nabla\cdot  (\rho_s \mathbf{w})$.}
+
+Finally, substituting the expressions (140.5)--(140.7) in (140.4), we have after some simple algebra
+\[T \left\{ \frac{\partial (\rho s)}{\partial t} + \nabla\cdot  \left( \rho_s \mathbf{v}_n - \frac{\kappa}{T} \nabla  T \right) \right\} = 2R,\tag{140.9}\]
+% Source PDF 534
+\origpage{525}%
+where
+\[2R = \frac{1}{2} \eta \left( \frac{\partial v_{ni}}{\partial x_k} + \frac{\partial v_{nk}}{\partial x_i} - \frac{2}{3} \delta_{ik} \nabla\cdot  \mathbf{v}_n \right)^2 + 2\zeta_1 \nabla\cdot  \mathbf{v}_n \nabla\cdot  \rho_s \mathbf{w} + \zeta_2 (\nabla\cdot  \mathbf{v}_n)^2 + \zeta_3 (\nabla\cdot  \rho_s \mathbf{w})^2 + (\kappa/T) (\nabla  T)^2;\tag{140.10}\]
+$R$ is called the \emph{dissipative function}. This is analogous to the general equation (49.5) of heat transfer in ordinary fluid dynamics.\fn{The comments at the end of \S{}49 about the definition of the entropy in a state close to thermodynamic equilibrium remain valid here.} The right-hand side determines the rate of increase of the entropy of the fluid and must be positive definite. It follows that all the coefficients $\eta, \zeta_1, \zeta_2, \zeta_3, \kappa$ are positive, and also $\zeta_1^2 \leq \zeta_2 \zeta_3$. The first viscosity $\eta$, related to the normal flow, is analogous to the viscosity of an ordinary fluid; $\kappa$ is formally analogous to the thermal conductivity of an ordinary fluid. The second viscosity coefficients here are three in number ($\zeta_1, \zeta_2, \zeta_3$), instead of one as in ordinary fluid dynamics.
+
+One further remark is, however, necessary regarding these results. The energy dissipated in the fluid is, of course, invariant under a Galilean transformation of the reference frame. The derivatives of the velocity satisfy this condition, of course, but in a superfluid the velocity difference $\mathbf{w} = \mathbf{v}_n - \mathbf{v}_s$ is also a Galilean invariant. The dissipative fluxes in a superfluid may therefore depend not only on the gradients of the velocities and thermodynamic quantities, but also on $\mathbf{w}$ itself. As already noted in \S{}139, this difference must in practice be regarded as small, and in that sense the expressions (140.5) and (140.6) contain not all the terms that are in principle possible, but only the largest terms.\fn{If we ignore this condition, the variety of admissible terms in the dissipative fluxes becomes much greater (and the kinetic coefficients themselves are then, in general, functions of $w$); for example, $\phi'$ contains terms in $\mathbf{w} \cdot \nabla  T$ and $w_1 w_k \partial v_{ni} / \partial x_k$. The total number of unknown kinetic coefficients which describe the dissipation in helium II is then 13 (A. Clark 1963). See S. J. Putterman, \emph{Superfluid Hydrodynamics}, Amsterdam 1974, Appendix VI.
+It may be noted here that the terms in $\nabla\cdot  (\rho_s \mathbf{w})$ have been included in (140.5) and (140.6) because this combination of derivatives arises naturally in the exact equations. To the accuracy used, it would be correct to write $\rho_s \nabla\cdot  \mathbf{w}$.}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Separate the equations for normal and superfluid flow in an incompressible superfluid (assuming not only the total density $\rho$ but also $\rho_s$ and $\rho_n$ separately to be constant).
+
+\solution The dissipative terms in the entropy equation are second-order small quantities and can be omitted here; then $s = \text{constant}$ also, and from equations (139.3) and (139.5) we have $\nabla\cdot  \mathbf{v}_s = \nabla\cdot  \mathbf{v}_n = 0$. In the momentum flux density tensor, we retain the term linear in the velocity gradients which arises from the viscosity of the normal flow:
+\[\Pi'_{ik} = -\eta \left( \frac{\partial v_{ni}}{\partial x_k} + \frac{\partial v_{nk}}{\partial x_i} \right).\]
+Substitution of this, with $\Pi_{ik}$ from (139.12), gives
+\[\begin{aligned} \rho_s \partial \mathbf{v}_s / \partial t + \rho_n \partial \mathbf{v}_n / \partial t + \rho_s (\mathbf{v}_s \cdot \nabla ) \mathbf{v}_s + \rho_n (\mathbf{v}_n \cdot \nabla ) \mathbf{v}_n \\ = -\nabla  p + \eta \nabla\cdot  \mathbf{v}_n, \end{aligned}\]
+% Source PDF 535
+\origpage{526}%
+or
+\[\begin{aligned} \rho_n \partial \mathbf{v}_n / \partial t + \rho_n (\mathbf{v}_n \cdot \nabla ) \mathbf{v}_n + \rho_s \nabla  \frac{1}{2} v_s^2 + \rho_s \nabla  \partial \phi / \partial t \\ = -\nabla  p + \eta \nabla\cdot  \mathbf{v}_n, \end{aligned}\]
+with the superfluid flow potential according to $\mathbf{v}_s = \nabla  \phi_s$, using the fact that $(\mathbf{v}_s \cdot \nabla ) \mathbf{v}_s = \nabla  \frac{1}{2} v_s^2$. Since $\nabla\cdot  \mathbf{v}_s = 0$, the potential $\phi_s$ satisfies Laplace's equation, $\Delta \phi_s = 0$. We use as auxiliary quantities the ``pressures'' $p_n$ and $p_s$ of the normal and superfluid flows: $p = p_0 + p_n + p_s$, where $p_0$ is the pressure at infinity, and $p_s$ is given by the usual formula for an ideal fluid:
+\[p_s = -\rho_s \partial \phi_s / \partial t - \frac{1}{2} \rho_s v_s^2.\]
+The equation for the velocity $\mathbf{v}_n$ then becomes
+\[\frac{\partial \mathbf{v}_n}{\partial t} + (\mathbf{v}_n \cdot \nabla ) \mathbf{v}_n = -\frac{1}{\rho_n} \nabla  p_n + \frac{\eta}{\rho_n} \Delta \mathbf{v}_n.\]
+This equation is formally identical with the Navier-Stokes equation for a fluid with density $\rho_n$ and viscosity $\eta$.
+
+Thus the problem of the flow of incompressible helium II reduces to two problems of ordinary fluid dynamics, one for an ideal fluid and the other for a viscous fluid. The superfluid flow is determined by Laplace's equation with a boundary condition on the normal derivative $\partial \phi_s / \partial n$, as in the ordinary problem of potential flow of an ideal fluid past a body. The normal flow is determined by the Navier-Stokes equation, with the same boundary condition on $\mathbf{v}_n$ (in the absence of heat exchange between the surface and the fluid) as in ordinary flow of a viscous fluid. The pressure distribution is then determined by $p_0 + p_n + p_s$.
+
+To determine the temperature distribution, we write in (139.6), with $\mu$ from (139.14), $\mathbf{v}_s = \nabla  \phi_s$ and, integrating, we obtain $\mu(p, T) + \frac{1}{2} v_s^2 - \frac{1}{2} (\rho_n / \rho) (\mathbf{v}_n - \mathbf{v}_s)^2 + \partial \phi_s / \partial t = \text{constant}$. The changes of temperature and pressure in an incompressible fluid are small, and we have as far as terms of the first order $\mu - \mu_0 = -s(T - T_0) + (p - p_0)/\rho$, where $T_0$ and $p_0$ are the temperature and pressure at infinity. Substituting this expression in the above integral, and using $p_n$ and $p_s$, we obtain
+\[T - T_0 = \frac{\rho_n}{\rho_s} \left[ \frac{p_n}{\rho_n} - \frac{p_s}{\rho_s} - \frac{1}{2} (\mathbf{v}_n - \mathbf{v}_s)^2 \right].\]
+\section{The propagation of sound in superfluids}
+
+Let us apply the equations of fluid dynamics for helium II to the propagation of sound in it. As usual, the velocities in the sound wave are supposed small, and the density, pressure and entropy almost equal to their constant equilibrium values. Then we can linearize the equations, neglecting the terms quadratic in the velocity in (139.12)--(139.14), and regard the entropy $\rho s$ as constant in the term $\nabla\cdot  (\rho s \mathbf{v}_n)$ in (139.5) (since the term already contains the small quantity $\mathbf{v}_n$). Thus the equations of fluid dynamics become
+\[\partial \rho / \partial t + \nabla\cdot  \mathbf{j} = 0,\tag{141.1}\]
+\[\partial (\rho s) / \partial t + \rho s \nabla\cdot  \mathbf{v}_n = 0,\tag{141.2}\]
+\[\partial \mathbf{j} / \partial t + \nabla  p = 0,\tag{141.3}\]
+\[\partial \mathbf{v}_s / \partial t + \nabla  \mu = 0.\tag{141.4}\]
+Differentiating (141.1) with respect to time and substituting (141.3), we obtain
+\[\partial^2 \rho / \partial t^2 = \Delta p.\tag{141.5}\]
+By the thermodynamic relation $\dd \mu = -s \dd T + \dd p/\rho$, we have $\nabla  p = \rho s \nabla  T$
+% Source PDF 536
+\origpage{527}%
++ $\rho \nabla  \mu$. Substituting $\nabla  p$ from (141.3) and $\nabla  \mu$ from (141.4), we obtain
+\[\rho_n \frac{\partial}{\partial t} (\mathbf{v}_n - \mathbf{v}_s) + \rho s \nabla  T = 0.\]
+We take the divergence of this equation, substituting for $\nabla\cdot (\mathbf{v}_s - \mathbf{v}_n)$ the expression $(\rho/s\rho_s)\partial s/\partial t$, which follows from the equation
+\[\begin{aligned} \frac{\partial s}{\partial t} &= \frac{1}{\rho} \frac{\partial(\rho s)}{\partial t} - \frac{s}{\rho} \frac{\partial \rho}{\partial t} \\ &= -s \nabla\cdot  \mathbf{v}_n + (s/\rho) \nabla\cdot  \mathbf{j} \\ &= (s\rho_s/\rho) \nabla\cdot  (\mathbf{v}_s - \mathbf{v}_n). \end{aligned}\]
+The result is
+\[\partial^2 s/\partial t^2 = (\rho_s s^2/\rho_n) \Delta T.\tag{141.6}\]
+Equations (141.5) and (141.6) determine the propagation of sound in a superfluid. Since there are two equations, we see that there are two velocities of propagation of sound.
+
+We write $s$, $p$, $\rho$ and $T$ as $s = s_0 + s'$, $p = p_0 + p'$, etc., where the primed letters are the small changes in the corresponding quantities in the sound wave, and those with the suffix zero (which we omit, for brevity) their constant equilibrium values. Then we can write
+\[\rho' = \frac{\partial \rho}{\partial p} p' + \frac{\partial \rho}{\partial T} T', \quad s' = \frac{\partial s}{\partial p} p' + \frac{\partial s}{\partial T} T',\]
+and the equations (141.5) and (141.6) become
+\[\begin{aligned} \frac{\partial \rho}{\partial p} \frac{\partial^2 p'}{\partial t^2} - \Delta p' + \frac{\partial \rho}{\partial T} \frac{\partial^2 T'}{\partial t^2} &= 0, \\ \frac{\partial s}{\partial p} \frac{\partial^2 p'}{\partial t^2} + \frac{\partial s}{\partial T} \frac{\partial^2 T'}{\partial t^2} - \frac{\rho_s s^2}{\rho_n} \Delta T' &= 0. \end{aligned}\]
+We seek a solution of these equations in the form of a plane wave, in which $p'$ and $T'$ are proportional to a factor $\e^{-\ii \omega(t-x/u)}$ (the velocity of sound being here denoted by $u$). The condition of compatibility of the two equations is
+\[u^4 \frac{\partial(s, \rho)}{\partial(T, p)} - u^2 \left( \frac{\partial s}{\partial T} + \frac{\rho_s s^2}{\rho_n} \frac{\partial \rho}{\partial p} \right) + \frac{\rho_s s^2}{\rho_n} = 0,\]
+where $\partial(s, \rho)/\partial(T, p)$ denotes the Jacobian of the transformation from $s$, $\rho$ to $T$, $p$. By a simple transformation, using the thermodynamic relations, this equation can be reduced to
+\[u^4 - u^2 \left[ \left( \frac{\partial p}{\partial \rho} \right)_s + \frac{\rho_s T s^2}{\rho_n c_v} \right] + \frac{\rho_s T s^2}{\rho_n c_v} \left( \frac{\partial p}{\partial \rho} \right)_T = 0,\tag{141.7}\]
+$c_v$ being the specific heat per unit mass. This quadratic equation in $u^2$ gives the two
+% Source PDF 537
+\origpage{528}%
+velocities of propagation of sound in helium II. For $\rho_s = 0$, one root is zero, and we obtain, as we should expect, only the ordinary velocity of sound $u = \sqrt{(\partial p/\partial \rho)_s}$.
+
+The specific heats $c_p$ and $c_v$ of helium II are actually very nearly the same at all temperatures far from the $\lambda$-point (since the coefficient of thermal expansion is small). By a well-known thermodynamic formula, the isothermal and adiabatic compressibilities are then very nearly the same also: $(\partial p/\partial \rho)_T = (\partial p/\partial \rho)_s c_v / c_p \cong (\partial p/\partial \rho)_s$. Denoting the common value of $c_p$ and $c_v$ by $c$, and that of $(\partial p/\partial \rho)_T$ and $(\partial p/\partial \rho)_s$ by $\partial p/\partial \rho$, we obtain from equation (141.7) the following expressions for the velocities of sound:
+\[u_1 = \sqrt{(\partial p/\partial \rho)_s}, \quad u_2 = \sqrt{(Ts^2 \rho_s / c \rho_n)_s}.\tag{141.8}\]
+One of these, $u_1$, is almost constant, while the other, $u_2$, depends markedly on temperature, vanishing with $\rho_s$ at the $\lambda$-point.\fn{The problem of sound propagation in mixtures of liquid $\text{He}^4$ and $\text{He}^3$ is discussed in chapter XIII of Khalatnikov's book cited at the end of \S{}139.}
+
+Near the $\lambda$-point, however, the thermal expansion coefficient is not small, and the difference between $c_p$ and $c_v$ cannot be neglected. To derive an expression for $u_2$ in this case, we must omit the second term in the square brackets in (141.7), which contains $\rho_s$, and the $u^4$ term, which in this case is small, since $u_2$ tends to zero. Also, we have to put $\rho_n \cong \rho$. The result is
+\[u_2 = \sqrt{(Ts^2 \rho_s / c \rho_p)_p}.\tag{141.9}\]
+For $u_1$, we get (141.8), where $\partial p/\partial \rho$ is to be taken as $(\partial p/\partial \rho)_s$, i.e.~the ordinary formula for the velocity of sound.
+
+Regarding the derivation of (141.9), it is to be noted that this is valid only at sufficiently low frequencies, the upper limit of frequency decreasing as the $\lambda$-point is approached. The reason is that, as already mentioned in the penultimate footnote to \S{}139, the order parameter relaxation time $\tau$ increases indefinitely near the $\lambda$-point; but formula (141.9), which does not take account of sound dispersion and absorption, is valid only when $\omega\tau \ll 1$. For $u_1$ there is an additional damping near the $\lambda$-point because of order parameter relaxation, in accordance with the general statements in \S{}81.
+
+At very low temperatures, where nearly all the elementary excitations in the fluid are phonons, the quantities $\rho_n$, $c$ and $s$ are related by $c = 3s$, $\rho_n = cT\rho/3u_1^2$, and $\rho_s \cong \rho$. Substituting these expressions in formula (141.8) for $u_2$, we find $u_2 = u_1/\sqrt{3}$. Thus, as the temperature tends to zero, the velocities $u_1$ and $u_2$ tend to finite limits, and their ratio tends to $\sqrt{3}$.
+
+In order to elucidate more clearly the physical nature of the two kinds of sound wave in helium II, let us consider a plane sound wave (E. M. Lifshitz 1944). In such a wave, the velocities $v_n$, $v_s$ and the variable parts $T'$, $p'$ of the temperature and pressure are proportional to one another. We introduce proportionality coefficients by
+\[v_n = av_s, \quad p' = bv_s, \quad T' = cv_s.\tag{141.10}\]
+A simple calculation, using equations (141.1)--(141.6), and working to the necessary accuracy, gives
+\[\left. \begin{aligned} a_1 &= 1 + \frac{\beta\rho}{\rho_s s} \frac{u_1^2 u_2^2}{(u_1^2 - u_2^2)}, & b_1 &= \rho u_1, & c_1 &= \frac{\beta T u_1^3}{c(u_1^2 - u_2^2)}, \\ \text{and} & a_2 &= -\frac{\rho_s}{\rho_n} + \frac{\beta\rho}{\rho_n s} \frac{u_1^2 u_2^2}{(u_1^2 - u_2^2)}, & b_2 &= \frac{\beta\rho u_1^2 u_2^3}{s(u_1^2 - u_2^2)}, & c_2 &= -u_2/s. \end{aligned} \right\}\tag{141.11}\]\fn{These formulae are easily derived from those for the thermodynamic quantities of helium II (SP 2, \S{}\S{}22, 23).}
+
+% Source PDF 538
+\origpage{529}%
+Here $\beta = -(1/\rho)\partial\rho/\partial T$ is the coefficient of thermal expansion; since it is small, the quantities which involve $\beta$ are small in comparison with those which do not.
+
+We see that, in a sound wave of the first type, $\mathbf{v}_n \approx \mathbf{v}_s$, i.e.~to a first approximation the fluid in any given volume element oscillates as a whole in such a wave, the normal and superfluid parts moving together. This type of wave clearly corresponds to an ordinary sound wave in an ordinary fluid.
+
+In a wave of the second type, however, we have $\mathbf{v}_n \cong -\rho_s \mathbf{v}_s/\rho_n$, i.e.~the total flux density $\mathbf{j} = \rho_s \mathbf{v}_s + \rho_n \mathbf{v}_n \cong 0$. Thus, in a \emph{second-sound} wave the superfluid and normal parts move in opposition, the centre of mass of any given volume element remaining at rest to a first approximation, and the total mass flux being zero. Such a wave is evidently peculiar to superfluids.
+
+There is another important difference between the two types of wave, which is seen from formulae (141.11). In a sound wave of the ordinary type, the amplitude of the pressure oscillations is relatively large, while that of the temperature oscillations is small. In a second-sound wave, however, the relative amplitude of the temperature oscillations is large compared with that of the pressure oscillations. In this sense we can say that second-sound waves are undamped temperature waves.\fn{They have, of course, no connection with the damped temperature waves in an ordinary thermally conducting medium (\S{}52).}
+
+In an approximation in which the thermal expansion is neglected, second-sound waves are purely temperature oscillations (with $\mathbf{j} = 0$), while first-sound waves are pressure oscillations (with $\mathbf{v}_s = \mathbf{v}_n$). Accordingly, their equations of motion are completely separable: in equation (141.6), we write $s' = cT'/T$, obtaining
+\[\partial^2 T' / \partial t^2 = u_2^2 \Delta T',\tag{141.12}\]
+and in equation (141.5) we write $\rho' = p' \partial \rho / \partial p$, obtaining
+\[\partial^2 p' / \partial t^2 = u_1^2 \Delta p'.\tag{141.13}\]
+These properties of sound waves in helium II are closely related to the various methods of generating them (E. M. Lifshitz 1944). The usual mechanical methods of generating sound by means of oscillating solid bodies are extremely unsuitable for producing second sound, since the resulting sound intensity is negligibly small in comparison with that of the ordinary sound emitted at the same time. In helium II, however, there are also specific means of sound generation. These include the use of solid surfaces with a periodically varying temperature; the emitted second-sound intensity is in that case much greater than that of first sound, as is to be expected in view of the above-mentioned difference in the nature of the temperature oscillations in these waves (see Problems 1 and 2).
+
+When a second-sound wave with high amplitude is propagated, its profile is gradually deformed by the non-linearity, and this ultimately causes discontinuities, as in the case of ordinary sound in ordinary fluids (cf.~\S{}\S{}101, 102). Let us consider these effects for a one-dimensional travelling second-sound wave (I. M. Khalatnikov 1952).
+
+In a one-dimensional travelling wave, all quantities $(\rho, p, T, v_s, v_n)$ can be expressed as functions of one parameter, which may be taken, for example, as any one of these (\S{}101). The velocity $U$ of a point in the wave profile is $\dd x/\dd t$ taken for a particular value of this parameter. The coordinate and time derivatives of each quantity are related by $\partial/\partial t = -U\partial/\partial x$.
+
+% Source PDF 539
+\origpage{530}%
+Instead of $v_s$ and $v_n$, it will be more convenient to use $v = j/\rho$ and $w = v_n - v_s$; we choose coordinates in which $v$ is zero at the relevant point in the profile. The dynamical equations (139.3)--(139.6) (with $\Pi$, $\mu$, $\rho$, $s$ from (139.12)--(139.15)) give
+\[-U \frac{\partial \rho}{\partial p} p' - U \rho^2 \frac{\partial}{\partial p} \left( \frac{\rho_n}{\rho} \right) w w' + \rho v' = 0,\tag{141.14}\]
+\[p' + 2(\rho_s \rho_n / \rho) w w' - U \rho v' = 0,\tag{141.15}\]
+\[\left[ -\rho U \frac{\partial s}{\partial T} + w \frac{\partial}{\partial T} (\rho_s s) \right] T' + s w \frac{\partial \rho_s}{\partial p} p' + \left[ \rho_s s - U w \frac{\partial \rho_n}{\partial T} \right] w' = 0,\tag{141.16}\]
+\[\left[ -\rho s + U w \frac{\partial \rho_n}{\partial T} \right] T' + \left[ 1 + U w p \frac{\partial}{\partial p} \left( \frac{\rho_n}{\rho} \right) \right] p' + [\rho_n U - (\rho_n \rho_s / \rho) w] w' - [U \rho + w \rho_n] v' = 0.\tag{141.17}\]
+Here, all terms above the second order of smallness are omitted, and also all terms containing the thermal-expansion coefficient; the prime everywhere denotes differentiation with respect to the parameter.\fn{Not the variable part of oscillatory quantities, as it did earlier in this section.}
+
+In the second-sound wave, the relative amplitude of the oscillations of $p$ and $v$ is much less than those of $T$ and $w$; we can therefore also omit the terms in $w p'$ and $w v'$. To determine $U$, it is sufficient to consider (141.16) and the difference of (141.15) and (141.17). The compatibility condition for the two linear equations thus obtained for $T'$ and $w'$ gives the quadratic
+\[\rho_n U^2 \frac{\partial s}{\partial T} - U w \left[ \frac{4 \rho_s \rho_n}{\rho} \frac{\partial s}{\partial T} - 2 s \frac{\partial \rho_n}{\partial T} \right] - \rho_s s^2 = 0,\]
+whence
+\[U = u_2 + w \left( \frac{2 \rho_s}{\rho} - \frac{s T}{\rho_n c} \frac{\partial \rho_n}{\partial T} \right).\]
+Here, $u_2$ is the local value of the second-sound velocity, varying from point to point in the wave profile together with the difference $\delta T$ between the temperature and its equilibrium value. Expanding $u_2$ in powers of $\delta T$, we find
+\[u_2 = u_{20} + (\partial u_2 / \partial T) \delta T = u_{20} + (\partial u_2 / \partial T) \rho_n u_2 w / \rho s,\]
+where $u_{20}$ is the equilibrium value of $u_2$. The final result is
+\[U = u_{20} + w \frac{\rho_s s T}{\rho c} \frac{\partial}{\partial T} \log \frac{u_{20}^3 c}{T}.\tag{141.18}\]
+When the wave profile distortion is sufficiently great, discontinuities are formed (cf.~\S{}102), in this case temperature discontinuities. Their velocity of propagation is the mean of the velocities $U$ on either side of the discontinuity:
+\[c_{20} + \frac{1}{2} (w_1 + w_2) (\rho_s s T / \rho c) \partial \log (u_{20}^3 c / T) / \partial T,\tag{141.19}\]
+where $w_1$ and $w_2$ are the values of $w$ on either side.
+
+The coefficient of $w$ in (141.18) may be either positive or negative. The points where $w$ is greater may accordingly either lead or lag behind those where it is less, and the
+% Source PDF 540
+\origpage{531}%
+discontinuity correspondingly arises at either the forward or the backward front of the wave, unlike ordinary sound, where the shock wave is always formed at the forward front.
+
+\problems
+
+\problem Determine the ratio of intensities of the first and second sound emitted by a plane oscillating in a direction perpendicular to itself.
+
+\solution We seek the velocities $v_s$ (along the x-axis, which is perpendicular to the plane) in the first and second sound waves in the forms
+\[v_{s1} = A_1 \cos \omega(t - x/u_1), \quad v_{s2} = A_2 \cos \omega(t - x/u_2)\]
+respectively. At the surface of the oscillating plane, the velocities $v_s$ and $v_n$ must be equal to the velocity of the plane, which we denote by $v_0 \cos \omega t$. This gives the equations $A_1 + A_2 = v_0$, $a_1 A_1 + a_2 A_2 = v_0$, where the coefficients $a_1$ and $a_2$ are given by (141.11). The (time) average energy density in a sound wave in helium II is $\rho_s v_s^2 + \rho_n v_n^2 = \frac{1}{2} A^2 (\rho_s + \rho_n a^2)$; the energy flux (intensity) is obtained by multiplying by the corresponding velocity of sound $u$. The ratio of the intensities of the second and first sound waves is found to be
+\[\frac{I_2}{I_1} = \frac{A_2^2 (\rho_s + \rho_n a_2^2) u_2}{A_1^2 (\rho_s + \rho_n a_1^2) u_1} \cong \frac{\beta^2 T u_2^3}{c u_1}.\]
+Here we have assumed that $u_2 \ll u_1$, which is valid down to very low temperatures. The ratio is always small.
+
+\problem The same as Problem 1, but for a surface whose temperature varies periodically.
+
+\solution It is sufficient to use the boundary condition $j = 0$, which must hold at a fixed surface. This gives $\rho_s(A_1 + A_2) + \rho_n(a_1 A_1 + a_2 A_2) = 0$, whence
+\[|A_2/A_1| = (\rho_n a_1 + \rho_s)/(\rho_n a_2 + \rho_s) \cong s/\beta u_2^2.\]
+The ratio of intensities is found to be $I_2/I_1 = c/T\beta^2 u_1 u_2$. This is very large.
+
+\problem Determine the velocity of sound propagated along a capillary whose diameter is much less than the viscous penetration depth $\delta \sim \sqrt{(\eta/\rho_n \omega)}$ (K. R. Atkins 1959).\fn{This is usually called \emph{fourth sound}. The name \emph{third sound} is given to waves propagated in a film of helium II on a solid surface; they depend considerably on the van der Waals interaction between the fluid in the film and the solid.}
+
+\solution Under the conditions stated, it can be assumed that the normal flow in the capillary is completely stopped by friction against the walls ($v_n = 0$). The linearized equations (141.1), (141.2), and (141.4) become\fn{The momentum conservation equation (141.3) is to be omitted: it does not apply in these conditions, where an external force has to be exerted on the capillary in order to keep it at rest.}
+\[\begin{aligned} \dot{\rho}' + \rho_s \nabla\cdot  v_s &= 0, & \dot{v}_s + \nabla  \mu' &= \dot{v}_s - s \nabla  T' + \frac{1}{\rho} \nabla  p' = 0, \\ \partial(s\rho)/\partial t &= \rho \dot{s}' + s \dot{\rho}' = 0, \end{aligned}\]
+where the prime denotes the variable parts of quantities in the wave. Again neglecting the thermal expansion of the fluid, we find from the third equation $p's/u_1^2 = -T'\rho c/T$. Now, eliminating $v_s$ from the first two equations, we obtain the wave equation $\beta' - u^2 \Delta p' = 0$, in which the velocity of propagation $u$ is given by
+\[u^2 = (\rho_s/s)u_1^2 + (\rho_n/\rho)u_2^2.\]
+\problem Find the absorption coefficients for first and second sound in helium II.
+
+\solution The calculation is similar to that in \S{}79 for sound in ordinary fluids; instead of (79.1), we use (140.10). Neglecting all terms which involve the thermal-expansion coefficient $\beta$ (in (141.10), (141.11) and elsewhere), we find the absorption coefficients
+\[\begin{aligned} \gamma_1 &= \frac{\omega^2}{2\rho u_1^3} (\frac{\delta}{3} \eta + \zeta_2), \\ \gamma_2 &= \frac{\omega^2 \rho_s}{2\rho \rho_n u_2^3} (\frac{\delta}{3} \eta + \zeta_2 + \rho^2 \zeta_3 - 2\rho \zeta_1 + \rho_n \kappa/\rho_s c). \end{aligned}\]

@@ -1,0 +1,42 @@
+<div data-bbox="125 68 160 84" data-label="Page-Header">186</div>
+<div data-bbox="421 68 574 85" data-label="Page-Header">Boundary Layers</div>
+<div data-bbox="838 68 877 85" data-label="Page-Header">§47</div>
+<div data-bbox="125 92 876 126" data-label="Text">
+<p>The difference of the integrals of the constant <math>p_0 + \rho U^2</math> is zero; the difference of the integrals of <math>\rho U v_x</math> is likewise zero, since the mass fluxes</p>
+</div>
+<div data-bbox="444 132 550 170" data-label="Equation-Block">
+<math display="block">\iint \rho v_x dy dz</math>
+</div>
+<div data-bbox="123 178 876 277" data-label="Text">
+<p>through the front and back planes must be the same (we neglect the discharge through the wake in the approximation here considered). Next, if we take the plane <math>x = x_2</math> sufficiently far in front of the body, the velocity <math>v</math> on this plane is very small, so that the integral of <math>\frac{1}{2}\rho(v_x^2 - v_y^2 - v_z^2)</math> over this plane may be neglected. Finally, in flow past a streamlined wing, the velocity <math>v_x</math> outside the wake is small compared with <math>v_y</math> and <math>v_z</math>. Hence we can neglect <math>v_x^2</math> compared with <math>v_y^2 + v_z^2</math> in the integral over the plane <math>x = x_1</math>. Thus we obtain</p>
+</div>
+<div data-bbox="376 282 876 319" data-label="Equation-Block">
+<math display="block">F_x = \frac{1}{2}\rho \iint (v_y^2 + v_z^2) dy dz, \quad (47.3)</math>
+</div>
+<div data-bbox="123 327 876 361" data-label="Text">
+<p>where the integration is over a plane <math>x = \text{constant lying at a great distance behind the body}</math>, the cross-section of the wake being excluded from the region of integration.†</p>
+</div>
+<div data-bbox="123 360 876 460" data-label="Text">
+<p>The drag on a streamlined wing calculated in this way can be expressed in terms of the velocity circulation <math>\Gamma</math> which determines the lift also. To do this, we first of all notice that, at sufficiently great distances from the body, the velocity depends only slightly on the coordinate <math>x</math>, and so we can regard <math>v_y(y, z)</math> and <math>v_z(y, z)</math> as the velocity of a two-dimensional flow, supposed independent of <math>x</math>. It is convenient to use as an auxiliary quantity the stream function (§10), so that <math>v_z = \partial\psi/\partial y</math>, <math>v_y = -\partial\psi/\partial z</math>. Then</p>
+</div>
+<div data-bbox="332 465 660 503" data-label="Equation-Block">
+<math display="block">F_x = \frac{1}{2}\rho \iint \left[ \left( \frac{\partial\psi}{\partial y} \right)^2 + \left( \frac{\partial\psi}{\partial z} \right)^2 \right] dy dz,</math>
+</div>
+<div data-bbox="123 510 876 576" data-label="Text">
+<p>where the integration over the vertical coordinate <math>y</math> is from <math>+\infty</math> to <math>y_1</math> and from <math>y_2</math> to <math>-\infty</math>, where <math>y_1</math> and <math>y_2</math> are the coordinates of the upper and lower boundaries of the wake (see Fig. 26, §38). Since we have potential flow (<math>\mathbf{curl} \mathbf{v} = 0</math>) outside the wake, <math>\partial^2\psi/\partial y^2 + \partial^2\psi/\partial z^2 = 0</math>. Using the two-dimensional Green's formula, we thus find</p>
+</div>
+<div data-bbox="386 583 604 620" data-label="Equation-Block">
+<math display="block">F_x = -\frac{1}{2}\rho \oint \psi (\partial\psi/\partial n) dl,</math>
+</div>
+<div data-bbox="123 627 876 693" data-label="Text">
+<p>where the integral is taken along a contour bounding the region of integration in the original integral, and <math>\partial/\partial n</math> denotes differentiation in the direction of the outward normal to the contour. At infinity <math>\psi = 0</math>, and so the integral is taken round the cross-section of the wake by the <math>yz</math>-plane, giving</p>
+</div>
+<div data-bbox="346 703 644 741" data-label="Equation-Block">
+<math display="block">F_x = \frac{1}{2}\rho \int \psi \left[ \left( \frac{\partial\psi}{\partial y} \right)_2 - \left( \frac{\partial\psi}{\partial y} \right)_1 \right] dz.</math>
+</div>
+<div data-bbox="123 749 875 765" data-label="Text">
+<p>Here the integration is over the width of the wake, and the difference in the brackets is the</p>
+</div>
+<div data-bbox="123 812 876 876" data-label="Footnote">
+<p>† Formula (47.3) may give the impression that the velocities <math>v_y, v_z</math> do not decrease in order of magnitude as <math>x</math> increases. This is true so long as the thickness of the wake is small compared with its width, as we have assumed in deriving formula (47.3). At very large distances behind the wing, the wake finally becomes so thick that it becomes approximately circular in cross-section. At this point, formula (47.3) is invalid, and <math>v_y, v_z</math> diminish rapidly with increasing <math>x</math>.</p>
+</div>

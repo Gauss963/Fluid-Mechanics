@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics]
+\foreach \i/\lab in {0/a,1/b}{
+ \begin{scope}[xshift=\i*6.2cm]
+ \draw[Guide] (0,4.15)--(0,0)--(5,0) node[below] {$\mathrm R$};
+ \node[above right] at (0,3.48) {$|A|_{\max}^2$};
+ \node at (-.36,-.77) {(\lab)};
+ \ifnum\i=0
+  \draw[track] plot[domain=0:2.87,samples=50] ({1.57+.395*\x^2},\x);
+  \node[below] at (1.57,0) {$\mathrm R_{\rm cr}$};
+ \else
+  \draw[guide] (1.57,1.19)--(1.57,0) node[below] {$\mathrm R'_{\rm cr}$}
+     (2.51,2.38)--(2.51,0) node[below] {$\mathrm R_{\rm cr}$};
+  \draw[track] plot[domain=0:2.17,samples=50] ({1.57+.664*\x^2},{1.19+\x});
+  \draw[ForceRed,dashed] plot[domain=0:1.19] ({1.57+.664*\x^2},{1.19-\x});
+ \fi
+ \end{scope}}
+\end{tikzpicture}

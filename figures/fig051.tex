@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (O) at (0,0);
+\draw[track] (-.94,-2.84) node[below] {$A'$} .. controls (-.74,-1.78) and ( -110:1.16).. (O)..controls (70:1.1) and (.96,2.4)..(1.53,3.22) node[above] {$A$};
+\draw[track] (-2.9,-1.73) node[left] {$B'$} ..controls (-2,-1.15) and ( -155:1.23)..(O)..controls (25:1.2) and (2.36,1.11)..(3.43,1.34) node[right] {$B$};
+\draw[FieldTeal,thick,motion=.77] (-2.14,-2.87)..controls (-1.3,-1.5) and ( -132.5:1.19).. (O)..controls (47.5:1.3) and (2,1.97)..(2.99,2.57);
+\node[pt,label=above left:$O$] at (O) {};
+\foreach \a in {25,47.5}{
+\draw[ang] (\a:1.03) arc(\a:\a+22.5:1.03);
+\node[AngleInk] at ({\a+11.25}:1.37) {$\alpha$};}
+\end{tikzpicture}

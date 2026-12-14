@@ -1,0 +1,54 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">92</div>
+<div data-bbox="436 67 561 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 67 876 84" data-label="Page-Header">§25</div>
+<div data-bbox="125 94 629 109" data-label="Text">
+<p>A calculation of the moment of the frictional forces gives the expression</p>
+</div>
+<div data-bbox="320 110 680 142" data-label="Equation-Block">
+<math display="block">M = \frac{8}{5} \pi \eta R^3 \Omega \frac{k^2 R^2 \sin kR + 3kR \cos kR - 3 \sin kR}{kR \cos kR - \sin kR}.</math>
+</div>
+<div data-bbox="143 147 847 163" data-label="Text">
+<p>The limiting value for <math>R/\delta \gg 1</math> is of course the same as in the preceding problem. If <math>R/\delta \ll 1</math> we have</p>
+</div>
+<div data-bbox="397 166 603 196" data-label="Equation-Block">
+<math display="block">M = \frac{8}{15} \pi \rho \omega R^5 \Omega \left( i - \frac{R^2 \omega}{35 v} \right).</math>
+</div>
+<div data-bbox="125 202 803 217" data-label="Text">
+<p>The first term corresponds to the inertial forces occurring in the rigid rotation of the whole fluid.</p>
+</div>
+<div data-bbox="125 241 408 258" data-label="Section-Header">
+<h3>§25. Damping of gravity waves</h3>
+</div>
+<div data-bbox="125 266 879 331" data-label="Text">
+<p>Arguments similar to those given above can be advanced concerning the velocity distribution near the free surface of a fluid. Let us consider oscillatory motion occurring near the surface (for example, gravity waves). We suppose that the conditions (24.11) hold, the dimension <math>l</math> being now replaced by the wavelength <math>\lambda</math>:</p>
+</div>
+<div data-bbox="415 337 879 355" data-label="Equation-Block">
+<math display="block">\lambda^2 \omega \gg v, \quad a \ll \lambda; \quad (25.1)</math>
+</div>
+<div data-bbox="125 363 879 413" data-label="Text">
+<p><math>a</math> is the amplitude of the wave, and <math>\omega</math> its frequency. Then we can say that the flow is rotational only in a thin surface layer, while throughout the rest of the fluid we have potential flow, just as we should for an ideal fluid.</p>
+</div>
+<div data-bbox="125 412 879 526" data-label="Text">
+<p>The motion of a viscous fluid must satisfy the boundary conditions (15.16) at the free surface; these require that certain combinations of the space derivatives of the velocity should vanish. The flow obtained by solving the equations of ideal-fluid dynamics does not satisfy these conditions, however. As in the discussion of <math>v_y</math> in the previous section, we may conclude that the corresponding velocity derivatives decrease rapidly in a thin surface layer. It is important to notice that this does not imply a large velocity gradient as it does near a solid surface.</p>
+</div>
+<div data-bbox="125 526 879 625" data-label="Text">
+<p>Let us calculate the energy dissipation in a gravity wave. Here we must consider the dissipation, not of the kinetic energy alone, but of the mechanical energy <math>E_{\text{mech}}</math>, which includes both the kinetic energy and the potential energy in the gravitational field. It is clear, however, that the presence or absence of a gravitational field cannot affect the energy dissipation due to processes of internal friction in the fluid. Hence <math>\dot{E}_{\text{mech}}</math> is given by the same formula (16.3):</p>
+</div>
+<div data-bbox="353 620 645 658" data-label="Equation-Block">
+<math display="block">\dot{E}_{\text{mech}} = -\frac{1}{2} \eta \int \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2 dV.</math>
+</div>
+<div data-bbox="123 665 879 747" data-label="Text">
+<p>In calculating this integral for a gravity wave, it is to be noticed that, since the volume of the surface region of rotational flow is small, while the velocity gradient there is not large, the existence of this region may be ignored, unlike what was possible for oscillations of a solid surface. In other words, the integration is to be taken over the whole volume of fluid, which, as we have seen, moves as if it were an ideal fluid.</p>
+</div>
+<div data-bbox="125 746 877 779" data-label="Text">
+<p>The flow in a gravity wave for an ideal fluid, however, has already been determined in §12. Since we have potential flow,</p>
+</div>
+<div data-bbox="356 786 640 804" data-label="Equation-Block">
+<math display="block">\partial v_i / \partial x_k = \partial^2 \phi / \partial x_k \partial x_i = \partial v_k / \partial x_i,</math>
+</div>
+<div data-bbox="123 811 190 826" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="362 833 634 871" data-label="Equation-Block">
+<math display="block">\dot{E}_{\text{mech}} = -2\eta \int \left( \frac{\partial^2 \phi}{\partial x_i \partial x_k} \right)^2 dV.</math>
+</div>

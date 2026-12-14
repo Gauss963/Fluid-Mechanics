@@ -1,0 +1,48 @@
+<div data-bbox="125 68 161 84" data-label="Page-Header">216</div>
+<div data-bbox="370 68 627 84" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="839 68 879 85" data-label="Page-Header">§55</div>
+<div data-bbox="125 93 879 126" data-label="Text">
+<p>where the numerical constant depends on the shape of the body. It should be noticed that the temperature difference is proportional to the square of the velocity <math>U</math>.</p>
+</div>
+<div data-bbox="125 125 879 258" data-label="Text">
+<p>Some general conclusions concerning the form of the function <math>f(P, R)</math> in (55.2) can be drawn in the opposite limiting case of large <math>R</math>, when the velocity and the temperature vary only in a narrow boundary layer. Let <math>\delta</math> and <math>\delta'</math> be the distances over which the velocity and temperature respectively vary; <math>\delta</math> and <math>\delta'</math> differ by a factor depending on <math>P</math>. The amount of heat evolved in the boundary layer in unit time owing to the viscosity of the fluid is given by (16.3). This integral per unit area of the surface is of the order of <math>v\rho(U^2/\delta^2)\delta = v\rho U^2/\delta</math>. The same amount of heat must be lost from the body, and it is therefore equal to the heat flux <math>q = -\kappa\partial T/\partial n \sim \chi c_p \rho (T_1 - T_0)/\delta'</math>. Comparing the two expressions, we find</p>
+</div>
+<div data-bbox="392 272 878 291" data-label="Equation-Block">
+<math display="block">T_1 - T_0 = (U^2/c_p)f(P). \quad (55.5)</math>
+</div>
+<div data-bbox="125 305 878 338" data-label="Text">
+<p>Thus, in this case, the function <math>f</math> is independent of <math>R</math>, but its dependence on <math>P</math> remains undetermined.</p>
+</div>
+<div data-bbox="450 387 547 400" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="125 419 879 446" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the temperature distribution in a fluid moving in Poiseuille flow in a pipe with circular cross-section whose walls are maintained at constant temperature <math>T_0</math>.</p>
+</div>
+<div data-bbox="125 469 874 497" data-label="Text">
+<p><b>SOLUTION.</b> In cylindrical polar coordinates, with the <math>z</math>-axis along the axis of the pipe, we have <math>v_z = v = 2\bar{v}[1 - (r/R)^2]</math>, where <math>\bar{v}</math> is the mean velocity of the flow. Substitution in (55.3) gives the equation</p>
+</div>
+<div data-bbox="395 508 597 540" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{d}{dr} \left( r \frac{dT}{dr} \right) = -\frac{16\bar{v}^2}{R^4} \frac{v}{\chi c_p} r^2.</math>
+</div>
+<div data-bbox="125 551 514 566" data-label="Text">
+<p>The solution finite at <math>r = 0</math> and equal to <math>T_0</math> for <math>r = R</math> is</p>
+</div>
+<div data-bbox="401 575 593 606" data-label="Equation-Block">
+<math display="block">T - T_0 = \bar{v}^2 \frac{P}{c_p} \left[ 1 - \left( \frac{r}{R} \right)^4 \right].</math>
+</div>
+<div data-bbox="125 624 875 651" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the temperature difference between a solid sphere and a fluid moving past it at small Reynolds numbers. The thermal conductivity of the sphere is supposed large.</p>
+</div>
+<div data-bbox="125 678 879 729" data-label="Text">
+<p><b>SOLUTION.</b> We take spherical polar coordinates <math>r, \theta, \phi</math>, with the origin at the centre of the sphere and the polar axis in the direction of the velocity of the main stream. Calculating the components of the tensor <math>\partial v_i / \partial x_k + \partial v_k / \partial x_i</math> by means of formulae (15.20) and (20.9), for the velocity of flow past a sphere, we obtain equation (55.3) in the form</p>
+</div>
+<div data-bbox="203 741 693 793" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial T}{\partial r} \right) + \frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial T}{\partial \theta} \right) \\ = -A(R/r)^4 [\cos^2 \theta \{ 3 - 6(R/r)^2 + 2(R/r)^4 \} + (R/r)^4], \end{aligned}</math>
+</div>
+<div data-bbox="125 802 878 831" data-label="Text">
+<p>where <math>A = 9\pi^2 P/4c_p</math>. We look for <math>T(r, \theta)</math> in the form <math>T = f(r)\cos^2 \theta + g(r)</math>, and, separating the part which depends on <math>\theta</math>, find two equations for <math>f</math> and <math>g</math>:</p>
+</div>
+<div data-bbox="307 843 690 878" data-label="Equation-Block">
+<math display="block">\begin{aligned} r^2 f'' + 2r f' - 6 f &amp;= -A[3(R/r)^2 - 6(R/r)^4 + 2(R/r)^6], \\ r^2 g'' + 2r g' + 2 f &amp;= -A(R/r)^6. \end{aligned}</math>
+</div>

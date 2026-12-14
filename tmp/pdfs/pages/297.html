@@ -1,0 +1,66 @@
+<div data-bbox="125 68 160 83" data-label="Page-Header">288</div>
+<div data-bbox="470 68 527 83" data-label="Page-Header">Sound</div>
+<div data-bbox="839 68 877 84" data-label="Page-Header">§74</div>
+<div data-bbox="125 95 877 121" data-label="Text">
+<p><b>PROBLEM 7.</b> Determine the intensity of sound emitted by an infinite cylinder, with radius <math>R</math>, executing harmonic pulsations with wavelength <math>\lambda \gg R</math>.</p>
+</div>
+<div data-bbox="125 132 877 184" data-label="Text">
+<p><b>SOLUTION.</b> According to formula (74.14), we find first of all that, at distances <math>r \ll \lambda</math> (in Problems 7 and 8 <math>r</math> is the distance from the axis of the cylinder), the potential is <math>\phi = Ru \log kr</math>, where <math>u = u_0 e^{-i\omega t}</math> is the velocity of points on the surface of the cylinder. From a comparison with formulae (71.7) and (71.8), we now find that at large distances the potential has the form <math>\phi = -Ru \sqrt{(i\pi/2kr)} e^{ikr}</math>. The velocity is therefore</p>
+</div>
+<div data-bbox="420 187 579 202" data-label="Equation-Block">
+<math display="block">\mathbf{v} = Ru \sqrt{(\pi k/2ir)} \mathbf{n} e^{ikr},</math>
+</div>
+<div data-bbox="125 207 877 234" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector perpendicular to the axis of the cylinder, and the intensity per unit length of the cylinder is <math>I = \frac{1}{2}\pi^2 \rho \omega R^2 |u_0|^2</math>.</p>
+</div>
+<div data-bbox="125 243 877 270" data-label="Text">
+<p><b>PROBLEM 8.</b> Determine the intensity of sound emitted by a cylinder executing harmonic translatory oscillations in a direction perpendicular to its axis.</p>
+</div>
+<div data-bbox="125 279 877 306" data-label="Text">
+<p><b>SOLUTION.</b> At distances <math>r \ll \lambda</math> we have <math>\phi = -\operatorname{div}(R^2 \mathbf{u} \log kr)</math>; cf. formula (74.18) and §10, Problem 3. Hence we conclude that at large distances</p>
+</div>
+<div data-bbox="302 310 697 326" data-label="Equation-Block">
+<math display="block">\phi = R^2 \sqrt{(i\pi/2k)} \operatorname{div}(e^{ikr} \mathbf{u}/\sqrt{r}) = -R^2 \mathbf{u} \cdot \mathbf{n} \sqrt{(\pi k/2ir)} e^{ikr},</math>
+</div>
+<div data-bbox="125 329 877 357" data-label="Text">
+<p>whence the velocity is <math>\mathbf{v} = -kR^2 \sqrt{(i\pi k/2r)} \mathbf{n}(\mathbf{u} \cdot \mathbf{n}) e^{ikr}</math>. The intensity is proportional to the squared cosine of the angle between the directions of oscillation and emission. The total intensity is <math>I = (\pi^2/4c^2) \rho \omega^3 R^4 |u_0|^2</math>.</p>
+</div>
+<div data-bbox="125 369 877 397" data-label="Text">
+<p><b>PROBLEM 9.</b> Determine the intensity of sound emitted by a plane surface whose temperature varies periodically with frequency <math>\omega \ll c^2/\chi</math>, where <math>\chi</math> is the thermometric conductivity of the fluid.</p>
+</div>
+<div data-bbox="125 409 877 437" data-label="Text">
+<p><b>SOLUTION.</b> Let the variable part of the temperature of the surface be <math>T'_0 e^{-i\omega t}</math>. These temperature oscillations cause a damped thermal wave (52.15) in the fluid:</p>
+</div>
+<div data-bbox="394 440 604 456" data-label="Equation-Block">
+<math display="block">T' = T'_0 e^{-i\omega t} e^{-(1-i)\sqrt{(\omega/2\chi)}x},</math>
+</div>
+<div data-bbox="125 461 877 500" data-label="Text">
+<p>and the fluid density therefore oscillates also: <math>\rho' = (\partial \rho / \partial T)_p T' = -\rho \beta T'</math>, where <math>\beta</math> is the coefficient of thermal expansion. This, in turn, results in the occurrence of a motion determined by the equation of continuity: <math>\rho \partial v / \partial x = -\partial \rho' / \partial t = -i\omega \rho \beta T'</math>. At the solid surface the velocity <math>v_x = v = 0</math>, and far from the surface it tends to the limit</p>
+</div>
+<div data-bbox="340 506 657 551" data-label="Equation-Block">
+<math display="block">v = -i\omega \beta \int_0^\infty T' dx = \frac{1-i}{\sqrt{2}} \beta \sqrt{(\omega \chi)} T'_0 e^{-i\omega t}.</math>
+</div>
+<div data-bbox="125 556 877 596" data-label="Text">
+<p>This value is reached at distances <math>\sim \sqrt{(\chi/\omega)}</math>, which are small compared with <math>c/\omega</math>, and we thus have a boundary condition on the resulting sound wave. Hence we find the intensity per unit area of the surface to be <math>I = \frac{1}{2} c \rho \beta^2 \omega \chi |T'_0|^2</math>.</p>
+</div>
+<div data-bbox="125 605 877 656" data-label="Text">
+<p><b>PROBLEM 10.</b> A point source emitting a spherical wave is at a distance <math>l</math> from a solid wall which totally reflects sound and bounds a half-space occupied by fluid. Determine the ratio of the total intensity of sound emitted by the source to that which would be found in an infinite medium, and the dependence of the intensity on direction for large distances from the source.</p>
+</div>
+<div data-bbox="125 666 877 693" data-label="Text">
+<p><b>SOLUTION.</b> The sum of the direct and reflected waves is given by a solution of the wave equation such that the normal velocity component <math>v_n = \partial \phi / \partial n</math> is zero at the wall. Such a solution is</p>
+</div>
+<div data-bbox="417 696 580 727" data-label="Equation-Block">
+<math display="block">\phi = \left( \frac{e^{ikr}}{r} + \frac{e^{ikr'}}{r'} \right) e^{-i\omega t}</math>
+</div>
+<div data-bbox="125 732 877 770" data-label="Text">
+<p>(we omit the constant factor, for brevity), where <math>r</math> is the distance from the source <math>O</math> (Fig. 49), and <math>r'</math> is the distance from a point <math>O'</math> which is the image of <math>O</math> in the wall. At large distances from the source we have <math>r' \cong r - 2l \cos \theta</math>, so that</p>
+</div>
+<div data-bbox="398 774 598 804" data-label="Equation-Block">
+<math display="block">\phi = \frac{e^{i(kr - \omega t)}}{r} (1 + e^{-2ikl \cos \theta}).</math>
+</div>
+<div data-bbox="125 810 674 826" data-label="Text">
+<p>The dependence of the intensity on direction is given by a factor <math>\cos^2(kl \cos \theta)</math>.</p>
+</div>
+<div data-bbox="125 825 877 876" data-label="Text">
+<p>To determine the total intensity, we integrate the energy flux <math>\bar{\mathbf{q}} = p' \mathbf{v} = -\rho \phi \mathbf{grad} \phi</math> (see (65.4)) over the surface of a sphere with arbitrarily small radius, centred at <math>O</math>. This gives <math>2\pi \rho k \omega (1 + [1/2kl] \sin 2kl)</math>. In an infinite medium, on the other hand, we should have simply a spherical wave <math>\phi = e^{i(kr - \omega t)}/r</math>, with a total energy flux <math>2\pi \rho k \omega</math>. Thus the required ratio of intensities is <math>1 + (1/2kl) \sin 2kl</math>.</p>
+</div>

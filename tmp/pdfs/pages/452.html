@@ -1,0 +1,54 @@
+<div data-bbox="121 67 166 84" data-label="Page-Header">§116</div>
+<div data-bbox="403 67 587 85" data-label="Page-Header">Chaplygin's equation</div>
+<div data-bbox="834 67 875 83" data-label="Page-Header">443</div>
+<div data-bbox="120 93 767 110" data-label="Text">
+<p>The appropriate transformation of the derivatives gives, instead of (116.4),</p>
+</div>
+<div data-bbox="267 116 875 150" data-label="Equation-Block">
+<math display="block">x = \cos \theta \frac{\partial \Phi}{\partial v} - \frac{\sin \theta}{v} \frac{\partial \Phi}{\partial \theta}, \quad y = \sin \theta \frac{\partial \Phi}{\partial v} + \frac{\cos \theta}{v} \frac{\partial \Phi}{\partial \theta}. \quad (116.6)</math>
+</div>
+<div data-bbox="120 161 875 178" data-label="Text">
+<p>The relation between the potential <math>\phi</math> and the function <math>\Phi</math> is given by the simple formula</p>
+</div>
+<div data-bbox="410 186 875 202" data-label="Equation-Block">
+<math display="block">\phi = -\Phi + v \partial \Phi / \partial v. \quad (116.7)</math>
+</div>
+<div data-bbox="118 210 875 258" data-label="Text">
+<p>Finally, in order to obtain the equation which determines the function <math>\Phi(v, \theta)</math>, we must transform the equation of continuity (116.2) to the new variables. Writing the derivatives as Jacobians:</p>
+</div>
+<div data-bbox="386 267 603 302" data-label="Equation-Block">
+<math display="block">\frac{\partial(\rho v_x, y)}{\partial(x, y)} - \frac{\partial(\rho v_y, x)}{\partial(x, y)} = 0,</math>
+</div>
+<div data-bbox="118 310 659 327" data-label="Text">
+<p>multiplying by <math>\partial(x, y)/\partial(v, \theta)</math> and substituting (116.5), we have</p>
+</div>
+<div data-bbox="351 334 636 370" data-label="Equation-Block">
+<math display="block">\frac{\partial(\rho v \cos \theta, y)}{\partial(v, \theta)} - \frac{\partial(\rho v \sin \theta, x)}{\partial(v, \theta)} = 0.</math>
+</div>
+<div data-bbox="117 379 875 445" data-label="Text">
+<p>To expand these Jacobians, we must substitute (116.6) for <math>x</math> and <math>y</math>. Furthermore, since the entropy <math>s</math> is a given constant, if we express the density as a function of <math>s</math> and <math>w</math> and substitute <math>w = w_0 - \frac{1}{2}v^2</math> we find that the density can be written as a function of <math>v</math> only: <math>\rho = \rho(v)</math>. We therefore obtain, after a simple calculation, the equation</p>
+</div>
+<div data-bbox="344 451 642 487" data-label="Equation-Block">
+<math display="block">\frac{d(\rho v)}{dv} \left( \frac{\partial \Phi}{\partial v} + \frac{1}{v} \frac{\partial^2 \Phi}{\partial \theta^2} \right) + \rho v \frac{\partial^2 \Phi}{\partial v^2} = 0.</math>
+</div>
+<div data-bbox="117 496 292 512" data-label="Text">
+<p>According to (83.5),</p>
+</div>
+<div data-bbox="404 520 581 557" data-label="Equation-Block">
+<math display="block">\frac{d(\rho v)}{dv} = \rho \left( 1 - \frac{v^2}{c^2} \right),</math>
+</div>
+<div data-bbox="117 563 707 581" data-label="Text">
+<p>and so we have finally Chaplygin's equation for the function <math>\Phi(v, \theta)</math>:</p>
+</div>
+<div data-bbox="352 588 873 623" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \Phi}{\partial \theta^2} + \frac{v^2}{1 - v^2/c^2} \frac{\partial^2 \Phi}{\partial v^2} + v \frac{\partial \Phi}{\partial v} = 0. \quad (116.8)</math>
+</div>
+<div data-bbox="116 632 875 665" data-label="Text">
+<p>Here the velocity of sound is a known function <math>c(v)</math>, determined by the equation of state of the gas together with Bernoulli's equation.</p>
+</div>
+<div data-bbox="115 665 875 812" data-label="Text">
+<p>The equation (116.8), together with the relations (116.6), is equivalent to the equations of motion. Thus the problem of solving the non-linear equations of motion is reduced to the solution of a linear equation for the function <math>\Phi(v, \theta)</math>. It is true that the boundary conditions on this equation are non-linear. These conditions are as follows. At the surface of the body, the gas velocity must be tangential. Expressing the equation of the surface in the parametric form <math>X = X(\theta)</math>, <math>Y = Y(\theta)</math> (as in §115), and substituting <math>X</math> and <math>Y</math> in place of <math>x</math> and <math>y</math> in (116.6), we obtain two equations, which must be satisfied for all values of <math>\theta</math>; this is not possible for every function <math>\Phi(v, \theta)</math>. The boundary condition is, in fact, that these two equations are compatible for all <math>\theta</math>, i.e. one of them must be deducible from the other.</p>
+</div>
+<div data-bbox="115 811 873 877" data-label="Text">
+<p>The satisfying of the boundary conditions, however, does not ensure that the resulting solution of Chaplygin's equation determines a flow that is actually possible everywhere in the physical plane. The following condition must also be met: the Jacobian <math>\Delta \equiv \partial(x, y)/\partial(\theta, v)</math> must nowhere be zero, except in the trivial case when all its four component</p>
+</div>

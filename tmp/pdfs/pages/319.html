@@ -1,0 +1,48 @@
+<div data-bbox="125 69 161 85" data-label="Page-Header">310</div>
+<div data-bbox="468 69 526 85" data-label="Page-Header">Sound</div>
+<div data-bbox="838 69 879 86" data-label="Page-Header">§81</div>
+<div data-bbox="125 95 212 111" data-label="Text">
+<p>obtaining</p>
+</div>
+<div data-bbox="277 118 720 157" data-label="Equation-Block">
+<math display="block">\frac{\partial p}{\partial \rho} = \frac{1}{1 - i\omega\tau} \left\{ \left( \frac{\partial p}{\partial \rho} \right)_\xi + \left( \frac{\partial p}{\partial \xi} \right)_\rho \frac{\partial \xi_0}{\partial \rho} - i\omega\tau \left( \frac{\partial p}{\partial \rho} \right)_\xi \right\}.</math>
+</div>
+<div data-bbox="125 172 881 222" data-label="Text">
+<p>The sum <math>(\partial p / \partial \rho)_\xi + (\partial p / \partial \xi)_\rho \partial \xi_0 / \partial \rho</math> is just the derivative of <math>p</math> with respect to <math>\rho</math> for a process which is so slow that the fluid remains in equilibrium; denoting it by <math>(\partial p / \partial \rho)_{\text{eq}}</math>, we have finally</p>
+</div>
+<div data-bbox="333 228 881 267" data-label="Equation-Block">
+<math display="block">\frac{\partial p}{\partial \rho} = \frac{1}{1 - i\omega\tau} \left[ \left( \frac{\partial p}{\partial \rho} \right)_{\text{eq}} - i\omega\tau \left( \frac{\partial p}{\partial \rho} \right)_\xi \right]. \quad (81.3)</math>
+</div>
+<div data-bbox="125 280 881 412" data-label="Text">
+<p>Next, let <math>p_0</math> be the pressure in a state of thermodynamic equilibrium; <math>p_0</math> is related to the other thermodynamic quantities by the equation of state of the fluid, and is entirely determined when the density and entropy are given. The pressure <math>p</math> in a non-equilibrium state, however, differs from <math>p_0</math>, and is a function of <math>\xi</math> also. If the density is adiabatically increased by <math>\delta\rho</math>, the equilibrium pressure changes by <math>\delta p_0 = (\partial p / \partial \rho)_{\text{eq}} \delta\rho</math>, while the total increase in the pressure is <math>(\partial p / \partial \rho) \delta\rho</math>, with <math>\partial p / \partial \rho</math> given by formula (81.3). Hence the difference <math>p - p_0</math> between the true pressure and the equilibrium pressure, in a state where the density is <math>\rho + \delta\rho</math>, is</p>
+</div>
+<div data-bbox="229 417 765 457" data-label="Equation-Block">
+<math display="block">p - p_0 = \left[ \frac{\partial p}{\partial \rho} - \left( \frac{\partial p}{\partial \rho} \right)_{\text{eq}} \right] \delta\rho = \frac{i\omega\tau}{1 - i\omega\tau} \left[ \left( \frac{\partial p}{\partial \rho} \right)_{\text{eq}} - \left( \frac{\partial p}{\partial \rho} \right)_\xi \right] \delta\rho.</math>
+</div>
+<div data-bbox="125 472 881 555" data-label="Text">
+<p>We are here interested in the density changes due to the motion of the fluid. Then <math>\delta\rho</math> is related to the velocity by the equation of continuity, which we write in the form <math>d(\delta\rho)/dt + \rho \operatorname{div} \mathbf{v} = 0</math>, where <math>d/dt</math> denotes the total time derivative. In a periodic motion we have <math>d(\delta\rho)/dt = -i\omega\delta\rho</math>, and therefore <math>\delta\rho = (\rho/i\omega) \operatorname{div} \mathbf{v}</math>. Substituting this expression in <math>p - p_0</math>, we obtain</p>
+</div>
+<div data-bbox="352 564 881 595" data-label="Equation-Block">
+<math display="block">p - p_0 = \frac{\tau\rho}{1 - i\omega\tau} (c_0^2 - c_\infty^2) \operatorname{div} \mathbf{v}, \quad (81.4)</math>
+</div>
+<div data-bbox="125 604 412 621" data-label="Text">
+<p>where we have used the notation</p>
+</div>
+<div data-bbox="357 628 881 648" data-label="Equation-Block">
+<math display="block">c_0^2 = (\partial p / \partial \rho)_{\text{eq}}, \quad c_\infty^2 = (\partial p / \partial \rho)_\xi, \quad (81.5)</math>
+</div>
+<div data-bbox="125 657 554 674" data-label="Text">
+<p>the significance of which will be explained below.</p>
+</div>
+<div data-bbox="125 674 882 738" data-label="Text">
+<p>In order to relate these expressions to the viscosity of the fluid, we write down the stress tensor <math>\sigma_{ik}</math>. In this tensor the pressure appears in the term <math>-p\delta_{ik}</math>. Subtracting the pressure <math>p_0</math> determined by the equation of state, we find that in a non-equilibrium state <math>\sigma_{ik}</math> contains an additional term</p>
+</div>
+<div data-bbox="317 749 684 779" data-label="Equation-Block">
+<math display="block">-(p - p_0)\delta_{ik} = \frac{\tau\rho}{1 - i\omega\tau} (c_\infty^2 - c_0^2) \delta_{ik} \operatorname{div} \mathbf{v}.</math>
+</div>
+<div data-bbox="125 789 880 854" data-label="Text">
+<p>Comparing this with the general expression (15.2) and (15.3) for the stress tensor, in which <math>\operatorname{div} \mathbf{v}</math> appears in the term <math>\zeta \operatorname{div} \mathbf{v}</math>, we conclude that the presence of slow processes tending to establish equilibrium is macroscopically equivalent to the presence of a second viscosity given by</p>
+</div>
+<div data-bbox="378 859 880 879" data-label="Equation-Block">
+<math display="block">\zeta = \tau\rho(c_\infty^2 - c_0^2)/(1 - i\omega\tau). \quad (81.6)</math>
+</div>

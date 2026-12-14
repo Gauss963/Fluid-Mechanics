@@ -1,0 +1,51 @@
+<div data-bbox="125 67 150 84" data-label="Page-Header">§2</div>
+<div data-bbox="427 67 569 84" data-label="Page-Header">Euler's equation</div>
+<div data-bbox="855 67 875 83" data-label="Page-Header">3</div>
+<div data-bbox="121 93 876 241" data-label="Text">
+<p>The derivative <math>dv/dt</math> which appears here denotes not the rate of change of the fluid velocity at a fixed point in space, but the rate of change of the velocity of a given fluid particle as it moves about in space. This derivative has to be expressed in terms of quantities referring to points fixed in space. To do so, we notice that the change <math>dv</math> in the velocity of the given fluid particle during the time <math>dt</math> is composed of two parts, namely the change during <math>dt</math> in the velocity at a point fixed in space, and the difference between the velocities (at the same instant) at two points <math>dr</math> apart, where <math>dr</math> is the distance moved by the given fluid particle during the time <math>dt</math>. The first part is <math>(\partial v/\partial t)dt</math>, where the derivative <math>\partial v/\partial t</math> is taken for constant <math>x, y, z</math>, i.e. at the given point in space. The second part is</p>
+</div>
+<div data-bbox="342 249 652 282" data-label="Equation-Block">
+<math display="block">dx \frac{\partial v}{\partial x} + dy \frac{\partial v}{\partial y} + dz \frac{\partial v}{\partial z} = (dr \cdot grad)v.</math>
+</div>
+<div data-bbox="123 291 172 306" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="374 306 622 323" data-label="Equation-Block">
+<math display="block">dv = (\partial v/\partial t)dt + (dr \cdot grad)v,</math>
+</div>
+<div data-bbox="123 330 387 348" data-label="Text">
+<p>or, dividing both sides by <math>dt</math>,†</p>
+</div>
+<div data-bbox="402 355 876 389" data-label="Equation-Block">
+<math display="block">\frac{dv}{dt} = \frac{\partial v}{\partial t} + (v \cdot grad)v. \quad (2.2)</math>
+</div>
+<div data-bbox="123 399 409 416" data-label="Text">
+<p>Substituting this in (2.1), we find</p>
+</div>
+<div data-bbox="371 424 876 458" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} + (v \cdot grad)v = -\frac{1}{\rho} grad p. \quad (2.3)</math>
+</div>
+<div data-bbox="123 467 876 500" data-label="Text">
+<p>This is the required equation of motion of the fluid; it was first obtained by L. Euler in 1755. It is called <i>Euler's equation</i> and is one of the fundamental equations of fluid dynamics.</p>
+</div>
+<div data-bbox="123 500 876 550" data-label="Text">
+<p>If the fluid is in a gravitational field, an additional force <math>\rho g</math>, where <math>g</math> is the acceleration due to gravity, acts on any unit volume. This force must be added to the right-hand side of equation (2.1), so that equation (2.3) takes the form</p>
+</div>
+<div data-bbox="361 558 876 592" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} + (v \cdot grad)v = -\frac{grad p}{\rho} + g. \quad (2.4)</math>
+</div>
+<div data-bbox="123 600 876 698" data-label="Text">
+<p>In deriving the equations of motion we have taken no account of processes of energy dissipation, which may occur in a moving fluid in consequence of internal friction (viscosity) in the fluid and heat exchange between different parts of it. The whole of the discussion in this and subsequent sections of this chapter therefore holds good only for motions of fluids in which thermal conductivity and viscosity are unimportant; such fluids are said to be <i>ideal</i>.</p>
+</div>
+<div data-bbox="123 698 876 748" data-label="Text">
+<p>The absence of heat exchange between different parts of the fluid (and also, of course, between the fluid and bodies adjoining it) means that the motion is adiabatic throughout the fluid. Thus the motion of an ideal fluid must necessarily be supposed adiabatic.</p>
+</div>
+<div data-bbox="123 747 876 796" data-label="Text">
+<p>In adiabatic motion the entropy of any particle of fluid remains constant as that particle moves about in space. Denoting by <math>s</math> the entropy per unit mass, we can express the condition for adiabatic motion as</p>
+</div>
+<div data-bbox="451 803 876 821" data-label="Equation-Block">
+<math display="block">ds/dt = 0, \quad (2.5)</math>
+</div>
+<div data-bbox="123 851 876 878" data-label="Footnote">
+<p>† The derivative <math>d/dt</math> thus defined is called the <i>substantial time derivative</i>, to emphasize its connection with the moving substance.</p>
+</div>

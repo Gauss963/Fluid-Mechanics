@@ -1,0 +1,84 @@
+<div data-bbox="125 67 151 82" data-label="Page-Header">66</div>
+<div data-bbox="436 67 561 82" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 67 873 83" data-label="Page-Header">§20</div>
+<div data-bbox="125 94 877 145" data-label="Text">
+<p><b>SOLUTION.</b> We use a system of coordinates in which the drop is at rest. For the fluid outside the drop we again seek a solution of equation (20.5) in the form (20.6), so that the velocity has the form (20.7). For the fluid inside the drop, we have to find a solution which does not have a singularity at <math>r = 0</math> (and the second derivatives of <math>f</math>, which determine the velocity, must also remain finite). This solution is</p>
+</div>
+<div data-bbox="437 148 560 164" data-label="Equation-Block">
+<math display="block">f = \frac{1}{2} A r^2 + \frac{1}{8} B r^4,</math>
+</div>
+<div data-bbox="125 169 358 184" data-label="Text">
+<p>and the corresponding velocity is</p>
+</div>
+<div data-bbox="395 187 604 202" data-label="Equation-Block">
+<math display="block">\mathbf{v} = -A\mathbf{u} + Br^2[\mathbf{n}(\mathbf{u} \cdot \mathbf{n}) - 2\mathbf{u}].</math>
+</div>
+<div data-bbox="125 207 877 234" data-label="Text">
+<p>At the surface of the sphere † the following conditions must be satisfied. The normal velocity components outside (<math>v_e</math>) and inside (<math>v_i</math>) the drop must be zero:</p>
+</div>
+<div data-bbox="448 239 550 253" data-label="Equation-Block">
+<math display="block">v_{i,r} = v_{e,r} = 0.</math>
+</div>
+<div data-bbox="125 258 513 272" data-label="Text">
+<p>The tangential velocity component must be continuous:</p>
+</div>
+<div data-bbox="462 278 536 291" data-label="Equation-Block">
+<math display="block">v_{i,\theta} = v_{e,\theta},</math>
+</div>
+<div data-bbox="125 296 476 311" data-label="Text">
+<p>as must be the component <math>\sigma_{r\theta}</math> of the stress tensor:</p>
+</div>
+<div data-bbox="455 316 542 330" data-label="Equation-Block">
+<math display="block">\sigma_{i,r\theta} = \sigma_{e,r\theta}.</math>
+</div>
+<div data-bbox="125 333 877 373" data-label="Text">
+<p>The condition that the stress tensor components <math>\sigma_{rr}</math> be equal need not be written down; it would determine the required velocity <math>u</math>, which is more simply found in the manner shown below. From the above four conditions we obtain four equations for the constants <math>a</math>, <math>b</math>, <math>A</math>, <math>B</math>, whose solutions are</p>
+</div>
+<div data-bbox="275 377 723 407" data-label="Equation-Block">
+<math display="block">a = R \frac{2\eta + 3\eta'}{4(\eta + \eta')}, \quad b = R^3 \frac{\eta'}{4(\eta + \eta')}, \quad A = -BR^2 = \frac{\eta}{2(\eta + \eta')}.</math>
+</div>
+<div data-bbox="125 413 358 427" data-label="Text">
+<p>By (20.14a), we have for the drag</p>
+</div>
+<div data-bbox="395 432 603 446" data-label="Equation-Block">
+<math display="block">F = 2\pi u \eta R (2\eta + 3\eta') / (\eta + \eta').</math>
+</div>
+<div data-bbox="125 451 877 479" data-label="Text">
+<p>As <math>\eta' \rightarrow \infty</math> (corresponding to a solid sphere) this formula becomes Stokes' formula. In the limit <math>\eta' \rightarrow 0</math> (corresponding to a gas bubble) we have <math>F = 4\pi u \eta R</math>, i.e. the drag is two-thirds of that on a solid sphere.</p>
+</div>
+<div data-bbox="141 476 631 491" data-label="Text">
+<p>Equating <math>F</math> to the force of gravity on the drop, <math>\frac{3}{4}\pi R^3 (\rho - \rho')g</math>, we find</p>
+</div>
+<div data-bbox="409 495 589 526" data-label="Equation-Block">
+<math display="block">u = \frac{2R^2 g (\rho - \rho') (\eta + \eta')}{3\eta (2\eta + 3\eta')}.</math>
+</div>
+<div data-bbox="125 535 877 574" data-label="Text">
+<p><b>PROBLEM 3.</b> Two parallel plane circular disks (with radius <math>R</math>) lie one above the other a small distance apart; the space between them is filled with fluid. The disks approach at a constant velocity <math>u</math>, displacing the fluid. Determine the resistance to their motion (O. Reynolds).</p>
+</div>
+<div data-bbox="125 581 877 620" data-label="Text">
+<p><b>SOLUTION.</b> We take cylindrical polar coordinates, with the origin at the centre of the lower disk, which we suppose fixed. The flow is axially symmetric and, since the fluid layer is thin, predominantly radial: <math>v_z \ll v_r</math>, and also <math>\partial v_r / \partial r \ll \partial v_r / \partial z</math>. Hence the equations of motion become</p>
+</div>
+<div data-bbox="412 624 877 654" data-label="Equation-Block">
+<math display="block">\eta \frac{\partial^2 v_r}{\partial z^2} = \frac{\partial p}{\partial r}, \quad \frac{\partial p}{\partial z} = 0, \quad (1)</math>
+</div>
+<div data-bbox="433 659 877 688" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{\partial (r v_r)}{\partial r} + \frac{\partial v_z}{\partial z} = 0, \quad (2)</math>
+</div>
+<div data-bbox="125 694 333 709" data-label="Text">
+<p>with the boundary conditions</p>
+</div>
+<div data-bbox="402 715 593 729" data-label="Equation-Block">
+<math display="block">\text{at } z = 0: \quad v_r = v_z = 0;</math>
+</div>
+<div data-bbox="402 735 655 750" data-label="Equation-Block">
+<math display="block">\text{at } z = h: \quad v_r = 0, \quad v_z = -u;</math>
+</div>
+<div data-bbox="402 756 567 770" data-label="Equation-Block">
+<math display="block">\text{at } r = R: \quad p = p_0,</math>
+</div>
+<div data-bbox="125 793 879 858" data-label="Footnote">
+<p>† We may neglect the change of shape of the drop in its motion, since this change is of a higher order of smallness. However, it must be borne in mind that, in order that the moving drop should in fact be spherical, the forces due to surface tension at its boundary must exceed the forces due to pressure differences, which tend to make the drop non-spherical. This means that we must have <math>\eta u / R \ll \alpha / R</math>, where <math>\alpha</math> is the surface-tension coefficient, or, substituting <math>u \sim R^2 g \rho / \eta</math>,</p>
+</div>
+<div data-bbox="450 860 551 876" data-label="Equation-Block">
+<math display="block">R \ll \sqrt{(\alpha / \rho g)}.</math>
+</div>

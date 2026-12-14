@@ -1,0 +1,63 @@
+<div data-bbox="125 68 161 84" data-label="Page-Header">234</div>
+<div data-bbox="458 68 540 84" data-label="Page-Header">Diffusion</div>
+<div data-bbox="840 68 879 84" data-label="Page-Header">§59</div>
+<div data-bbox="125 93 879 125" data-label="Text">
+<p>Vectors can be formed from the second-order derivatives. For example, the diffusion flux density vector contains terms</p>
+</div>
+<div data-bbox="374 133 879 150" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{i}}' = \rho \lambda_1 \Delta \mathbf{v} + \rho \lambda_2 \mathbf{grad} \operatorname{div} \mathbf{v}. \quad (59.18)</math>
+</div>
+<div data-bbox="125 158 879 223" data-label="Text">
+<p>The condition that these terms be small in comparison with those which already appear in (59.11) and (59.12) leads to further conditions on the validity of the latter. For example, if it is meaningful to retain the <b>grad</b> <math>p</math> term in (59.11) while omitting the terms (59.18), we must have</p>
+</div>
+<div data-bbox="391 231 607 249" data-label="Equation-Block">
+<math display="block">D(p_2 - p_1)/pL \gg \lambda U/L^2,</math>
+</div>
+<div data-bbox="125 256 883 355" data-label="Text">
+<p>where <math>p_2 - p_1</math> is a characteristic pressure drop over the distance <math>L</math>, and <math>U</math> is a characteristic velocity drop; in this estimate, we have put <math>k_p \sim 1</math> (see Problem). According to kinetic theory, <math>D</math> and <math>\lambda</math> can be expressed in terms of quantities describing the thermal motion of the gas molecules. It is evident from dimensional considerations that <math>\lambda/D \sim l/v_T</math>, where <math>v_T</math> is the mean thermal velocity of the molecules. Using also the fact that the gas pressure <math>p \sim \rho v_T^2</math>, we obtain the condition</p>
+</div>
+<div data-bbox="411 362 879 380" data-label="Equation-Block">
+<math display="block">p_2 - p_1 \gg \rho v_T U/L. \quad (59.19)</math>
+</div>
+<div data-bbox="125 387 881 453" data-label="Text">
+<p>This is by no means necessarily satisfied. On the contrary, in the important case of steady flow at low Reynolds numbers, the <b>grad</b> <math>p</math> and <math>\Delta \mathbf{v}</math> terms in the diffusion flux have the same order of magnitude (Yu. M. Kagan 1962). For this flow, the pressure gradient is related to the velocity derivatives by (20.1):</p>
+</div>
+<div data-bbox="413 461 879 478" data-label="Equation-Block">
+<math display="block">(1/\rho) \mathbf{grad} p = v \Delta \mathbf{v}; \quad (59.20)</math>
+</div>
+<div data-bbox="125 485 879 519" data-label="Text">
+<p>we assume that the gas may be regarded as incompressible. The kinematic viscosity is <math>v \sim v_T l</math>, and this equation therefore gives</p>
+</div>
+<div data-bbox="368 527 620 543" data-label="Equation-Block">
+<math display="block">p_2 - p_1 \sim \rho v U/L \sim \rho v_T U/L,</math>
+</div>
+<div data-bbox="125 551 880 601" data-label="Text">
+<p>instead of the inequality (59.19). Since <math>\Delta \mathbf{v}</math> is expressible directly in terms of <b>grad</b> <math>p</math> by (20.1), the need to include the <b>grad</b> <math>p</math> and <math>\Delta \mathbf{v}</math> terms at the same time signifies that the barodiffusion coefficient <math>k_p</math> is replaced by an effective coefficient</p>
+</div>
+<div data-bbox="401 607 879 625" data-label="Equation-Block">
+<math display="block">(k_p)_{\text{eff}} = k_p - \rho \lambda_1 / \rho v D. \quad (59.21)</math>
+</div>
+<div data-bbox="125 632 879 665" data-label="Text">
+<p>Note that it is therefore a kinetic quantity and not a purely thermodynamic one like <math>k_p</math> in (59.10).</p>
+</div>
+<div data-bbox="457 691 545 705" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="143 716 660 730" data-label="Text">
+<p>Determine the barodiffusion coefficient for a mixture of two perfect gases.</p>
+</div>
+<div data-bbox="125 739 880 767" data-label="Text">
+<p><b>SOLUTION.</b> We have for the specific volume <math>V = kT(n_1 + n_2)/p</math> (the notation is that used in the second footnote to §58), and the chemical potentials are (see SP 1, §93)</p>
+</div>
+<div data-bbox="373 770 628 786" data-label="Equation-Block">
+<math display="block">\mu_1 = f_1(p, T) + T \log [n_1/(n_1 + n_2)],</math>
+</div>
+<div data-bbox="373 789 628 805" data-label="Equation-Block">
+<math display="block">\mu_2 = f_2(p, T) + T \log [n_2/(n_1 + n_2)].</math>
+</div>
+<div data-bbox="125 808 880 836" data-label="Text">
+<p>The numbers <math>n_1</math> and <math>n_2</math> are expressed in terms of the concentration of the first component by <math>n_1 m_1 = c</math>, <math>n_2 m_2 = 1 - c</math>. A calculation using formula (59.10) gives</p>
+</div>
+<div data-bbox="367 840 634 871" data-label="Equation-Block">
+<math display="block">k_p = (m_2 - m_1)c(1 - c) \left[ \frac{1 - c}{m_2} + \frac{c}{m_1} \right].</math>
+</div>

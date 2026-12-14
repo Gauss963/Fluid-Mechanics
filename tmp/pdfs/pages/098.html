@@ -1,0 +1,93 @@
+<div data-bbox="124 67 159 83" data-label="Page-Header">§24</div>
+<div data-bbox="341 67 653 83" data-label="Page-Header">Oscillatory motion in a viscous fluid</div>
+<div data-bbox="847 67 876 82" data-label="Page-Header">89</div>
+<div data-bbox="121 94 567 107" data-label="Text">
+<p>The moment of the frictional forces on both sides of the disk is</p>
+</div>
+<div data-bbox="276 112 714 159" data-label="Equation-Block">
+<math display="block">M = 2 \int_0^R r \cdot 2\pi r \eta (\partial v / \partial z)_z = 0 \quad dr = \omega \theta_0 \pi \sqrt{(\omega \rho \eta) R^4} \cos(\omega t - \frac{1}{4}\pi).</math>
+</div>
+<div data-bbox="121 171 876 196" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the flow between two parallel planes when there is a pressure gradient which varies harmonically with time.</p>
+</div>
+<div data-bbox="121 202 876 228" data-label="Text">
+<p><b>SOLUTION.</b> We take the <math>xz</math>-plane half-way between the two planes, with the <math>x</math>-axis parallel to the pressure gradient, which we write in the form</p>
+</div>
+<div data-bbox="415 232 578 246" data-label="Equation-Block">
+<math display="block">-(1/\rho) \partial p / \partial x = a e^{-i\omega t}.</math>
+</div>
+<div data-bbox="121 252 678 266" data-label="Text">
+<p>The velocity is everywhere in the <math>x</math>-direction, and is determined by the equation</p>
+</div>
+<div data-bbox="400 270 589 284" data-label="Equation-Block">
+<math display="block">\partial v / \partial t = a e^{-i\omega t} + v \partial^2 v / \partial y^2.</math>
+</div>
+<div data-bbox="121 289 687 305" data-label="Text">
+<p>The solution of this equation which satisfies the conditions <math>v = 0</math> for <math>y = \pm \frac{1}{2}h</math> is</p>
+</div>
+<div data-bbox="397 309 593 339" data-label="Equation-Block">
+<math display="block">v = \frac{ia}{\omega} e^{-i\omega t} \left[ 1 - \frac{\cos ky}{\cos \frac{1}{2}kh} \right].</math>
+</div>
+<div data-bbox="137 344 510 358" data-label="Text">
+<p>The mean value of the velocity over a cross-section is</p>
+</div>
+<div data-bbox="389 363 600 393" data-label="Equation-Block">
+<math display="block">\bar{v} = \frac{ia}{\omega} e^{-i\omega t} \left( 1 - \frac{2}{kh} \tan \frac{1}{2}kh \right).</math>
+</div>
+<div data-bbox="121 398 300 412" data-label="Text">
+<p>For <math>h/\delta \ll 1</math> this becomes</p>
+</div>
+<div data-bbox="431 417 559 431" data-label="Equation-Block">
+<math display="block">\bar{v} \cong a e^{-i\omega t} h^2 / 12v,</math>
+</div>
+<div data-bbox="121 436 479 450" data-label="Text">
+<p>in agreement with (17.5), while for <math>h/\delta \gg 1</math> we have</p>
+</div>
+<div data-bbox="438 455 551 469" data-label="Equation-Block">
+<math display="block">\bar{v} \cong (ia/\omega) e^{-i\omega t},</math>
+</div>
+<div data-bbox="121 475 876 501" data-label="Text">
+<p>in accordance with the fact that in this case the velocity must be almost constant over the cross-section, varying only in a thin surface layer.</p>
+</div>
+<div data-bbox="137 511 875 525" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the drag on a sphere with radius <math>R</math> which executes translatory oscillations in a fluid.</p>
+</div>
+<div data-bbox="121 529 876 581" data-label="Text">
+<p><b>SOLUTION.</b> We write the velocity of the sphere in the form <math>\mathbf{u} = \mathbf{u}_0 e^{-i\omega t}</math>. As in §20, we seek the fluid velocity in the form <math>\mathbf{v} = e^{-i\omega t} \mathbf{curl} / \mathbf{u}_0</math>, where <math>f</math> is a function of <math>r</math> only (the origin is taken at the instantaneous position of the centre of the sphere). Substituting in (24.9) and effecting transformations similar to those in §20, we obtain the equation</p>
+</div>
+<div data-bbox="424 579 571 593" data-label="Equation-Block">
+<math display="block">\Delta^2 f + (i\omega/v) \Delta f = 0</math>
+</div>
+<div data-bbox="121 598 518 613" data-label="Text">
+<p>(instead of the equation <math>\Delta^2 f = 0</math> in §20). Hence we have</p>
+</div>
+<div data-bbox="417 617 577 631" data-label="Equation-Block">
+<math display="block">\Delta f = \text{constant} \times e^{ikr}/r,</math>
+</div>
+<div data-bbox="121 637 708 651" data-label="Text">
+<p>the solution being chosen which decreases exponentially with <math>r</math>. Integrating, we have</p>
+</div>
+<div data-bbox="383 655 876 670" data-label="Equation-Block">
+<math display="block">df/dr = [a e^{ikr} (r - 1/ik) + b]/r^2; \quad (1)</math>
+</div>
+<div data-bbox="121 675 876 701" data-label="Text">
+<p>the function <math>f</math> itself is not needed, since only the derivatives <math>f'</math> and <math>f''</math> appear in the velocity. The constants <math>a</math> and <math>b</math> are determined from the condition that <math>\mathbf{v} = \mathbf{u}</math> for <math>r = R</math>, and are found to be</p>
+</div>
+<div data-bbox="305 706 876 735" data-label="Equation-Block">
+<math display="block">a = -\frac{3R}{2ik} e^{-ikR}, \quad b = -\frac{1}{2} R^3 \left( 1 - \frac{3}{ikR} - \frac{3}{k^2 R^2} \right). \quad (2)</math>
+</div>
+<div data-bbox="121 740 876 767" data-label="Text">
+<p>It may be pointed out that, at high frequencies (<math>R \gg \delta</math>), <math>a \rightarrow 0</math> and <math>b \rightarrow -\frac{1}{2} R^3</math>, the values for potential flow obtained in §10, Problem 2; this is in accordance with what was said in §24.</p>
+</div>
+<div data-bbox="121 766 876 790" data-label="Text">
+<p>The drag is calculated from formula (20.13), in which the integration is over the surface of the sphere. The result is</p>
+</div>
+<div data-bbox="309 790 876 819" data-label="Equation-Block">
+<math display="block">F = 6\pi\eta R \left( 1 + \frac{R}{\delta} \right) u + 3\pi R^2 \sqrt{(2\eta\rho/\omega) \left( 1 + \frac{2R}{9\delta} \right) \frac{du}{dt}}. \quad (3)</math>
+</div>
+<div data-bbox="121 825 654 840" data-label="Text">
+<p>For <math>\omega = 0</math> this becomes Stokes' formula, while for large frequencies we have</p>
+</div>
+<div data-bbox="376 845 611 872" data-label="Equation-Block">
+<math display="block">F = \frac{2}{3}\pi\rho R^3 \frac{du}{dt} + 3\pi R^2 \sqrt{(2\eta\rho\omega)u}.</math>
+</div>

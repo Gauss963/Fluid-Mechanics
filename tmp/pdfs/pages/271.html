@@ -1,0 +1,48 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">262</div>
+<div data-bbox="470 67 529 83" data-label="Page-Header">Sound</div>
+<div data-bbox="840 67 879 83" data-label="Page-Header">§67</div>
+<div data-bbox="125 92 880 191" data-label="Text">
+<p>The frequency, of course, remains constant along a ray in all cases where the propagation of sound occurs under steady conditions, i.e. the properties of the medium at each point in space do not vary with time. For the total time derivative of the frequency, which gives its rate of variation along a ray, is <math>d\omega/dt = \partial\omega/\partial t + \dot{\mathbf{r}} \cdot \partial\omega/\partial \mathbf{r} + \dot{\mathbf{k}} \cdot \partial\omega/\partial \mathbf{k}</math>. On substituting (67.4), the last two terms cancel, and in a steady state <math>\partial\omega/\partial t = 0</math>, so that <math>d\omega/dt = 0</math>.</p>
+</div>
+<div data-bbox="125 190 879 224" data-label="Text">
+<p>In steady propagation of sound in an inhomogeneous medium at rest <math>\omega = ck</math>, where <math>c</math> is a given function of the coordinates. The equations (67.4) give</p>
+</div>
+<div data-bbox="382 230 879 247" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{r}} = c\mathbf{n}, \quad \dot{\mathbf{k}} = -k \mathbf{grad} c. \quad (67.5)</math>
+</div>
+<div data-bbox="125 256 880 322" data-label="Text">
+<p>The magnitude of the vector <math>\mathbf{k}</math> varies along a ray simply according to <math>k = \omega/c</math> (with <math>\omega</math> constant). To determine the change in direction of <math>\mathbf{n}</math> we put <math>\mathbf{k} = \omega\mathbf{n}/c</math> in the second of (67.5): <math>\omega\mathbf{n}/c = (\omega\mathbf{n}/c^2)(\dot{\mathbf{r}} \cdot \mathbf{grad} c) = -k \mathbf{grad} c</math>, whence <math>d\mathbf{n}/dt = -\mathbf{grad} c + \mathbf{n}(\mathbf{n} \cdot \mathbf{grad} c)</math>. Introducing the element of length along the ray <math>dl = c dt</math>, we can rewrite this equation</p>
+</div>
+<div data-bbox="335 328 879 346" data-label="Equation-Block">
+<math display="block">d\mathbf{n}/dl = -(1/c) \mathbf{grad} c + \mathbf{n}(\mathbf{n} \cdot \mathbf{grad} c)/c. \quad (67.6)</math>
+</div>
+<div data-bbox="125 353 867 371" data-label="Text">
+<p>This equation determines the form of the rays; <math>\mathbf{n}</math> is a unit vector tangential to a ray.†</p>
+</div>
+<div data-bbox="125 369 879 469" data-label="Text">
+<p>If equation (67.3) is solved, and the eikonal <math>\psi</math> is a known function of coordinates and time, we can then find also the distribution of sound intensity in space. In steady conditions, it is given by the equation <math>div \mathbf{q} = 0</math> (<math>\mathbf{q}</math> being the sound energy flux density), which must hold in all space except at sources of sound. Putting <math>\mathbf{q} = cE\mathbf{n}</math>, where <math>E</math> is the sound energy density (see (65.6)), and remembering that <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{k} = \mathbf{grad} \psi</math>, we obtain the equation</p>
+</div>
+<div data-bbox="373 476 879 493" data-label="Equation-Block">
+<math display="block">div(cE \mathbf{grad} \psi / |\mathbf{grad} \psi|) = 0, \quad (67.7)</math>
+</div>
+<div data-bbox="125 501 543 518" data-label="Text">
+<p>which determines the distribution of <math>E</math> in space.</p>
+</div>
+<div data-bbox="125 517 880 681" data-label="Text">
+<p>The second formula (67.4) gives the velocity of propagation of the waves from the known dependence of the frequency on the components of the wave vector. This is an important formula, which holds not only for sound waves, but for all waves (for example, we have already applied it to gravity waves in §12). We shall give here another derivation of this formula, which puts in evidence the meaning of the velocity which it defines. Let us consider a <i>wave packet</i>, which occupies some finite region of space. We assume that its spectral composition includes monochromatic components whose frequencies lie in only a small range; the same is true of the components of their wave vectors. Let <math>\omega</math> be some mean frequency of the wave, and <math>\mathbf{k}</math> a mean wave vector. Then, at some initial instant, the wave is described by a function having the form</p>
+</div>
+<div data-bbox="416 687 879 705" data-label="Equation-Block">
+<math display="block">\phi = \exp(i\mathbf{k} \cdot \mathbf{r})f(\mathbf{r}). \quad (67.8)</math>
+</div>
+<div data-bbox="125 712 879 762" data-label="Text">
+<p>The function <math>f(\mathbf{r})</math> is appreciably different from zero only in a region which is small (though it is large compared with the wavelength <math>1/k</math>). Its expansion as a Fourier integral contains, by the above assumptions, components having the form <math>\exp(i\mathbf{r} \cdot \Delta\mathbf{k})</math>, where <math>\Delta\mathbf{k}</math> is small.</p>
+</div>
+<div data-bbox="145 761 826 778" data-label="Text">
+<p>Thus each monochromatic component is, at the initial instant, proportional to</p>
+</div>
+<div data-bbox="349 784 879 803" data-label="Equation-Block">
+<math display="block">\phi_{\mathbf{k}} = \text{constant} \times \exp[i(\mathbf{k} + \Delta\mathbf{k}) \cdot \mathbf{r}]. \quad (67.9)</math>
+</div>
+<div data-bbox="125 824 879 877" data-label="Footnote">
+<p>† As we know from differential geometry, the derivative <math>d\mathbf{n}/dl</math> along the ray is equal to <math>\mathbf{N}/R</math>, where <math>\mathbf{N}</math> is a unit vector along the principal normal and <math>R</math> is the radius of curvature of the ray. The expression on the right-hand side of (67.6) is, apart from a factor <math>1/c</math>, the derivative of the velocity of sound along the principal normal; hence we can write the equation as <math>1/R = -(1/c)\mathbf{N} \cdot \mathbf{grad} c</math>. The rays bend towards the region where <math>c</math> is smaller.</p>
+</div>

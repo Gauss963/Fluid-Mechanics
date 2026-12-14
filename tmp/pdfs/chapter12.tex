@@ -1,0 +1,609 @@
+% Source PDF 444
+\chapter{Two-Dimensional Gas Flow}
+\origpage{435}%
+\section{Potential flow of a gas}
+
+In what follows we shall meet with many important cases where the flow of a gas can be regarded as potential flow almost everywhere. Here we shall derive the general equations of potential flow and discuss the question of their validity.\fn{In \S{}114, the flow is not yet assumed to be two-dimensional.}
+
+After passing through a shock wave, potential flow of a gas usually becomes rotational flow. An exception, however, is formed by cases where a steady potential flow passes through a shock wave whose intensity is constant over its area; such, for example, is the case where a uniform stream passes through a shock wave intersecting every streamline at the same angle.\fn{We have already met with this situation in connection with supersonic flow past a wedge or cone (\S{}112, 113).} The flow behind the shock wave is then potential flow also. To prove this, we use Euler's equation in the form
+\[\frac{1}{2} \nabla  v^2 - \mathbf{v} \times \nabla\times  \mathbf{v} = - (1/\rho) \nabla  p\]
+(cf.~(2.10)), or
+\[\nabla  (w + \frac{1}{2}v^2) - \mathbf{v} \times \nabla\times  \mathbf{v} = T \nabla  s,\]
+where we have used the thermodynamic relation $\dd w = T \dd s + \dd p/\rho$. In potential flow, however, $w + \frac{1}{2}v^2 = \text{constant}$ in front of the shock wave, and this quantity is continuous at the shock; it is therefore constant everywhere behind the shock wave, so that
+\[\mathbf{v} \times \nabla\times  \mathbf{v} = -T \nabla  s.\tag{114.1}\]
+The potential flow in front of the shock wave is isentropic. In the general case of an arbitrary shock wave, for which the discontinuity of entropy varies over its surface, $\nabla  s \neq 0$ in the region behind the shock, and $\nabla\times  \mathbf{v}$ is therefore also not zero. If, however, the shock wave is of constant intensity, then the discontinuity of entropy in it is constant, so that the flow behind the shock is also isentropic, i.e.~$\nabla  s = 0$. From this it follows that either $\nabla\times  \mathbf{v} = 0$ or the vectors $\mathbf{v}$ and $\nabla\times  \mathbf{v}$ are everywhere parallel. The latter, however, is impossible; at the shock wave, $\mathbf{v}$ always has a non-zero normal component, but the normal component of $\nabla\times  \mathbf{v}$ is always zero (since it is given by the tangential derivatives of the tangential velocity components, which are continuous).
+
+Another important case where potential flow continues despite the shock wave is that of a weak shock. We have seen (\S{}86) that in such a shock wave the discontinuity of entropy is of the third order relative to the discontinuity of pressure or velocity. We therefore see from (114.1) that $\nabla\times  \mathbf{v}$ behind the shock is also of the third order. This enables us to
+% Source PDF 445
+\origpage{436}%
+assume that we have potential flow behind the shock wave, the error being of a higher order of smallness.
+
+We shall now derive the general equation for the velocity potential in an arbitrary steady potential flow of a gas. To do so, we eliminate the density from the equation of continuity $\nabla\cdot (\rho \mathbf{v}) \equiv \rho \nabla\cdot  \mathbf{v} + \mathbf{v} \cdot \nabla  \rho = 0$, using Euler's equation
+\[(\mathbf{v} \cdot \nabla ) \mathbf{v} = -(1/\rho) \nabla  p = -(c^2/\rho) \nabla  \rho\]
+and obtaining
+\[c^2 \nabla\cdot  \mathbf{v} - \mathbf{v} \cdot (\mathbf{v} \cdot \nabla ) \mathbf{v} = 0.\]
+Introducing the velocity potential by $\mathbf{v} = \nabla  \phi$ and expanding in components, we obtain the equation
+\[\begin{aligned} & (c^2 - \phi_x^2) \phi_{xx} + (c^2 - \phi_y^2) \phi_{yy} + (c^2 - \phi_z^2) \phi_{zz} - \\ & - 2(\phi_x \phi_y \phi_{xy} + \phi_y \phi_z \phi_{yz} + \phi_z \phi_x \phi_{zx}) = 0, \end{aligned}\tag{114.2}\]
+where the suffixes here denote partial derivatives. In particular, for two-dimensional flow we have
+\[(c^2 - \phi_x^2) \phi_{xx} + (c^2 - \phi_y^2) \phi_{yy} - 2\phi_x \phi_y \phi_{xy} = 0.\tag{114.3}\]
+In these equations, the velocity of sound must itself be expressed in terms of the velocity; this can in principle be done by means of Bernoulli's equation, $w + \frac{1}{2}v^2 = \text{constant}$, and the isentropic equation, $s = \text{constant}$. For a polytropic gas, $c$ as a function of $v$ is given by formula (83.18).
+
+Equation (114.2) is much simplified if the gas velocity nowhere differs greatly in magnitude or direction from that of the stream incident from infinity.\fn{One such case was discussed in \S{}113 (flow past a narrow cone), and others will be found in connection with gas flow past arbitrary thin bodies.} This implies that the shock waves (if any) are weak, and so the potential flow is not destroyed.
+
+We denote by $\mathbf{v}'$ the small difference between the gas velocity $\mathbf{v}$ at a given point and that of the main stream, $\mathbf{v}_1$. The potential $\phi$ is replaced by that of the velocity $\mathbf{v}' = \nabla  \phi'$. The equation for this potential is obtained from (114.2) by substituting $\phi = \phi' + xv_1$; we take the $x$-axis in the direction of the vector $\mathbf{v}_1$. We then regard $\phi'$ as a small quantity, and omit all terms of order higher than the first, obtaining the following linear equation:
+\[(1 - \mathbf{\mathrm{M}}_1^2) \frac{\partial^2 \phi'}{\partial x^2} + \frac{\partial^2 \phi'}{\partial y^2} + \frac{\partial^2 \phi'}{\partial z^2} = 0,\tag{114.4}\]
+where $\mathbf{\mathrm{M}}_1 = v_1/c_1$; the velocity of sound is, of course, given its value at infinity.
+
+The pressure at any point is determined in terms of the velocity in the same approximation, by a formula which can be obtained as follows. We regard $p$ as a function of $w$ (for given $s$), and use the fact that $(\partial w/\partial p)_s = 1/\rho$, writing $p - p_1 \cong (\partial p/\partial w)_s(w - w_1) = \rho_1(w - w_1)$. From Bernoulli's equation we have
+\[w - w_1 = -\frac{1}{2} [(\mathbf{v}_1 + \mathbf{v})^2 - \mathbf{v}_1^2] \cong -\frac{1}{2} (v_y^2 + v_z^2) - v_1 v_x,\]
+so that
+\[p - p_1 = -\rho_1 v_1 v_x - \frac{1}{2} \rho_1 (v_y^2 + v_z^2).\tag{114.5}\]
+% Source PDF 446
+\origpage{437}%
+In this expression the term in the squared transverse velocity must in general be retained, since, in the region near the $x$-axis (and, in particular, on the surface of the body itself), the derivatives $\partial\phi'/\partial y$, $\partial\phi'/\partial z$ may be large compared with $\partial\phi'/\partial x$.
+
+Equation (114.4), however, is not valid if the number $M_1$ is very close to unity (\emph{transonic} flow), so that the coefficient of the first term is small. It is clear that, in this case, terms of higher order in the $x$-derivatives of $\phi$ must be retained. To derive the corresponding equation, we return to the original equation (114.2); when the terms which are certainly small are neglected, this becomes
+\[\left(1 - \frac{\phi_x^2}{c^2}\right)\phi_{xx} + \phi_{yy} + \phi_{zz} = 0.\tag{114.6}\]
+In the present case, the velocity $v_x \cong v$, and the velocity of sound $c$ is close to the critical velocity $c_*$. We can therefore put $c - c_* = (v - c_*)$ ($\dd c/\dd v)_{v=c_*}$, or $c - v = (c_* - v)$ [$1 - (\dd c/\dd v)_{v=c_*}$]. Using the fact that, for $v = c = c_*$, we have by (83.4) $\dd \rho/\dd v = -\rho/c$, we put (for $v = c_*$)
+\[\frac{\dd c}{\dd v} = \frac{\dd c}{\dd \rho} \frac{\dd \rho}{\rho v} = -\frac{\rho}{c} \frac{\dd c}{\dd \rho},\]
+so that
+\[c - v = [(c_* - v)/c] \dd (\rho c)/\dd \rho = \alpha_*(c_* - v).\tag{114.7}\]
+We have here used the expression (99.9) for the derivative $\dd (\rho c)/\dd \rho$, while $\alpha_*$ denotes the value of $\alpha$ (102.2) for $v = c_*$; for a polytropic gas, $\alpha$ is constant, so that $\alpha_* = \alpha = \frac{1}{2}(\gamma + 1)$. To the same accuracy, this equation can be written as
+\[v/c - 1 = \alpha_*(v/c_* - 1).\tag{114.8}\]
+This gives the general relation between the Mach numbers $\mathrm{M}$ and $M_*$ in transonic flow.
+
+Using this formula, we can put
+\[1 - \frac{v_x^2}{c^2} \cong 1 - \frac{v^2}{c^2} \cong 2\left(1 - \frac{v}{c}\right) \cong 2\alpha_*\left(1 - \frac{v}{c_*}\right).\]
+Finally, we introduce a new potential by the substitution $\phi \rightarrow c_*(x + \phi)$, so that
+\[\frac{\partial\phi}{\partial x} = \frac{v_x}{c_*} - 1, \quad \frac{\partial\phi}{\partial y} = \frac{v_y}{c_*}, \quad \frac{\partial\phi}{\partial z} = \frac{v_z}{c_*}.\tag{114.9}\]
+Substituting these formulae in (114.6), we obtain the following final equation for the velocity potential in a transonic flow (with the velocity everywhere almost parallel to the $x$-axis):
+\[2\alpha_* \frac{\partial\phi}{\partial x} \frac{\partial^2\phi}{\partial x^2} = \frac{\partial^2\phi}{\partial y^2} + \frac{\partial^2\phi}{\partial z^2}.\tag{114.10}\]
+The properties of the gas appear here only through the constant $\alpha_*$. We shall see later that this constant governs the entire dependence of the properties of transonic flow on the nature of the gas.
+
+The linearized equation (114.4) becomes invalid also in another limiting case, that of very large values of $M_1$; however, the appearance of strong shock waves has the result that potential flow cannot actually occur for such values of $M_1$ (see \S{}127).
+
+% Source PDF 447
+\origpage{438}%
+\section{Steady simple waves}
+
+Let us determine the general form of those solutions of the equations of steady two-dimensional supersonic gas flow which describe flows in which there is a uniform plane-parallel stream at infinity, which then turns through an angle as it flows round a curved profile. We have already met a particular case of such a solution in discussing the flow near an angle; the flow considered was essentially a plane-parallel one along one side of the angle, which turned at the vertex of the angle. In this particular solution all quantities (the two velocity components, the pressure and the density) were functions of only one variable, the angle $\phi$. Each of these quantities could therefore be expressed as a function of any other. Since this solution must be a particular case of the required general solution, it is natural to seek the latter on the assumption that each of the quantities $p, \rho, v_x, v_y$ (the plane of the motion being taken as the $xy$-plane) can be expressed as a function of any other. This assumption is, of course, a very considerable restriction on the solution of the equations of motion, and the solution thus obtained is not the general integral of those equations. In the general case, each of the quantities $p, \rho, v_x, v_y$, which are functions of the two coordinates $x, y$, can be expressed as a function of any two of them.
+
+Since we have a uniform stream at infinity, in which all quantities, and in particular the entropy $s$, are constants, and since in steady flow of an ideal fluid the entropy is constant along the streamlines, it is clear that $s = \text{constant}$ in all space if there are no shock waves in the gas, as we shall assume.
+
+Euler's equations and the equation of continuity are
+\[v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} = -\frac{1}{\rho} \frac{\partial p}{\partial x}, \quad v_x \frac{\partial v_y}{\partial x} + v_y \frac{\partial v_y}{\partial y} = -\frac{1}{\rho} \frac{\partial p}{\partial y};\]
+\[\frac{\partial}{\partial x} (\rho v_x) + \frac{\partial}{\partial y} (\rho v_y) = 0.\]
+Writing the partial derivatives as Jacobians, we can convert these equations to the form
+\[v_x \frac{\partial(v_x, y)}{\partial(x, y)} - v_y \frac{\partial(v_x, x)}{\partial(x, y)} = -\frac{1}{\rho} \frac{\partial(p, y)}{\partial(x, y)},\]
+\[v_x \frac{\partial(v_y, y)}{\partial(x, y)} - v_y \frac{\partial(v_y, x)}{\partial(x, y)} = \frac{1}{\rho} \frac{\partial(p, x)}{\partial(x, y)};\]
+\[\frac{\partial(\rho v_x, y)}{\partial(x, y)} - \frac{\partial(\rho v_y, x)}{\partial(x, y)} = 0.\]
+We now take $x$ and $p$ as independent variables. In order to effect this transformation, we need only multiply the above equations by $\partial(x, y)/\partial(x, p)$, obtaining the same equations except that $\partial(x, p)$ replaces $\partial(x, y)$ in the denominator of each Jacobian. We now expand the Jacobians, bearing in mind that all the quantities $\rho, v_x, v_y$ are assumed to be functions of $p$ but not of $x$, so that their partial derivatives with respect to $x$ are zero. We then obtain
+\[\left( v_y - v_x \frac{\partial y}{\partial x} \right) \frac{\dd v_x}{\dd p} = \frac{1}{\rho} \frac{\partial y}{\partial x}, \quad \left( v_y - v_x \frac{\partial y}{\partial x} \right) \frac{\dd v_y}{\dd p} = -\frac{1}{\rho},\]
+\[\left( v_y - v_x \frac{\partial y}{\partial x} \right) \frac{\dd \rho}{\dd p} + \rho \left( \frac{\dd v_y}{\dd p} - \frac{\partial y}{\partial x} \frac{\dd v_x}{\dd p} \right) = 0.\]
+
+% Source PDF 448
+\origpage{439}%
+Here $\partial y/\partial x$ denotes $(\partial y/\partial x)_p$. All the quantities in these equations except $\partial y/\partial x$ are functions of $p$ only, by hypothesis, and $x$ does not appear explicitly. We can therefore conclude, first of all, that $\partial y/\partial x$ also is a function of $p$ only: $(\partial y/\partial x)_p = f_1(p)$, whence
+\[y = xf_1(p) + f_2(p),\tag{115.1}\]
+where $f_2(p)$ is an arbitrary function of the pressure.
+
+No further calculations are necessary if we use the particular solution, already known, for a rarefaction wave in flow past an angle (\S{}\S{}109, 112). It will be recalled that, in this solution, all quantities (including the pressure) are constants along any straight line (characteristic) through the vertex of the angle. This particular solution evidently corresponds to the case where the arbitrary function $f_2(p)$ in the general expression (115.1) is identically zero. The function $f_1(p)$ is determined by the formulae obtained in \S{}109.
+
+Equation (115.1) for various constant $p$ gives a family of straight lines in the $xy$-plane. These lines intersect the streamlines at every point at the Mach angle. This is seen immediately from the fact that the lines $y = xf_1(p)$ in the particular solution with $f_2 \equiv 0$ have this property. Thus one of the families of characteristics (those leaving the surface of the body) consists, in the general case, of straight lines along which all quantities remain constant; these lines, however, are no longer concurrent.
+
+The properties of the flow described above are, mathematically, entirely analogous to those of one-dimensional simple waves, in which one family of characteristics is a family of straight lines in the $xt$-plane (see \S{}\S{}101, 103, 104). Hence the class of flows under consideration occupies the same place in the theory of steady (supersonic) two-dimensional flow as do simple waves in non-steady one-dimensional flow. On account of this analogy, such flows are also called \emph{simple waves}; in particular, the rarefaction wave which corresponds to the case $f_2 \equiv 0$ is called a \emph{centred simple wave}.
+
+As in the non-steady case, one of the most important properties of steady simple waves is that the flow in any region of the $xy$-plane bounded by a region of uniform flow is a simple wave (cf.~\S{}104).
+
+We shall now show how the simple wave corresponding to flow round a given profile can be constructed. Figure 115 shows the profile in question; to the left of the point $O$ it is straight, but to the right it begins to curve. In supersonic flow the effect of the curvature is, of course, propagated only downstream of the characteristic $OA$ which leaves the point $O$. Hence the flow to the left of this characteristic is uniform; we denote by the suffix 1 quantities pertaining to this region. All the characteristics there are parallel and at an angle to the $x$-axis which is equal to the Mach angle $\alpha_1 = \sin^{-1}(c_1/v_1)$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig115}
+  \caption{}\label{fig:115}
+\end{figure}
+
+% Source PDF 449
+\origpage{440}%
+In formulae (109.12)--(109.15), the angle $\phi$ of the characteristics is measured from the line on which $v = c = c_*$. This means (cf.~\S{}112) that the characteristic $OA$ must have a value of $\phi$ given by
+\[\phi_1 = \sqrt{\frac{\gamma+1}{\gamma-1}} \cos^{-1} \frac{c_1}{c_*},\]
+and the angle $\phi$ is to be measured from $OA'$ (Fig.~115). The angle between the characteristics and the $x$-axis is then $\phi_* - \phi$, where $\phi_* = \alpha_1 + \phi_1$. According to formulae (109.12)--(109.15), the velocity and pressure are given in terms of $\phi$ by
+\[v_x = v \cos \theta, \quad v_y = v \sin \theta,\tag{115.2}\]
+\[v^2 = c_*^2 \left[ 1 + \frac{2}{\gamma-1} \sin^2 \sqrt{\frac{\gamma-1}{\gamma+1}} \phi \right],\tag{115.3}\]
+\[\theta = \phi_* - \phi - \tan^{-1} \left( \sqrt{\frac{\gamma-1}{\gamma+1}} \cot \sqrt{\frac{\gamma-1}{\gamma+1}} \phi \right),\tag{115.4}\]
+\[p = p_* \cos^{2\gamma/(\gamma-1)} \sqrt{\frac{\gamma-1}{\gamma+1}} \phi.\tag{115.5}\]
+The equation of the characteristics can be written
+\[y = x \tan (\phi_* - \phi) + F(\phi).\tag{115.6}\]
+The arbitrary function $F(\phi)$ is determined as follows when the form of the profile is given. Let the latter be $Y = Y(X)$, where $X$ and $Y$ are the coordinates of points on it. At the surface, the gas velocity is tangential, i.e.
+\[\tan \theta = \dd Y/\dd X.\tag{115.7}\]
+The equation of the line through the point $(X, Y)$ at an angle $\phi_* - \phi$ to the $x$-axis is
+\[y - Y = (x - X) \tan (\phi_* - \phi).\]
+This equation is the same as (115.6) if we put
+\[F(\phi) = Y - X \tan (\phi_* - \phi).\tag{115.8}\]
+Starting from the given equation $Y = Y(X)$ and equation (115.7), we express the form of the profile in parametric equations $X = X(\theta)$, $Y = Y(\theta)$, the parameter being the inclination $\theta$ of the tangent. Substituting $\theta$ in terms of $\phi$ from (115.4), we obtain $X$ and $Y$ as functions of $\phi$; finally, substituting these in (115.8), we obtain the required function $F(\phi)$.
+
+In flow past a convex surface, the angle $\theta$ between the velocity vector and the $x$-axis decreases downstream (Fig.~115), and the angle $\phi_* - \phi$ between the characteristic and the $x$-axis therefore decreases monotonically also (we always mean the characteristic leaving the surface). For this reason, the characteristics do not intersect (in the region of flow, that is). Thus, in the region downstream of the characteristic $OA$ (which is a weak discontinuity), we have a continuous (no shock waves) and increasingly rarefied flow.
+
+The situation is different in flow past a concave profile. Here the inclination $\theta$ of the tangent increases downstream, and therefore so does the inclination of the characteristics. Consequently, the characteristics intersect in the region of flow. On different non-parallel characteristics, however, all quantities (velocity, pressure, etc.) have different values. Thus all these quantities become many-valued at points where characteristics intersect, which is
+% Source PDF 450
+\origpage{441}%
+physically impossible. We have already met a similar phenomenon in connection with a non-steady one-dimensional simple compression wave (\S{}101). As in that case, it signifies that in reality a shock wave is formed. The position of the discontinuity cannot be completely determined from the solution under consideration, since this was derived on the assumption that there are no discontinuities. The only result that can be obtained is the place where the shock wave begins (the point $O$ in Fig.~116, where the shock is shown by the continuous line $OB$). It is the point of intersection of characteristics whose streamline lies nearest to the surface of the body. On streamlines passing below $O$ (i.e.~nearer to the surface) the solution is everywhere single-valued; its many-valuedness begins at $O$. The equations for the coordinates $x_0, y_0$ of this point can be obtained in the same way as the corresponding equations which determine the time and place of formation of the discontinuity in a one-dimensional non-steady simple wave. If we regard the inclination of the characteristics as a function of the coordinates $(x, y)$ of points through which they pass, then this function becomes many-valued when $x$ and $y$ exceed certain values $x_0, y_0$. In \S{}101 the situation was the same in relation to the function $v(x, t)$, and so we need not repeat the arguments used there, but can write down immediately the equations
+\[(\partial y / \partial \phi)_x = 0, \quad (\partial^2 y / \partial \phi^2)_x = 0,\tag{115.9}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig116}
+  \caption{}\label{fig:116}
+\end{figure}
+
+which now determine the place of formation of the shock wave. Mathematically, this point is a cusp on the envelope of the family of straight characteristics (cf.~\S{}103).
+
+In flow past a concave profile, the simple wave exists along streamlines passing above $O$ as far as the points where these lines intersect the shock wave. The streamlines passing below $O$ do not intersect the shock wave at all, but we cannot conclude from this that the solution in question is valid at all points on these streamlines. The reason is that the shock wave has a perturbing effect even on the gas which flows along these streamlines, and so alters the flow from what it would be in the absence of the shock wave. By a property of supersonic flow, however, these perturbations reach only the gas downstream of the characteristic $OA$ (of the second family) which leaves the point where the shock wave begins. Thus the solution under consideration is valid everywhere to the left of $AOB$. The line $OA$ itself is a weak discontinuity. We see that there cannot be a continuous (no shock waves) simple compression wave everywhere in flow past a concave surface, which would correspond to the simple rarefaction wave in flow past a convex surface.
+
+The shock wave formed in flow past a concave profile is an example of a shock which ``begins'' at a point inside the stream, away from the solid walls. The point where the shock
+% Source PDF 451
+\origpage{442}%
+begins has some general properties, which may be noted here. At the point itself the intensity of the shock wave is zero, and near the point it is small. In a weak shock wave, however, the discontinuities of entropy and vorticity are of the third order of smallness, and so the change in the flow on passing through the shock differs from a continuous potential isentropic change only by quantities of the third order. Hence it follows that, in the weak discontinuities which leave the point where the shock wave begins, only the third derivatives of the various quantities can be discontinuous. There will in general be two such discontinuities: a weak discontinuity coinciding with the characteristic, and a weak tangential discontinuity coinciding with the streamline (see the end of \S{}96).
+
+\section{Chaplygin's equation: the general problem of steady two-dimensional gas flow}
+
+Having dealt with steady simple waves, let us now consider the general problem of an arbitrary steady two-dimensional potential flow. We assume that the flow is isentropic and contains no shock waves.
+
+It is possible to reduce this problem to the solution of a single linear partial differential equation (S. A. Chaplygin 1902). This is achieved by means of a transformation to new independent variables, the velocity components $v_x, v_y$; this transformation is often called the \emph{hodograph transformation}, the $v_x v_y$-plane being called the \emph{hodograph plane} and the $xy$-plane the \emph{physical plane}.
+
+For potential flow we can replace Euler's equations by their first integral, Bernoulli's equation:
+\[w + \frac{1}{2}v^2 = w_0.\tag{116.1}\]
+The equation of continuity is
+\[\frac{\partial}{\partial x}(\rho v_x) + \frac{\partial}{\partial y}(\rho v_y) = 0.\tag{116.2}\]
+For the differential of the velocity potential $\phi$ we have $\dd \phi = v_x \dd x + v_y \dd y$. We transform from the independent variables $x, y$ to the new variables $v_x, v_y$ by Legendre's transformation, putting
+\[\dd \phi = \dd (xv_x) - x \dd v_x + \dd (yv_y) - y \dd v_y,\]
+introducing the function
+\[\Phi = -\phi + xv_x + yv_y,\tag{116.3}\]
+and obtaining
+\[\dd \Phi = x \dd v_x + y \dd v_y,\]
+where $\Phi$ is regarded as a function of $v_x$ and $v_y$. Hence
+\[x = \partial\Phi/\partial v_x, \quad y = \partial\Phi/\partial v_y.\tag{116.4}\]
+It is more convenient, however, to use, not the Cartesian components of the velocity, but its magnitude $v$ and the angle $\theta$ which it makes with the $x$-axis:
+\[v_x = v \cos \theta, \quad v_y = v \sin \theta.\tag{116.5}\]
+% Source PDF 452
+\origpage{443}%
+The appropriate transformation of the derivatives gives, instead of (116.4),
+\[x = \cos \theta \frac{\partial \Phi}{\partial v} - \frac{\sin \theta}{v} \frac{\partial \Phi}{\partial \theta}, \quad y = \sin \theta \frac{\partial \Phi}{\partial v} + \frac{\cos \theta}{v} \frac{\partial \Phi}{\partial \theta}.\tag{116.6}\]
+The relation between the potential $\phi$ and the function $\Phi$ is given by the simple formula
+\[\phi = -\Phi + v \partial \Phi / \partial v.\tag{116.7}\]
+Finally, in order to obtain the equation which determines the function $\Phi(v, \theta)$, we must transform the equation of continuity (116.2) to the new variables. Writing the derivatives as Jacobians:
+\[\frac{\partial(\rho v_x, y)}{\partial(x, y)} - \frac{\partial(\rho v_y, x)}{\partial(x, y)} = 0,\]
+multiplying by $\partial(x, y)/\partial(v, \theta)$ and substituting (116.5), we have
+\[\frac{\partial(\rho v \cos \theta, y)}{\partial(v, \theta)} - \frac{\partial(\rho v \sin \theta, x)}{\partial(v, \theta)} = 0.\]
+To expand these Jacobians, we must substitute (116.6) for $x$ and $y$. Furthermore, since the entropy $s$ is a given constant, if we express the density as a function of $s$ and $w$ and substitute $w = w_0 - \frac{1}{2}v^2$ we find that the density can be written as a function of $v$ only: $\rho = \rho(v)$. We therefore obtain, after a simple calculation, the equation
+\[\frac{\dd (\rho v)}{\dd v} \left( \frac{\partial \Phi}{\partial v} + \frac{1}{v} \frac{\partial^2 \Phi}{\partial \theta^2} \right) + \rho v \frac{\partial^2 \Phi}{\partial v^2} = 0.\]
+According to (83.5),
+\[\frac{\dd (\rho v)}{\dd v} = \rho \left( 1 - \frac{v^2}{c^2} \right),\]
+and so we have finally Chaplygin's equation for the function $\Phi(v, \theta)$:
+\[\frac{\partial^2 \Phi}{\partial \theta^2} + \frac{v^2}{1 - v^2/c^2} \frac{\partial^2 \Phi}{\partial v^2} + v \frac{\partial \Phi}{\partial v} = 0.\tag{116.8}\]
+Here the velocity of sound is a known function $c(v)$, determined by the equation of state of the gas together with Bernoulli's equation.
+
+The equation (116.8), together with the relations (116.6), is equivalent to the equations of motion. Thus the problem of solving the non-linear equations of motion is reduced to the solution of a linear equation for the function $\Phi(v, \theta)$. It is true that the boundary conditions on this equation are non-linear. These conditions are as follows. At the surface of the body, the gas velocity must be tangential. Expressing the equation of the surface in the parametric form $X = X(\theta)$, $Y = Y(\theta)$ (as in \S{}115), and substituting $X$ and $Y$ in place of $x$ and $y$ in (116.6), we obtain two equations, which must be satisfied for all values of $\theta$; this is not possible for every function $\Phi(v, \theta)$. The boundary condition is, in fact, that these two equations are compatible for all $\theta$, i.e.~one of them must be deducible from the other.
+
+The satisfying of the boundary conditions, however, does not ensure that the resulting solution of Chaplygin's equation determines a flow that is actually possible everywhere in the physical plane. The following condition must also be met: the Jacobian $\Delta \equiv \partial(x, y)/\partial(\theta, v)$ must nowhere be zero, except in the trivial case when all its four component
+% Source PDF 453
+\origpage{444}%
+derivatives vanish. It is easy to see that, unless this condition holds, the solution becomes complex when we pass through the line (called the \emph{limiting line}) in the xy-plane given by the equation $\Delta = 0$.\fn{There is no objection to a passage through points where $\Delta$ becomes infinite. If $1/\Delta = 0$ on some line, this merely means that the correspondence between the $xy$ and $v\theta$ planes is no longer one-to-one: in going round the xy-plane, we cover some part of the $v\theta$-plane two or three times.} For, let $\Delta = 0$ on the line $v = v_0(\theta)$, and suppose that $(\partial y/\partial \theta)_v \neq 0$. Then we have
+\[-\Delta \left( \frac{\partial \theta}{\partial y} \right)_v = \frac{\partial(x, y)}{\partial(v, \theta)} \frac{\partial(v, \theta)}{\partial(v, y)} = \frac{\partial(x, y)}{\partial(v, y)} = \left( \frac{\partial x}{\partial v} \right)_y = 0.\]
+Hence we see that, near the limiting line, $v$ is determined as a function of $x$ (for given $y$) by
+\[x - x_0 = \frac{1}{2} (\partial^2 x/\partial v^2)_y (v - v_0)^2,\]
+and $v$ becomes complex on one side or the other of the limiting line.\fn{This result clearly remains valid even if $(\partial^2 x/\partial v^2)_y$ vanishes with $\Delta$ but $(\partial x/\partial v)_y$ again changes sign for $v = v_0$, i.e.~the difference $x - x_0$ is proportional to a higher even power of $v - v_0$.}
+
+It is easy to see that a limiting line can occur only in regions of supersonic flow. A direct calculation, using the relations (116.6) and equation (116.8), gives
+\[\Delta = \frac{1}{v} \left[ \left( \frac{\partial^2 \Phi}{\partial \theta \partial v} - \frac{1}{v} \frac{\partial \Phi}{\partial \theta} \right)^2 + \frac{v^2}{1 - v^2/c^2} \left( \frac{\partial^2 \Phi}{\partial v^2} \right)^2 \right].\tag{116.9}\]
+It is clear that, for $v \leq c$, $\Delta > 0$, and $\Delta$ can become zero only if $v > c$.
+
+The appearance of limiting lines in the solution of Chaplygin's equation indicates that, under the given conditions, a continuous flow throughout the region is impossible, and shock waves must occur. It should be emphasized, however, that the position of these shocks is not the same as that of the limiting lines.
+
+In \S{}115 we discussed the particular case of steady two-dimensional supersonic flow (a simple wave), which is characterized by the fact that the velocity in it is a function only of its direction: $v = v(\theta)$. This solution cannot be obtained from Chaplygin's equation, since $1/\Delta \equiv 0$, and the solution is lost when the equation of continuity is multiplied by the Jacobian $\Delta$ in the transformation to the hodograph plane. The situation is exactly analogous to that found in the theory of non-steady one-dimensional flow. The remarks made in \S{}105 concerning the relation between the simple wave and the general integral of equation (105.2) are wholly applicable to the relation between the steady simple wave and the general integral of Chaplygin's equation.
+
+The fact that the Jacobian $\Delta$ is positive in subsonic flow gives a rule for finding the direction in which the velocity vector turns along the flow (A. A. Nikol'skii and G. I. Taganov 1946). We have identically
+\[\frac{1}{\Delta} \equiv \frac{\partial(\theta, v)}{\partial(x, y)} = \frac{\partial(\theta, v)}{\partial(x, v)} \frac{\partial(x, v)}{\partial(x, y)},\]
+or
+\[\frac{1}{\Delta} = \left( \frac{\partial \theta}{\partial x} \right)_v \left( \frac{\partial v}{\partial y} \right)_x.\tag{116.10}\]
+In a subsonic flow $\Delta > 0$, and we see that the derivatives $(\partial \theta/\partial x)_v$ and $(\partial v/\partial y)_x$ have the same sign. This has a simple geometrical significance: if we move along a line $v = \text{constant}$
+% Source PDF 454
+\origpage{445}%
+$\equiv v_0$, with the region $v < v_0$ to the right, the angle $\theta$ increases monotonically, i.e.~the velocity vector turns always counterclockwise. This result holds, in particular, for the line of transition between subsonic and supersonic flow, on which $v = c = c_*$.
+
+In conclusion, we may give Chaplygin's equation for a polytropic gas, writing $c$ explicitly in terms of $v$:
+\[\frac{\partial^2 \Phi}{\partial \theta^2} + v^2 \frac{1 - (\gamma - 1)v^2/(\gamma + 1)c_*^2}{1 - v^2/c_*^2} \frac{\partial^2 \Phi}{\partial v^2} + v \frac{\partial \Phi}{\partial v} = 0.\tag{116.11}\]
+This equation has a family of particular integrals expressible in terms of hypergeometric functions.\fn{See, for instance, L. I. Sedov, \emph{Two-dimensional Problems in Hydrodynamics and Aerodynamics}, Chapter X, New York 1965; R. von Mises, \emph{Mathematical Theory of Compressible Fluid Flow}, \S{}20, New York 1958.}
+
+\section{Characteristics in steady two-dimensional flow}
+
+Some general properties of characteristics in steady (supersonic) two-dimensional flow have already been discussed in \S{}82. We shall now derive the equations which give the characteristics in terms of a given solution of the equations of motion.
+
+In steady two-dimensional supersonic flow there are, in general, three families of characteristics. All small disturbances, except those of entropy and vorticity, are propagated along two of these families (which we call the characteristics $C_+$ and $C_-$); disturbances of entropy and vorticity are propagated along characteristics ($C_0$) of the third family, which coincide with the streamlines. For a given flow, the streamlines are known, and the problem is to determine the characteristics belonging to the first two families.
+
+The directions of the characteristics $C_+$ and $C_-$ passing through each point in the plane lie on opposite sides of the streamline through that point, and make with it an angle equal to the local value of the Mach angle $\alpha$ (Fig.~51, \S{}82). We denote by $m_0$ the slope of the streamline at a given point, and by $m_+, m_-$ the slopes of the characteristics $C_+, C_-$. Then we have
+\[\frac{m_+ - m_0}{1 + m_0 m_+} = \tan \alpha, \quad \frac{m_- - m_0}{1 + m_0 m_-} = -\tan \alpha,\]
+whence
+\[m_{\pm} = \frac{m_0 \pm \tan \alpha}{1 \pm m_0 \tan \alpha};\]
+the upper signs everywhere relate to $C_+$ and the lower to $C_-$. Substituting $m_0 = v_y/v_x$, $\tan \alpha = c/\sqrt{(v^2 - c^2)}$ and simplifying, we obtain the following expression for the slopes of the characteristics:
+\[m_{\pm} \equiv \left( \frac{\dd y}{\dd x} \right)_{\pm} = \frac{v_x v_y \pm c \sqrt{(v^2 - c^2)}}{v_x^2 - c^2}.\tag{117.1}\]
+If the velocity distribution is known, this is a differential equation which determines the characteristics $C_+$ and $C_-$.\fn{Equation (117.1) also determines the characteristics for steady axially symmetrical flow if $v_y$ and $y$ are replaced by $v$, and $r$, where $r$ is the cylindrical polar coordinate (the distance from the axis of symmetry, which is the $x$-axis); it is clear that the derivation is unchanged if we consider, instead of the $xy$-plane, an $xr$-plane through the axis of symmetry.}
+
+% Source PDF 455
+\origpage{446}%
+Besides the characteristics in the $xy$-plane, we may consider those in the hodograph plane, which are especially useful in the discussion of isentropic potential flow; we shall take this case in what follows. Mathematically, these are the characteristics of Chaplygin's equation (116.8), which is of hyperbolic type for $v > c$. Following the general method familiar in mathematical physics (see \S{}103), we form from the coefficients the equation of the characteristics:
+\[\dd v^2 + \dd \theta^2 v^2/(1 - v^2/c^2) = 0,\]
+or
+\[\left(\frac{\dd \theta}{\dd v}\right)_{\pm} = \pm \frac{1}{v} \sqrt{\left(\frac{v^2}{c^2} - 1\right)}.\tag{117.2}\]
+The characteristics given by this equation do not depend on the particular solution of Chaplygin's equation considered, because the coefficients in that equation are independent of $\Phi$. The characteristics in the hodograph plane are a transformation of the characteristics $C_+$ and $C_-$ in the physical plane, and we call them respectively the characteristics $\Gamma_+$ and $\Gamma_-$, in accordance with the signs in (117.2).
+
+The integration of equation (117.2) gives relations of the form $J_+(v, \theta) = \text{constant}$, $J_-(v, \theta) = \text{constant}$. The functions $J_+$ and $J_-$ are quantities which remain constant along the characteristics $C_+$ and $C_-$ (i.e.~Riemann invariants). For a polytropic gas, equation (117.2) can be integrated explicitly. There is, however, no need to go through the calculations, since the result can be seen from formulae (115.3) and (115.4). For, according to the general properties of simple waves (see \S{}104), the dependence of $v$ on $\theta$ for a simple wave is given by the condition that one of the Riemann invariants be constant in all space. The arbitrary constant in formulae (115.3) and (115.4) is $\phi_*$; eliminating the parameter $\phi$ from these formulae, we obtain
+\[\begin{aligned} J_{\pm} = & \theta \pm \left\{ \sin^{-1} \sqrt{\left[ \frac{1}{2}(\gamma + 1) \left( 1 - \frac{c_*^2}{v^2} \right) \right]} - \right. \\ & \left. - \sqrt{\frac{\gamma + 1}{\gamma - 1}} \sin^{-1} \sqrt{\left[ \frac{1}{2}(\gamma - 1) \left( \frac{v^2}{c_*^2} - 1 \right) \right]} \right\}. \end{aligned}\tag{117.3}\]
+The characteristics in the hodograph plane are a family of epicycloids, occupying the space between two circles with radii $v = c_*$ and $v = \sqrt{[(\gamma + 1)/(\gamma - 1)]c_*}$ (Fig.~117).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig117}
+  \caption{}\label{fig:117}
+\end{figure}
+
+% Source PDF 456
+\origpage{447}%
+For isentropic potential flow, the characteristics $\Gamma_+$, $\Gamma_-$ have the following important property: the families $\Gamma_+$, $\Gamma_-$ are orthogonal to the families $C_-$, $C_+$ respectively (it is assumed that the coordinate axes of $x$ and $y$ are mapped parallel to those of $v_x$ and $v_y$).\fn{This does not apply to the characteristics of axially symmetrical flow in the $xr$-plane.}
+
+To prove this, we start from equation (114.3) for two-dimensional potential flow, which has the form
+\[A \frac{\partial^2 \phi}{\partial x^2} + 2B \frac{\partial^2 \phi}{\partial x \partial y} + C \frac{\partial^2 \phi}{\partial y^2} = 0,\tag{117.4}\]
+with no free term. The slopes $m_{\pm}$ of the characteristics $C_{\pm}$ are the roots of the quadratic
+\[Am^2 - 2Bm + C = 0.\]
+Let us consider the expression $\dd v_x^+ \dd x^- + \dd v_y^+ \dd y^-$, in which the velocity differentials are taken along the characteristics $\Gamma_+$, and the coordinate differentials along $C_-$. We have, identically,
+\[\begin{aligned} \dd v_x^+ \dd x^- + \dd v_y^+ \dd y^- \\ = \frac{\partial^2 \phi}{\partial x^2} \dd x^+ \dd x^- + \frac{\partial^2 \phi}{\partial x \partial y} (\dd x^+ \dd y^- + \dd x^- \dd y^+) + \frac{\partial^2 \phi}{\partial y^2} \dd y^+ \dd y^-. \end{aligned}\]
+Dividing by $\dd x^+ \dd x^-$, we obtain as the coefficients of $\partial^2 \phi / \partial x \partial y$ and $\partial^2 \phi / \partial y^2$ respectively $m_+ + m_- = 2B/A$ and $m_+ m_- = C/A$. It is then clear that the expression is zero, by (117.4). Thus
+\[\dd v_x^+ \dd x^- + \dd v_y^+ \dd y^- = \dd v^+ \cdot \dd r^- = 0.\]
+Similarly, $\dd v^- \cdot \dd r^+ = 0$. These equations are equivalent to the result stated.
+
+\section{The Euler-Tricomi equation. Transonic flow}
+
+The investigation of the properties resulting from the transition between subsonic and supersonic flow is of fundamental interest. Steady flows in which this transition occurs are called \emph{mixed} or \emph{transonic} flows, and the surface where the transition occurs is called the \emph{transitional} or \emph{sonic} surface.
+
+Chaplygin's equation is particularly useful in investigating the flow near the transition, since it is much simplified there. At the boundary where the transition occurs $v = c = c_*$, and near it (in the transonic region) the differences $v - c$ and $v - c_*$ are small; they are related by (114.8):
+\[(v/c) - 1 = \alpha_* [(v/c_*) - 1].\]
+Let us effect the corresponding simplification in Chaplygin's equation. The third term in equation (116.8) is small compared with the second, which contains $1 - v^2/c^2$ in the denominator. In the second term we put approximately
+\[\frac{v^2}{1 - v^2/c^2} = \frac{c_*^2}{2(1 - v/c)} = \frac{c_*}{2\alpha_*(1 - v/c_*)}.\]
+Finally, replacing the velocity $v$ by a new variable
+\[\eta = (2\alpha_*)^{\frac{1}{2}} (v - c_*)/c_*,\tag{118.1}\]
+% Source PDF 457
+\origpage{448}%
+we obtain the required equation in the form
+\[\frac{\partial^2 \Phi}{\partial \eta^2} - \eta \frac{\partial^2 \Phi}{\partial \theta^2} = 0.\tag{118.2}\]
+An equation of this form is called in mathematical physics the \emph{Euler--Tricomi equation}.\fn{The application of this equation to the problem here considered is due to F. I. Frankl' (1945).} In the half-plane $\eta > 0$ it is hyperbolic, but in $\eta < 0$ it is elliptic. We shall discuss here some mathematical properties of this equation which are important in connection with various physical problems.
+
+The characteristics of equation (118.2) are given by the equation $\eta \dd \eta^2 - \dd \theta^2 = 0$, which has the general integral
+\[\theta \pm \frac{2}{3} \eta^{\frac{3}{2}} = C,\tag{118.3}\]
+where $C$ is an arbitrary constant. This equation represents two families of curves in the $\eta\theta$-plane, which are branches of semi-cubical parabolae in the right half-plane with cusps on the $\theta$-axis (Fig.~118).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig118}
+  \caption{}\label{fig:118}
+\end{figure}
+
+In investigating the flow in a small region\fn{This phrase must not be taken literally, of course. The region concerned may be the neighbourhood of the point at infinity, i.e.~the region at large distances from the body.} of space, where the direction of the gas velocity varies only slightly, we can always take the direction of the $x$-axis such that the angle $\theta$ measured from it is small throughout the region considered. The equations (116.6) which determine the coordinates $x$, $y$ from the function $\Phi(\eta, \theta)$ are then much simplified also:\fn{We omit a factor $1/c_*$ on the right-hand sides; this simply means that $\Phi$ is replaced by $c_* \Phi$, which does not affect equation (118.2) and is therefore always permissible.} $x = (2\alpha_*)^{\frac{1}{2}} \partial \Phi / \partial \eta$, $y = \partial \Phi / \partial \theta$. In order to avoid the appearance of the factor $(2\alpha_*)^{\frac{1}{2}}$, we shall replace the coordinate $x$ in \S{}\S{}118--121 by $x(2\alpha_*)^{-\frac{1}{2}}$, and call the latter quantity $x$. Then
+\[x = \partial \Phi / \partial \eta, \quad y = \partial \Phi / \partial \theta.\tag{118.4}\]
+% Source PDF 458
+\origpage{449}%
+It is useful to note that, since it is so simply related to $\Phi$, the function $y(\eta, \theta)$ (but not $x(\eta, \theta)$) also satisfies the Euler--Tricomi equation. Using this fact, we can write the Jacobian of the transformation from the physical plane to the hodograph plane as
+\[\Delta = \frac{\partial(x, y)}{\partial(\theta, \eta)} = \Phi_{\eta\theta}^2 - \Phi_{\eta\eta} \Phi_{\theta\theta} = \left(\frac{\partial y}{\partial \eta}\right)^2 - \eta \left(\frac{\partial y}{\partial \theta}\right)^2.\tag{118.5}\]
+As has already been mentioned, the Euler--Tricomi equation has usually to be applied to investigate the properties of the solution near the origin in the $\eta\theta$-plane. In cases of physical interest, the origin is a singular point of the solution. For this reason especial significance attaches to the family of particular integrals of the Euler--Tricomi equation which possess certain properties of homogeneity. These solutions are homogeneous in the variables $\theta^2$ and $\eta^3$; such solutions must exist, since the transformation $\theta^2 \rightarrow a\theta^2$, $\eta^3 \rightarrow a\eta^3$ leaves the equation (118.2) unchanged. We shall seek these solutions in the form $\Phi = \theta^{2k}f(\xi)$, $\xi = 1 - 4\eta^3/9\theta^2$, where $k$ is a constant, the degree of homogeneity of the function $\Phi$ with respect to the transformation mentioned. We have taken the variable $\xi$ so that it vanishes on the characteristics which pass through the point $\eta = \theta = 0$. Making the above substitution, we obtain for the function $f(\xi)$ the equation
+\[\xi(1 - \xi)f'' + [\frac{5}{6} - 2k - \xi(\frac{3}{2} - 2k)]f' - k(k - \frac{1}{2})f = 0.\]
+This is a hypergeometric equation. Using the well-known expressions for the two independent integrals of that equation, we find the required solution (for $2k + \frac{1}{6}$ not integral):
+\[\begin{aligned} \Phi_k = & \theta^{2k} \left[ AF \left( -k, \quad -k + \frac{1}{2}; \quad -2k + \frac{5}{6}; \quad 1 - \frac{4\eta^3}{9\theta^2} \right) + \right. \\ & \left. + B \left( 1 - \frac{4\eta^3}{9\theta^2} \right)^{2k+1/6} F \left( k + \frac{1}{6}, \quad k + \frac{2}{3}; \quad 2k + \frac{7}{6}; \quad 1 - \frac{4\eta^3}{9\theta^2} \right) \right]. \end{aligned}\tag{118.6}\]
+Using the relations between hypergeometric functions of arguments $z$, $1/z$, $1 - z$, $1/(1 - z)$ and $z/(1 - z)$, we can also put this solution in five other forms, all of which are needed in various problems.\fn{The relevant formulae are given, for example, in QM, Mathematical Appendices, e.} We shall give two of these:
+\[\begin{aligned} \Phi_k = & \theta^{2k} \left[ AF \left( -k, \quad -k + \frac{1}{2}; \quad \frac{2}{3}; \quad \frac{4\eta^3}{9\theta^2} \right) + \right. \\ & \left. + B \frac{\eta}{\theta^{2/3}} F \left( -k + \frac{1}{3}, \quad -k + \frac{5}{6}; \quad \frac{4}{3}; \quad \frac{4\eta^3}{9\theta^2} \right) \right], \end{aligned}\tag{118.7}\]
+\[\begin{aligned} \Phi_k = & \eta^{3k} \left[ AF \left( -k, \quad -k + \frac{1}{3}; \quad \frac{1}{2}; \quad \frac{9\theta^2}{4\eta^3} \right) + \right. \\ & \left. + B \frac{\theta}{\eta^{3/2}} F \left( -k + \frac{1}{2}, \quad -k + \frac{5}{6}; \quad \frac{3}{2}; \quad \frac{9\theta^2}{4\eta^3} \right) \right]; \end{aligned}\tag{118.8}\]
+the constants $A$ and $B$ in formulae (118.6)--(118.8) are not the same, of course. These expressions yield at once the following important property of the functions $\Phi_k$, which is not evident from (118.6): the lines $\eta = 0$ and $\theta = 0$ are not singular lines (it is seen from
+% Source PDF 459
+\origpage{450}%
+(118.7) that, near $\eta = 0$, $\Phi_k$ can be expanded in integral powers of $\eta$, and from (118.8) the same is true of $\theta$). It is seen from the expression (118.6) that the characteristics, on the other hand, are singular lines of the general (i.e.~containing the two constants $A$ and $B$) homogeneous integral $\Phi_k$ of the Euler--Tricomi equation: if $2k + \frac{1}{6}$ is not an integer, the factor $(9\theta^2 - 4\eta^3)^{2k+1/6}$ has branch points, while if $2k + \frac{1}{6}$ is an integer, one term of (118.6) is meaningless\fn{We recall that the series $F(\alpha, \beta; \gamma; z)$ is meaningless for $\gamma = 0, -1, -2, \dots$} (or degenerates to the other term if $2k + \frac{1}{6} = 0$), and must be replaced by the second independent solution of the hypergeometric equation, which in this case has a logarithmic singularity.
+
+The following relations hold between the integrals $\Phi_k$ with different values of $k$:
+\[\Phi_k = \Phi_{-k-1/6} (9\theta^2 - 4\eta^3)^{2k+1/6},\tag{118.9}\]
+\[\Phi_{k-1/2} = \partial\Phi_k/\partial\theta.\tag{118.10}\]
+The first of these follows immediately from (118.6), and the second from the fact that $\partial\Phi_k/\partial\theta$ satisfies the Euler--Tricomi equation, and its degree of homogeneity is that of $\Phi_{k-1/2}$. In these formulae $\Phi_k$ means, of course, the general expression, with two arbitrary constants.
+
+In investigating the solution near the point $\eta = \theta = 0$, we have to follow its variation along a contour round this point. For example, let the function $\Phi_k$ (118.6) represent the solution at the point $A$ near the characteristic $\theta = \frac{2}{3}\eta^{3/2}$ (Fig.~119), and suppose that we require the form of the solution near the characteristic $\theta = -\frac{2}{3}\eta^{3/2}$ (at the point $B$). The passage from $A$ to $B$ involves crossing the axis of abscissae, and $\theta = 0$ is a singular line of the hypergeometric functions in the expression (118.6), so that their argument is infinite there. In order to go from $A$ to $B$, therefore, it is necessary to transform the hypergeometric functions into functions of the reciprocal argument $9\theta^2/(9\theta^2 - 4\eta^3)$, for which $\theta = 0$ is not a singularity, and then change the sign of $\theta$, finally returning to the original argument by repeating the transformation. In this way we obtain the following transformation formulae for the functions which appear in (118.6):
+\[\left. \begin{aligned} F_1 &\rightarrow \frac{F_1}{2 \sin(2k + \frac{1}{6})\pi} + F_2 \cdot 2^{-4k-1/3} \frac{\Gamma(-2k - \frac{1}{6}) \Gamma(-2k + \frac{5}{6})}{\Gamma(-2k) \Gamma(-2k + \frac{5}{6})}, \\ F_2 &\rightarrow \frac{-F_2}{2 \sin(2k + \frac{1}{6})\pi} + F_1 \cdot 2^{4k+1/3} \frac{\Gamma(2k + \frac{1}{6}) \Gamma(2k + \frac{7}{6})}{\Gamma(2k+1) \Gamma(2k + \frac{1}{3})}, \end{aligned} \right\}\tag{118.11}\]
+where $F_1$ and $F_2$ signify
+\[\left. \begin{aligned} F_1 &= |\theta|^{2k} F\left(-k, -k + \frac{1}{2}; -2k + \frac{5}{6}; 1 - \frac{4\eta^3}{9\theta^2}\right), \\ F_2 &= |\theta|^{2k} \left| 1 - \frac{4\eta^3}{9\theta^2} \right|^{2k+1/6} F\left(k + \frac{1}{6}, k + \frac{2}{3}; 2k + \frac{7}{6}; 1 - \frac{4\eta^3}{9\theta^2}\right), \end{aligned} \right\}\tag{118.12}\]
+in which the moduli of $\theta$ and $1 - 4\eta^3/9\theta^2$ are taken in the coefficients of the hypergeometric functions.
+
+We can similarly obtain transformation formulae for the passage from $A'$ to $B'$ (Fig.~119) round the origin in the opposite direction. The calculations are more involved, since we have to pass through three singularities of the hypergeometric function (one with $\theta = 0$
+% Source PDF 460
+\origpage{451}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig119}
+  \caption{}\label{fig:119}
+\end{figure}
+
+and two with $\eta = 0$; we recall that the singularities of a hypergeometric function with argument $z$ are $z = 1$ and $z = \infty$). The final formulae are
+\[\left. \begin{aligned} F_1 &\rightarrow -\frac{\sin(4k - \frac{1}{6})\pi}{\sin(2k + \frac{1}{6})\pi} F_1 + F_2 \cdot 2^{-4k+2/3} \cos(2k + \frac{1}{6})\pi \frac{\Gamma(-2k - \frac{1}{6})\Gamma(-2k + \frac{5}{6})}{\Gamma(-2k)\Gamma(-2k + \frac{2}{3})}, \\ F_2 &\rightarrow \frac{\sin(4k - \frac{1}{6})\pi}{\sin(2k + \frac{1}{6})\pi} F_2 + F_1 \cdot 2^{4k+4/3} \cos(2k + \frac{1}{6})\pi \frac{\Gamma(2k + \frac{1}{6})\Gamma(2k + \frac{7}{6})}{\Gamma(2k + 1)\Gamma(2k + \frac{1}{3})}. \end{aligned} \right\}\tag{118.13}\]
+As well as this family of homogeneous solutions there are, of course, other families of particular integrals of the Euler--Tricomi equation. We may mention here a family which results from a Fourier expansion in terms of $\theta$. If we seek $\Phi$ in the form
+\[\Phi_v = g_v(\eta)\e^{\pm iv\theta},\tag{118.14}\]
+where $v$ is an arbitrary constant, we obtain for the function $g_v$ the equation $g_v'' + v^2\eta g_v = 0$. This is the equation for the Airy function; its general integral is
+\[g_v(\eta) = \sqrt{\eta Z_{\frac{3}{4}}(\frac{2}{3}v\eta^{3/2})},\tag{118.15}\]
+where $Z_{\frac{3}{4}}$ is an arbitrary linear combination of Bessel functions of order $\frac{1}{3}$.
+
+Finally, it is useful to bear in mind that the general integral of the Euler--Tricomi equation may be written
+\[\Phi = \int_{C_z} f(\zeta) \dd z, \quad \zeta = z^3 - 3\eta z + 3\theta,\tag{118.16}\]
+where $f(\zeta)$ is an arbitrary function and the integration in the complex $z$-plane is taken along any contour $C_z$ at whose ends the derivative $f'(\zeta)$ has equal values. For a direct substitution
+% Source PDF 461
+\origpage{452}%
+of (118.16) in the Euler--Tricomi equation gives
+\[\begin{aligned}\frac{\partial^2 \Phi}{\partial \eta^2} - \eta \frac{\partial^2 \Phi}{\partial \theta^2} &= 9 \int_{c_i} (z^2 - \eta^2) f''(\zeta) \dd z = 3 \int_{c_i} f''(\zeta) \dd \zeta \\ &= 3 [f'(\zeta)]_{c_i} = 0,\end{aligned}\]
+i.e.~the equation is satisfied.
+
+\section{Solutions of the Euler-Tricomi equation near non-singular points of the sonic surface}
+
+Let us now ascertain which solutions $\Phi_k$ correspond to cases where the gas flow has no physical singularities (weak discontinuities or shock waves) near the transition. To do this it is more convenient to start, not from the Euler--Tricomi equation itself, but from the equation for the velocity potential in the physical plane. This equation has been derived in \S{}114; for a two-dimensional flow, equation (114.10) becomes, with the substitution $x \rightarrow x(2\alpha_*)^{1/3}$,
+\[\frac{\partial \phi}{\partial x} \frac{\partial^2 \phi}{\partial x^2} = \frac{\partial^2 \phi}{\partial y^2}.\tag{119.1}\]
+We recall that the potential $\phi$ in this equation is defined so that its derivatives with respect to the coordinates give the velocity according to the equations
+\[\partial \phi / \partial x = \eta, \quad \partial \phi / \partial y = \theta.\tag{119.2}\]
+We may also note that the Euler--Tricomi equation can be obtained directly from equation (119.1) by changing to the independent variables $\theta, \eta$ by Legendre's transformation, with $\Phi = -\phi + x\eta + y\theta$, or
+\[\phi = -\Phi + \eta \partial \Phi / \partial \eta + \theta \partial \Phi / \partial \theta.\tag{119.3}\]
+Taking the origin in the $xy$-plane at the point on the transition or \emph{sonic line} whose neighbourhood we are investigating, we expand $\phi$ in powers of $x$ and $y$. In the general case, the first term of an expansion which satisfies equation (119.1) is
+\[\phi = xy/a.\tag{119.4}\]
+Here $\theta = x/a$, $\eta = y/a$, so that
+\[\Phi = a\theta\eta.\tag{119.5}\]
+It is clear from the degree of homogeneity of this function that it corresponds to one of the functions $\Phi_{5/6}$; this is the second term of the expression (118.7), in which the hypergeometric function with $k = 5/6$ reduces to 1 simply: $\eta \theta F(-\frac{1}{2}, 0; \frac{4}{3}; 4\eta^3/9\theta^2) = \eta\theta$.
+
+If we wish to find the equation of the sonic line in the physical plane, the first term of the expansion does not suffice. The next term is of degree 1, i.e.~it corresponds to one of the functions $\Phi_1$, namely the first term in the expression (118.7), which reduces to a polynomial for $k = 1$:
+\[\theta^2 F(-1, -\frac{1}{2}; \frac{2}{3}; 4\eta^3/9\theta^2) = \theta^2 + \frac{1}{3}\eta^3.\]
+
+% Source PDF 462
+\origpage{453}%
+Thus the first two terms of the expansion of $\Phi$ are
+\[\Phi = a\eta\theta + b(\theta^2 + \frac{1}{3}\eta^3).\tag{119.6}\]
+Hence
+\[\left. \begin{aligned} x &= a\theta + b\eta^2, \\ y &= a\eta + 2b\theta. \end{aligned} \right\}\tag{119.7}\]
+The sonic line ($\eta = 0$) is the straight line $y = 2bx/a$.
+
+To find the equation of the characteristics in the physical plane we need only the first term of the expansion. Substituting $\theta = x/a$, $\eta = y/a$ in the equation of the hodograph characteristics $\theta = \pm \frac{2}{3}\eta^{3/2}$, we obtain $x = \pm \frac{2}{3}y^{3/2}/\sqrt{a}$, i.e.~again two branches of a semi-cubical parabola with a cusp on the sonic line (the thick line in Fig.~120). This property of the characteristics is evident also from the following simple argument. At points on the sonic line, the Mach angle is $\frac{1}{2}\pi$. This means that the tangents to the characteristics of the two families coincide, so that there is a cusp (Fig.~120). The streamlines intersect the sonic line perpendicularly to the characteristics, and do not have singularities there.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig120}
+  \caption{}\label{fig:120}
+\end{figure}
+
+The solution (119.6) is not applicable in the exceptional case where the streamline is perpendicular to the sonic line at the point considered.\fn{This would correspond to the case $a = 0$ in (119.6); the solution then ceases to hold, because the Jacobian $\Delta$ vanishes on the line $\eta = 0$.} Near such a point the flow is evidently symmetrical about the $x$-axis. This case requires special consideration, which has been given by F. I. Frankl' and S. V. Fal'kovich (1945).
+
+The symmetry of the flow means that, when the sign of $y$ is changed, the velocity $v_y$ changes sign and $v_x$ remains unchanged. That is, the potential $\phi$ must be an even function of $y$, and the potential $\Phi$ an even function of $\theta$. The first terms in the expansion of $\phi$ in this case therefore have the form
+\[\phi = \frac{1}{2}ax^2 + \frac{1}{2}a^2xy^2 + \frac{1}{24}a^3y^4;\tag{119.8}\]
+% Source PDF 463
+\origpage{454}%
+the relative order of smallness of $x$ and $y$ is not known \emph{a priori}, so that all three terms may be of the same order. Hence we find the following formulae for the transformation from the physical plane to the hodograph plane:
+\[\left. \begin{aligned} \eta &= ax + \frac{1}{2}a^2y^2, \\ \theta &= a^2xy + \frac{1}{6}a^3y^3. \end{aligned} \right\}\tag{119.9}\]
+Without explicitly solving these equations for $x$ and $y$, we can easily see that the degree of the function $y(\theta, \eta)$ is $\frac{1}{6}$. Hence the corresponding function $\Phi$ has $k = \frac{1}{6} + \frac{1}{2} = \frac{2}{3}$, i.e.~it is a particular case of the general integral $\Phi_{2/3}$.
+
+Eliminating $x$ from equations (119.9), we obtain a cubic equation for the function $y(\theta, \eta)$:
+\[(ay)^3 - 3\eta ay + 3\theta = 0.\tag{119.10}\]
+For $9\theta^2 - 4\eta^3 > 0$, i.e.~throughout the region to the left of the hodograph characteristics which pass through the point $\eta = \theta = 0$ (including the whole of the subsonic region $\eta < 0$; Fig.~121), this equation has only one real root, which must be the function $y(\theta, \eta)$. In the region to the right of the characteristics, all three roots are real, and we must take the one which is the continuation of the real root in the region to the left.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig121}
+  \caption{}\label{fig:121}
+\end{figure}
+
+The characteristics in the physical plane (which pass through the origin) are obtained by substituting the expressions (119.9) in the equation $4\eta^3 = 9\theta^2$. This gives two parabolae:
+\[\left. \begin{aligned} \text{the characteristics 23 and 56: } x &= -\frac{1}{4}ay^2, \\ \text{the characteristics 34 and 45: } x &= \frac{1}{2}ay^2. \end{aligned} \right\}\tag{119.11}\]
+The numbers show which two regions in the physical plane are separated by the characteristic in question. The sonic line ($\eta = 0$ in the hodograph plane) is the parabola $x = -\frac{1}{2}ay^2$ in the physical plane (the thick line in Fig.~121). We may notice the following property of the point where the sonic line intersects the axis of symmetry: four branches of characteristics leave this point, whereas only two leave any other point on the sonic line.
+
+Figure 121 shows by corresponding numbers the regions of the hodograph plane which
+% Source PDF 464
+\origpage{455}%
+correspond to the various regions of the physical plane. This correspondence is not one-to-one;\fn{In accordance with the fact that $\Delta = \infty$ on the characteristic $x = \frac{1}{2}ay^2$ in the physical plane; see the first footnote to \S{}116.} when we go completely round the origin in the physical plane, the region between the two characteristics in the hodograph plane is covered three times, as shown by the dashed line in Fig.~121, which is twice reflected from the characteristics.
+
+Since the function $y(\theta, \eta)$ itself satisfies the Euler--Tricomi equation, it must be obtainable from the general integral $\Phi_{1/6}$. Near the characteristic 23 in the physical plane, it is
+\[y = \frac{1}{a} \left( \frac{3}{2} \theta \right)^{1/3} F \left( -\frac{1}{6}, \frac{1}{3}; \frac{1}{2}; 1 - \frac{4\eta^3}{9\theta^2} \right);\tag{119.12}\]
+the first term in (118.6) has no singularity on this characteristic. Continuing this analytically to the neighbourhood of the characteristic 56 (by a path through the subsonic region 1, i.e.~by means of formulae (118.13)), we obtain the same function there. Near the characteristics 34 and 45, however, $y(\theta, \eta)$ is given by linear combinations of that function and
+\[\theta^{1/3} \sqrt{\left( \frac{4\eta^3}{9\theta^2} - 1 \right) F \left( \frac{1}{3}, \frac{5}{6}; \frac{2}{3}; 1 - \frac{4\eta^3}{9\theta^2} \right)},\tag{119.13}\]
+i.e.~the second term of (118.6). These combinations are obtained by analytical continuation, using formulae (118.11); here it must be borne in mind that the square root in (119.13) changes sign at each reflection from a hodograph characteristic.
+
+Mathematically, these results show that the functions $\Phi_{1/6}$ are linear combinations of the roots of the cubic equation
+\[f^3 - 3\eta f + 3\theta = 0,\tag{119.14}\]
+i.e.~they are algebraic functions.\fn{It is not convenient in practice to use the explicit forms of these functions, which are obtained from (119.14) by Cardan's formula.} As well as $\Phi_{1/6}$, all the $\Phi_k$ with
+\[k = \frac{1}{6} \pm \frac{1}{2}n, \quad n = 0, 1, 2, \dots\tag{119.15}\]
+reduce to algebraic functions; they are obtained from $\Phi_{1/6}$, according to formulae (118.9) and (118.10), by successive differentiation, a remark due to F. I. Frankl' (1947).
+
+The functions $\Phi_k$ with
+\[k = \pm \frac{1}{2}n, \quad k = \frac{1}{3} \pm \frac{1}{2}n,\tag{119.16}\]
+in which the hypergeometric function reduces to a polynomial,\fn{Here it must be recalled that $F(\alpha, \beta; \gamma; z)$ reduces to a polynomial if $\alpha$ (or $\beta$) is such that $\alpha = -n$ or $\gamma = -\alpha = -n$.} also reduce to algebraic functions; e.g.~for $k = \frac{1}{2}n$ we have the first term of the expression (118.6), and for $k = -\frac{1}{2}n$ the second term.
+
+These three families of algebraic functions $\Phi_k$ include, in particular, all the functions which can be potentials $\Phi$ corresponding to flows having no singularity in the physical plane. In such flows, all the terms in the expansion of $\Phi$ near an asymmetric point on the sonic line (the first two terms of which are given by formula (119.6)) must have either $k = \frac{5}{6} + \frac{1}{2}n$ or $k = 1 + \frac{1}{2}n$. The expansion of $\Phi$ near a symmetric point, however, which begins with a term with $k = \frac{2}{3}$, can also contain functions with $k = \frac{2}{3} + \frac{1}{2}n$.
+
+% Source PDF 465
+\origpage{456}%
+\section{Flow at the velocity of sound}
+
+The simplified form of Chaplygin's equation (i.e.~the Euler--Tricomi equation) must, in principle, be used to investigate the basic qualitative properties of steady two-dimensional flow past bodies, resulting from the existence of transonic regions. These include, in the first place, problems concerning the formation of shock waves. In the transonic region, the shock wave is weak, and this is the reason why the Euler--Tricomi equation is applicable under these conditions. We have seen in \S{}86 and 114 that in a weak shock the changes in the entropy and vorticity are higher-order small quantities; in the first approximation, therefore, we can assume isentropic potential flow behind the discontinuity also.
+
+We shall discuss here a problem of theoretical importance, that of the nature of steady two-dimensional flow past a body when the velocity of the incident stream is exactly equal to the velocity of sound. We shall see, in particular, that a shock wave must extend from the surface of the body to infinity. From this we can draw the important conclusion that the shock wave must first appear for a Mach number $M_\infty$ which is certainly less than unity.
+
+For, let us consider two-dimensional flow past a body (``wing'') with infinite span and arbitrary (not necessarily symmetrical) cross-section. Here we are interested in the flow pattern at distances from the body which are large compared with its dimension. For convenience we shall first describe the results in a qualitative manner, and afterwards give a quantitative calculation.
+
+In Fig.~122, $AB$ and $A'B'$ are sonic lines, so that the subsonic region lies to the left of them (upstream); the arrow shows the direction of the main stream, which we shall take as the $x$-axis, with the origin anywhere near the body. At a certain distance from the sonic line we have shock waves leaving the body ($EF$ and $E'F'$ in Fig.~122). It is found that the characteristics leaving the body (between the sonic line and the shock wave) can be divided into two groups. The characteristics in the first group meet the sonic line and end there (that is to say, they are reflected from it as characteristics which reach the body; Fig.~122 shows one such characteristic). The characteristics in the second group end at the shock wave. The two groups are separated by \emph{limiting characteristics}, the only ones which go to infinity and meet neither the sonic line nor the shock wave ($CD$ and $C'D'$ in Fig.~122). Since disturbances (caused, for instance, by a change in the shape of the body) which are
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig122}
+  \caption{}\label{fig:122}
+\end{figure}
+
+% Source PDF 466
+\origpage{457}%
+propagated from the body along characteristics of the first group reach the boundary of the subsonic region, it is clear that the part of the supersonic region which lies between the sonic line and the limiting characteristic affects the subsonic region, but the flow to the right of the limiting characteristics has no effect on the flow to the left: the flow to the left is not affected by a disturbance of the flow to the right (such as a change in the profile to the right of $C$ or $C'$). The flow behind the shock wave has, as we know, no effect on the flow in front of it. Thus the whole flow can be divided into three parts (to the left of $DCC'D'$, between $DCC'D'$ and $FEE'F'$, and to the right of $FEE'F'$), such that the flow in the second part has no effect on that in the first, and the flow in the third part has no effect on that in the second.
+
+We shall now give a quantitative account (and verification) of the flow pattern just described.
+
+The origin in the hodograph plane ($\theta = \eta = 0$) corresponds to an infinitely distant region of the physical plane, and the hodograph characteristics leaving the origin correspond to the limiting characteristics $CD$ and $C'D'$. Figure 123 shows the neighbourhood of the origin, the letters corresponding to those in Fig.~122. The shock wave corresponds not to one line but to two lines in the hodograph plane (corresponding to the gas flow on the two sides of the discontinuity); the regions between these lines (shaded in Fig.~123) do not correspond to any part of the physical plane.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig123}
+  \caption{}\label{fig:123}
+\end{figure}
+
+We must ascertain, first of all, which of the general integrals $\Phi_k$ corresponds to this case. If $\Phi(\theta, \eta)$ is of degree $k$, then the functions $x = \partial\Phi/\partial\eta$ and $y = \partial\Phi/\partial\theta$ are homogeneous and of degree $k - \frac{1}{2}$ and $k - \frac{1}{2}$ respectively. As $\theta$ and $\eta$ tend to zero we must, in general, reach infinity in the physical plane ($x$ and $y$ tend to infinity). It is evident that, for this to be so, we must have $k < \frac{1}{2}$. The limiting characteristics in the physical plane, however, need not lie entirely at infinity, i.e.~$y = \pm \infty$ need not hold everywhere on the curve $9\theta^2 = 4\eta^3$. In that case (for $2k + \frac{1}{6} < \frac{5}{2}$), the second term in the brackets in (118.6) must be zero. Thus the function $\Phi(\theta, \eta)$ must be given by the first term of (118.6):
+\[\Phi = A\theta^{2k}F\left(-k, -k + \frac{1}{2}; -2k + \frac{5}{2}; 1 - \frac{4\eta^3}{9\theta^2}\right).\tag{120.1}\]
+The function $y(\theta, \eta)$ (which also satisfies the Euler--Tricomi equation) has the same form, but with $k - \frac{1}{2}$ instead of $k$.
+
+% Source PDF 467
+\origpage{458}%
+If the expression (120.1) is valid near (e.g.) the upper characteristic ($\theta = +\frac{2}{3}\eta^{3/2}$), however, it will not be valid near the lower characteristic also ($\theta = -\frac{2}{3}\eta^{3/2}$) for an arbitrary $k < \frac{1}{3}$. We must therefore require also that the form (120.1) of the function $\Phi(\theta, \eta)$ is maintained on going round the origin in the hodograph plane from one characteristic to the other through the half-plane $\eta < 0$ (the path $A'B'$ in Fig.~119). This path corresponds to a passage in the physical plane from distant points on one of the limiting characteristics to distant points on the other, along a path which passes through the subsonic region and therefore nowhere intersects the shock wave, at which the flow is discontinuous. The transformation of the hypergeometric function in (120.1) in going along such a path is given by the first formula (118.13), and we must require that the coefficient of $F_2$ in this formula be zero. This condition is fulfilled (for $k < \frac{1}{3}$) when $k = \frac{1}{6} - \frac{1}{2}n$ ($n = 0, 1, 2, \dots$). Of these values, only one can be taken, namely
+\[k = -\frac{1}{3};\tag{120.2}\]
+it can be shown that all values of $k$ with $n > 1$ give a mapping of the hodograph plane into the physical plane which is not one-to-one (in going once round the former we go more than once round the latter), and so the physical flow is many-valued, which is of course impossible. The value $k = \frac{1}{6}$, on the other hand, gives a solution in which we do not go to infinity in every direction in the physical plane when $\theta$ and $\eta$ tend to zero; such a solution is, evidently, likewise physically impossible.
+
+For $k = -\frac{1}{3}$ the coefficient of $F_1$ on the right-hand side of formula (118.13) is unity, i.e.~the function $\Phi$ is unchanged when we go from one characteristic to the other. This means that $\Phi$ is an even function of $\theta$, and the coordinate $y = \partial\Phi/\partial\theta$ is therefore an odd function. Physically, this means that, in the first approximation here considered, the flow pattern at large distances from the body is symmetrical about the plane $y = 0$, whatever the shape of the body, and in particular whether there is a lift force or not.
+
+Thus we have determined the nature of the singularity of $\Phi(\eta, \theta)$ at the point $\eta = \theta = 0$. From this we can at once deduce the form of the sonic line, the limiting characteristics and the shock wave at great distances from the body. Each of these lines must correspond to a definite value of the ratio $\theta^2/\eta^3$ and, since $\Phi$ has the form $\theta^{-2/3}f(\eta^3/\theta^2)$, we find from formulae (118.4) that $x \propto \theta^{-4/3}$, $y \propto \theta^{-5/3}$. Hence these lines are given by equations having the form
+\[x = \text{constant} \times y^{4/5},\tag{120.3}\]
+with various values of the constant. Along these lines, $\theta$ and $\eta$ decrease according to
+\[\theta = \text{constant} \times y^{-3/5}, \quad \eta = \text{constant} \times y^{-2/5}.\tag{120.4}\]
+These results are due to F. I. Frankl' (1947) and K. G. Guderley (1948).\fn{Similar results can be obtained for axially symmetrical flow (with $M_\infty = 1$).
+In cylindrical polar coordinates $x, r$, the form of the sonic surface, the limiting characteristic and the shock wave, and the velocity variations, are given (far from the body) by $x = \text{constant} \times r^{4/7}$, $v_x \propto r^{-6/7}$, $v_r \propto r^{-9/7}$. See K. G. Guderley, \emph{The Theory of Transonic Flow}, Oxford 1962; S. V. Fal'kovich and I. A. Chernov, \emph{Journal of Applied Mathematics and Mechanics} 28, 342, 1965.}
+
+In what follows we shall, for definiteness, write the formulae with the signs appropriate to the upper half-plane ($y > 0$).
+
+We shall show how the coefficients in these formulae may be calculated. The value $k = -\frac{1}{3}$ is one of those for which the $\Phi_k$ reduce to algebraic functions (see \S{}119). The particular
+% Source PDF 468
+\origpage{459}%
+integral which determines $\Phi$ in the present case can be written as $\Phi = \frac{1}{2}a_1 \partial f / \partial \theta$, where $a_1$ is an arbitrary positive constant, and $f$ is that root of the cubic equation
+\[f^3 - 3\eta f + 3\theta = 0\tag{120.5}\]
+which is the one real root for $9\theta^2 - 4\eta^3 > 0$. Hence
+\[\Phi = \frac{1}{2}a_1 \partial f / \partial \theta = -a_1/2(f^2 - \eta),\tag{120.6}\]
+and we have for the coordinates
+\[\left. \begin{aligned} x &= \partial \Phi / \partial \eta = \frac{1}{2}a_1(f^2 + \eta)/(f^2 - \eta)^3, \\ y &= \partial \Phi / \partial \theta = -a_1 f / (f^2 - \eta)^3. \end{aligned} \right\}\tag{120.7}\]
+These formulae can be put in a convenient parametric form by using as a parameter $s = f^2/(f^2 - \eta)$. Then
+\[\left. \begin{aligned} x/y^{4/5} &= a_1^{1/5}(2s-1)/2s^{2/5}, \\ \eta y^{2/5} &= a_1^{2/5}s^{1/5}(s-1), \\ \theta y^{3/5} &= \frac{1}{3}a_1^{3/5}s^{4/5}(3-2s), \end{aligned} \right\}\tag{120.8}\]
+which give, in parametric form, $\eta$ and $\theta$ as functions of the coordinates. The parameter $s$ takes positive values from zero upwards ($s = 0$ corresponding to $x = -\infty$, i.e.~to the stream incident from infinity). In particular, the value $s = \frac{1}{2}$ corresponds to $x = 0$, i.e.~it gives the velocity distribution for large $y$ in a plane perpendicular to the $x$-axis and passing near the body. The value $s = 1$ corresponds to the sonic line ($\eta = 0$), and $s = \frac{4}{3}$, as is easily seen, to the limiting characteristic. The value of the constant $a_1$ depends on the actual shape of the body, and can be determined only from an exact solution of the problem in all space.
+
+Formulae (120.8) relate only to the region in front of the shock wave. The necessity for the shock to appear can be seen as follows. A simple calculation from formula (118.5) gives for the Jacobian $\Delta$ the expression $a_1^2(4f^2 - \eta)/(f^2 - \eta)^3$. It is easy to see that $\Delta > 0$ (and does not vanish) on the characteristics and everywhere to the left of them, corresponding to the region upstream of the limiting characteristics in the physical plane. To the right of the characteristics, however, $\Delta$ becomes zero, and so a shock wave must appear in this region.
+
+The boundary conditions at the shock wave which must be satisfied by the solution of the Euler--Tricomi equation are as follows. Let $\theta_1, \eta_1$ and $\theta_2, \eta_2$ be the values of $\theta$ and $\eta$ on the two sides of the discontinuity. First of all, they must correspond to the same curve in the physical plane, i.e.
+\[x(\theta_1, \eta_1) = x(\theta_2, \eta_2), \quad y(\theta_1, \eta_1) = y(\theta_2, \eta_2).\tag{120.9}\]
+Next, the condition that the velocity component tangential to the discontinuity be continuous (i.e.~that the derivative of the potential $\phi$ along the discontinuity be continuous) is equivalent to the condition that the potential itself be continuous:
+\[\phi(\theta_1, \eta_1) = \phi(\theta_2, \eta_2);\tag{120.10}\]
+the potential $\phi$ is determined from the function $\Phi$ by (119.3). Finally, another condition can be obtained from the limiting form of the equation (92.6) of the shock polar, which
+% Source PDF 469
+\origpage{460}%
+gives a relation between the velocity components on the two sides of the discontinuity. Replacing the angle $\chi$ in (92.6) by $\theta_2 - \theta_1$, and introducing $\eta_1, \eta_2$ in place of $v_1, v_2$, we obtain the relation
+\[2(\theta_2 - \theta_1)^2 = (\eta_2 - \eta_1)^2(\eta_2 + \eta_1).\tag{120.11}\]
+In the present case, the solution of the Euler-Tricomi equation behind the shock wave (the region between $OF$ and $OF'$ in the hodograph plane, Fig.~123) has the same form (120.5), (120.6), but of course with a different constant coefficient (which we call $-a_2$) in place of $a_1$. The four simultaneous equations (120.9)--(120.11) determine the ratio $a_2/a_1$ and relate the quantities $\eta_1, \theta_1, \eta_2, \theta_2$. The solution of these equations is fairly complicated; it gives the following results. The shock wave corresponds to the value $s = \frac{1}{6}(5\sqrt{3} + 8) = 2.78$ of the parameter $s$ in formulae (120.8), which give the form of the shock and the velocity distribution on the forward side of the discontinuity. In the region behind (downstream of) the shock, the coefficient $-a_2$ is negative, and $f^2/(f^2 - \eta)$ takes negative values. Using as the parameter the positive quantity $s = f^2/(\eta - f^2)$, we have instead of (120.8) the formulae
+\[\left. \begin{aligned} x/y^{4/5} &= a_2^{1/5}(2s+1)/2s^{2/5}, & \eta y^{2/5} &= a_2^{2/5}s^{1/5}(s+1), \\ \theta y^{3/5} &= -\frac{1}{3}a_2^{3/5}s^{4/5}(2s+3), \end{aligned} \right\}\tag{120.12}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig124}
+  \caption{}\label{fig:124}
+\end{figure}
+
+% Source PDF 470
+\origpage{461}%
+where
+\[a_2/a_1 = (9\sqrt{3+1})/(9\sqrt{3-1}) = 1.14,\]
+and $s$ takes values from $\frac{1}{8}(5\sqrt{3-8}) = 0.11$ on the shock wave to zero at an infinite distance downstream.
+
+Figure 124 shows graphs of $\eta y^{2/5}$ and $\theta y^{3/5}$ as functions of $xy^{-4/5}$, calculated from formulae (120.8) and (120.12) (the constant $a_1$ being arbitrarily taken as unity).
+
+\section{The reflection of a weak discontinuity from the sonic line}
+
+Let us consider by means of the Euler--Tricomi equation the reflection of a weak discontinuity from the sonic line.
+
+We shall assume that the weak discontinuity incident on the sonic line (reaching the point of intersection) is of the ordinary type, formed (say) by flow past an acute angle, i.e.~the first spatial derivatives of the velocity are discontinuous in it. It is reflected from the sonic line as another discontinuity, the nature of which, however, is unknown a priori and must be determined by investigating the flow near the point of intersection. We take this point as the origin in the $xy$-plane, and the $x$-axis in the direction of the gas velocity there, so that it corresponds to the origin in the hodograph plane also.
+
+Weak discontinuities coincide with characteristics, as we know. Let the characteristic $Oa$ in the hodograph plane (Fig.~125a) correspond to the incident discontinuity. Since the coordinates $x, y$ are continuous at the discontinuity, the first derivatives $\Phi_\eta, \Phi_\theta$ must be continuous also. The second derivatives of $\Phi$, on the other hand, can be expressed in terms of the first spatial derivatives of the velocity, and therefore must be discontinuous. Denoting the discontinuities of quantities by placing them in brackets, we therefore have
+\[\text{on } Oa \quad [\Phi_\eta] = [\Phi_\theta] = 0; \quad [\Phi_{\theta\theta}], \quad [\Phi_{\theta\eta}], \quad [\Phi_{\eta\eta}] \neq 0.\tag{121.1}\]
+The functions $\Phi$ themselves in the regions 1 and 2 on each side of the characteristic $Oa$ must not have singularities on the characteristic. Such a solution can be constructed from the second term in (118.6) with $k = 11/12$, which is proportional to the square of the difference $1 - 4\eta^3/9\theta^2$ (the other independent solution $\Phi_{11/12}$ has a singularity on the characteristic; see below). The first derivatives of this function vanish on the characteristic, and the second derivatives are finite. Furthermore, $\Phi$ can include those particular solutions of the Euler--Tricomi equation which do not give singularities of the flow in the physical plane. The solution of this kind which is of the lowest degree in $\theta$ and $\eta$ is $\eta\theta$ (\S{}119). Thus we seek $\Phi$ near the characteristic $Oa$ and on either side of it in the forms:
+\[\left. \begin{aligned} \Phi_{a1} &= -A\eta\theta - B\xi^2\theta^{11/6}F\left(\frac{1}{12}, \frac{1}{12}; 3; \xi\right), \\ \Phi_{a2} &= -A\eta\theta - C\xi^2\theta^{11/6}F\left(\frac{1}{12}, \frac{1}{12}; 3; \xi\right), \end{aligned} \right\}\tag{121.2}\]
+where the suffixes $a1$ and $a2$ denote regions 1 and 2 near the characteristic and on each side of it; $A, B, C$ are constants, and $\xi \equiv 1 - 4\eta^3/9\theta^2$; on the characteristics, $\xi = 0$.
+
+We shall see that there are two cases, depending on the sign of the product $AB$, the weak discontinuity being reflected as either a logarithmic weak discontinuity or a weak shock wave.
+
+REFLECTION AS A WEAK DISCONTINUITY
+
+Let us take the first case (L. D. Landau and E. M. Lifshitz 1954). A second characteristic in the hodograph plane ($Ob$ in Fig.~125a) corresponds to the weak discontinuity reflected
+% Source PDF 471
+\origpage{462}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig125}
+  \caption{}\label{fig:125}
+\end{figure}
+
+from the sonic line. The form of the function $\Phi$ near this characteristic is obtained by analytical continuation of the functions (121.2), using (118.11)--(118.13). For $k = 11/12$, however, the function $F_1$ is meaningless, and therefore we cannot use these formulae directly. Instead, we must first put $k = (11/12) + \varepsilon$, and then let $\varepsilon$ tend to zero. Logarithmic terms then appear, in accordance with the general theory of hypergeometric functions.
+
+The calculation with (118.13) gives the following expression for the function $\Phi$ in region 3 near the characteristic $Ob$ (we retain terms up to the second order in $\xi$):
+\[\Phi_{b3} = -A\theta\eta + (B/\pi)(-\theta)^{11/6}\{\xi^2 \log|\xi| + c_0 + c_1\xi + c_2\xi^2\},\tag{121.3}\]
+where $c_0, c_1, c_2$ are numerical constants.\fn{Their values are $c_0 = -2^9.3^4/385 = -108$, $c_1 = 288/7 = 41.1$, $c_2 = 4.86$.}
+
+A similar transformation (using formula (118.11)) of the function $\Phi_{a2}$ from the neighbourhood of the characteristic $Oa$ to that of $Ob$ gives an expression for $\Phi_{b2}$ similar to (121.3), with $\frac{1}{2}C$ in place of $B$. The coordinates $x$ and $y$ of points on the characteristic in the physical plane are calculated as the derivatives (118.4) for $\xi = 0$. Starting from (121.3), we find
+\[\left. \begin{aligned} x &= -A\theta - (12^{1/3}Bc_1/\pi)(-\theta)^{7/6}, \\ y &= -A(-\frac{3}{2}\theta)^{2/3} - (B/\pi)(\frac{11}{6}c_0 + 2c_1)(-\theta)^{5/6}, \end{aligned} \right\}\tag{121.4}\]
+and differentiation of $\Phi_{b2}$ gives the same with $\frac{1}{2}C$ instead of $B$. The condition that the coordinates $x$ and $y$ be continuous at the characteristic $Ob$ therefore gives
+\[C = 2B.\tag{121.5}\]
+Next, for this type of reflection to occur, there must be no limiting lines in the hodograph plane (and therefore no non-physical regions in that plane), i.e.~the Jacobian $\Delta$ must not vanish anywhere. Near the characteristic $Oa$, $\Delta$ can be calculated from the
+% Source PDF 472
+\origpage{463}%
+functions (121.2), and is seen to be positive; the leading term in $\Delta$ is $\cong A^2$. Near the characteristic $Ob$, a calculation using (121.3) gives
+\[\Delta \cong A - 16(3/2)^{1/6} AB\eta^{1/4} \log |\xi|.\tag{121.6}\]
+As we approach the characteristic, the logarithm tends to $-\infty$, and the second term is the leading one. The condition $\Delta > 0$ therefore gives $AB > 0$, i.e.~$A$ and $B$ must have the same sign.
+
+Finally, to determine the form of the sonic line, we need an expression for $\Phi$ near the axis $\eta = 0$. An expression valid near the upper half is obtained by simply transforming the hypergeometric function in $\Phi$ (121.2) into hypergeometric functions of argument $1 - \xi = 4\eta^3/9\theta^2$, which vanishes for $\eta = 0$.\fn{The transformation is given, for example, in QM, Mathematical Appendices, formula (e.7).} On retaining only terms of the lowest degrees in $\eta$, we obtain
+\[\Phi_d = -A\eta\theta - \frac{2\Gamma(1/3)}{\Gamma(23/12)\Gamma(17/12)} B\theta^{11/6} = -A\eta\theta - 6.25B\theta^{11/6}.\tag{121.7}\]
+An analytical continuation into the region near the lower half of the axis gives
+\[\Phi_c = -A\eta\theta - 6.25\sqrt{3B\theta^{11/6}};\tag{121.8}\]
+the calculations are similar to those used in deriving the transformation formulae (118.13).
+
+We can now determine the form of all the lines under consideration. On the characteristics we have, omitting terms of higher order, $x = -A\theta$, $y = -A\eta$. We arbitrarily suppose that the upper characteristic ($\theta > 0$) corresponds to the weak discontinuity reaching the intersection. Since the gas velocity is in the positive $x$-direction, this discontinuity is the one which reaches the intersection if it lies in the half-plane $x < 0$. Hence it follows that the constant $A$, and therefore the constant $B$ also, must be positive. The equation of the line of discontinuity in the physical plane is
+\[-y = (\frac{3}{2})^{2/3} A^{1/3} (-x)^{2/3} = 1.31 A^{1/3} (-x)^{2/3}.\tag{121.9}\]
+The reflected discontinuity, which corresponds to the lower characteristic, is given by the equation\fn{When the first correction terms (the second terms in (121.4)) are taken into account, the equation of the reflected discontinuity is
+\[-y = 1.31 A^{\frac{1}{4}} x^{\frac{1}{2}} - 10.5 BA^{-5/6} x^{5/6}.\tag{121.10a}\]}
+\[-y = 1.31 A^{1/3} x^{2/3}\tag{121.10}\]
+(Fig.~125b, in which the lines and regions are marked in correspondence with those in Fig.~125a).
+
+The equation of the sonic line is obtained from the functions (121.7) and (121.8). Effecting the differentiation with respect to $\eta$ and $\theta$, and then putting $\eta = 0$, we obtain from (121.7) the equation of the part for which $\theta > 0$: $x = -A\theta$, $y = -\frac{1}{6}$. $6.25B\theta^{5/6}$, whence
+\[y = -11.4BA^{-5/6} (-x)^{5/6}.\tag{121.11}\]
+This is the lower part of the sonic line in Fig.~125b. Similarly, we obtain from (121.8) the equation of the upper part of this line:
+\[y = 11.4\sqrt{3BA^{-5/6}x^{5/6}}.\tag{121.12}\]
+Thus both discontinuities and both branches of the sonic line have a common tangent (the
+% Source PDF 473
+\origpage{464}%
+$y$-axis) at the point of intersection $O$. Near this point the two branches of the sonic line are on opposite sides of the $y$-axis.
+
+On the discontinuity which reaches $O$, the spatial derivatives of the velocity are discontinuous; as a characteristic quantity we may consider the discontinuity of the derivative $(\partial\eta/\partial x)_y$. Using the fact that
+\[\left(\frac{\partial\eta}{\partial x}\right)_y = \frac{\partial(\eta, y)}{\partial(x, y)} = \frac{\partial(\eta, y)}{\partial(\eta, \theta)} \Big/ \frac{\partial(x, y)}{\partial(\eta, \theta)} = -\frac{1}{\Delta} \frac{\partial^2 \Phi}{\partial \theta^2}\]
+and formulae (121.2), (121.5), we obtain
+\[[(\partial\eta/\partial x)_y]_1^2 = 8(\frac{3}{2})^{1/6} (B/A^2)\eta^{-1/4} = 8.56BA^{-7/4}(-y)^{-1/4}.\tag{121.13}\]
+Thus this discontinuity increases as $(-y)^{-1/4}$ as we approach the point of intersection.
+
+On the reflected weak discontinuity, the derivatives of the velocity are not discontinuous, but the velocity distribution has a curious logarithmic singularity. Calculating the coordinates $x$ and $y$ as functions of $\eta$, $\theta$ from (121.3) (keeping only the first term in the braces), we can put the dependence of $\eta$ on $x$ for given $y$ near the reflected discontinuity in the parametric form
+\[\left. \begin{aligned} \eta &= \frac{|y|}{A} + \frac{x - x_0}{2\sqrt{(A|y|)}} - \frac{1}{6A}|y|\zeta, \\ x - x_0 &= \frac{1}{3\sqrt{A}}|y|^{3/2}\zeta - 5.7 \frac{B|y|^{7/4}}{\pi A^{7/4}}\zeta \log|\zeta|, \end{aligned} \right\}\tag{121.14}\]
+where $\zeta$ is the parameter and $x_0 = x_0(y)$ is the equation of the discontinuity in the physical plane.
+
+REFLECTION AS A SHOCK WAVE
+
+Let us now consider the other case, that of reflection of a weak discontinuity from the sonic line as a shock wave (L. P. Gor'kov and L. P. Pitaevskii 1962).\fn{The possibility in principle of such reflection was noted by K. G. Guderley (1948).}
+
+This case occurs if $AB < 0$. From (121.6), we see that here there are two limiting lines which are exponentially close to the characteristic $Ob$: the Jacobian $\Delta$ is zero for
+\[|\zeta| \cong \frac{2}{|\theta|} |\theta + \frac{3}{2}\eta^{3/2}| \e^{-\Theta}, \quad \Theta = \frac{A\pi(2/3)^{1/6}}{16|B|\eta^{1/4}}.\tag{121.15}\]
+It is evident from the start that the boundaries of the non-physical region in the hodograph plane ($Ob_2$ and $Ob_3$ in Fig.~126a) will also be exponentially close to the characteristic, and the shock wave is therefore exponentially weak.
+
+Neglecting the exponentially small values of $\zeta$ on $Ob_2$ and $Ob_3$, we find for the coordinates $x$ and $y$ on them the same expressions as on either side of the characteristic $Ob$ in the previous case. The continuity condition for the coordinates at the shock wave therefore always gives the previous relation (121.5). Accordingly, we have the same expression (121.13) for the change in the velocity derivative at the incident discontinuity. Again assuming that the latter corresponds to the upper characteristic $Oa$ in the hodograph plane, we have as before $A > 0$, so that now $B < 0$. It is seen from (121.13), therefore, that the physical criterion for the two cases of weak-discontinuity reflection is the sign of the change in the velocity derivative at the incident discontinuity.
+
+% Source PDF 474
+\origpage{465}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig126}
+  \caption{}\label{fig:126}
+\end{figure}
+
+The equations (121.9) and (121.10) for the incident weak discontinuity and reflected shock wave lines remain the same, if exponentially small corrections are neglected. However, since the sign of $B$ is different, the configuration of these lines in the physical plane is changed, as shown in Fig.~126b.
+
+To determine the strength of the shock wave, i.e.~the changes $\delta\theta$ and $\delta\eta$ there, we have to use the complete boundary conditions to be satisfied at the shock by the solution of the Euler--Tricomi equation. These have already been formulated as (120.9)--(120.11). The last of these, the equation of the shock polar, becomes $(\delta\theta)^2 = \eta(\delta\eta)^2$, where $\delta\theta = \theta_{b2} - \theta_{b3}$, $\delta\eta = \eta_{b2} - \eta_{b3}$ are exponentially small discontinuities at the shock; the suffixes $b2$ and $b3$ relate to the lines $Ob_2$ and $Ob_3$ in the hodograph plane, that is, to the front and back of the shock in the physical plane respectively. Hence
+\[\delta\theta = \sqrt{\eta\delta\eta};\tag{121.16}\]
+% Source PDF 475
+\origpage{466}%
+the choice of the sign of the square root is determined by the fact that, when the gas velocity decreases on passing through the shock, the streamlines must approach the surface of discontinuity.
+
+In accordance with (121.15), we seek the equations of $Ob_2$ and $Ob_3$ in the hodograph plane as
+\[\theta + \frac{2}{3}\eta^{3/2} = a_{b2} |\theta| \e^{-\Theta}, \quad \theta + \frac{2}{3}\eta^{3/2} = -a_{b3} |\theta| \e^{-\Theta},\]
+where $a_{b2}$ and $a_{b3}$ are positive. According to (121.16), $\delta(\theta + \frac{2}{3}\eta^{3/2}) = \delta\theta + \sqrt{\eta} \dd \eta = 2\delta\theta$. The required discontinuities $\delta\theta$ and $\delta\eta$ are therefore
+\[\left. \begin{aligned} \delta\theta &= a(x/A)\e^{-\Theta}, & \delta\eta &= a(\frac{2}{3})^{1/3}(x/A)^{2/3}\e^{-\Theta}, \\ \Theta &= \frac{A\pi(2/3)^{1/3}}{16|B|} \left(\frac{A}{x}\right)^{1/6} = 0.17A^{7/6}/|B|x^{1/6}, \end{aligned} \right\}\tag{121.17}\]
+where $a = \frac{1}{2}(a_{b2} + a_{b3})$; the variables $\eta$ and $\theta$ are expressed in terms of the coordinates in the physical plane by $x \cong -A\theta$, $y = -A\eta$. The determination of $a$ has to take into account also all the remaining boundary conditions, with terms both linear and quadratic in the exponentially small quantity $\e^{-\Theta}$. We shall not give these quite lengthy calculations, but simply the result: $a_{b2} = a_{b3} = a = 5.2$.

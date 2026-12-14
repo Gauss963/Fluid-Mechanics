@@ -1,0 +1,57 @@
+<div data-bbox="121 68 156 85" data-label="Page-Header">
+<p>§76</p>
+</div>
+<div data-bbox="389 68 601 86" data-label="Page-Header">
+<p><i>The reciprocity principle</i></p>
+</div>
+<div data-bbox="834 68 875 85" data-label="Page-Header">
+<p>293</p>
+</div>
+<div data-bbox="118 94 875 161" data-label="Text">
+<p>We integrate this equation over the volume between an infinitely distant closed surface <math>C</math> and two small spheres <math>C_A</math> and <math>C_B</math> which enclose the points <math>A</math> and <math>B</math> respectively. The volume integral can be transformed into three surface integrals, and the integral over <math>C</math> is zero, since the sound field vanishes at infinity. Thus we obtain</p>
+</div>
+<div data-bbox="309 176 875 227" data-label="Equation-Block">
+<math display="block">\oint_{C_A + C_B} \left( p'_B \frac{\mathbf{grad} p'_A}{\rho} - p'_A \frac{\mathbf{grad} p'_B}{\rho} \right) \cdot d\mathbf{f} = 0. \quad (76.3)</math>
+</div>
+<div data-bbox="118 233 877 332" data-label="Text">
+<p>Inside the small sphere <math>C_A</math>, the pressure <math>p'_A</math> in the wave from a source at <math>A</math> falls off rapidly with the distance from <math>A</math>, and the gradient <math>\mathbf{grad} p'_A</math> is therefore large. The pressure <math>p'_B</math> due to a source at <math>B</math> is a slowly varying function of the coordinates in the region near the point <math>A</math>, which is at a considerable distance from <math>B</math>, so that the gradient <math>\mathbf{grad} p'_B</math> is relatively small. When the radius of the sphere <math>C_A</math> is sufficiently small, therefore, we can neglect the integral</p>
+</div>
+<div data-bbox="400 338 587 376" data-label="Equation-Block">
+<math display="block">\oint (p'_A/\rho) \mathbf{grad} p'_B \cdot d\mathbf{f}</math>
+</div>
+<div data-bbox="118 383 366 401" data-label="Text">
+<p>over <math>C_A</math> in comparison with</p>
+</div>
+<div data-bbox="398 407 587 444" data-label="Equation-Block">
+<math display="block">\oint (p'_B/\rho) \mathbf{grad} p'_A \cdot d\mathbf{f},</math>
+</div>
+<div data-bbox="118 451 875 502" data-label="Text">
+<p>and in the latter the almost constant quantity <math>p'_B</math> can be taken outside the integral and replaced by its value at the point <math>A</math>. Similar arguments hold for the integrals over the sphere <math>C_B</math>, and as a result we obtain from (76.3) the relation</p>
+</div>
+<div data-bbox="299 514 687 565" data-label="Equation-Block">
+<math display="block">p'_B(A) \oint_{C_A} \frac{\mathbf{grad} p'_A}{\rho} \cdot d\mathbf{f} = p'_A(B) \oint_{C_B} \frac{\mathbf{grad} p'_B}{\rho} \cdot d\mathbf{f}.</math>
+</div>
+<div data-bbox="118 568 750 587" data-label="Text">
+<p>But <math>(1/\rho) \mathbf{grad} p' = -\partial \mathbf{v}/\partial t</math>, and this equation can therefore be rewritten</p>
+</div>
+<div data-bbox="333 601 652 652" data-label="Equation-Block">
+<math display="block">p'_B(A) \frac{\partial}{\partial t} \oint_{C_A} \mathbf{v}_A \cdot d\mathbf{f} = p'_A(B) \frac{\partial}{\partial t} \oint_{C_B} \mathbf{v}_B \cdot d\mathbf{f}.</math>
+</div>
+<div data-bbox="118 656 228 674" data-label="Text">
+<p>The integral</p>
+</div>
+<div data-bbox="455 681 534 719" data-label="Equation-Block">
+<math display="block">\oint \mathbf{v}_A \cdot d\mathbf{f}</math>
+</div>
+<div data-bbox="118 725 875 775" data-label="Text">
+<p>over <math>C_A</math> is the volume of fluid flowing per unit time through the surface of the sphere <math>C_A</math>, i.e. it is the rate of change of the volume of the pulsating source of sound. Since the sources at <math>A</math> and <math>B</math> are identical, it is clear that</p>
+</div>
+<div data-bbox="406 784 590 834" data-label="Equation-Block">
+<math display="block">\oint_{C_A} \mathbf{v}_A \cdot d\mathbf{f} = \oint_{C_B} \mathbf{v}_B \cdot d\mathbf{f},</math>
+</div>
+<div data-bbox="118 838 273 855" data-label="Text">
+<p>and consequently</p>
+</div>
+<div data-bbox="425 861 875 880" data-label="Equation-Block">
+<math display="block">p'_A(B) = p'_B(A). \quad (76.4)</math>
+</div>

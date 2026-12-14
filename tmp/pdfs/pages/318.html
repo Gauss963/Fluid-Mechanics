@@ -1,0 +1,51 @@
+<div data-bbox="118 67 151 84" data-label="Page-Header">
+<p>§81</p>
+</div>
+<div data-bbox="422 67 564 84" data-label="Page-Header">
+<p>Second viscosity</p>
+</div>
+<div data-bbox="832 67 872 83" data-label="Page-Header">
+<p>309</p>
+</div>
+<div data-bbox="118 92 874 142" data-label="Text">
+<p>the relaxation time of these processes is long, a considerable dissipation of energy occurs when the fluid is compressed or expanded, and, since this dissipation must be determined by the second viscosity, we reach the conclusion that <math>\zeta</math> is large.†</p>
+</div>
+<div data-bbox="118 142 874 240" data-label="Text">
+<p>The intensity of the dissipative processes, and therefore the value of <math>\zeta</math>, depend of course on the relation between the rate of compression or expansion and the relaxation time. If, for example, we have compression or expansion due to a sound wave, the second viscosity will depend on the frequency of the wave. Thus the second viscosity is not just a constant characteristic of the material concerned, but depends on the frequency of the motion in which it appears. The dependence of <math>\zeta</math> on the frequency is called its <i>dispersion</i>.</p>
+</div>
+<div data-bbox="118 239 874 322" data-label="Text">
+<p>The following general method of discussing all these phenomena is due to L. I. Mandel'shtam and M. A. Leontovich (1937). Let <math>\zeta</math> be some physical quantity characterizing the state of a body, and <math>\xi_0</math> its value in the equilibrium state; <math>\xi_0</math> is a function of density and temperature. For instance, in fluid mixtures <math>\zeta</math> may be the concentration of one component, and then <math>\xi_0</math> is the concentration in chemical equilibrium.</p>
+</div>
+<div data-bbox="118 320 874 388" data-label="Text">
+<p>If the body is not in equilibrium, <math>\zeta</math> will vary with time, tending to the value <math>\xi_0</math>. In states close to equilibrium the difference <math>\zeta - \xi_0</math> is small, and we can expand the rate of change <math>\dot{\xi}</math> of <math>\zeta</math> in a series of powers of this difference. The zero-order term is absent, since <math>\dot{\zeta}</math> must be zero in the equilibrium state, i.e. when <math>\zeta = \xi_0</math>. Hence, as far as the first-order term, we have</p>
+</div>
+<div data-bbox="420 391 874 410" data-label="Equation-Block">
+<math display="block">\dot{\zeta} = -(\zeta - \xi_0)/\tau. \quad (81.1)</math>
+</div>
+<div data-bbox="118 417 874 484" data-label="Text">
+<p>The proportionality coefficient must be negative, since otherwise <math>\zeta</math> would not tend to a finite limit. The positive constant <math>\tau</math> is of the dimensions of time, and may be regarded as the relaxation time for the process in question; the greater is <math>\tau</math>, the more slowly the approach to equilibrium takes place.</p>
+</div>
+<div data-bbox="118 482 874 615" data-label="Text">
+<p>In what follows we shall consider processes in which the fluid is subjected to a periodic adiabatic compression and expansion, so that the variable part of the density (and of the other thermodynamic quantities) depends on the time through a factor <math>e^{-i\omega\tau}</math>; we are considering a sound wave in the fluid. Together with the density and other quantities, the position of equilibrium also varies, so that <math>\xi_0</math> can be written as <math>\xi_0 = \xi_{00} + \xi_{0'}</math>, where <math>\xi_{00}</math> is the constant value of <math>\xi_0</math> corresponding to the mean density, and <math>\xi_{0'}</math> is a periodic part, proportional to <math>e^{-i\omega\tau}</math>. Writing the true value <math>\zeta</math> in the form <math>\zeta = \xi_{00} + \zeta'</math>, we conclude from equation (81.1) that <math>\zeta'</math> also is a periodic function of time, related to <math>\xi_{0'}</math> by</p>
+</div>
+<div data-bbox="416 621 874 640" data-label="Equation-Block">
+<math display="block">\zeta' = \zeta_{0'} / (1 - i\omega\tau). \quad (81.2)</math>
+</div>
+<div data-bbox="118 646 874 713" data-label="Text">
+<p>Let us calculate the derivative of the pressure with respect to the density for the process in question. The pressure must now be regarded as a function of the density and of the value of <math>\zeta</math> in the state concerned, and also of the entropy, which we suppose constant and, for brevity, omit. Then</p>
+</div>
+<div data-bbox="344 720 645 738" data-label="Equation-Block">
+<math display="block">\partial p / \partial \rho = (\partial p / \partial \rho)_\xi + (\partial p / \partial \zeta)_\rho \partial \zeta / \partial \rho.</math>
+</div>
+<div data-bbox="118 744 508 761" data-label="Text">
+<p>In accordance with (81.2), we substitute here</p>
+</div>
+<div data-bbox="321 767 667 803" data-label="Equation-Block">
+<math display="block">\frac{\partial \zeta}{\partial \rho} = \frac{\partial \zeta'}{\partial \rho} = \frac{1}{1 - i\omega\tau} \frac{\partial \zeta_{0'}}{\partial \rho} = \frac{1}{1 - i\omega\tau} \frac{\partial \xi_0}{\partial \rho},</math>
+</div>
+<div data-bbox="118 824 874 852" data-label="Footnote">
+<p>† A slow process which results in a large <math>\zeta</math> is often the transfer of energy from translatory degrees of freedom of a molecule to vibrational (intramolecular) degrees of freedom.</p>
+</div>
+<div data-bbox="118 850 874 877" data-label="Footnote">
+<p>‡ The change in the entropy (in states close to equilibrium) is of the second order of smallness. Hence, to the first order of accuracy, we can speak of an adiabatic process.</p>
+</div>

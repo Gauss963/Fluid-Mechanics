@@ -1,0 +1,67 @@
+<div data-bbox="127 69 153 84" data-label="Page-Header">54</div>
+<div data-bbox="437 69 563 84" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="840 69 879 85" data-label="Page-Header">§17</div>
+<div data-bbox="127 96 243 109" data-label="Text">
+<p>The discharge is</p>
+</div>
+<div data-bbox="436 106 565 135" data-label="Equation-Block">
+<math display="block">Q = \frac{\pi \Delta p}{4vl} \frac{a^3 b^3}{a^2 + b^2}.</math>
+</div>
+<div data-bbox="144 147 880 162" data-label="Text">
+<p><b>PROBLEM 3.</b> The same as Problem 1, but for a pipe whose cross-section is an equilateral triangle with side <math>a</math>.</p>
+</div>
+<div data-bbox="144 168 744 182" data-label="Text">
+<p><b>SOLUTION.</b> The solution of equation (17.7) which vanishes on the bounding triangle is</p>
+</div>
+<div data-bbox="423 187 577 217" data-label="Equation-Block">
+<math display="block">v = \frac{\Delta p}{l} \frac{2}{\sqrt{3a\eta}} h_1 h_2 h_3,</math>
+</div>
+<div data-bbox="127 223 880 272" data-label="Text">
+<p>where <math>h_1, h_2, h_3</math> are the lengths of the perpendiculars from a given point in the triangle to its three sides. For each of the expressions <math>\Delta h_1, \Delta h_2, \Delta h_3</math> (where <math>\Delta = \partial^2/\partial z^2 + \partial^2/\partial y^2</math>) is zero; this is seen at once from the fact that each of the perpendiculars <math>h_1, h_2, h_3</math> may be taken as the axis of <math>y</math> or <math>z</math>, and the result of applying the Laplacian to a coordinate is zero. We therefore have</p>
+</div>
+<div data-bbox="237 277 766 293" data-label="Equation-Block">
+<math display="block">\Delta(h_1 h_2 h_3) = 2(h_1 \text{grad } h_2 \cdot \text{grad } h_3 \cdot h_2 \text{grad } h_3 \cdot \text{grad } h_1 + h_3 \text{grad } h_1 \cdot \text{grad } h_2)</math>
+</div>
+<div data-bbox="125 297 880 335" data-label="Text">
+<p>But <math>\text{grad } h_1 = \mathbf{n}_1</math>, <math>\text{grad } h_2 = \mathbf{n}_2</math>, <math>\text{grad } h_3 = \mathbf{n}_3</math>, where <math>\mathbf{n}_1, \mathbf{n}_2, \mathbf{n}_3</math> are unit vectors along the perpendiculars <math>h_1, h_2, h_3</math>. Any two of <math>\mathbf{n}_1, \mathbf{n}_2, \mathbf{n}_3</math> are at an angle <math>2\pi/3</math>, so that <math>\text{grad } h_1 \cdot \text{grad } h_2 = \mathbf{n}_1 \cdot \mathbf{n}_2 = \cos(2\pi/3) = -\frac{1}{2}</math>, and so on. We thus obtain the relation</p>
+</div>
+<div data-bbox="354 340 646 356" data-label="Equation-Block">
+<math display="block">\Delta(h_1 h_2 h_3) = -(h_1 + h_2 + h_3) = -\frac{1}{2}\sqrt{3}a,</math>
+</div>
+<div data-bbox="125 360 540 374" data-label="Text">
+<p>and we see that equation (17.7) is satisfied. The discharge is</p>
+</div>
+<div data-bbox="444 379 554 408" data-label="Equation-Block">
+<math display="block">Q = \frac{\sqrt{3}a^4 \Delta p}{320vl}.</math>
+</div>
+<div data-bbox="127 420 879 446" data-label="Text">
+<p><b>PROBLEM 4.</b> A cylinder with radius <math>R_1</math> moves parallel to its axis with velocity <math>u</math> inside a coaxial cylinder with radius <math>R_2</math>. Determine the motion of a fluid occupying the space between the cylinders.</p>
+</div>
+<div data-bbox="125 451 879 478" data-label="Text">
+<p><b>SOLUTION.</b> We take cylindrical polar coordinates, with the <math>z</math>-axis along the axis of the cylinders. The velocity is everywhere along the <math>z</math>-axis and depends only on <math>r</math> (as does the pressure): <math>v_z = v(r)</math>. We obtain for <math>v</math> the equation</p>
+</div>
+<div data-bbox="418 482 578 512" data-label="Equation-Block">
+<math display="block">\Delta v = \frac{1}{r} \frac{d}{dr} \left( r \frac{dv}{dr} \right) = 0;</math>
+</div>
+<div data-bbox="124 518 878 544" data-label="Text">
+<p>the term <math>(v \cdot \text{grad } v) = v \partial v / \partial z</math> vanishes identically. Using the boundary conditions <math>v = u</math> for <math>r = R_1</math> and <math>v = 0</math> for <math>r = R_2</math>, we find</p>
+</div>
+<div data-bbox="432 545 566 574" data-label="Equation-Block">
+<math display="block">v = u \frac{\log(r/R_2)}{\log(R_1/R_2)}.</math>
+</div>
+<div data-bbox="125 579 639 594" data-label="Text">
+<p>The frictional force per unit length of either cylinder is <math>2\pi\eta u / \log(R_2/R_1)</math>.</p>
+</div>
+<div data-bbox="124 603 880 630" data-label="Text">
+<p><b>PROBLEM 5.</b> A layer of fluid with thickness <math>h</math> is bounded above by a free surface and below by a fixed plane inclined at an angle <math>\alpha</math> to the horizontal. Determine the flow due to gravity.</p>
+</div>
+<div data-bbox="125 636 879 663" data-label="Text">
+<p><b>SOLUTION.</b> We take the fixed plane as the <math>xy</math>-plane, with the <math>x</math>-axis in the direction of flow (Fig. 6). We seek a solution depending only on <math>z</math>. The Navier-Stokes equations with <math>v_x = v(z)</math> in a gravitational field are</p>
+</div>
+<div data-bbox="345 667 651 695" data-label="Equation-Block">
+<math display="block">\eta \frac{d^2 v}{dz^2} + \rho g \sin \alpha = 0, \quad \frac{dp}{dz} + \rho g \cos \alpha = 0.</math>
+</div>
+<div data-bbox="400 751 591 850" data-label="Image"><img/></div>
+<div data-bbox="473 862 523 876" data-label="Caption">
+<p>FIG. 6</p>
+</div>

@@ -1,0 +1,70 @@
+<div data-bbox="126 67 161 82" data-label="Page-Header">488</div>
+<div data-bbox="365 67 633 83" data-label="Page-Header">Fluid Dynamics of Combustion</div>
+<div data-bbox="827 67 876 83" data-label="Page-Header">§128</div>
+<div data-bbox="452 94 549 107" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="126 118 877 144" data-label="Text">
+<p><b>PROBLEM 1.</b> Investigate the stability of a plane flame front in slow combustion, with respect to infinitesimal disturbances.</p>
+</div>
+<div data-bbox="126 155 877 206" data-label="Text">
+<p><b>SOLUTION.</b> We take the plane of discontinuity (flame front) as the <math>yz</math>-plane in coordinates where it is at rest, with the unperturbed gas velocity in the positive <math>x</math>-direction. On the flow with constant velocities <math>v_1, v_2</math> (on the two sides of the discontinuity) we superpose a perturbation periodic in the <math>y</math>-direction and in time. From the equations of motion</p>
+</div>
+<div data-bbox="324 211 877 226" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{v}' = 0, \quad \partial \mathbf{v}' / \partial t + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v}' = -(1/\rho) \mathbf{grad} p' \quad (1)</math>
+</div>
+<div data-bbox="126 231 597 246" data-label="Text">
+<p>(<math>\mathbf{v}, \rho</math> being either <math>\mathbf{v}_1, \rho_1</math> or <math>\mathbf{v}_2, \rho_2</math>), we obtain as in §29 the equation</p>
+</div>
+<div data-bbox="466 251 877 265" data-label="Equation-Block">
+<math display="block">\triangle p' = 0. \quad (2)</math>
+</div>
+<div data-bbox="126 270 877 296" data-label="Text">
+<p>On the surface of discontinuity (i.e. for <math>x \cong 0</math>) the following conditions must be satisfied: the equation of continuity of pressure</p>
+</div>
+<div data-bbox="464 302 877 316" data-label="Equation-Block">
+<math display="block">p'_1 = p'_2, \quad (3)</math>
+</div>
+<div data-bbox="126 320 673 335" data-label="Text">
+<p>the condition of continuity of the velocity component tangential to the surface</p>
+</div>
+<div data-bbox="394 339 877 354" data-label="Equation-Block">
+<math display="block">v'_{1y} + v_1 \partial \zeta / \partial y = v'_{2y} + v_2 \partial \zeta / \partial y \quad (4)</math>
+</div>
+<div data-bbox="126 357 877 385" data-label="Text">
+<p>(where <math>\zeta(y, t)</math> is the small displacement of the surface of discontinuity along the <math>x</math>-axis due to the disturbance), and the condition that the gas velocity normal to the surface of discontinuity be unchanged,</p>
+</div>
+<div data-bbox="392 390 877 405" data-label="Equation-Block">
+<math display="block">v'_{1x} - \partial \zeta / \partial t = v'_{2x} - \partial \zeta / \partial t = 0. \quad (5)</math>
+</div>
+<div data-bbox="126 408 762 424" data-label="Text">
+<p>In the region <math>x &lt; 0</math> (the unburnt gas 1), the solution of equations (1) and (2) can be written</p>
+</div>
+<div data-bbox="346 426 877 485" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v'_{1x} &amp;= A e^{iky + kx - i\omega t}, &amp; v'_{1y} &amp;= i A e^{iky + kx - i\omega t}, \\ p'_1 &amp;= A \rho_1 \left( \frac{i\omega}{k} - v_1 \right) e^{iky + kx - i\omega t}. \end{aligned} \right\} \quad (6)</math>
+</div>
+<div data-bbox="123 487 877 589" data-label="Text">
+<p>In the region <math>x &gt; 0</math> (the combustion products, gas 2), besides the solution having the form constant <math>\times e^{iky - kx - i\omega t}</math>, we must take into account another particular solution of equations (1) and (2), in which the dependence on <math>y</math> and <math>t</math> is given by the same factor <math>e^{iky - i\omega t}</math>. This solution is obtained by putting <math>p' = 0</math>; then the right-hand side of Euler's equation is zero, and the resulting homogeneous equation has a solution in which <math>v'_x</math> and <math>v'_y</math> are proportional to <math>e^{iky - i\omega t + i\omega x/v}</math>. The reason why this solution need be taken into consideration only in gas 2, and not in gas 1, is that our ultimate purpose is to determine whether frequencies <math>\omega</math> can exist having positive imaginary parts; for such <math>\omega</math>, however, the factor <math>e^{i\omega x/v}</math> increases without limit with <math>|x|</math> for <math>x &lt; 0</math>, and so such a solution is not possible in region 1. Again choosing appropriate values of the constant coefficients, we seek a solution for <math>x &gt; 0</math> in the form</p>
+</div>
+<div data-bbox="368 590 877 650" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v'_{2x} &amp;= B e^{iky - kx - i\omega t} + C e^{iky - i\omega t + i\omega x/v_2}, \\ v'_{2y} &amp;= -i B e^{iky - kx - i\omega t} - (\omega/kv_2) C e^{iky - i\omega t + i\omega x/v_2}, \\ p'_2 &amp;= -B \rho_2 [v_2 + (i\omega/k)] e^{iky - kx - i\omega t}. \end{aligned} \right\} \quad (7)</math>
+</div>
+<div data-bbox="124 649 212 663" data-label="Text">
+<p>Putting also</p>
+</div>
+<div data-bbox="448 668 877 683" data-label="Equation-Block">
+<math display="block">\zeta = D e^{iky - i\omega t}, \quad (8)</math>
+</div>
+<div data-bbox="123 687 875 726" data-label="Text">
+<p>and substituting these expressions in the conditions (3)–(5), we obtain four homogeneous equations for the coefficients <math>A, B, C, D</math>. † A simple calculation (using the fact that <math>j \equiv \rho_1 v_1 = \rho_2 v_2</math>) gives the following condition for these equations to be compatible:</p>
+</div>
+<div data-bbox="346 730 875 746" data-label="Equation-Block">
+<math display="block">\Omega^2(v_1 + v_2) + 2\Omega k v_1 v_2 + k^2 v_1 v_2 (v_1 - v_2) = 0, \quad (9)</math>
+</div>
+<div data-bbox="123 750 875 787" data-label="Text">
+<p>where <math>\Omega = -i\omega</math>. If <math>v_1 &gt; v_2</math>, this equation has either two negative real roots or two complex conjugate roots with <math>\text{re } \Omega &lt; 0</math>; in this case, the flow is stable. If <math>v_1 &lt; v_2</math> (and accordingly <math>\rho_1 &gt; \rho_2</math>), both roots of (9) are real, and one is positive:</p>
+</div>
+<div data-bbox="373 792 619 822" data-label="Equation-Block">
+<math display="block">\Omega = k v_1 \frac{\mu}{1 + \mu} \left[ \sqrt{1 + \mu - \frac{1}{\mu}} \right] - 1,</math>
+</div>
+<div data-bbox="123 850 875 876" data-label="Footnote">
+<p>† The flow described by (6) is a potential flow; that described by (7) has <math>\text{curl } \mathbf{v}'_2 \neq 0</math>. Thus the movement of the combustion products behind the perturbed front is rotational.</p>
+</div>

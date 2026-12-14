@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(7,0)node[right]{$p$};
+\draw[axisline] (0,0)--(0,5)node[above]{$s$};
+\foreach \h/\a/\x in {4.3/2.6/3.5,3.35/1.9/3.19,2.4/1.13/2.88}{
+\foreach \s in {-1,1}{
+\draw[track,motion=.38] (\x+\s*\a,.66) parabola bend (\x,\h) (\x,\h);
+}}
+\draw[guide] (2.32,.68)--(3.5,4.3);
+\node[above] at (3.5,4.3) {$O$};
+\node at (.79,2.5) {$A$}; \node at (6.16,2.5) {$B$};
+\node at (1.18,4.1) {$v>c$};\node at (5.83,4.1) {$v<c$};
+\end{tikzpicture}

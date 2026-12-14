@@ -1,0 +1,39 @@
+<div data-bbox="125 67 150 83" data-label="Page-Header">16</div>
+<div data-bbox="444 67 550 83" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="848 67 875 84" data-label="Page-Header">§9</div>
+<div data-bbox="125 93 879 175" data-label="Text">
+<p>the general case of flow past bodies of arbitrary form, the actual flow pattern bears almost no relation to the pattern of potential flow, for bodies of certain special (“streamlined”—§46) shapes the flow may differ very little from potential flow; more precisely, it will be potential flow except in a thin layer of fluid at the surface of the body and in a relatively narrow “wake” behind the body.</p>
+</div>
+<div data-bbox="125 175 879 257" data-label="Text">
+<p>Another important case of potential flow occurs for small oscillations of a body immersed in fluid. It is easy to show that, if the amplitude <math>a</math> of the oscillations is small compared with the linear dimension <math>l</math> of the body (<math>a \ll l</math>), the flow past the body will be potential flow. To show this, we estimate the order of magnitude of the various terms in Euler’s equation</p>
+</div>
+<div data-bbox="369 256 630 273" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = - \mathbf{grad} w.</math>
+</div>
+<div data-bbox="125 280 879 478" data-label="Text">
+<p>The velocity <math>\mathbf{v}</math> changes markedly (by an amount of the same order as the velocity <math>\mathbf{u}</math> of the oscillating body) over a distance of the order of the dimension <math>l</math> of the body. Hence the derivatives of <math>\mathbf{v}</math> with respect to the coordinates are of the order of <math>u/l</math>. The order of magnitude of <math>\mathbf{v}</math> itself (at fairly small distances from the body) is determined by the magnitude of <math>\mathbf{u}</math>. Thus we have <math>(\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} \sim u^2/l</math>. The derivative <math>\partial \mathbf{v} / \partial t</math> is of the order of <math>\omega u</math>, where <math>\omega</math> is the frequency of the oscillations. Since <math>\omega \sim u/a</math>, we have <math>\partial \mathbf{v} / \partial t = u^2/a</math>. It now follows from the inequality <math>a \ll l</math> that the term <math>(\mathbf{v} \cdot \mathbf{grad}) \mathbf{v}</math> is small compared with <math>\partial \mathbf{v} / \partial t</math> and can be neglected, so that the equation of motion of the fluid becomes <math>\partial \mathbf{v} / \partial t = - \mathbf{grad} w</math>. Taking the curl of both sides, we obtain <math>\partial(\mathbf{curl} \mathbf{v}) / \partial t = 0</math>, whence <math>\mathbf{curl} \mathbf{v} = \text{constant}</math>. In oscillatory motion, however, the time average of the velocity is zero, and therefore <math>\mathbf{curl} \mathbf{v} = \text{constant}</math> implies that <math>\mathbf{curl} \mathbf{v} = 0</math>. Thus the motion of a fluid executing small oscillations is potential flow to a first approximation.</p>
+</div>
+<div data-bbox="125 478 879 576" data-label="Text">
+<p>We shall now obtain some general properties of potential flow. We first recall that the derivation of the law of conservation of circulation, and therefore all its consequences, were based on the assumption that the flow is isentropic. If the flow is not isentropic, the law does not hold, and therefore, even if we have potential flow at some instant, the vorticity will in general be non-zero at subsequent instants. Thus only isentropic flow can in fact be potential flow.</p>
+</div>
+<div data-bbox="145 576 792 593" data-label="Text">
+<p>In potential flow, the velocity circulation along any closed contour is zero:</p>
+</div>
+<div data-bbox="387 599 879 637" data-label="Equation-Block">
+<math display="block">\oint \mathbf{v} \cdot d\mathbf{l} = \int \mathbf{curl} \mathbf{v} \cdot d\mathbf{f} = 0. \quad (9.1)</math>
+</div>
+<div data-bbox="125 644 879 693" data-label="Text">
+<p>It follows from this that, in particular, closed streamlines cannot exist in potential flow.† For, since the direction of a streamline is at every point the direction of the velocity, the circulation along such a line can never be zero.</p>
+</div>
+<div data-bbox="125 692 876 742" data-label="Text">
+<p>In rotational flow the velocity circulation is not in general zero. In this case there may be closed streamlines, but it must be emphasized that the presence of closed streamlines is not a necessary property of rotational flow.</p>
+</div>
+<div data-bbox="125 742 878 791" data-label="Text">
+<p>Like any vector field having zero curl, the velocity in potential flow can be expressed as the gradient of some scalar. This scalar is called the <i>velocity potential</i>; we shall denote it by <math>\phi</math>:</p>
+</div>
+<div data-bbox="448 790 879 807" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \mathbf{grad} \phi. \quad (9.2)</math>
+</div>
+<div data-bbox="125 838 879 877" data-label="Footnote">
+<p>† This result, like (9.1), may not be valid for motion in a multiply-connected region of space. In potential flow in such a region, the velocity circulation may be non-zero if the closed contour round which it is taken cannot be contracted to a point without crossing the boundaries of the region.</p>
+</div>

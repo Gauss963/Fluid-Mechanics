@@ -1,0 +1,50 @@
+<div data-bbox="117 68 152 85" data-label="Page-Header">§75</div>
+<div data-bbox="357 68 627 85" data-label="Page-Header">Sound excitation by turbulence</div>
+<div data-bbox="832 68 873 84" data-label="Page-Header">289</div>
+<div data-bbox="391 94 593 203" data-label="Image"><img/></div>
+<div data-bbox="464 210 523 224" data-label="Caption">FIG. 49</div>
+<div data-bbox="135 238 707 253" data-label="Text">
+<p><b>PROBLEM 11.</b> The same as Problem 10, but for a fluid bounded by a free surface.</p>
+</div>
+<div data-bbox="117 261 876 290" data-label="Text">
+<p><b>SOLUTION.</b> At the free surface the condition <math>p' = -\rho\phi = 0</math> must hold; in a monochromatic wave this is equivalent to <math>\phi = 0</math>. The corresponding solution of the wave equation is</p>
+</div>
+<div data-bbox="410 292 578 323" data-label="Equation-Block">
+<math display="block">\phi = \left( \frac{e^{ikr}}{r} - \frac{e^{ikr'}}{r'} \right) e^{-i\omega t}.</math>
+</div>
+<div data-bbox="117 327 876 357" data-label="Text">
+<p>At large distances from the source, the intensity is given by a factor <math>\sin^2(kl \cos \theta)</math>. The required ratio of intensities is <math>1 - (1/2kl) \sin 2kl</math>.</p>
+</div>
+<div data-bbox="117 360 440 378" data-label="Section-Header">
+<h3>§75. Sound excitation by turbulence</h3>
+</div>
+<div data-bbox="115 386 876 501" data-label="Text">
+<p>Turbulent velocity fluctuations also are a cause of sound excitation in the surrounding fluid. The present section will give the general theory of this effect (M. J. Lighthill 1952). We shall consider the case where the turbulence occupies a finite region <math>V_0</math> surrounded by an infinite volume of fluid at rest. The turbulence itself is treated in terms of incompressible fluid theory, the density changes due to the fluctuations being neglected. This means that the velocity of the turbulent flow is assumed to be much less than that of sound (as was assumed throughout Chapter III).</p>
+</div>
+<div data-bbox="117 500 876 583" data-label="Text">
+<p>We shall begin by deriving the general equation, taking into account not only the motion in the sound waves but also the flow in the turbulent region. The only difference from the derivation in §64 is that the non-linear term <math>(\mathbf{v} \cdot \mathbf{grad})\mathbf{v}</math> must be retained: although <math>v</math> is much less than <math>c</math>, it is much greater than the fluid velocity in the sound wave. We therefore have instead of (64.3)</p>
+</div>
+<div data-bbox="328 585 663 602" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{grad})\mathbf{v} + (1/\rho_0) \mathbf{grad} p' = 0.</math>
+</div>
+<div data-bbox="119 608 607 626" data-label="Text">
+<p>Taking the divergence of this equation and using (64.5),</p>
+</div>
+<div data-bbox="394 633 596 650" data-label="Equation-Block">
+<math display="block">\partial p' / \partial t + \rho_0 c^2 \operatorname{div} \mathbf{v} = 0,</math>
+</div>
+<div data-bbox="117 651 209 666" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="348 669 640 706" data-label="Equation-Block">
+<math display="block">\frac{1}{c^2} \frac{\partial^2 p'}{\partial t^2} - \Delta p' = \rho_0 \frac{\partial}{\partial x_i} \left( v_k \frac{\partial v_i}{\partial x_k} \right).</math>
+</div>
+<div data-bbox="117 713 878 763" data-label="Text">
+<p>The right-hand side of this equation can be transformed by means of the equation of continuity <math>\operatorname{div} \mathbf{v} = 0</math> (the turbulence being regarded as incompressible), and the differentiation with respect to <math>x_k</math> taken outside the brackets. The final result is</p>
+</div>
+<div data-bbox="324 769 876 805" data-label="Equation-Block">
+<math display="block">\frac{1}{c^2} \frac{\partial^2 p'}{\partial t^2} - \Delta p' = \rho \frac{\partial^2 T_{ik}}{\partial x_i \partial x_k}, \quad T_{ik} = v_i v_k, \quad (75.1)</math>
+</div>
+<div data-bbox="117 812 878 879" data-label="Text">
+<p>the suffix in <math>\rho_0</math> being again omitted. Outside the turbulent region, the expression on the right is a second-order small quantity and may be omitted, so that we return to the wave equation of sound propagation. The non-zero right-hand side in the volume <math>V_0</math> acts as a source of sound. In that volume, <math>\mathbf{v}</math> is the velocity of the turbulent flow.</p>
+</div>

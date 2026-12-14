@@ -1,0 +1,66 @@
+<div data-bbox="125 68 160 83" data-label="Page-Header">244</div>
+<div data-bbox="413 67 584 83" data-label="Page-Header">Surface Phenomena</div>
+<div data-bbox="839 67 877 83" data-label="Page-Header">§62</div>
+<div data-bbox="125 95 877 146" data-label="Text">
+<p><b>PROBLEM 4.</b> A thin non-uniformly heated layer of fluid rests under gravity on a horizontal plane solid surface; its temperature is a given function of the coordinate <math>x</math> in the plane, and (because the layer is thin) may be supposed independent of the coordinate <math>z</math> across the layer. The non-uniform heating results in the occurrence of a steady flow, and its thickness <math>\zeta</math> consequently varies in the <math>x</math>-direction. Determine the function <math>\zeta(x)</math>.</p>
+</div>
+<div data-bbox="125 169 877 220" data-label="Text">
+<p><b>SOLUTION.</b> The fluid density <math>\rho</math> and the surface tension <math>\alpha</math> are, together with the temperature, known functions of <math>x</math>. The fluid pressure <math>p = p_0 + \rho g(\zeta - z)</math>, where <math>p_0</math> is the atmospheric pressure (the pressure on the free surface); the variation of pressure due to the curvature of the surface may be neglected. The fluid velocity in the layer may be supposed everywhere parallel to the <math>x</math>-axis. The equation of motion is</p>
+</div>
+<div data-bbox="339 224 876 239" data-label="Equation-Block">
+<math display="block">\eta \partial^2 v / \partial z^2 = \partial p / \partial x = g[d(\rho\zeta)/dx - z d\rho/dx]. \quad (1)</math>
+</div>
+<div data-bbox="125 243 876 271" data-label="Text">
+<p>On the solid surface (<math>z = 0</math>) we have <math>v = 0</math>, while on the free surface (<math>z = \zeta</math>) the boundary condition (61.14) must be fulfilled; in this case it is <math>\eta[dv/dz]_{z=\zeta} = d\alpha/dx</math>. Integrating equation (1) with these conditions, we obtain</p>
+</div>
+<div data-bbox="292 274 876 290" data-label="Equation-Block">
+<math display="block">\eta v = gz(\zeta - \frac{1}{2}z) d(\rho\zeta)/dx - \frac{1}{2}gz(3\zeta^2 - z^2) d\rho/dx - z d\alpha/dx. \quad (2)</math>
+</div>
+<div data-bbox="142 297 792 312" data-label="Text">
+<p>Since the flow is steady, the total mass flux through a cross-section of the layer must be zero:</p>
+</div>
+<div data-bbox="458 316 540 363" data-label="Equation-Block">
+<math display="block">\int_0^\zeta v dz = 0.</math>
+</div>
+<div data-bbox="125 367 294 382" data-label="Text">
+<p>Substituting (2), we find</p>
+</div>
+<div data-bbox="409 387 586 417" data-label="Equation-Block">
+<math display="block">\frac{1}{2}\rho \frac{d\zeta^2}{dx} + \frac{1}{2}\zeta^2 \frac{d\rho}{dx} = \frac{1}{g} \frac{d\alpha}{dx},</math>
+</div>
+<div data-bbox="125 422 531 437" data-label="Text">
+<p>which determines the function <math>\zeta(x)</math>. Integrating, we obtain</p>
+</div>
+<div data-bbox="378 442 876 472" data-label="Equation-Block">
+<math display="block">g\zeta^2 = 3\rho^{-\frac{4}{3}} \left[ \int \rho^{-\frac{1}{2}} d\alpha + \text{constant} \right]. \quad (3)</math>
+</div>
+<div data-bbox="125 477 721 493" data-label="Text">
+<p>If the temperature (and therefore <math>\rho</math> and <math>\alpha</math>) varies only slightly, then (3) can be written</p>
+</div>
+<div data-bbox="387 495 609 512" data-label="Equation-Block">
+<math display="block">\zeta^2 = \zeta_0^2 (\rho_0/\rho)^{\frac{4}{3}} + 3(\alpha - \alpha_0)/\rho g,</math>
+</div>
+<div data-bbox="125 516 559 531" data-label="Text">
+<p>where <math>\zeta_0</math> is the value of <math>\zeta</math> at a point where <math>\rho = \rho_0</math> and <math>\alpha = \alpha_0</math>.</p>
+</div>
+<div data-bbox="125 566 313 583" data-label="Section-Header">
+<h2>§62. Capillary waves</h2>
+</div>
+<div data-bbox="125 591 877 656" data-label="Text">
+<p>Fluid surfaces tend to assume an equilibrium shape, both under the action of the force of gravity and under that of surface-tension forces. In studying waves on the surface of a fluid in §12, we did not take the latter forces into account. We shall see below that capillarity has an important effect on gravity waves with short wavelength.</p>
+</div>
+<div data-bbox="125 656 877 737" data-label="Text">
+<p>As in §12, we suppose the amplitude of the oscillations small compared with the wavelength. For the velocity potential we have as before the equation <math>\Delta\phi = 0</math>. The condition at the surface of the fluid is now different, however: the pressure difference between the two sides of the surface is not zero, as we supposed in §12, but is given by Laplace's formula (61.3).</p>
+</div>
+<div data-bbox="125 737 877 770" data-label="Text">
+<p>We denote by <math>\zeta</math> the <math>z</math> coordinate of a point on the surface. Since <math>\zeta</math> is small, we can use the expression (61.11), and write Laplace's formula as</p>
+</div>
+<div data-bbox="378 776 617 812" data-label="Equation-Block">
+<math display="block">p - p_0 = -\alpha \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right).</math>
+</div>
+<div data-bbox="125 820 876 853" data-label="Text">
+<p>Here <math>p</math> is the pressure in the fluid near the surface, and <math>p_0</math> is the constant external pressure. For <math>p</math> we substitute, according to (12.2),</p>
+</div>
+<div data-bbox="404 860 591 877" data-label="Equation-Block">
+<math display="block">p = -\rho g\zeta - \rho \partial\phi / \partial t,</math>
+</div>

@@ -1,0 +1,54 @@
+<div data-bbox="125 67 160 82" data-label="Page-Header">300</div>
+<div data-bbox="470 67 527 82" data-label="Page-Header">Sound</div>
+<div data-bbox="839 67 877 83" data-label="Page-Header">§79</div>
+<div data-bbox="125 92 876 120" data-label="Text">
+<p>of the sphere, <math>\dot{V} = -4\pi R \chi \beta T'_0 e^{-i\omega t} = -4\pi R \chi (\gamma - 1) v/c</math>, where <math>\beta</math> is the coefficient of thermal expansion of the gas and <math>\gamma = c_p/c_v</math>; we have used also formulae (64.13) and (79.2).</p>
+</div>
+<div data-bbox="142 118 703 132" data-label="Text">
+<p>Taking account of both effects, we obtain the differential scattering cross-section</p>
+</div>
+<div data-bbox="361 136 635 150" data-label="Equation-Block">
+<math display="block">d\sigma = (\omega R/c^2)^2 [\chi(\gamma - 1) - \frac{3}{2} v \cos \theta]^2 d\omega.</math>
+</div>
+<div data-bbox="125 156 300 169" data-label="Text">
+<p>The total cross-section is</p>
+</div>
+<div data-bbox="376 174 620 189" data-label="Equation-Block">
+<math display="block">\sigma = 4\pi (\omega R/c^2)^2 [\chi^2(\gamma - 1)^2 + \frac{3}{4} v^2].</math>
+</div>
+<div data-bbox="125 194 876 232" data-label="Text">
+<p>These formulae are valid only if the Stokes frictional force is small compared with the inertia force, i.e. <math>\eta R \ll M\omega</math>, where <math>M = 4\pi R^3 \rho_0/3</math> is the mass of the sphere; otherwise, the movement of the sphere by viscous forces becomes important.</p>
+</div>
+<div data-bbox="142 243 840 257" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the mean force on a solid sphere which scatters a plane sound wave (<math>\lambda \gg R</math>).</p>
+</div>
+<div data-bbox="125 268 876 354" data-label="Text">
+<p><b>SOLUTION.</b> The momentum transmitted per unit time from the incident wave to the sphere, i.e. the required force, is the difference between the momentum in the incident wave and the total momentum flux in the scattered wave. From the incident wave an energy flux <math>\sigma c \bar{E}_0</math> is scattered, where <math>E_0</math> is the energy density in the incident wave; the corresponding momentum flux is obtained by dividing by <math>c</math>, and is therefore <math>\sigma \bar{E}_0</math>. In the scattered wave, the momentum flux into the solid angle element <math>d\omega</math> is <math>\bar{E}_{\text{sc}} r^2 d\omega = \bar{E}_0 d\sigma</math>; projecting this on the direction of propagation of the incident wave (which is obviously the direction of the required force), and integrating over all angles, we obtain</p>
+</div>
+<div data-bbox="450 359 546 389" data-label="Equation-Block">
+<math display="block">\bar{E}_0 \int \cos \theta d\sigma.</math>
+</div>
+<div data-bbox="125 395 344 409" data-label="Text">
+<p>Thus the force on the sphere is</p>
+</div>
+<div data-bbox="416 414 579 443" data-label="Equation-Block">
+<math display="block">F = \bar{E}_0 \int (1 - \cos \theta) d\sigma.</math>
+</div>
+<div data-bbox="125 448 606 464" data-label="Text">
+<p>Substituting for <math>d\sigma</math> from Problem 1, we obtain <math>F = 11\pi\omega^4 R^6 \bar{E}_0/9c^4</math>.</p>
+</div>
+<div data-bbox="127 495 353 511" data-label="Section-Header">
+<h3>§79. Absorption of sound</h3>
+</div>
+<div data-bbox="125 519 877 732" data-label="Text">
+<p>The existence of viscosity and thermal conductivity results in the dissipation of energy in sound waves, and the sound is consequently <i>absorbed</i>, i.e. its intensity progressively diminishes. To calculate the rate of energy dissipation <math>\dot{E}_{\text{mech}}</math>, we use the following general arguments. The mechanical energy is just the maximum amount of work that can be done in passing from a given non-equilibrium state to one of thermodynamic equilibrium. As we know from thermodynamics, the maximum work is obtained when the transition is reversible (i.e. without change of entropy), and is then <math>E_{\text{mech}} = E_0 - E(S)</math>, where <math>E_0</math> is the given initial value of the energy, and <math>E(S)</math> is the energy in the equilibrium state with the same entropy <math>S</math> as the system had initially. Differentiating with respect to time, we obtain <math>\dot{E}_{\text{mech}} = -\dot{E}(S) = -(\partial E/\partial S)\dot{S}</math>. The derivative of the energy with respect to the entropy is the temperature. Hence <math>\partial E/\partial S</math> is the temperature which the system would have if it were in thermodynamic equilibrium (with the given value of the entropy). Denoting this temperature by <math>T_0</math>, we therefore have <math>\dot{E}_{\text{mech}} = -T_0\dot{S}</math>.</p>
+</div>
+<div data-bbox="125 731 877 796" data-label="Text">
+<p>We use for <math>S</math> the expression (49.6), which gives the rate of change of the entropy due to both thermal conduction and viscosity. Since the temperature <math>T</math> varies only slightly through the fluid, and differs little from <math>T_0</math>, it can be taken outside the integral, and <math>T_0</math> can be written as <math>T</math> simply:</p>
+</div>
+<div data-bbox="172 803 837 842" data-label="Equation-Block">
+<math display="block">\dot{E}_{\text{mech}} = -\frac{\kappa}{T} \int (\text{grad } T)^2 dV - \frac{1}{2} \eta \left( \int \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_i}{\partial x_i} \right)^2 dV - \zeta \int (\text{div } v)^2 dV. \right.</math>
+</div>
+<div data-bbox="820 857 876 873" data-label="Equation-Block">
+<math display="block">(79.1)</math>
+</div>

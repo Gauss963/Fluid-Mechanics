@@ -1,0 +1,42 @@
+<div data-bbox="122 68 157 85" data-label="Page-Header">
+<p>§48</p>
+</div>
+<div data-bbox="401 67 593 84" data-label="Page-Header">
+<p><i>The lift of a thin wing</i></p>
+</div>
+<div data-bbox="838 67 876 83" data-label="Page-Header">
+<p>191</p>
+</div>
+<div data-bbox="120 93 876 143" data-label="Text">
+<p>Here we have used the boundary values (48.4) of the imaginary part of <math>w'_-</math> on the segment <math>(0, a)</math>, and the fact that, by the symmetry conditions (48.3), the real part of <math>w'_-</math> is continuous across this segment.</p>
+</div>
+<div data-bbox="119 143 876 258" data-label="Text">
+<p>To find the function <math>w'_+</math>, we have to apply Cauchy's formula, not to this function itself, but to the product <math>w'_+(z)g(z)</math>, where <math>g(z) = \sqrt{[z/(z-a)]}</math>, and the square root is taken with the plus sign for <math>z = x &gt; a</math>. On the segment <math>(0, a)</math> of the real axis, the function <math>g(z)</math> is purely imaginary and discontinuous: <math>g(x+i0) = -g(x-i0) = -i\sqrt{[x/(a-x)]}</math>. It is clear from these properties of the function <math>g(z)</math> that the imaginary part of the product <math>gw'_+</math> is discontinuous across the segment <math>(0, a)</math>, while the real part is continuous, as with the function <math>w'_-</math>. Hence we have, exactly as in the derivation of formula (48.5),</p>
+</div>
+<div data-bbox="294 267 694 320" data-label="Equation-Block">
+<math display="block">w'_+(z)g(z) = -\frac{U}{2\pi} \int_0^a \frac{\zeta_1'(\xi) + \zeta_2'(\xi)}{\xi - z} g(\xi + i0) d\xi.</math>
+</div>
+<div data-bbox="118 328 874 362" data-label="Text">
+<p>Collecting the above expressions, we have the following formula for the velocity distribution in flow past a thin wing:</p>
+</div>
+<div data-bbox="190 370 874 424" data-label="Equation-Block">
+<math display="block">\frac{dw}{dz} = -\frac{U}{2\pi i} \sqrt{\frac{z-a}{z}} \int_0^a \frac{\zeta_1'(\xi) + \zeta_2'(\xi)}{\xi - z} \sqrt{\frac{\xi}{a-\xi}} d\xi - \frac{U}{2\pi} \int_0^a \frac{\zeta_2'(\xi) - \zeta_1'(\xi)}{\xi - z} d\xi. \quad (48.6)</math>
+</div>
+<div data-bbox="117 433 874 548" data-label="Text">
+<p>Near the rounded leading edge (i.e. for <math>z \rightarrow 0</math>), this expression in general becomes infinite, the approximation used above being invalid in this region. Near the pointed trailing edge (i.e. for <math>z \rightarrow a</math>), the first term in (48.6) is finite, but the second term becomes infinite, though only logarithmically.† This logarithmic singularity is due to the approximation used, and is removed by a more exact treatment; there is no power-law divergence at the trailing edge, in accordance with the Chaplygin condition. The fulfilment of this condition is achieved by an appropriate choice of the function <math>g(z)</math> used above.</p>
+</div>
+<div data-bbox="117 548 874 630" data-label="Text">
+<p>Formula (48.6) immediately enables us to determine the velocity circulation <math>\Gamma</math> round the wing profile. According to the general rule (see §10), <math>\Gamma</math> is given by the residue of the function <math>w'(z)</math> at its simple pole <math>z = 0</math>. The required residue is easily found as the coefficient of <math>1/z</math> in an expansion of <math>w'(z)</math> in powers of <math>1/z</math> about the point at infinity: <math>dw/dz = \Gamma/2\pi iz + \dots</math>, and <math>\Gamma</math> is given by the simple formula</p>
+</div>
+<div data-bbox="364 639 874 691" data-label="Equation-Block">
+<math display="block">\Gamma = U \int_0^a (\zeta_1' + \zeta_2') \sqrt{\frac{\xi}{a-\xi}} d\xi. \quad (48.7)</math>
+</div>
+<div data-bbox="116 699 874 750" data-label="Text">
+<p>We may point out that only the sum of the functions <math>\zeta_1</math> and <math>\zeta_2</math> appears here. The lift force is unchanged if the thin wing is replaced by a bent plate whose shape is given by the function <math>\frac{1}{2}(\zeta_1 + \zeta_2)</math>.</p>
+</div>
+<div data-bbox="116 750 874 799" data-label="Text">
+<p>For example, for a wing in the form of a thin plate with infinite length, inclined at a small angle of attack <math>\alpha</math>, we have <math>\zeta_1 = \zeta_2 = \alpha(a-x)</math>, and formula (48.7) gives <math>\Gamma = -\pi\alpha aU</math>. The lift coefficient for such a wing is <math>C_y = -\rho U \Gamma / \frac{1}{2} \rho U^2 a = 2\pi\alpha</math>.</p>
+</div>
+<div data-bbox="117 852 874 879" data-label="Footnote">
+<p>† This divergence disappears if <math>\zeta_1</math> and <math>\zeta_2</math> vanish as <math>(a-x)^k</math>, <math>k &gt; 1</math>, near the trailing edge, i.e. if the point at the trailing edge is a cusp.</p>
+</div>

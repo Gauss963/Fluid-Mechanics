@@ -1,0 +1,63 @@
+<div data-bbox="121 69 158 85" data-label="Page-Header">§20</div>
+<div data-bbox="344 69 644 85" data-label="Page-Header">Flow with small Reynolds numbers</div>
+<div data-bbox="845 69 875 84" data-label="Page-Header">61</div>
+<div data-bbox="139 95 588 111" data-label="Text">
+<p>Substituting the expressions (20.10) in the formulae</p>
+</div>
+<div data-bbox="305 117 683 154" data-label="Equation-Block">
+<math display="block">\sigma'_{rr} = 2\eta \frac{\partial v_r}{\partial r}, \quad \sigma'_{r\theta} = \eta \left( \frac{1}{r} \frac{\partial v_r}{\partial \theta} + \frac{\partial v_\theta}{\partial r} - \frac{v_\theta}{r} \right)</math>
+</div>
+<div data-bbox="119 163 583 179" data-label="Text">
+<p>(see (15.20)), we find that at the surface of the sphere</p>
+</div>
+<div data-bbox="339 187 648 203" data-label="Equation-Block">
+<math display="block">\sigma'_{rr} = 0, \quad \sigma'_{r\theta} = -(3\eta/2R)u \sin \theta,</math>
+</div>
+<div data-bbox="119 211 876 260" data-label="Text">
+<p>while the pressure (20.12) is <math>p = p_0 - (3\eta/2R)u \cos \theta</math>. Hence the integral (20.13) reduces to <math>F = (3\eta u/2R) \oint df</math>. In this way we finally arrive at <i>Stokes' formula</i> for the drag on a sphere moving slowly in a fluid:†</p>
+</div>
+<div data-bbox="438 261 876 276" data-label="Equation-Block">
+<math display="block">F = 6\pi\eta Ru. \quad (20.14)</math>
+</div>
+<div data-bbox="119 285 876 367" data-label="Text">
+<p>The drag is proportional to the velocity and linear size of the body. This could have been foreseen from dimensional arguments: the fluid density <math>\rho</math> does not appear in the approximate equations (20.1), (20.2), and so the force <math>F</math> which they give must be expressed only in terms of <math>\eta</math>, <math>u</math> and <math>R</math>; from these, only one combination with the dimensions of force can be formed, namely the product <math>\eta Ru</math>.</p>
+</div>
+<div data-bbox="119 367 876 416" data-label="Text">
+<p>A similar dependence occurs for slowly moving bodies with other shapes. The direction of the drag on a body of arbitrary shape is not the same as that of the velocity; the general form of the dependence of <math>F</math> on <math>u</math> can be written</p>
+</div>
+<div data-bbox="440 424 876 440" data-label="Equation-Block">
+<math display="block">F_i = \eta a_{ik} u_k, \quad (20.15)</math>
+</div>
+<div data-bbox="119 448 876 514" data-label="Text">
+<p>where <math>a_{ik}</math> is a tensor of rank two, independent of the velocity. It is important to note that this tensor is symmetrical, a result which holds in the linear approximation with respect to the velocity, and is a particular case of a general law valid for slow motion accompanied by dissipative processes (see <i>SP1</i>, §121).</p>
+</div>
+<div data-bbox="121 522 403 537" data-label="Section-Header">
+<h4>REFINEMENT OF STOKES' FORMULA</h4>
+</div>
+<div data-bbox="119 538 876 652" data-label="Text">
+<p>The above solution of the problem of flow past a sphere is not valid at large distances, even if the Reynolds number is small. To see this, let us estimate the term <math>(\mathbf{v} \cdot \mathbf{grad})\mathbf{v}</math> neglected in (20.1). At large distances, <math>\mathbf{v} \cong \mathbf{u}</math>; the velocity derivatives there are of the order of <math>uR/r^2</math>, as is seen from (20.9). Hence <math>(\mathbf{v} \cdot \mathbf{grad})\mathbf{v} \sim u^2 R/r^2</math>. The terms retained in (20.1) are of the order of <math>\eta Ru/\rho r^3</math>, as can be seen from the same expression (20.9) for the velocity or (20.12) for the pressure. The condition <math>\eta Ru/\rho r^3 \gg u^2 R/r^2</math> is satisfied only for distances such that</p>
+</div>
+<div data-bbox="458 653 876 669" data-label="Equation-Block">
+<math display="block">r \ll v/u. \quad (20.16)</math>
+</div>
+<div data-bbox="119 677 876 709" data-label="Text">
+<p>At greater distances, the terms neglected are not negligible, and the velocity distribution so found is incorrect.</p>
+</div>
+<div data-bbox="119 733 876 760" data-label="Footnote">
+<p>† With a view to later applications, it may be mentioned that calculations with (20.7) and the constants <math>a</math> and <math>b</math> undetermined give</p>
+</div>
+<div data-bbox="451 765 876 779" data-label="Equation-Block">
+<math display="block">F = 8\pi\eta au. \quad (20.14a)</math>
+</div>
+<div data-bbox="119 783 876 822" data-label="Footnote">
+<p>The drag can also be calculated for a slowly moving ellipsoid with any shape. The relevant formulae are given by H. Lamb, <i>Hydrodynamics</i>, 6th ed., §339, Cambridge 1932. Here we shall give the limiting expressions for a plane circular disk with radius <math>R</math> moving perpendicular to its plane:</p>
+</div>
+<div data-bbox="450 826 539 841" data-label="Equation-Block">
+<math display="block">F = 16\eta Ru,</math>
+</div>
+<div data-bbox="119 845 414 860" data-label="Footnote">
+<p>and for a similar disk moving in its plane:</p>
+</div>
+<div data-bbox="442 863 546 878" data-label="Equation-Block">
+<math display="block">F = 32\eta Ru/3.</math>
+</div>

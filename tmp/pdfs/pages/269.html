@@ -1,0 +1,66 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">260</div>
+<div data-bbox="469 67 527 83" data-label="Page-Header">Sound</div>
+<div data-bbox="839 67 877 84" data-label="Page-Header">§67</div>
+<div data-bbox="123 92 877 145" data-label="Text">
+<p>The <i>reflection coefficient</i> <math>R</math> is defined as the ratio of the (time) average energy flux densities in the reflected and incident waves. Since the energy flux density in a plane wave is <math>c\rho v^2</math>, we have <math>R = c_1\rho_1v_1^{-2}/c_1\rho_1v_1^2 = |A_1'|^2/|A_1|^2</math>. A simple calculation gives</p>
+</div>
+<div data-bbox="368 151 877 188" data-label="Equation-Block">
+<math display="block">R = \left( \frac{\rho_2 \tan \theta_2 - \rho_1 \tan \theta_1}{\rho_2 \tan \theta_2 + \rho_1 \tan \theta_1} \right)^2. \quad (66.3)</math>
+</div>
+<div data-bbox="125 197 877 229" data-label="Text">
+<p>The angles <math>\theta_1</math> and <math>\theta_2</math> are related by (66.2); expressing <math>\theta_2</math> in terms of <math>\theta_1</math>, we can put the reflection coefficient in the form</p>
+</div>
+<div data-bbox="300 235 877 274" data-label="Equation-Block">
+<math display="block">R = \left[ \frac{\rho_2 c_2 \cos \theta_1 - \rho_1 \sqrt{(c_1^2 - c_2^2 \sin^2 \theta_1)}}{\rho_2 c_2 \cos \theta_1 + \rho_1 \sqrt{(c_1^2 - c_2^2 \sin^2 \theta_1)}} \right]^2 \quad (66.4)</math>
+</div>
+<div data-bbox="151 280 643 299" data-label="Text">
+<p>For normal incidence (<math>\theta_1 = 0</math>), this formula gives simply</p>
+</div>
+<div data-bbox="401 305 877 342" data-label="Equation-Block">
+<math display="block">R = \left( \frac{\rho_2 c_2 - \rho_1 c_1}{\rho_2 c_2 + \rho_1 c_1} \right)^2. \quad (66.5)</math>
+</div>
+<div data-bbox="125 350 436 367" data-label="Text">
+<p>For an angle of incidence such that</p>
+</div>
+<div data-bbox="384 374 877 411" data-label="Equation-Block">
+<math display="block">\tan^2 \theta_1 = \frac{\rho_2^2 c_2^2 - \rho_1^2 c_1^2}{\rho_1^2 (c_1^2 - c_2^2)} \quad (66.6)</math>
+</div>
+<div data-bbox="125 418 877 452" data-label="Text">
+<p>the reflection coefficient is zero, i.e. the wave is totally refracted. This can happen if <math>c_1 &gt; c_2</math> but <math>\rho_2 c_2 &gt; \rho_1 c_1</math>, or if both inequalities are reversed.</p>
+</div>
+<div data-bbox="455 478 544 492" data-label="Section-Header">
+<h4>PROBLEM</h4>
+</div>
+<div data-bbox="142 503 756 518" data-label="Text">
+<p>Determine the pressure exerted by a sound wave on the boundary separating two fluids.</p>
+</div>
+<div data-bbox="125 527 879 583" data-label="Text">
+<p><b>SOLUTION.</b> The sum of the total energy fluxes in the reflected and refracted waves must equal the incident energy flux. Taking the energy flux per unit area of the surface of separation, we can write this condition in the form <math>c_1 E_1 \cos \theta_1 = c_1 E_1' \cos \theta_1 + c_2 E_2 \cos \theta_2</math>, where <math>E_1</math>, <math>E_1'</math> and <math>E_2</math> are the energy densities in the three waves. Introducing the reflection coefficient <math>R = \overline{E_1'/E_1}</math>, we therefore have</p>
+</div>
+<div data-bbox="410 587 587 616" data-label="Equation-Block">
+<math display="block">\overline{E_2} = \frac{c_1 \cos \theta_1}{c_2 \cos \theta_2} (1 - R) \overline{E_1}.</math>
+</div>
+<div data-bbox="125 622 879 661" data-label="Text">
+<p>The required pressure <math>p</math> is determined as the <math>x</math>-component of the momentum lost per unit time by the sound wave (per unit area of the boundary). Using the expression (65.12) for the momentum flux density tensor in a sound wave, we find</p>
+</div>
+<div data-bbox="359 664 637 681" data-label="Equation-Block">
+<math display="block">p = \overline{E_1 \cos^2 \theta_1 + \overline{E_1' \cos^2 \theta_1 - E_2 \cos^2 \theta_2}}.</math>
+</div>
+<div data-bbox="125 685 558 700" data-label="Text">
+<p>Substituting for <math>\overline{E_2}</math>, introducing <math>R</math> and using (66.2), we obtain</p>
+</div>
+<div data-bbox="324 703 674 719" data-label="Equation-Block">
+<math display="block">p = \overline{E_1 \sin \theta_1 \cos \theta_1} [(1 + R) \cot \theta_1 - (1 - R) \cot \theta_2].</math>
+</div>
+<div data-bbox="125 723 488 738" data-label="Text">
+<p>For normal incidence (<math>\theta_1 = 0</math>), we find, using (66.5),</p>
+</div>
+<div data-bbox="359 742 639 774" data-label="Equation-Block">
+<math display="block">p = 2 \overline{E_1} \left[ \frac{\rho_1^2 c_1^2 + \rho_2^2 c_2^2 - 2 \rho_1 \rho_2 c_1^2}{(\rho_1 c_1 + \rho_2 c_2)^2} \right].</math>
+</div>
+<div data-bbox="125 804 370 820" data-label="Section-Header">
+<h4>§67. Geometrical acoustics</h4>
+</div>
+<div data-bbox="125 827 879 877" data-label="Text">
+<p>A plane wave has the distinctive property that its direction of propagation and its amplitude are the same in all space. An arbitrary sound wave, of course, does not possess this property. However, cases can occur where a sound wave that is not plane may still be</p>
+</div>

@@ -1,0 +1,61 @@
+<div data-bbox="123 67 158 83" data-label="Page-Header">§36</div>
+<div data-bbox="425 67 572 83" data-label="Page-Header">The turbulent jet</div>
+<div data-bbox="838 67 875 83" data-label="Page-Header">151</div>
+<div data-bbox="117 93 875 142" data-label="Text">
+<p>(the value of <math>a</math> remaining constant), the Reynolds number eventually reaches a critical value, after which the flow simultaneously becomes turbulent along the whole length of the jet.†</p>
+</div>
+<div data-bbox="447 169 544 182" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="136 194 676 208" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the mean flow in the jet outside the turbulent region.</p>
+</div>
+<div data-bbox="117 214 875 290" data-label="Text">
+<p><b>SOLUTION.</b> We take spherical polar coordinates <math>r</math>, <math>\theta</math>, <math>\phi</math>, with the polar axis along the axis of the jet, and the origin at its point of emergence. Because the jet is axially symmetrical, the component <math>u_\theta</math> of the mean velocity is zero, while <math>u_\theta</math> and <math>u_r</math> are functions only of <math>r</math> and <math>\theta</math>. The same arguments as were used in the problem of the laminar jet (§23) show that <math>u_\theta</math> and <math>u_r</math> must have the forms <math>u_\theta = f(\theta)/r</math>, <math>u_r = F(\theta)/r</math>. Outside the turbulent region we have potential flow, i.e. <math>\text{curl } \mathbf{u} = 0</math>, so that <math>\partial u_r / \partial \theta - \partial(r u_\theta) / \partial r = 0</math>. But <math>r u_\theta</math> is independent of <math>r</math>, so that <math>\partial u_r / \partial \theta = (1/r) dF/d\theta = 0</math>, whence <math>F = \text{constant} = -b</math>, say, or</p>
+</div>
+<div data-bbox="453 294 875 309" data-label="Equation-Block">
+<math display="block">u_r = -b/r. \quad (1)</math>
+</div>
+<div data-bbox="117 312 352 327" data-label="Text">
+<p>From the equation of continuity,</p>
+</div>
+<div data-bbox="363 331 626 360" data-label="Equation-Block">
+<math display="block">\frac{1}{r^2} \frac{\partial}{\partial r} (r^2 u_r) + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (u_\theta \sin \theta) = 0,</math>
+</div>
+<div data-bbox="117 367 227 381" data-label="Text">
+<p>we then obtain</p>
+</div>
+<div data-bbox="411 388 575 416" data-label="Equation-Block">
+<math display="block">f = \frac{\text{constant} - b \cos \theta}{\sin \theta}.</math>
+</div>
+<div data-bbox="117 422 875 461" data-label="Text">
+<p>The constant of integration must be <math>-b</math> if the velocity is not infinite for <math>\theta = \pi</math> (it does not matter that <math>f</math> is infinite for <math>\theta = 0</math>, since the solution in question refers only to the space outside the turbulent region, whereas <math>\theta = 0</math> lies inside that region). Thus</p>
+</div>
+<div data-bbox="375 466 875 495" data-label="Equation-Block">
+<math display="block">u_\theta = -\frac{b(1 + \cos \theta)}{r \sin \theta} = -\frac{b}{r} \cot \frac{1}{2} \theta. \quad (2)</math>
+</div>
+<div data-bbox="117 501 764 516" data-label="Text">
+<p>The component of the velocity in the direction of the jet (<math>u_x</math>) and its absolute magnitude are</p>
+</div>
+<div data-bbox="372 520 875 550" data-label="Equation-Block">
+<math display="block">u_x = \frac{b}{r} = \frac{b \cos \theta}{x}, \quad u = \frac{b}{r \sin \frac{1}{2} \theta}. \quad (3)</math>
+</div>
+<div data-bbox="117 556 875 608" data-label="Text">
+<p>The constant <math>b</math> can be related to the constant <math>B = \beta Q_0/a</math> in (36.5). Let us consider a segment of the cone formed by the turbulent region, bounded by two infinitely close cross-sections of the cone. The mass of fluid entering this segment per unit time is <math>dQ = -2\pi r \rho \sin \alpha \cdot u_\theta dr = 2\pi b \rho (1 + \cos \alpha) dr</math>, while from formula (36.5) we have <math>dQ = B dx = B \cos \alpha dr</math>. Comparing the two expressions, we obtain</p>
+</div>
+<div data-bbox="423 612 875 642" data-label="Equation-Block">
+<math display="block">b = \frac{B \cos \alpha}{2\pi \rho (1 + \cos \alpha)}. \quad (4)</math>
+</div>
+<div data-bbox="117 646 875 673" data-label="Text">
+<p>At the boundary of the turbulent region, the velocity <math>\mathbf{u}</math> is directed into this region, making an angle <math>\frac{1}{2}(\pi - \alpha)</math> with the positive direction of the <math>x</math>-axis.</p>
+</div>
+<div data-bbox="117 716 875 766" data-label="Footnote">
+<p>† In order to make more detailed calculations for various kinds of turbulent flow, it is customary to employ certain “semi-empirical” theories, based on assumptions concerning the dependence of the turbulent viscosity coefficient on the gradient of the mean velocity. For example, in Prandtl’s theory it is assumed that (for plane flow)</p>
+</div>
+<div data-bbox="431 771 561 786" data-label="Equation-Block">
+<math display="block">v_{\text{turb}} = l^2 |\partial u_x / \partial y|,</math>
+</div>
+<div data-bbox="117 790 875 877" data-label="Footnote">
+<p>where the dependence of <math>l</math> (called the <i>mixing length</i>) on the coordinates is chosen in accordance with the results of similarity arguments; for instance, in free turbulent jets we put <math>l = cx</math>, <math>c</math> being an empirical constant. Such theories usually give good agreement with experiment, and are therefore useful for interpolatory calculations. However, it is not possible to give universal values to the empirical constants which characterize each theory; for example, the value of the ratio of the mixing length <math>l</math> to the transverse dimension of the turbulent region has to be chosen differently in various particular cases. It should also be mentioned that good agreement with experimental results can be obtained with various expressions for the turbulent viscosity.</p>
+</div>
+<div data-bbox="123 891 157 901" data-label="Page-Footer">FH-F*</div>

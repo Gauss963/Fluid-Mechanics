@@ -1,0 +1,51 @@
+<div data-bbox="125 66 162 82" data-label="Page-Header">230</div>
+<div data-bbox="460 66 541 83" data-label="Page-Header">Diffusion</div>
+<div data-bbox="840 66 877 82" data-label="Page-Header">§59</div>
+<div data-bbox="125 91 623 107" data-label="Section-Header">
+<h3>§59. Coefficients of mass transfer and thermal diffusion</h3>
+</div>
+<div data-bbox="123 115 877 182" data-label="Text">
+<p>The diffusion flux <math>\dot{i}</math> and the heat flux <math>\dot{q}</math> are due to the presence of concentration and temperature gradients in the fluid. It should not be thought, however, that <math>\dot{i}</math> depends only on the concentration gradient and <math>\dot{q}</math> only on the temperature gradient. On the contrary, each of these fluxes depends, in general, on both gradients.</p>
+</div>
+<div data-bbox="123 182 877 248" data-label="Text">
+<p>If the concentration and temperature gradients are small, we can suppose that <math>\dot{i}</math> and <math>\dot{q}</math> are linear functions of <math>\text{grad } \mu</math> and <math>\text{grad } T</math>. The fluxes <math>\dot{q}</math> and <math>\dot{i}</math> are independent of the pressure gradient (for given <math>\text{grad } \mu</math> and <math>\text{grad } T</math>), for the same reason as that given with regard to <math>\dot{q}</math> in §49. Accordingly, we write <math>\dot{i}</math> and <math>\dot{q}</math> as</p>
+</div>
+<div data-bbox="248 255 750 272" data-label="Equation-Block">
+<math display="block">\dot{i} = -\alpha \text{grad } \mu - \beta \text{grad } T, \quad \dot{q} = -\delta \text{grad } \mu - \gamma \text{grad } T + \mu\dot{i}.</math>
+</div>
+<div data-bbox="123 279 877 329" data-label="Text">
+<p>There is a simple relation between the coefficients <math>\beta</math> and <math>\delta</math>, which is a consequence of a <i>symmetry principle for the kinetic coefficients</i>. This symmetry principle is as follows (see SP1, §120).</p>
+</div>
+<div data-bbox="123 328 877 395" data-label="Text">
+<p>Let us consider some closed system, and let <math>x_1, x_2, \dots</math> be some quantities characterizing the state of the system. Their equilibrium values are determined by the fact that, in statistical equilibrium, the entropy <math>S</math> of the whole system must be a maximum, i.e. we must have <math>X_a = 0</math> for all <math>a</math>, where <math>X_a</math> denotes the derivative</p>
+</div>
+<div data-bbox="429 402 877 420" data-label="Equation-Block">
+<math display="block">X_a = -\partial S / \partial x_a. \quad (59.1)</math>
+</div>
+<div data-bbox="123 427 877 524" data-label="Text">
+<p>We assume that the system is in a state near to equilibrium. This means that all the <math>x_a</math> are very little different from their equilibrium values, and the <math>X_a</math> are small. Processes will occur in the system which tend to bring it into equilibrium. The quantities <math>x_a</math> are functions of time, and their rate of change is given by the time derivatives <math>\dot{x}_a</math>; we express the latter as functions of <math>X_a</math>, and expand these functions in series. As far as terms of the first order we have</p>
+</div>
+<div data-bbox="422 542 877 570" data-label="Equation-Block">
+<math display="block">\dot{x}_a = - \sum_b \gamma_{ab} X_b. \quad (59.2)</math>
+</div>
+<div data-bbox="123 577 877 611" data-label="Text">
+<p>Onsager's symmetry principle for the kinetic coefficients states that the <math>\gamma_{ab}</math> (called the <i>kinetic coefficients</i>) are symmetrical with respect to the suffixes <math>a</math> and <math>b</math>:</p>
+</div>
+<div data-bbox="456 619 877 636" data-label="Equation-Block">
+<math display="block">\gamma_{ab} = \gamma_{ba}. \quad (59.3)</math>
+</div>
+<div data-bbox="144 643 480 660" data-label="Text">
+<p>The rate of change of the entropy <math>S</math> is</p>
+</div>
+<div data-bbox="429 676 567 703" data-label="Equation-Block">
+<math display="block">\dot{S} = - \sum_a X_a \dot{x}_a.</math>
+</div>
+<div data-bbox="123 710 877 775" data-label="Text">
+<p>Now let the <math>x_a</math> themselves be different at different points of the system, i.e. each volume element have its own values of the <math>x_a</math>. That is, we suppose the <math>x_a</math> to be functions of the coordinates. Then, in the expression for <math>\dot{S}</math>, besides summing over <math>a</math> we must integrate over the volume of the system:</p>
+</div>
+<div data-bbox="406 783 877 819" data-label="Equation-Block">
+<math display="block">\dot{S} = - \int_a \sum_a X_a \dot{x}_a dV. \quad (59.4)</math>
+</div>
+<div data-bbox="123 826 877 876" data-label="Text">
+<p>It is usually true that the values of the <math>\dot{x}_a</math> at any given point depend only on the values of the <math>X_a</math> at that point. In this case we can write down the relation between <math>\dot{x}_a</math> and <math>X_a</math> for each point in the system, and obtain the same formulae as previously.</p>
+</div>

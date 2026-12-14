@@ -1,0 +1,45 @@
+<div data-bbox="122 67 155 84" data-label="Page-Header">§61</div>
+<div data-bbox="419 66 577 84" data-label="Page-Header">Laplace's formula</div>
+<div data-bbox="835 66 875 82" data-label="Page-Header">241</div>
+<div data-bbox="122 93 372 109" data-label="Text">
+<p>Integrating by parts, we find</p>
+</div>
+<div data-bbox="357 115 634 152" data-label="Equation-Block">
+<math display="block">\delta f = - \int \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right) \delta \zeta \, dx \, dy.</math>
+</div>
+<div data-bbox="122 160 454 178" data-label="Text">
+<p>Comparing this with (61.2), we obtain</p>
+</div>
+<div data-bbox="372 185 875 220" data-label="Equation-Block">
+<math display="block">\frac{1}{R_1} + \frac{1}{R_2} = - \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right). \quad (61.11)</math>
+</div>
+<div data-bbox="122 228 874 260" data-label="Text">
+<p>This is the required formula; it determines the sum of the curvatures of a slightly curved surface.</p>
+</div>
+<div data-bbox="122 261 877 327" data-label="Text">
+<p>When three adjoining media are in equilibrium, the surfaces of separation are such that the resultant of the surface-tension forces is zero on the common line of intersection. This condition implies that the surfaces of separation must intersect at angles (called <i>angles of contact</i>) determined by the values of the surface-tension coefficients.</p>
+</div>
+<div data-bbox="122 326 875 441" data-label="Text">
+<p>Finally, let us consider the question of the boundary conditions that must be satisfied at the boundary between two fluids in motion, when the surface-tension forces are taken into account. If the latter forces are neglected, we have at the boundary between the fluids <math>n_k(\sigma_{2,ik} - \sigma_{1,ik}) = 0</math>, which expresses the equality of the forces of viscous friction on the surface of each fluid. When the surface tension is included, we have to add on the right-hand side a force determined in magnitude by Laplace's formula and directed along the normal:</p>
+</div>
+<div data-bbox="343 449 875 485" data-label="Equation-Block">
+<math display="block">n_k \sigma_{2,ik} - n_k \sigma_{1,ik} = \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right) n_i. \quad (61.12)</math>
+</div>
+<div data-bbox="122 493 416 510" data-label="Text">
+<p>This equation can also be written</p>
+</div>
+<div data-bbox="283 517 875 553" data-label="Equation-Block">
+<math display="block">(p_1 - p_2) n_i = (\sigma'_{1,ik} - \sigma'_{2,ik}) n_k + \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right) n_i. \quad (61.13)</math>
+</div>
+<div data-bbox="122 561 875 594" data-label="Text">
+<p>If the two fluids are both ideal, the viscous stresses <math>\sigma'_{ik}</math> are zero, and we return to the simple equation (61.3).</p>
+</div>
+<div data-bbox="122 594 875 742" data-label="Text">
+<p>The condition (61.13), however, is still not completely general. The reason is that the surface-tension coefficient <math>\alpha</math> may not be constant over the surface (for example, on account of a variation in temperature). Then, besides the normal force (which is zero for a plane surface), there is another force tangential to the surface. Just as there is a body force – <b>grad</b> <math>p</math> per unit volume in cases where the pressure is not uniform, so we have here a tangential force <math>\mathbf{f}_i = \mathbf{grad} \alpha</math> per unit area of the surface of separation. In this case we take the positive gradient, because the surface-tension forces tend to reduce the area of the surface, whereas the pressure forces tend to increase the volume. Adding this force to the right-hand side of equation (61.13), we obtain the boundary condition</p>
+</div>
+<div data-bbox="259 748 875 785" data-label="Equation-Block">
+<math display="block">\left[ p_1 - p_2 - \alpha \left( \frac{1}{R_1} + \frac{1}{R_2} \right) \right] n_i = (\sigma'_{1,ik} - \sigma'_{2,ik}) n_k + \frac{\partial \alpha}{\partial x_i}; \quad (61.14)</math>
+</div>
+<div data-bbox="122 795 875 876" data-label="Text">
+<p>the unit normal vector <math>\mathbf{n}</math> is directed into medium 1. We notice that this condition can be satisfied only for a viscous fluid: in an ideal fluid, <math>\sigma'_{ik} = 0</math> and the left-hand side of equation (61.14) is a vector along the normal, while the right-hand side is in this case a tangential vector. This equality cannot hold, except of course in the trivial case where both sides are zero.</p>
+</div>

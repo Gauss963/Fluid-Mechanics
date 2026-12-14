@@ -1,0 +1,24 @@
+\begin{tikzpicture}[mechanics]
+\foreach \h/\rel in {0/>, -5.75/<}{
+\begin{scope}[yshift=\h cm]
+\draw (-.91,0)--(4.98,0);
+\draw[guide] (0,-1)--(0,0) node[midway,left] {$l$}--(0,1) node[midway,left] {$l$};
+\node[pt,label=above:$Q$] at (0,1) {};
+\node[pt,label=below:$Q'$] at (0,-1) {};
+\node at (-.7,.54) {1}; \node at (-.7,-.54) {2};
+\node at (-.34,1.99) {$c_1 \rel c_2$};
+\draw[track] (3.3,0) arc(-16.8584:29:3.4482) node[right,align=left,font=\scriptsize] {Direct\\wave};
+\draw[ForceRed,thick] (3.3,0) arc(16.8584:69:3.4482) node[above, font=\scriptsize] {Reflected wave};
+\draw[guide,->] (0,-1)--++(50:3.4482) node[pos=.51,above left] {\ifdim\h pt=0pt $r'$\fi};
+\draw[ang] (0,-.48) arc(90:50:.52);
+\ifdim\h pt=0pt
+\node[AngleInk] at (70:.01) [shift={(70:.78)},yshift=-1cm] {$\theta$};
+\draw[guide,->] (0,1)--++(17:3.4482) node[midway,above] {$r$};
+\draw[FieldTeal,thick] (2.48,0) .. controls (2.4,-.34) and (2.21,-.74).. (1.94,-.91) node[below,font=\scriptsize] {Refracted wave};
+\else
+\node[AngleInk] at ($(0,-1)+(70:.76)$) {$\theta_0$};
+\draw[AngleInk,thick] ($(0,-1)+(50:3.4482)$)--(4.173,0) node[pos=.68,right,align=left,font=\scriptsize] {Lateral\\wave};
+\draw[FieldTeal,thick] (4.173,0).. controls (3.99,-.65) and (3.74,-1.09)..(3.37,-1.34) node[below,font=\scriptsize] {Refracted wave};
+\fi
+\end{scope}}
+\end{tikzpicture}

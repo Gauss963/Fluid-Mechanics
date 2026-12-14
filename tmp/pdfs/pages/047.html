@@ -1,0 +1,60 @@
+<div data-bbox="125 68 150 83" data-label="Page-Header">38</div>
+<div data-bbox="443 68 549 83" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="835 68 876 84" data-label="Page-Header">§13</div>
+<div data-bbox="125 94 879 175" data-label="Text">
+<p>We shall suppose below that the wavelength is small in comparison with distances over which the gravitational field causes a marked change in density <math>\dot{\gamma}</math>; and we shall regard the fluid itself as incompressible. This means that we can neglect the change in its density caused by the pressure change in the wave. The change in density caused by thermal expansion cannot be neglected, since it is this that causes the phenomenon in question.</p>
+</div>
+<div data-bbox="125 175 879 240" data-label="Text">
+<p>Let us write down a system of hydrodynamic equations for this motion. We shall use a suffix 0 to distinguish the values of quantities in mechanical equilibrium, and a prime to mark small deviations from those values. Then the equation of conservation of the entropy <math>s = s_0 + s'</math> can be written, to the first order of smallness,</p>
+</div>
+<div data-bbox="399 248 878 265" data-label="Equation-Block">
+<math display="block">\partial s' / \partial t + \mathbf{v} \cdot \mathbf{grad} s_0 = 0, \quad (13.1)</math>
+</div>
+<div data-bbox="125 272 879 304" data-label="Text">
+<p>where <math>s_0</math>, like the equilibrium values of other quantities, is a given function of the vertical coordinate <math>z</math>.</p>
+</div>
+<div data-bbox="125 305 879 355" data-label="Text">
+<p>Next, in Euler's equation we again neglect the term <math>(\mathbf{v} \cdot \mathbf{grad})\mathbf{v}</math> (since the oscillations are small); taking into account also the fact that the equilibrium pressure distribution is given by <math>\mathbf{grad} p_0 = \rho_0 \mathbf{g}</math>, we have to the same accuracy</p>
+</div>
+<div data-bbox="312 362 686 398" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{v}}{\partial t} = -\frac{\mathbf{grad} p}{\rho} + \mathbf{g} = -\frac{\mathbf{grad} p'}{\rho_0} + \frac{\mathbf{grad} p_0}{\rho_0^2} \rho'.</math>
+</div>
+<div data-bbox="125 406 879 439" data-label="Text">
+<p>Since, from what has been said above, the change in density is due only to the change in entropy, and not to the change in pressure, we can put</p>
+</div>
+<div data-bbox="432 446 565 483" data-label="Equation-Block">
+<math display="block">\rho' = \left( \frac{\partial \rho_0}{\partial s_0} \right)_p s',</math>
+</div>
+<div data-bbox="125 490 547 507" data-label="Text">
+<p>and we then obtain Euler's equation in the form</p>
+</div>
+<div data-bbox="377 515 879 551" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{v}}{\partial t} = \frac{\mathbf{g}}{\rho_0} \left( \frac{\partial \rho_0}{\partial s_0} \right)_p s' - \mathbf{grad} \frac{p'}{\rho_0}. \quad (13.2)</math>
+</div>
+<div data-bbox="125 559 879 608" data-label="Text">
+<p>We can take <math>\rho_0</math> under the gradient operator, since, as stated above, we always neglect the change in the equilibrium density over distances of the order of a wavelength. The density may likewise be supposed constant in the equation of continuity, which then becomes</p>
+</div>
+<div data-bbox="457 621 880 638" data-label="Equation-Block">
+<math display="block">\text{div} \mathbf{v} = 0. \quad (13.3)</math>
+</div>
+<div data-bbox="146 651 835 668" data-label="Text">
+<p>We shall seek a solution of equations (13.1)–(13.3) in the form of a plane wave:</p>
+</div>
+<div data-bbox="390 680 608 696" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \text{constant} \times e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)},</math>
+</div>
+<div data-bbox="125 711 823 728" data-label="Text">
+<p>and similarly for <math>s'</math> and <math>p'</math>. Substitution in the equation of continuity (13.3) gives</p>
+</div>
+<div data-bbox="460 741 880 757" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \mathbf{k} = 0, \quad (13.4)</math>
+</div>
+<div data-bbox="142 799 502 814" data-label="Footnote">
+<p>† The density and pressure gradients are related by</p>
+</div>
+<div data-bbox="374 817 628 833" data-label="Equation-Block">
+<math display="block">\mathbf{grad} p = (\partial p / \partial \rho)_s \mathbf{grad} \rho = c^2 \mathbf{grad} \rho,</math>
+</div>
+<div data-bbox="125 836 879 876" data-label="Footnote">
+<p>where <math>c</math> is the speed of sound in the fluid. The hydrostatic equation <math>\mathbf{grad} p = \rho g</math> thus gives <math>\mathbf{grad} \rho = (\rho/c^2) \mathbf{g}</math>. The density in the gravitational field therefore varies considerably over distances <math>l \cong c^2/g</math>. For air and water, <math>l \cong 10</math> km and 200 km respectively.</p>
+</div>

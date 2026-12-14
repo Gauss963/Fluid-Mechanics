@@ -1,0 +1,54 @@
+<div data-bbox="125 69 161 85" data-label="Page-Header">
+<p>232</p>
+</div>
+<div data-bbox="457 69 539 85" data-label="Page-Header">
+<p>Diffusion</p>
+</div>
+<div data-bbox="839 68 879 85" data-label="Page-Header">
+<p>§59</p>
+</div>
+<div data-bbox="125 94 477 111" data-label="Text">
+<p>Substituting <math>\text{grad } \mu</math> in (59.6) and putting</p>
+</div>
+<div data-bbox="375 117 879 180" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} D &amp;= \frac{\alpha}{\rho} \left( \frac{\partial \mu}{\partial c} \right)_{p,T}, \\ \rho k_T D/T &amp;= \alpha (\partial \mu / \partial T)_{c,p} + \beta, \end{aligned} \right\} \quad (59.9)</math>
+</div>
+<div data-bbox="375 195 879 215" data-label="Equation-Block">
+<math display="block">k_p = p (\partial V / \partial c)_{p,T} / (\partial \mu / \partial c)_{p,T} \quad (59.10)</math>
+</div>
+<div data-bbox="125 222 215 237" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="284 242 879 260" data-label="Equation-Block">
+<math display="block">\mathbf{i} = -\rho D [\text{grad } c + (k_T/T) \text{grad } T + (k_p/p) \text{grad } p], \quad (59.11)</math>
+</div>
+<div data-bbox="284 267 879 285" data-label="Equation-Block">
+<math display="block">\mathbf{q} = [k_T (\partial \mu / \partial c)_{p,T} - T (\partial \mu / \partial T)_{p,c} + \mu] \mathbf{i} - \kappa \text{grad } T. \quad (59.12)</math>
+</div>
+<div data-bbox="125 292 879 357" data-label="Text">
+<p>The coefficient <math>D</math> is called the <i>diffusion coefficient</i> or <i>mass transfer coefficient</i>; it gives the diffusion flux when only a concentration gradient is present. The diffusion flux due to the temperature gradient is given by the <i>thermal diffusion coefficient</i> <math>k_T D</math>; the dimensionless quantity <math>k_T</math> is called the <i>thermal diffusion ratio</i>.</p>
+</div>
+<div data-bbox="125 357 879 406" data-label="Text">
+<p>The last term in (59.11) need be taken into account only when there is a considerable pressure gradient in the fluid (caused by an external field, say). The coefficient <math>k_p D</math> may be called the <i>barodiffusion coefficient</i>; we shall discuss it further at the end of this section.</p>
+</div>
+<div data-bbox="125 406 879 439" data-label="Text">
+<p>In a single fluid there is, of course, no diffusion flux. Hence it is clear that <math>k_T</math> and <math>k_p</math> must vanish in each of the two limiting cases <math>c = 0</math> and <math>c = 1</math>.</p>
+</div>
+<div data-bbox="125 439 879 488" data-label="Text">
+<p>The condition that the entropy must increase places certain restrictions on the coefficients in formulae (59.6). Substituting these formulae in the expression (58.7) for the rate of change of the entropy, we find</p>
+</div>
+<div data-bbox="292 494 879 531" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \rho s \, dV = \int \frac{\kappa (\text{grad } T)^2}{T^2} \, dV + \int \frac{i^2}{\alpha T} \, dV + \dots \quad (59.13)</math>
+</div>
+<div data-bbox="125 539 879 621" data-label="Text">
+<p>Hence it is clear that, besides the condition <math>\kappa &gt; 0</math> which we already know, we must have also <math>\alpha &gt; 0</math>. Bearing in mind that the derivative <math>(\partial \mu / \partial c)_{p,T}</math> is always positive according to one of the thermodynamic inequalities (see SP1, §96), we therefore find that the diffusion coefficient must be positive: <math>D &gt; 0</math>. The quantities <math>k_T</math> and <math>k_p</math>, however, may be either positive or negative.</p>
+</div>
+<div data-bbox="125 621 879 800" data-label="Text">
+<p>We shall not pause to write out the lengthy general equations obtained by substituting the above expressions for <math>\mathbf{i}</math> and <math>\mathbf{q}</math> in (58.3) and (58.6). We shall take only the case where there is no significant pressure gradient, while the concentration and temperature of the fluid vary so little that the coefficients in the expressions (59.11) and (59.12) may be supposed constant, although they are in general functions of <math>c</math> and <math>T</math>. Furthermore, we shall suppose that there is no macroscopic motion in the fluid except that which may be caused by the temperature and concentration gradients. The velocity of this motion is proportional to the gradients, and the terms in equations (58.3) and (58.6) which involve the velocity are therefore quantities of the second order, and may be neglected. The term <math>-\mathbf{i} \cdot \text{grad } \mu</math> in (58.6) is also of the second order. Thus we have <math>\rho \partial c / \partial t + \text{div } \mathbf{i} = 0</math>, <math>\rho T \partial s / \partial t + \text{div } (\mathbf{q} - \mu \mathbf{i}) = 0</math>.</p>
+</div>
+<div data-bbox="125 800 879 832" data-label="Text">
+<p>Substituting for <math>\mathbf{i}</math> and <math>\mathbf{q}</math> the expressions (59.11) and (59.12) (without the term in <math>\text{grad } p</math>), and transforming the derivative <math>\partial s / \partial t</math> as follows:</p>
+</div>
+<div data-bbox="271 838 728 876" data-label="Equation-Block">
+<math display="block">\frac{\partial s}{\partial t} = \left( \frac{\partial s}{\partial T} \right)_{c,p} \frac{\partial T}{\partial t} + \left( \frac{\partial s}{\partial c} \right)_{T,p} \frac{\partial c}{\partial t} = \frac{c_p}{T} \frac{\partial T}{\partial t} - \left( \frac{\partial \mu}{\partial T} \right)_{p,c} \frac{\partial c}{\partial t}</math>
+</div>

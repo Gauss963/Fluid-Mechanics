@@ -1,0 +1,1160 @@
+% Source PDF 370
+\chapter{One-Dimensional Gas Flow}
+\origpage{361}%
+\section{Flow of gas through a nozzle}
+
+Let us consider steady flow of a gas out of a large vessel through a tube with variable cross-section (a \emph{nozzle}). We shall suppose that the gas flow is uniform over the cross-section at every point in the tube, and that the velocity is along the axis of the tube. For this to be so, the tube must not be too wide, and its cross-sectional area $S$ must vary fairly slowly along its length. Thus all quantities characterizing the flow will be functions only of the coordinate along the axis of the tube. Under these conditions we can apply the relations obtained in \S{}83, which are valid along streamlines, directly to the variation of quantities along the axis.
+
+The mass of gas passing through a cross-section of the tube in unit time (the \emph{discharge}) is $Q = \rho v S$; this must evidently be constant along the tube:
+\[Q = S\rho v = \text{constant.}\tag{97.1}\]
+The linear dimensions of the vessel are supposed very large in comparison with the diameter of the tube. The velocity of the gas in the vessel may therefore be taken as zero, and accordingly all quantities with the suffix 0 in the formulae of \S{}83 will be the values of those quantities in the vessel.
+
+We have seen that the flux density $j = \rho v$ cannot exceed a certain limiting value $j_*$. It is therefore clear that the possible values of the total discharge $Q$ have (for a given tube and a given state of the gas in the vessel) an upper limit $Q_{\max}$, which is easily determined. If the value $j_*$ of the flux density were reached anywhere except at the narrowest point of the tube, we should have $j > j_*$ for cross-sections with smaller $S$, which is impossible. The value $j = j_*$ can therefore be attained only at the narrowest point of the tube; let the cross-sectional area there be $S_{\min}$. Then the upper limit to the total discharge is
+\[Q_{\max} = \rho_* v_* S_{\min} = \sqrt{(\gamma p_0 \rho_0)[2/(\gamma + 1)]^{(1+\gamma)/2(\gamma-1)} S_{\min}}.\tag{97.2}\]
+Let us first consider a nozzle which narrows continually towards its outer end, so that the minimum cross-sectional area is at that end (Fig.~70). By (97.1), the flux density $j$ increases monotonically along the tube. The same is true of the gas velocity $v$, and the pressure accordingly falls monotonically. The greatest possible value of $j$ is reached if $v$ attains the value $c$ just at the outer end of the tube, i.e.~if $v_1 = c_1 = v_*$ (the suffix 1 denotes quantities pertaining to the outer end). At the same time, $p_1 = p_*$.
+
+Let us now follow the change in the manner of outflow of the gas when the external pressure $p_e$ diminishes. When this pressure decreases from $p_0$, the pressure inside the vessel, to $p_*$, the pressure $p_1$ at the outer end of the tube decreases also, and the two pressures $p_1$ and $p_e$ remain equal; that is, the whole of the pressure drop from $p_0$ to $p_e$ occurs in the nozzle. The velocity $v_1$ with which the gas leaves the tube, and the total discharge $Q = j_1 S_{\min}$, increase monotonically, however. For $p_e = p_*$ this velocity becomes equal to
+% Source PDF 371
+\origpage{362}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig070}
+  \caption{}\label{fig:70}
+\end{figure}
+
+the local velocity of sound, and the discharge reaches the value $Q_{\max}$. When the external pressure decreases further, the pressure $p_1$ remains constant at $p_*$, and the fall of pressure from $p_*$ to $p_e$ occurs outside the tube, in the surrounding medium. In other words, the pressure drop along the tube cannot be greater than from $p_0$ to $p_*$, whatever the external pressure. For air ($p_* = 0.53p_0$), the maximum pressure drop is $0.47p_0$. The velocity at the end of the tube and the discharge also remain constant for $p_e < p_*$. Thus the gas cannot acquire a supersonic velocity in flowing through a nozzle of this kind.
+
+The impossibility of achieving supersonic velocities by flow through a continually narrowing nozzle is due to the fact that a velocity equal to the local velocity of sound can be reached only at the very end of such a tube. It is clear that a supersonic velocity can be attained by means of a nozzle which first narrows and then widens again (Fig.~71). This is called a \emph{de Laval nozzle}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig071}
+  \caption{}\label{fig:71}
+\end{figure}
+
+The maximum flux density $j_*$, if reached, can again occur only at the narrowest cross-section, so that the discharge cannot exceed $S_{\min} j_*$. In the narrowing part of the nozzle, the flux density increases (and the pressure falls); the curve in Fig.~72 shows $j$ as a function of $p$, and the variation just described corresponds to the interval from $c$ to $b$. If the maximum flux density is reached at the cross-section $S_{\min}$ (the point $b$ in Fig.~72), the pressure continues to diminish in the widening part of the nozzle, while $j$ begins to decrease also, corresponding to the segment $ba$ of the curve. At the outer end of the tube $j$ takes a definite value, $j_{1\max} = j_* S_{\min} / S_1$, and the pressure has the corresponding value, denoted in Fig.\fn{According to formulae (83.15--83.17), the dependence is
+\[j = \left( \frac{p}{p_0} \right)^{1/\gamma} \left\{ \frac{2\gamma}{\gamma-1} p_0 \rho_0 \left[ 1 - \left( \frac{p}{p_0} \right)^{(\gamma-1)/\gamma} \right] \right\}^{\frac{1}{2}}.\]}
+
+% Source PDF 372
+\origpage{363}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig072}
+  \caption{}\label{fig:72}
+\end{figure}
+
+72 by $p_1'$, at some point $d$ on the curve. If, however, only some point $e$ is reached at the cross-section $S_{\min}$, the pressure increases in the widening part of the nozzle, corresponding to a return down the curve from $e$ towards $c$. At first sight it might appear that we might pass discontinuously from $cb$ to $ab$, without going through the point $b$, by the formation of a shock wave. This, however, is impossible, since the gas ``entering'' the shock wave cannot have a subsonic velocity.
+
+Bearing in mind these results, let us now investigate the manner of variation in the outflow when the external pressure $p_e$ is gradually increased. For small pressures, from zero to $p_1'$, the pressure $p_*$ and velocity $v_* = c_*$ are reached at the cross-section $S_{\min}$. In the widening part of the nozzle the velocity continues to increase, so that there results a supersonic flow of the gas, and the pressure accordingly continues decreasing, reaching the value $p_1'$ at the outer end of the tube, whatever the pressure $p_e$. The pressure falls from $p_1'$ to $p_e$ outside the nozzle, in the rarefaction wave which leaves the edge of the tube mouth (see \S{}112).
+
+When $p_e$ exceeds $p_1'$, an oblique shock wave leaves the edge of the tube mouth, compressing the gas from $p_1'$ to $p_e$ (\S{}112). We shall see, however, that a steady shock wave can leave a solid surface only if its intensity is not too great (\S{}111). Hence, when the external pressure increases further, the shock wave soon begins to move into the nozzle, with separation occurring in front of it on the inner surface of the tube. For some value of $p_e$ the shock wave reaches the narrowest cross-section and then disappears; the flow becomes everywhere subsonic, with separation on the walls of the widening part of the nozzle. All these complex phenomena are, of course, three-dimensional.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+A small amount of heat is supplied over a short segment of a tube to a gas in steady flow in the tube. Determine the change in the gas velocity when it passes through this segment. The gas is assumed polytropic.
+
+\solution Let $Sq$ be the amount of heat supplied per unit time, $S$ being the cross-sectional area of the tube at the segment concerned. The mass flux density $j = \rho v$ and the momentum flux density $p + jv$ are the same on both sides of the heated segment; hence $\Delta p = -j\Delta v$, where $\Delta$ denotes the change in a quantity in passing through the segment. The difference in the energy flux density $(w + \frac{1}{2}v^2)j$ is $q$. Writing $w = \gamma p/(\gamma - 1)\rho = \gamma pv/(\gamma - 1)j$, we obtain (supposing $\Delta v$ and $\Delta p$ small) $vj\Delta v + \gamma(p\Delta v + v\Delta p)/(\gamma - 1) = q$. Eliminating $\Delta p$, we find $\Delta v = (\gamma - 1)q/\rho(c^2 - v^2)$. We see that, in subsonic flow, the supply of heat accelerates the flow ($\Delta v > 0$), while in supersonic flow it retards it.
+
+Writing the gas temperature as $T = \mu p/R\rho = \mu pv/Rj$ ($R$ being the gas constant), we find
+\[\Delta T = \frac{\mu}{Rj} (v\Delta p + p\Delta v) = \frac{\mu(\gamma - 1)q}{Rj(c^2 - v^2)} \left( \frac{c^2}{\gamma} - v^2 \right).\]
+
+% Source PDF 373
+\origpage{364}%
+For supersonic flow, this expression is always positive, and the gas temperature is increased; for subsonic flow, however, $\Delta T$ may be either positive or negative.
+
+\section{Flow of a viscous gas in a pipe}
+
+Let us consider the flow of a gas in a pipe (with constant cross-section) so long that the friction of the gas against the walls, i.e.~the viscosity of the gas, cannot be neglected. We shall suppose the walls to be thermally insulated, so that there is no heat exchange between the gas and the surrounding medium.
+
+For gas velocities of the order of or exceeding the velocity of sound (the only case we shall discuss here), the gas flow in the pipe is, of course, turbulent if the radius of the pipe is not small. The turbulence of the flow is important, as regards our problem, only in one respect: we have seen in \S{}43 that, in turbulent flow, the (mean) velocity is practically the same almost everywhere in the cross-section of the pipe, and falls rapidly to zero very close to the walls. We shall therefore suppose that the gas velocity $v$ is a constant over the cross-section, and define it so that the product $S\rho v$ ($S$ being the cross-sectional area) is equal to the total discharge through the cross-section.
+
+Since the total discharge $S\rho v$ is constant along the pipe, and $S$ is assumed constant, the mass flux density must also be constant:
+\[j = \rho v = \text{constant}.\tag{98.1}\]
+Next, since the pipe is thermally insulated, the total energy flux carried by the gas through any cross-section must also be constant. This flux is $S\rho v(w + \frac{1}{2}v^2)$, and by (98.1) we have
+\[w + \frac{1}{2}v^2 = w + \frac{1}{2}j^2 V^2 = \text{constant}.\tag{98.2}\]
+The entropy $s$ of the gas does not, of course, remain constant, but increases as the gas moves along the pipe, because of the internal friction. If $x$ is the coordinate along the pipe, with $x$ increasing downstream, we can write
+\[\dd s/\dd x > 0.\tag{98.3}\]
+We now differentiate (98.2) with respect to $x$. Since $\dd w = T\,\dd s + V\,\dd p$, we have
+\[T \frac{\dd s}{\dd x} + V \frac{\dd p}{\dd x} + j^2 V \frac{\dd V}{\dd x} = 0.\]
+Next, substituting
+\[\frac{\dd V}{\dd x} = \left( \frac{\partial V}{\partial p} \right)_s \frac{\dd p}{\dd x} + \left( \frac{\partial V}{\partial s} \right)_p \frac{\dd s}{\dd x},\tag{98.4}\]
+we obtain
+\[\left[ T + j^2 V \left( \frac{\partial V}{\partial s} \right) \right] \frac{\dd s}{\dd x} = - V \left[ 1 + j^2 \left( \frac{\partial V}{\partial p} \right)_s \right] \frac{\dd p}{\dd x}.\tag{98.5}\]
+By a well-known formula of thermodynamics, $(\partial V/\partial s)_p = (T/c_p)(\partial V/\partial T)_p$. The coefficient of thermal expansion is positive for gases. We therefore conclude, using (98.3), that the left-hand side of (98.5) is positive. The sign of the derivative $\dd p/\dd x$ is therefore that of $-[1 + j^2(\partial V/\partial p)_s] = (v/c)^2 - 1$. We see that
+\[\dd p/\dd x \geqslant 0 \quad \text{for } v \geqslant c.\tag{98.6}\]
+% Source PDF 374
+\origpage{365}%
+Thus, in subsonic flow, the pressure decreases downstream, as for an incompressible fluid. For supersonic flow, however, it increases.
+
+We can similarly determine the sign of the derivative $\dd v/\dd x$. Since $j = v/V = \text{constant}$, the sign of $\dd v/\dd x$ is the same as that of $\dd V/\dd x$. The latter can be expressed in terms of the positive derivative $\dd s/\dd x$ by means of (98.4) and (98.5). The result is that
+\[\dd v/\dd x \gtrsim 0 \quad \text{for} \quad v \lesssim c,\tag{98.7}\]
+i.e.~the velocity increases downstream for subsonic flow and decreases for supersonic flow.
+
+Any two thermodynamic quantities for a gas flowing in a pipe are functions of one another, independent of (\emph{inter alia}) the resistance law for the pipe. These functions depend on the constant $j$ as a parameter, and are given by the equation $w + \frac{1}{2}j^2V^2 = \text{constant}$, which is obtained by eliminating the velocity from the equations of conservation of mass and energy for the gas.
+
+Let us ascertain the nature of the curves giving, for example, the entropy as a function of pressure. Rewriting (98.5) in the form
+\[\frac{\dd s}{\dd p} = V \frac{(v/c)^2 - 1}{T + j^2 V (\partial V / \partial s)_p},\]
+we see that, at the point where $v = c$, the entropy has an extremum. It is easy to see that $s$ has a maximum. For the second derivative of $s$ with respect to $p$ at this point is
+\[\left[ \frac{\dd ^2 s}{\dd p^2} \right]_{v=c} = - \frac{j^2 V (\partial^2 V / \partial p^2)_s}{T + j^2 V (\partial V / \partial s)_p} < 0;\]
+we assume, as usual, that the derivative $(\partial^2 V / \partial p^2)_s$ is positive.
+
+The curves giving $s$ as a function of $p$ are therefore as shown in Fig.~73. The region of subsonic velocities lies to the right of the maximum, and that of supersonic velocities to the left. When the parameter $j$ increases, we go to lower curves. For, differentiating equation (98.2) with respect to $j$ for constant $p$, we have
+\[\frac{\dd s}{\dd j} = - \frac{jV^2}{T + j^2 V (\partial V / \partial s)_p} < 0.\]
+We can draw an interesting conclusion from the above results. Let the gas velocity at the entrance to the pipe be less than that of sound. The entropy increases downstream, and the
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig073}
+  \caption{}\label{fig:73}
+\end{figure}
+
+% Source PDF 375
+\origpage{366}%
+pressure decreases; this corresponds to a movement along the right-hand branch of the curve $s = s(p)$, from $B$ towards $O$ (Fig.~73). This can, however, continue only until the entropy reaches its maximum value. A further movement along the curve beyond $O$ (i.e.~into the region of supersonic velocities) is not possible, since the entropy of the gas would have to decrease as it moved along the pipe. The transition between the branches $BO$ and $OA$ cannot even be effected by a shock wave, since the gas entering a shock wave cannot move with subsonic velocity.
+
+Thus we conclude that, if the gas velocity at the entrance to the pipe is less than that of sound, the flow remains subsonic everywhere in the pipe. The gas velocity becomes equal to the local velocity of sound only at the other end of the pipe, if at all (it does so if the pressure of the external medium into which the gas issues is sufficiently low).
+
+In order that the gas should have supersonic velocities in the pipe, its velocity at the entrance must be supersonic. By the general properties of supersonic flow (the impossibility of propagating disturbances upstream), the flow will then be entirely independent of the conditions at the outlet of the pipe. In particular, the entropy will increase along the pipe in a quite definite manner, and its maximum value will be attained at a definite distance $x = l_k$ from the entrance. If the total length $l$ of the pipe is less than $l_k$, the flow is supersonic throughout the pipe (corresponding to movement on the branch $AO$ from $A$ towards $O$). If, on the other hand, $l > l_k$, the flow cannot be supersonic throughout the pipe, nor can there be a smooth transition to subsonic flow, since we can move along the branch $OB$ only in the direction shown by the arrow. In this case, therefore, a shock wave must necessarily be formed, which discontinuously changes the flow from supersonic to subsonic. The pressure is thereby increased, and we pass from the branch $AO$ to $BO$ without going through the point $O$. The flow is entirely subsonic beyond the discontinuity.
+
+\section{One-dimensional similarity flow}
+
+An important class of one-dimensional non-steady gas flows is formed by flows occurring in conditions where there are characteristic velocities but not characteristic lengths. The simplest example of such a flow is given by gas flow in a semi-infinite cylindrical pipe terminated by a piston, when the piston begins to move with constant velocity.
+
+Such a flow is defined by the velocity parameter and by parameters which give, say, the gas pressure and density at the initial instant. We can, however, form no combination of these parameters which has the dimensions of length or time. It therefore follows that the distributions of all quantities can depend on the coordinate $x$ and the time $t$ only through the ratio $x/t$, which has the dimensions of velocity. In other words, these distributions at various instants will be similar, differing only in the scale along the $x$-axis, which increases proportionally to the time. We can say that, if lengths are measured in a unit which increases proportionally to $t$, then the flow pattern does not change. This is called a \emph{similarity flow}.
+
+The equation of conservation of entropy for a flow which depends on only one coordinate, $x$, is $\partial s / \partial t + v_x \partial s / \partial x = 0$. Assuming that all quantities depend only on $\xi = x/t$, and noticing that in this case $\partial / \partial x = (1/t) \dd  / \dd \xi$, $\partial / \partial t = -(\xi/t) \dd  / \dd \xi$, we obtain $(v_x - \xi)s' = 0$ (the prime denoting differentiation with respect to $\xi$). Hence $s' = 0$, i.e.~$s = \text{constant}^\dagger$; thus similarity flow in one dimension must be isentropic as well as adiabatic.\fn{The assumption that $v_x - \xi = 0$ would contradict the other equations of motion; from (99.3) we should have $v_x = \text{constant}$, contrary to hypothesis.}
+
+% Source PDF 376
+\origpage{367}%
+Likewise, from the $y$ and $z$ components of Euler's equation: $\partial v_y / \partial t + v_x \partial v_y / \partial x = 0$, $\partial v_z / \partial t + v_x \partial v_z / \partial x = 0$, we find that $v_y$ and $v_z$ are constants, which we can take as zero without loss of generality.
+
+Next, the equation of continuity and the $x$-component of Euler's equation are
+\[\frac{\partial \rho}{\partial t} + \rho \frac{\partial v}{\partial x} + v \frac{\partial \rho}{\partial x} = 0,\tag{99.1}\]
+\[\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} = -\frac{1}{\rho} \frac{\partial p}{\partial x},\tag{99.2}\]
+here and henceforward we write $v_x$ as $v$ simply. In terms of the variable $\xi$, these equations become
+\[(v - \xi)\rho' + \rho v' = 0,\tag{99.3}\]
+\[(v - \xi)v' = -p'/\rho = -c^2\rho'/\rho.\tag{99.4}\]
+In the second equation we have put $p' = (\partial p / \partial \rho)_s \rho' = c^2 \rho'$, since the entropy is constant.
+
+These equations have, first of all, the trivial solution $v = \text{constant}$, $\rho = \text{constant}$, i.e.~a uniform flow with constant velocity. To find a non-trivial solution, we eliminate $\rho'$ and $v'$ from the equations, obtaining $(v - \xi)^2 = c^2$, whence $\xi = v \pm c$. We shall take the plus sign:
+\[x/t = v + c;\tag{99.5}\]
+this choice of sign means that we take the positive $x$-axis in a definite direction, selected in a manner shown later. Finally, putting $v - \xi = -c$ in (99.3), we obtain $c\rho' = \rho v'$, or $\rho \dd v = cd\rho$. The velocity of sound is a function of the thermodynamic state of the gas; taking as the fundamental thermodynamic quantities the entropy $s$ and the density $\rho$, we can represent the velocity of sound as a function $c(\rho)$ of the density, for any given value of the constant entropy. With $c$ understood as such a function, we can write
+\[v = \int cd\rho/\rho = \int \dd p/c\rho.\tag{99.6}\]
+This formula can also be written
+\[v = \int \sqrt{(-\dd p \dd V)},\tag{99.7}\]
+in which the choice of independent variable remains open.
+
+Formulae (99.5) and (99.6) give the required solution of the equations of motion. If the function $c(\rho)$ is known, then the velocity $v$ can be calculated as a function of density from (99.6). Equation (99.5) then determines the density as an implicit function of $x/t$, and so the dependence of all the other quantities on $x/t$ is determined also.
+
+We can derive some general properties of the solution thus obtained. Differentiating equation (99.5) with respect to $x$, we have
+\[t \frac{\partial \rho}{\partial x} \frac{\dd (v+c)}{\dd \rho} = 1.\tag{99.8}\]
+For the derivative of $v+c$ we have, by (99.6),
+\[\frac{\dd (v+c)}{\dd \rho} = \frac{c}{\rho} + \frac{\dd c}{\dd \rho} = \frac{1}{\rho} \frac{\dd (\rho c)}{\dd \rho}.\]
+
+% Source PDF 377
+\origpage{368}%
+But
+\[\rho c = \rho \sqrt{(\partial p/\partial \rho)} = 1/\sqrt{(-\partial V/\partial p)};\]
+differentiating, we have
+\[\dd (\rho c)/\dd \rho = c^2 \dd (\rho c)/\dd p = \frac{1}{2} \rho^3 c^5 (\partial^2 V/\partial p^2)_s.\tag{99.9}\]
+Thus
+\[\dd (v + c)/\dd p = \frac{1}{2} \rho^2 c^5 (\partial^2 V/\partial p^2)_s > 0.\tag{99.10}\]
+It therefore follows from (99.8) that $\partial \rho/\partial x > 0$ for $t > 0$. Since $\partial p/\partial x = c^2 \partial \rho/\partial x$, we conclude that $\partial p/\partial x > 0$ also. Finally, we have $\partial v/\partial x = (c/\rho) \partial \rho/\partial x$, so that $\partial v/\partial x > 0$. The inequalities
+\[\partial \rho/\partial x > 0, \quad \partial p/\partial x > 0, \quad \partial v/\partial x > 0\tag{99.11}\]
+therefore hold.
+
+The meaning of these inequalities becomes clearer if we follow the variation of quantities, not along the $x$-axis for given $t$, but with time for a given gas element as it moves about. This variation is given by the total time derivative; for the density, for example, we have, using the equation of continuity, $\dd \rho/\dd t = \partial \rho/\partial t + v \partial \rho/\partial x = -\rho \partial v/\partial x$. By the third inequality (99.11), this quantity is negative, and therefore so is $\dd p/\dd t$:
+\[\dd \rho/\dd t < 0, \quad \dd p/\dd t < 0.\tag{99.12}\]
+Similarly (using Euler's equation (99.2)) we can see that $\dd v/\dd t < 0$; this, however, does not mean that the magnitude of the velocity diminishes with time, since $v$ may be negative.
+
+The inequalities (99.12) show that the density and pressure of any gas element decrease as it moves. In other words, the gas is continually rarefied as it moves. Such a flow may therefore be called a \emph{non-steady rarefaction wave}.\fn{This flow can occur only as the result of the presence of a singularity in the initial conditions (for example, the piston velocity changes discontinuously at $t = 0$). The opposite flow could occur only by the action of a compressive piston moving a particular manner.}
+
+A rarefaction wave can be propagated only a finite distance along the $x$-axis; this is seen from the fact that formula (99.5) would give an infinite velocity for $x \rightarrow \pm \infty$, which is impossible.
+
+Let us apply formula (99.5) to a plane bounding the region of space occupied by the rarefaction wave. Here $x/t$ is the velocity of this boundary relative to the fixed coordinate system chosen. Its velocity relative to the gas itself is $(x/t) - v$ and is, by (99.5), equal to the local velocity of sound. This means that the boundaries of a rarefaction wave are weak discontinuities. The similarity flow in different cases is therefore made up of rarefaction waves and regions of constant flow, separated by surfaces of weak discontinuity. There may also, of course, be regions of constant flow separated by shock waves.
+
+The choice of sign in (99.5) is now seen to correspond to the fact that these weak discontinuities are assumed to move in the positive $x$-direction relative to the gas. The inequalities (99.11) arise from this choice, but the inequalities (99.12), of course, do not depend on the direction of the $x$-axis.
+
+We are usually concerned, in actual problems, with a rarefaction wave bounded on one side by a region where the gas is at rest. Let this region (I in Fig.~74) be to the right of the rarefaction wave. Region II is the rarefaction wave, and region III contains gas moving
+% Source PDF 378
+\origpage{369}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig074}
+  \caption{}\label{fig:74}
+\end{figure}
+
+with constant velocity. The arrows in the figure show the direction of motion of the gas, and of the weak discontinuities bounding the rarefaction wave; the discontinuity $a$ always moves into the gas at rest, but the discontinuity $b$ may move in either direction, depending on the velocity reached in the rarefaction wave (see Problem 2). We may give explicitly the relations between the various quantities in such a rarefaction wave, assuming that we have a polytropic gas. For an adiabatic process $\rho T^{1/(1-\gamma)} = \text{constant}$. Since the velocity of sound is proportional to $\sqrt{T}$, we can write this relation as
+\[\rho = \rho_0 (c/c_0)^{2/(\gamma-1)}.\tag{99.13}\]
+Substituting this expression in the integral (99.6), we obtain
+\[v = \frac{2}{\gamma-1} \int \dd c = \frac{2}{\gamma-1} (c - c_0);\]
+the constant of integration is chosen so that $c = c_0$ for $v = 0$ (we use the suffix 0 to refer to the point where the gas is at rest). We shall express all quantities in terms of $v$, bearing in mind that, with the above situation of the various regions, the gas velocity is in the negative $x$-direction, i.e.~$v < 0$. Thus
+\[c = c_0 - \frac{1}{2}(\gamma-1)|v|,\tag{99.14}\]
+which determines the local velocity of sound in terms of the gas velocity. Substituting in (99.13), we find the density to be
+\[\rho = \rho_0 [1 - \frac{1}{2}(\gamma-1)|v|/c_0]^{2/(\gamma-1)},\tag{99.15}\]
+and similarly the pressure is
+\[p = p_0 [1 - \frac{1}{2}(\gamma-1)|v|/c_0]^{2/(\gamma-1)}.\tag{99.16}\]
+Finally, substituting (99.14) in formula (99.5), we obtain
+\[|v| = \frac{2}{\gamma+1} \left( c_0 - \frac{x}{t} \right),\tag{99.17}\]
+which gives $v$ as a function of $x$ and $t$.
+
+The quantity $c$ cannot be negative, by definition. We can therefore draw from (99.14) the important conclusion that the velocity must satisfy the inequality
+\[|v| \leq 2c_0/(\gamma-1);\tag{99.18}\]
+when the velocity reaches this limiting value, the gas density (and also $p$ and $c$) becomes zero. Thus a gas originally at rest and expanding non-steadily in a rarefaction wave can be accelerated only to velocities not exceeding $2c_0/(\gamma-1)$.
+
+We have already mentioned, at the beginning of this section, a simple example of similarity flow, namely that which occurs in a cylindrical pipe in which a piston begins to
+% Source PDF 379
+\origpage{370}%
+move with constant velocity. If the piston moves out of the pipe, it creates a rarefaction, and a rarefaction wave of the kind described above is formed. If, however, the piston moves inwards, it compresses the gas in front of it, and the transition to the original lower pressure can occur only in a shock wave, which is in fact formed in front of a piston moving forward in a pipe (see the following Problems).\fn{We may mention also an analogous similarity flow in three dimensions: the centrally symmetrical gas flow caused by a uniformly expanding sphere. A spherical shock wave, expanding with constant velocity, is formed in front of the sphere. Unlike what happens in the one-dimensional case, the velocity of the gas between the sphere and the shock is not constant; the equation which determines it as a function of the ratio $r/t$ (and therefore the rate of propagation of the shock wave) cannot be integrated analytically.
+This problem has been discussed by L. I. Sedov (1945; see his book \emph{Similarity and Dimensional Methods in Mechanics}, London 1959) and by G. I. Taylor, \emph{Proceedings of the Royal Society}, A 186, 273, 1946.}
+
+\problems
+
+\problem A gas is in a semi-infinite cylindrical pipe terminated by a piston. At an initial instant the piston begins to move into the pipe with constant velocity $U$. Determine the resulting flow, assuming the gas to be polytropic.
+
+\solution A shock wave is formed in front of the piston, and moves along the pipe. At the initial instant this shock and the piston are coincident, but at subsequent instants the shock is ahead of the piston, and a region of gas lies between them (region 2). In front of the shock wave (region 1), the gas pressure is equal to its initial value $p_1$, and its velocity relative to the pipe is zero. In region 2, the gas moves with constant velocity, equal to the velocity $U$ of the piston (Fig.~75). The difference in velocity between regions 1 and 2 is therefore also $U$, and, by formulae (85.7) and (89.1), we can write
+\[\begin{aligned} U &= \sqrt{[(p_2 - p_1)(V_1 - V_2)]} \\ &= (p_2 - p_1) \sqrt{\{2V_1/[(\gamma - 1)p_1 + (\gamma + 1)p_2]\}}. \end{aligned}\]
+Hence we find the gas pressure $p_2$ between the piston and the shock wave to be given by
+\[\frac{p_2}{p_1} = 1 + \frac{\gamma(\gamma + 1)U^2}{4c_1^2} + \frac{\gamma U}{c_1} \sqrt{\left[1 + \frac{(\gamma + 1)^2 U^2}{16c_1^2}\right]}.\]
+Knowing $p_2$, we can calculate, from formulae (89.4), the velocity of the shock wave relative to the gas on each side of it. Since gas 1 is at rest, the velocity of the shock relative to it is equal to the rate of propagation of the shock in the pipe. If the $x$ coordinate (along the pipe) is measured from the initial position of the piston (the gas being on the side $x > 0$), we find the position of the shock wave at time $t$ to be
+\[x = t \left\{ \frac{1}{4}(\gamma + 1)U + \sqrt{\left[1 \frac{1}{16}(\gamma + 1)^2 U^2 + c_1^2\right]} \right\},\]
+while the position of the piston is $x = Ut$.
+
+\problem The same as Problem 1, but for the case where the piston moves out of the pipe with velocity $U$.
+
+\solution The piston adjoins a region of gas (region 1 in Fig.~76a) which moves in the negative $x$-direction with constant velocity $-U$, equal to the velocity of the piston. Then follows a rarefaction wave (2), in which the
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig075}
+  \caption{}\label{fig:75}
+\end{figure}
+
+% Source PDF 380
+\origpage{371}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig076}
+  \caption{}\label{fig:76}
+\end{figure}
+
+gas moves in the negative $x$-direction, its velocity varying linearly from $-U$ to zero according to (99.17). The pressure varies according to (99.16) from $p_1 = p_0[1 - \frac{1}{2}(\gamma - 1)U/c_0]^{2\gamma/(\gamma - 1)}$ in gas 1 to $p_0$ in the gas 3, which is at rest. The boundary of regions 1 and 2 is given by the condition $v = -U$; according to (99.17), we have $x = [c_0 - \frac{1}{2}(\gamma + 1)U]t = (c - U)t$, where $c$ is the velocity of sound in gas 1. At the boundary of regions 2 and 3, $v = 0$, whence $x = c_0 t$. Both boundaries are weak discontinuities; the second is always propagated to the right (i.e.~away from the piston), but the first may be propagated either to the right (as shown in Fig.~76a) or to the left (if the piston velocity $U > 2c_0/(\gamma + 1)$).
+
+The flow pattern just described can occur only if $U < 2c_0/(\gamma - 1)$. If $U > 2c_0/(\gamma - 1)$, a vacuum is formed in front of the piston (the gas cannot follow the piston), which extends from the piston to the point $x = -2c_0t/(\gamma - 1)$ (region 1 in Fig.~76b). At this point, $v = -2c_0/(\gamma - 1)$; then follow region 2, in which the velocity decreases to zero at the point $x = c_0 t$, and region 3, where the gas is at rest.
+
+\problem A gas occupies a semi-infinite cylindrical pipe ($x > 0$) terminated by a valve. At time $t = 0$, the valve is opened, and the gas flows into the external medium, the pressure $p_e$ in which is less than the initial pressure $p_0$ in the pipe. Determine the resulting flow.
+
+\solution Let $-v_e$ be the gas velocity which corresponds to the external pressure $p_e$ according to formula (99.16); for $x = 0$ and $t > 0$, we must have $v = -v_e$. If $v_e < 2c_0/(\gamma + 1)$, the velocity distribution shown in Fig.~77a results. For $v_e = 2c_0/(\gamma + 1)$ (corresponding to a rate of outflow equal to the local velocity of sound at the end of the pipe: this is easily seen by putting $v = c$ in formula (99.14)), the region of constant velocity vanishes and the pattern shown in Fig.~77b is obtained. The quantity $2c_0/(\gamma + 1)$ is the greatest possible rate of outflow from the pipe in the conditions stated. If the external pressure $p_e$ is such that
+\[p_e < p_0[2/(\gamma + 1)]^{2\gamma/(\gamma - 1)},\tag{1}\]
+the corresponding velocity $v_e$ exceeds $2c_0/(\gamma + 1)$. In reality, the pressure at the pipe outlet would still be equal to the limiting value (the right-hand side of (1)), and the rate of outflow would be $2c_0/(\gamma + 1)$; the remaining pressure drop (to $p_e$) occurs in the external medium.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig077}
+  \caption{}\label{fig:77}
+\end{figure}
+
+% Source PDF 381
+\origpage{372}%
+\problem An infinite pipe is divided by a piston, on one side of which ($x < 0$) there is, at the initial instant, gas at pressure $p_0$, and on the other side a vacuum. Determine the motion of the piston as the gas expands.
+
+\solution A rarefaction wave is formed in the gas; one of its boundaries moves to the right with the piston, and the other moves to the left. The equation of motion of the piston is
+\[m \dd U/\dd t = p_0 [1 - \frac{1}{2}(\gamma - 1)U/c_0]^{2\gamma/(\gamma - 1)},\]
+where $U$ is the velocity of the piston and $m$ its mass per unit area. Integrating, we obtain
+\[U(t) = \frac{2c_0}{\gamma - 1} \left\{ 1 - \left[ 1 + \frac{(\gamma + 1)p_0 t}{2mc_0} \right]^{-(\gamma - 1)/(\gamma + 1)} \right\}.\]
+\problem Determine the flow in an isothermal similarity rarefaction wave.
+
+\solution The isothermal velocity of sound is $c_T = \sqrt{(\partial p/\partial \rho)_T} = \sqrt{(RT/\mu)}$, and for constant temperature $c_T$ = constant = $c_{T_0}$. According to (99.5) and (99.6), we therefore have
+\[v = c_{T_0} \log(\rho/\rho_0) = c_{T_0} \log(p/p_0) = (x/t) - c_{T_0}\]
+\problem Using Burgers' equation (\S{}93), determine the structure due to dissipation in a weak discontinuity between a rarefaction wave and a gas at rest.
+
+\solution Let the gas at rest be to the left of the discontinuity, and the rarefaction wave to the right, so that the discontinuity moves to the left. Neglecting dissipation, we have in the first region $v = 0$. In the second, the flow is described by (99.5) and (99.6) with the sign of $c$ reversed, and $v$ is small near the discontinuity; as far as terms of the first order in $v$, we have
+\[x/t = v - c \cong -c_0 + \left( 1 + \frac{\rho_0 \dd c_0}{c_0 \dd \rho_0} \right) = -c_0 + \alpha_0 v,\]
+where $\alpha$ is defined by (102.2), and the suffix 0, which denotes values for $v = 0$, will be omitted henceforward.
+
+As far as second-order small terms the velocity in the wave propagated to the left obeys equation (6) in \S{}93, Problem 1, or Burgers' equation
+\[\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial \zeta} = \mu \frac{\partial^2 u}{\partial \zeta^2},\]
+where $\mu = ac^3$ and the unknown $u = \alpha v$ is expressed as a function of $t$ and $\zeta = x + ct$; $\zeta$ measures the distance from the weak discontinuity at any instant. We have to find a continuous solution of this equation with the boundary conditions $u = \zeta/t$ for $\zeta \rightarrow \infty$, $u = 0$ for $\zeta \rightarrow -\infty$, corresponding to flow without dissipation. According to the expression (96.1) for the expansion of a weak discontinuity, $t$ should appear in the solution combined with $\zeta$ as $z = \zeta/\sqrt{t}$. Such a solution can satisfy the specified boundary conditions if
+\[u(t, \zeta) = (1/\zeta) \psi(\zeta/\sqrt{t}).\]
+The function $\psi$ is related to $\phi$ in \S{}93, Problem 2, by
+\[-2\mu \log \phi = \int \psi(z) \dd \zeta/\zeta = \int \psi(z) \dd z/z\]
+so that $\psi$ depends only on $z$, with
+\[\psi(z) = -2\mu z \dd  \log \phi(z)/\dd z.\]
+Equation (3) in that Problem becomes $2\mu\phi'' = -z\phi'$, whence
+\[\phi(z) = \int \e^{-z^2/4\mu} \dd z.\]
+The solution which satisfies the boundary conditions is
+\[u(z, \zeta) = \frac{2\mu z}{\zeta} \left[ \e^{z^2/4\mu} \int_z^{\infty} \e^{-z^2/4\mu} \dd z \right]^{-1},\]
+% Source PDF 382
+\origpage{373}%
+or finally
+\[v(\zeta, t) = \sqrt{\frac{\mu}{\alpha^2 t}} \left[ \e^{z^2/4\mu t} \int_{\zeta/2\sqrt{(\mu t)}}^{\infty} \e^{-z^2} \dd z \right]^{-1},\]
+which gives the structure of the weak discontinuity.
+
+\section{Discontinuities in the initial conditions}
+
+One of the most important reasons for the occurrence of surfaces of discontinuity in a gas is the possibility of discontinuities in the initial conditions. These conditions (i.e.~the initial distributions of velocity, pressure, etc.) may in general be prescribed arbitrarily. In particular, they need not be everywhere continuous, but may be discontinuous on various surfaces. For example, if two masses of gas at different pressures are brought together at some instant, their surface of contact will be a surface of discontinuity of the initial pressure distribution.
+
+It is of importance that the discontinuities of the various quantities in the initial conditions (or, as we shall say, in the \emph{initial discontinuities}) can have any values whatever; no relation between them need exist. We know, however, that certain conditions must hold on stable surfaces of discontinuity in a gas; for instance, the discontinuities of density and pressure in a shock wave are related by the shock adiabatic. It is therefore clear that, if these conditions are not satisfied in the initial discontinuity, it cannot continue to be a discontinuity at subsequent instants. Instead, the initial discontinuity in general splits into several discontinuities, each of which is one of the possible types (shock wave, tangential discontinuity, weak discontinuity); in the course of time, these discontinuities move apart.\fn{A general discussion of this topic has been given by N. E. Kochin (1926).}
+
+During a short interval of time after the initial instant $t = 0$, the discontinuities formed from the initial discontinuity do not move apart to great distances, and the flow under consideration therefore takes place in a relatively small volume adjoining the surface of initial discontinuity. As usual, it suffices to consider separate portions of this surface, each of which may be regarded as plane. We need therefore consider only a plane surface of discontinuity, which we take as the $yz$-plane. It is evident from symmetry that the discontinuities formed from the initial discontinuity will also be plane, and perpendicular to the $x$-axis. The flow pattern will depend on the coordinate $x$ only (and on the time), so that the problem is one-dimensional. There being no characteristic parameters of length and time, we have a similarity problem, and the results obtained in \S{}99 can be used.
+
+The discontinuities formed from the initial discontinuity must evidently move away from their point of formation, i.e.~away from the position of the initial discontinuity. It is easy to see that either one shock wave, or one pair of weak discontinuities bounding a rarefaction wave, can move in each direction (the positive and negative $x$-direction). For, if there were, say, two shock waves formed at the same point at time $t = 0$ and both propagated in the positive $x$-direction, the leading one would have to move more rapidly than the other. According to the general properties of shock waves, however, the leading shock wave must move, relative to the gas behind it, with a velocity less than the velocity of sound $c$ in that gas, and the following shock must move, relative to the same gas, with a velocity exceeding $c$ ($c$ being a constant in the region between the shock waves), i.e.~it must overtake the other. For the same reason, a shock wave and a rarefaction wave cannot move
+% Source PDF 383
+\origpage{374}%
+in the same direction; to see this, it is sufficient to notice that weak discontinuities move with the velocity of sound relative to the gas on each side of them. Finally, two rarefaction waves formed at the same time cannot become separated, since the velocities of their backward fronts are the same.
+
+As well as shock waves and rarefaction waves, a tangential discontinuity must in general be formed from an initial discontinuity. Such a discontinuity must occur if the transverse velocity components $v_y$, $v_z$ are discontinuous in the initial discontinuity. Since these velocity components do not change in a shock or rarefaction wave, their discontinuities always occur at a tangential discontinuity, which remains at the position of the initial discontinuity; on each side of this discontinuity, $v_y$ and $v_z$ are constant (in reality, of course, the instability of a tangential velocity discontinuity causes its gradual smoothing into a turbulent region).
+
+A tangential discontinuity must occur, however, even if $v_y$ and $v_z$ are continuous at the initial discontinuity (without loss of generality, we can, and shall, assume that they are zero). This is shown as follows. The discontinuities formed from the initial discontinuity must make it possible to go from a given state 1 of the gas on one side of the initial discontinuity to a given state 2 on the other side. The state of the gas is determined by three independent quantities, e.g.~$p$, $\rho$ and $v_x = v$. It is therefore necessary to have three arbitrary parameters in order to go from state 1 to an arbitrary state 2 by some choice of the discontinuities. We know, however, that a shock wave, perpendicular to the stream, propagated in a gas whose thermodynamic state is given, is completely determined by one parameter (\S{}85). The same is true of a rarefaction wave; as we see from formulae (99.14)--(99.16), when the state of the gas entering a rarefaction wave is given, the state of the gas leaving it is completely determined by one parameter. We have seen, moreover, that at most one wave (rarefaction or shock) can move in each direction. We therefore have at our disposal only two parameters, which are not sufficient.
+
+The tangential discontinuity formed at the position of the initial discontinuity furnishes the third parameter required. The pressure is continuous there, but the density (and therefore the temperature and entropy) is not. The tangential discontinuity is stationary with respect to the gas on both sides of it and the arguments about the ``overtaking'' of two waves propagated in the same direction therefore do not apply to it.
+
+The gases on the two sides of the tangential discontinuity do not mix, since there is no motion of gas through a tangential discontinuity; in all the examples given below, these gases may be different substances.
+
+Figure 78 shows schematically all possible types of break-up of an initial discontinuity. The continuous line shows the variation of the pressure along the $x$-axis; the variation of the density would be given by a similar line, the only difference being that there would be a further jump at the tangential discontinuity. The vertical lines show the discontinuities formed, and the arrows show their direction of propagation and that of the gas flow. The coordinate system is always that in which the tangential discontinuity is at rest, together with the gas in the regions 3 and 3' which adjoin it. The pressures, densities and velocities of the gases in the extreme left-hand (1) and right-hand (2) regions are the values of these quantities at time $t = 0$ on each side of the initial discontinuity.
+
+In the first case, which we write $I \rightarrow S_- TS_-$ (Fig.~78a), the initial discontinuity $I$ gives two shock waves $S$, propagated in opposite directions, and a tangential discontinuity $T$ between them. This case occurs when two masses of gas collide with a large relative velocity.
+
+In the case $I \rightarrow S_- TR_-$ (Fig.~78b), a shock wave is propagated on one side of the
+% Source PDF 384
+\origpage{375}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig078}
+  \caption{}\label{fig:78}
+\end{figure}
+
+tangential discontinuity, and a rarefaction wave $R$ on the other side. This case occurs, for instance, if two masses of gas at relative rest ($v_2 - v_1 = 0$) and at different pressures are brought into contact at the initial instant. For, of all the cases shown in Fig.~78, the second is the only one in which gases 1 and 2 are moving in the same direction, and so the equation $v_1 = v_2$ is possible.
+
+In the third case ($I \rightarrow R_+ TR_-$, Fig.~78c), a rarefaction wave is propagated on each side of the tangential discontinuity. If gases 1 and 2 separate with a sufficiently great relative velocity $v_2 - v_1$, the pressure may decrease to zero in the rarefaction waves. We then have the pattern shown in Fig.~78d; a vacuum 3 is formed between regions 4 and 4'.
+
+We can derive the analytical conditions which determine the manner in which the initial discontinuity breaks up, as a function of its parameters. We shall suppose in every case that $p_2 > p_1$, and take the positive x-direction from region 1 to region 2 (as in Fig.~78).
+
+Since the gases on the two sides of the initial discontinuity may be of different substances, we shall distinguish them as gases 1 and 2.
+
+(1) $I \rightarrow S_+ TS_-$. If $p_3 = p_3'$, $v_3 = v_3'$, $V_3$ and $V_3'$ are the pressures, velocities and specific volumes in the resulting regions 3 and 3', then we have $p_3 > p_2 > p_1$, and the volumes $V_3$ and $V_3'$ are the abscissae of the points with ordinate $p_3$ on the shock adiabatics through
+% Source PDF 385
+\origpage{376}%
+$(p_1, V_1)$ and $(p_2, V_2)$ respectively. Since the gases in regions 3 and 3' are at rest in the coordinate system chosen, we can use formula (85.7) to give the velocities $v_1$ and $v_2$, which are in the positive and negative x-directions respectively:
+\[v_1 = \sqrt{[(p_3 - p_1)(V_1 - V_3)]}, \quad v_2 = -\sqrt{[(p_3 - p_2)(V_2 - V_3)]}.\]
+The least value of $p_3$, for given $p_1$ and $p_2$, which does not contradict the initial assumption $(p_3 > p_2 > p_1)$ is $p_2$. Since, moreover, the difference $v_1 - v_2$ is a monotonically increasing function of $p_3$, we find the required inequality
+\[v_1 - v_2 > \sqrt{[(p_2 - p_1)(V_1 - V')]},\tag{100.1}\]
+where $V'$ denotes the abscissa of the point with ordinate $p_2$ on the shock adiabatic for gas 1 through $(p_1, V_1)$. Calculating $V'$ from formula (89.1) (in which $V_2$ is replaced by $V'$), we obtain the condition (100.1) for a polytropic gas in the form
+\[v_1 - v_2 > (p_2 - p_1)\sqrt{\{2V_1/[(\gamma_1 - 1)p_1 + (\gamma_1 + 1)p_2]\}}.\tag{100.2}\]
+It should be noted that the limits placed by (100.1) and (100.2) on the possible values of the velocity difference $v_1 - v_2$ clearly do not depend on the coordinate system chosen.
+
+(2) $I \rightarrow S_+ TR_+$. Here $p_1 < p_3 = p_3' < p_2$. For the gas velocity in region 1 we again have
+\[v_1 = \sqrt{[(p_3 - p_1)(V_1 - V_3)]},\]
+and the total change in velocity in the rarefaction wave 4 is, by (99.7),
+\[v_2 = \int_{p_3}^{p_2} \sqrt{(-\dd p \dd V)}.\]
+For given $p_1$ and $p_2$, $p_3$ can lie between them. Replacing $p_3$ in the difference $v_2 - v_1$ by $p_1$ and then by $p_2$, we obtain the condition
+\[- \int_{p_1}^{p_2} \sqrt{(-\dd p \dd V)} < v_1 - v_2 < \sqrt{[(p_2 - p_1)(V_1 - V')]}.\tag{100.3}\]
+Here $V'$ has the same significance as in the previous case; the upper limit of the difference $v_1 - v_2$ must be calculated for gas 1, and the lower limit for gas 2. For a polytropic gas we have
+\[- \frac{2c_2}{\gamma_2 - 1} \left[ 1 - \left( \frac{p_1}{p_2} \right)^{(\gamma_2 - 1)/2\gamma_2} \right] < v_1 - v_2 \\ < (p_2 - p_1)\sqrt{\{2V_1/[(\gamma_1 - 1)p_1 + (\gamma_1 + 1)p_2]\}},\tag{100.4}\]
+where $c_2 = \sqrt{(\gamma_2 p_2 V_2)}$ is the velocity of sound in gas 2 in the state $(p_2, V_2)$.
+
+(3) $I \rightarrow R_+ TR_+$. Here $p_2 > p_1 > p_3 = p_3' > 0$. By the same method we find the following condition for this case to occur:
+\[- \int_0^{p_1} \sqrt{(-\dd p \dd V)} - \int_0^{p_2} \sqrt{(-\dd p \dd V)} < v_1 - v_2 < - \int_{p_1}^{p_2} \sqrt{(-\dd p \dd V)}.\tag{100.5}\]
+% Source PDF 386
+\origpage{377}%
+The first integral in the first member is calculated for gas 1, and the others for gas 2. For a polytropic gas we find
+\[-\frac{2c_1}{\gamma_1 - 1} - \frac{2c_2}{\gamma_2 - 1} < v_1 - v_2 < -\frac{2c_2}{\gamma_2 - 1} \left[ 1 - \left( \frac{p_1}{p_2} \right)^{(\gamma_2 - 1)/2\gamma_2} \right],\tag{100.6}\]
+where $c_1 = \sqrt{(\gamma_1 p_1 V_1)}$, $c_2 = \sqrt{(\gamma_2 p_2 V_2)}$. If
+\[v_1 - v_2 < -\frac{2c_1}{\gamma_1 - 1} - \frac{2c_2}{\gamma_2 - 1},\tag{100.7}\]
+a vacuum is formed between the rarefaction waves ($I \rightarrow R_- V R_-$).
+
+The problem of a discontinuity in the initial conditions includes that of various collisions between plane surfaces of discontinuity. At the instant of collision, the two planes coincide, and form some initial discontinuity, which then leads to one of the patterns described above. The collision of two shock waves, for instance, results in two other shock waves, which move away from the tangential discontinuity remaining between them: $S_- S_- \rightarrow S_- TS_-$. When one shock wave overtakes another, there are two possibilities: $S_- S_- \rightarrow S_- TS_-$ and $S_- S_- \rightarrow R_- TS_-$. In either case a shock wave continues in the same direction.
+
+The problem of the reflection and transmission of shock waves by a tangential discontinuity (boundary of two media) also comes under this heading. Here two cases are possible: $S_- T \rightarrow S_- TS_-$ and $S_- T \rightarrow R_- TS_-$. The wave transmitted into the second medium is always a shock (see also the following Problems).\fn{For completeness we should mention that, when a shock wave collides with a weak discontinuity (a problem which is not of the similarity type considered here), the shock wave continues to be propagated in the same direction, but behind it there remain a weak discontinuity of the original kind and a weak tangential discontinuity (see the end of \S{}96).}
+
+\problems
+
+\problem A plane shock wave is reflected from a rigid plane surface. Determine the gas pressure behind the reflected wave (H. Hugoniot 1885).
+
+\solution When a shock wave is incident on a rigid wall, a reflected shock wave is propagated away from the wall. We denote by the suffixes 1, 2 and 3 respectively quantities pertaining to the undisturbed gas in front of the incident shock, the gas behind this shock (which is also the gas in front of the reflected shock) and the gas behind the reflected shock; see Fig.~79, where the arrows indicate the direction of motion of the shock waves and of the
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig079}
+  \caption{}\label{fig:79}
+\end{figure}
+
+% Source PDF 387
+\origpage{378}%
+gas itself. The gas in regions 1 and 3, which adjoin the wall, is at rest relative to the wall. The relative velocity of the gases on the two sides of the discontinuity is the same in both the incident and the reflected shock wave, and equal to the velocity of gas 2. Using formula (85.7) for the relative velocity, we therefore have $(p_2 - p_1)(V_1 - V_2) = (p_3 - p_2)(V_2 - V_3)$. The equation of the shock adiabatic (89.1) for each shock gives
+\[\frac{V_2}{V_1} = \frac{(\gamma + 1)p_1 + (\gamma - 1)p_2}{(\gamma - 1)p_1 + (\gamma + 1)p_2}, \quad \frac{V_3}{V_2} = \frac{(\gamma + 1)p_2 + (\gamma - 1)p_3}{(\gamma - 1)p_2 + (\gamma + 1)p_3}.\]
+We can eliminate the specific volumes from these three equations, and the result is
+\[(p_3 - p_2)^2 [(\gamma + 1)p_1 + (\gamma - 1)p_2] = (p_2 - p_1)^2 [(\gamma + 1)p_3 + (\gamma - 1)p_2].\]
+This is a quadratic equation for $p_3$, which has the trivial root $p_3 = p_1$; cancelling $p_3 - p_1$, we obtain
+\[\frac{p_3}{p_2} = \frac{(3\gamma - 1)p_2 - (\gamma - 1)p_1}{(\gamma - 1)p_2 - (\gamma + 1)p_1},\]
+which determines $p_3$ from $p_1$ and $p_2$. In the limiting case of a very strong incident shock, the further compression of the gas in the reflected shock is given by $p_3 = (3\gamma - 1)p_2/(\gamma - 1)$, $V_3/V_1 = (\gamma - 1)/\gamma$, while for a weak shock $p_3 - p_2 = p_2 - p_1$, corresponding to the sound-wave approximation.
+
+\problem Find the condition for a shock wave to be reflected from a plane boundary between two gases.
+
+\solution Let $p_1 < p_2$, $V_1, V_2$, be the pressures and specific volumes of the two media before the incidence of the shock wave (propagated in gas 2), at their surface of separation, and $p_2, V_2$ the values behind the shock wave. The condition for the reflected wave to be a shock wave is given by the inequality (100.2), in which we must now put
+\[v_1 - v_2 = \sqrt{[(p_2 - p_2)(V_2 - V_2)]}.\]
+Expressing all quantities in terms of the ratio of pressures $p_2/p_1$ and the initial specific volumes $V_1, V_2$, we obtain
+\[\frac{V_1}{(\gamma_1 + 1)p_2/p_1 + (\gamma_1 - 1)} < \frac{V_2}{(\gamma_2 + 1)p_2/p_1 + (\gamma_2 - 1)}.\]
+\section{One-dimensional travelling waves}
+
+In discussing sound waves in \S{}64, we assumed the amplitude of oscillations in the wave to be small. The result was that the equations of motion were linear and were easily solved. A particular solution of these equations is any function of $x \pm ct$ (a plane wave), corresponding to a \emph{travelling wave} whose profile moves with velocity $c$, its shape remaining unchanged; by the \emph{profile} of a wave we mean the distribution of density, velocity, etc., along the direction of propagation. Since the velocity $v$, the density $\rho$ and the pressure $p$ (and the other quantities) in such a wave are functions of the same quantity $x \pm ct$, they can be expressed as functions of one another, in which the coordinates and time do not explicitly appear ($p = p(\rho)$, $v = v(p)$, and so on).
+
+When the wave amplitude is not necessarily small, these simple relations do not hold. It is found, however, that a general solution of the exact equations of motion can be obtained, in the form of a travelling plane wave which is a generalization of the solution $f(x \pm ct)$ of the approximate equations valid for small amplitudes. To derive this solution, we shall begin from the requirement that, for a wave with any amplitude, the velocity can be expressed as a function of the density.
+
+In the absence of shock waves the flow is adiabatic. If the gas is homogeneous at some initial instant (so that, in particular, $s = \text{constant}$), then $s = \text{constant}$ at all times, and we shall assume this in what follows. The pressure is thus a function of the density only.
+
+In a plane sound wave propagated in the $x$-direction, all quantities depend on $x$ and $t$ only, and for the velocity we have $v_x = v$, $v_y = v_z = 0$. The equation of continuity is
+% Source PDF 388
+\origpage{379}%
+$\partial\rho/\partial t + \partial(\rho v)/\partial x = 0$, and Euler's equation is
+\[\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} = 0.\]
+Using the fact that $v$ is a function of $\rho$ only, we can write these equations as
+\[\frac{\partial \rho}{\partial t} + \frac{\dd (\rho v)}{\dd \rho} \frac{\partial \rho}{\partial x} = 0,\tag{101.1}\]
+\[\frac{\partial v}{\partial t} + \left( v + \frac{1}{\rho} \frac{\dd p}{\dd v} \right) \frac{\partial v}{\partial x} = 0.\tag{101.2}\]
+Since
+\[\frac{\partial \rho}{\partial \rho} \frac{\partial t}{\partial x} = - \left( \frac{\partial x}{\partial t} \right)_\rho,\]
+we have from (101.1)
+\[\left( \frac{\partial x}{\partial t} \right)_\rho = \frac{\dd (\rho v)}{\dd \rho} = v + \rho \frac{\dd v}{\dd \rho},\]
+and similarly from (101.2)
+\[\left( \frac{\partial x}{\partial t} \right)_v = v + \frac{1}{\rho} \frac{\dd p}{\dd v}.\tag{101.3}\]
+Since the value of $\rho$ uniquely determines that of $v$, the derivatives for constant $\rho$ and constant $v$ are the same, i.e.~$(\partial x/\partial t)_\rho = (\partial x/\partial t)_v$, so that $\rho \dd v/\dd \rho = (1/\rho)\dd p/\dd v = (c^2/\rho)\dd \rho/\dd v$. Thus $\dd v/\dd \rho = \pm c/\rho$, whence
+\[v = \pm \int \frac{c}{\rho} \dd \rho = \pm \int \frac{\dd p}{\rho c}.\tag{101.4}\]
+This gives the general relation between the velocity and the density or pressure in the wave.\fn{In a wave with small amplitude we have $\rho = \rho_0 + \rho'$, and (101.4) gives in the first approximation $v = c_0 \rho' / \rho_0$ (where $c_0 = c(\rho_0)$), i.e.~the usual formula (64.12).}
+
+Next, we can combine (101.3) and (101.4) to give $(\partial x/\partial t)_v = v + (1/\rho)\dd p/\dd v = v \pm c(v)$, or, integrating,
+\[x = t[v \pm c(v)] + f(v),\tag{101.5}\]
+where $f(v)$ is an arbitrary function of the velocity, and $c(v)$ is given by (101.4).
+
+Formulae (101.4) and (101.5) give the required general solution (B. Riemann 1860). They determine the velocity (and therefore all other quantities) as an implicit function of $x$ and $t$, i.e.~the wave profile at every instant. For any given value of $v$, we have $x = at + b$, i.e.~the point where the velocity has a given value moves with constant velocity; in this sense, the solution obtained is a travelling wave. The two signs in (101.5) correspond to waves propagated (relative to the gas) in the positive and negative $x$-directions.
+
+The flow described by the solution (101.4) and (101.5) is often called a \emph{simple wave}, and we shall use this expression below. It should be noticed that the similarity flow discussed in
+% Source PDF 389
+\origpage{380}%
+\S{}99 is a particular case of a simple wave, corresponding to $f(v) = 0$ in (101.5).
+
+We can write out explicitly the relations for a simple wave in a polytropic gas; we assume that there is a point in the wave for which $v = 0$, as usually happens in practice. Since formula (101.4) is the same as (99.6), we have by analogy with formulae (99.14)--(99.16)
+\[c = c_0 \pm \frac{1}{2}(\gamma - 1)v,\tag{101.6}\]
+\[\rho = \rho_0 \left( 1 \pm \frac{1}{2}(\gamma - 1)v/c_0 \right)^{2/(\gamma - 1)}, \quad \left. \right\}\tag{101.7}\]
+\[p = p_0 \left( 1 \pm \frac{1}{2}(\gamma - 1)v/c_0 \right)^{2\gamma/(\gamma - 1)}.\]
+Substituting (101.6) in (101.5), we obtain
+\[x = t \left( \pm c_0 + \frac{1}{2}(\gamma + 1)v \right) + f(v).\tag{101.8}\]
+It is sometimes convenient to write this solution in the form
+\[v = F \left[ x - \left( \pm c_0 + \frac{1}{2}(\gamma + 1)v \right) t \right],\tag{101.9}\]
+where $F$ is another arbitrary function.
+
+From formulae (101.6) and (101.7) we again see (as in \S{}99) that the velocity in a direction opposite to that of the propagation of the wave (relative to the gas itself) is of limited magnitude; for a wave propagated in the positive $x$-direction we have
+\[-v \leq 2c_0/(\gamma - 1).\tag{101.10}\]
+A travelling wave described by formulae (101.4) and (101.5) is essentially different from the one obtained in the limiting case of small amplitudes. The velocity of a point in the wave profile is
+\[u = v \pm c;\tag{101.11}\]
+it may be conveniently regarded as a superposition of the propagation of a disturbance relative to the gas with the velocity of sound and the movement of the gas itself with velocity $v$. The velocity $u$ is now a function of the density, and therefore is different for different points in the profile. Thus, in the general case of a plane wave with arbitrary amplitude, there is no definite constant ``wave velocity''. Since the velocities of different points in the wave profile are different, the profile changes its shape in the course of time.
+
+Let us consider a wave propagated in the positive $x$-direction, for which $u = v + c$. The derivative of $v + c$ with respect to the density has been calculated in \S{}99; see (99.10). We have seen that $\dd u/\dd \rho > 0$. The velocity of propagation of a given point in the wave profile therefore increases with the density. If we denote by $c_0$ the velocity of sound for a density equal to the equilibrium density $\rho_0$, then in compressions $\rho > \rho_0$ and $c > c_0$, while in rarefactions $\rho < \rho_0$ and $c < c_0$.
+
+The inequality of the velocity of different points in the wave profile causes its shape to change in the course of time: the points of compression move forward and those of rarefaction are left behind (Fig.~80b). Finally, the profile may become such that the function $\rho(x)$ (for given $t$) is no longer one-valued; three different values of $\rho$ correspond to some $x$ (the dashed line in Fig.~80c).\fn{This change in the wave profile is often referred to as \emph{turn-over}.} This is, of course, physically impossible. In reality, discontinuities are formed where $\rho$ is not one-valued, and $\rho$ is consequently one-valued everywhere except at the discontinuities themselves. The wave profile then has the form shown by the continuous line in Fig.~80c. The surfaces of discontinuity are thus formed at points a wavelength apart.
+
+% Source PDF 390
+\origpage{381}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig080}
+  \caption{}\label{fig:80}
+\end{figure}
+
+When the discontinuities are formed, the wave ceases to be a simple wave. The cause of this can be briefly stated thus: when surfaces of discontinuity are present, the wave is reflected from them, and therefore ceases to be a wave travelling in one direction. The assumption on which the whole derivation is based, namely that there is a one-to-one relation between the various quantities, consequently ceases to be valid in general.
+
+The presence of discontinuities (shock waves) results, as was mentioned in \S{}85, in the dissipation of energy. The formation of discontinuities therefore leads to a marked damping of the wave. This is evident from Fig.~80. When the discontinuity is formed, the highest part of the wave profile is cut off. In the course of time, as the profile is bent over, its height becomes less, and the profile is smoothed to one with smaller amplitude, i.e.~the wave is damped.
+
+It is clear from the above that discontinuities must ultimately be formed in every simple wave which contains regions where the density decreases in the direction of propagation. The only case where discontinuities do not occur is a wave in which the density everywhere increases monotonically in the direction of propagation (such, for example, is the wave formed when a piston moves out of an infinite pipe filled with gas; see the Problems at the end of this section).
+
+Although the wave is no longer a simple one when a discontinuity has been formed, the time and place of formation of the discontinuity can be determined analytically. We have seen that the occurrence of discontinuities is mathematically due to the fact that, in a simple wave, the quantities $p$, $\rho$ and $v$ become many-valued functions of $x$ (for given $t$) at times greater than a certain definite value $t_0$, whereas for $t < t_0$ they are one-valued functions. The time $t_0$ is the time of formation of the discontinuity. It is evident from geometrical considerations that, at the instant $t_0$, the curve giving, say, $v$ as a function of $x$ becomes vertical at some point $x = x_0$, which is the point where the function is
+% Source PDF 391
+\origpage{382}%
+subsequently many-valued. Analytically, this means that the derivative $(\partial v/\partial x)_t$ becomes infinite, and $(\partial x/\partial v)_t$ becomes zero. It is also clear that, at the instant $t_0$, the curve $v = v(x)$ must lie on both sides of the vertical tangent, since otherwise $v(x)$ would already be many-valued. In other words, the point $x = x_0$ must be, not an extremum of the function $x(v)$, but a point of inflexion, and therefore the second derivative $(\partial^2 x/\partial v^2)_t$ must also vanish. Thus the place and time of formation of the shock wave are determined by the simultaneous equations
+\[(\partial x/\partial v)_t = 0, \quad (\partial^2 x/\partial v^2)_t = 0.\tag{101.12}\]
+For a polytropic gas these equations are
+\[t = -2f''(v)/(\gamma + 1), \quad f''(v) = 0,\tag{101.13}\]
+where $f(v)$ is the function appearing in the general solution (101.8).
+
+These conditions require modification if the simple wave adjoins a gas at rest and the shock wave is formed at the boundary. Here also the curve $v = v(x)$ must become vertical, i.e.~the derivative $(\partial x/\partial v)_t$ must vanish, at the time when the discontinuity occurs. The second derivative, however, need not vanish; the second condition here is simply that the velocity be zero at the boundary of the gas at rest, so that $(\partial x/\partial v)_t = 0$ for $v = 0$. From this condition we can obtain explicit expressions for the time and place of formation of the discontinuity. Differentiating (101.5), we obtain
+\[t = -f''(0)/\alpha_0, \quad x = \pm c_0 t + f(0),\tag{101.14}\]
+where $\alpha_0$ is the value, for $v = 0$, of the quantity $\alpha$ defined by formula (102.2). For a polytropic gas
+\[t = -2f''(0)/(\gamma + 1).\tag{101.15}\]
+\problems
+
+\problem A gas is in a semi-infinite cylindrical pipe ($x > 0$) terminated by a piston. At time $t = 0$ the piston begins to move with a uniformly accelerated velocity $U = \pm at$. Determine the resulting flow, assuming the gas to be polytropic.
+
+\solution If the piston moves out of the pipe ($U = -at$), the result is a simple rarefaction wave, whose forward front is propagated to the right, through gas at rest, with velocity $c_0$; in the region $x > c_0 t$ the gas is at rest. At the surface of the piston, the gas and the piston must have the same velocity, i.e.~we must have $v = -at$ for $x = -\frac{1}{2}at^2$ ($t > 0$). This condition gives for the function $f(v)$ in (101.8)
+\[f(-at) = -c_0 t + \frac{1}{2}\gamma at^2.\]
+Hence we have
+\[\begin{aligned} x - [c_0 + \frac{1}{2}(\gamma + 1)v]t &= f(v) \\ &= c_0 v / a + \frac{1}{2}\gamma v^2 / a, \end{aligned}\]
+whence
+\[-v = [c_0 + \frac{1}{2}(\gamma + 1)at]/\gamma - \sqrt{[c_0 + \frac{1}{2}(\gamma + 1)at]^2 - 2a\gamma(c_0 t - x)}/\gamma.\tag{1}\]
+This formula gives the change in velocity over the region between the piston and the forward front $x = c_0 t$ of the wave (Fig.~81a) during the time interval $t = 0$ to $t = 2c_0/(\gamma - 1)a$. The gas velocity is everywhere to the left, like that of the piston, and decreases monotonically in magnitude in the positive $x$-direction; the density and pressure increase monotonically in that direction. For $t > 2c_0/(\gamma - 1)a$, the inequality (101.10) does not hold for the piston velocity, and so the gas can no longer follow the piston. A vacuum is then formed in a region adjoining the piston, beyond which the gas velocity decreases from $-2c_0/(\gamma - 1)$ to zero according to formula (1).
+
+If the piston moves into the pipe ($U = at$), a simple compression wave is formed; the corresponding solution is obtained by merely changing the sign of $a$ in (1) (Fig.~81b). It is valid, however, only until a shock wave is formed;
+% Source PDF 392
+\origpage{383}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig081}
+  \caption{}\label{fig:81}
+\end{figure}
+
+the time when this happens is determined from formula (101.15), and is
+\[t = 2c_0/a(\gamma + 1).\]
+\problem The same as Problem 1, but for the case where the piston moves in any manner.
+
+\solution Let the piston begin to move at time $t = 0$ according to the law $x = X(t)$ (with $X(0) = 0$); its velocity is $U = X'(t)$. The boundary condition on the piston ($v = U$ for $x = X$) gives $v = X'(t)$, $f(v) = X(t) - t[c_0 + \frac{1}{2}(\gamma + 1)X'(t)]$. If we now regard $t$ as a parameter, these two equations determine the function $f(v)$ in parametric form. Denoting the parameter by $\tau$, we can write the solution as
+\[v = X'(\tau), \quad x = X(\tau) + (t - \tau)[c_0 + \frac{1}{2}(\gamma + 1)X'(\tau)],\tag{2}\]
+which determines, in parametric form, the requied function $v(t, x)$ in the simple wave which is caused by the motion of the piston.
+
+\problem Determine the time and place of formation of the shock wave when the piston (Problem 1) moves according to the law $U = at^n$ ($n > 0$).
+
+\solution If $a < 0$, i.e.~the piston moves out of the pipe, a simple rarefaction wave results, in which no shock wave is formed. We therefore assume that $a > 0$, i.e.~the piston moves into the pipe, causing a simple compression wave.
+
+When the function $v(x, t)$ is given by the parametric formulae (2), and $X = a\tau^{n+1}/(n+1)$, the time and place of formation of the shock wave are given by the equations
+\[\left. \begin{aligned} \left( \frac{\partial x}{\partial \tau} \right)_t &= -c_0 + \frac{1}{2}t\tau^{n-1} an(\gamma + 1) - \frac{1}{2}a\tau^n [\gamma - 1 + n(\gamma + 1)] = 0, \\ \left( \frac{\partial^2 x}{\partial \tau^2} \right)_t &= \frac{1}{2}t\tau^{n-2} an(n-1)(\gamma + 1) - \frac{1}{2}an\tau^{n-1} [\gamma - 1 + n(\gamma + 1)] = 0, \end{aligned} \right\}\tag{3}\]
+where the second equation must be replaced by $\tau = 0$ if we are concerned with the formation of a shock wave at the forward front of the simple wave.
+
+For $n = 1$ we find $\tau = 0$, $t = 2c_0/a(\gamma + 1)$, i.e.~the shock wave is formed at the forward front at a finite time after the motion begins, in accordance with the results of Problem 1.
+
+For $n < 1$, the derivative $\partial x / \partial \tau$ is of variable sign (and therefore the function $v(x)$ for given $t$ is many-valued) for any $t > 0$. This means that a shock wave is formed at the piston as soon as it begins to move.
+
+For $n > 1$ the shock wave is formed, not at the forward front of the simple wave, but at some intermediate point given by (3). Having determined $\tau$ and $t$ from (3), we can then find the place of formation of the discontinuity from (2). The result is
+\[t = \left( \frac{2c_0}{a} \right)^{1/n} \frac{1}{\gamma + 1} \left[ \frac{n+1}{n-1} \gamma + 1 \right]^{(n-1)/n},\]
+\[x = 2c_0 \left( \frac{2c_0}{a} \right)^{1/n} \left[ \frac{\gamma}{\gamma + 1} + \frac{n-1}{n+1} \right] \frac{1}{(n-1)^{(n-1)/n} [\gamma - 1 + n(\gamma + 1)]^{1/n}}.\]
+
+% Source PDF 393
+\origpage{384}%
+\problem For a plane (sound) wave with small amplitude, determine the time-averaged values of quantities in the approximation quadratic in the amplitude. The wave is emitted by a piston moving in accordance with some law $z = X(t)$, $U = X'(t)$, $X(0) = 0$, $\bar{X} = 0$, $\bar{U} = 0$.\fn{The solution follows that by L. A. Ostrovskii (1968).}
+
+\solution We start from the exact solution (101.9), which we write in an equivalent form with a different choice of argument:
+\[v = F(t - x/u), \quad u = c_0 + \alpha_0 v,\tag{4}\]
+where $\alpha_0 = \frac{1}{2}(\gamma + 1)$, or $v = F(\xi)$, where $\xi$ is determined implicitly by the equation\fn{For waves with small amplitude, (4) is valid for any (not necessarily polytropic) gas if $\alpha_0$ is defined by (102.2).}
+\[\xi = t - x/u(\xi).\tag{5}\]
+We shall show that, in a calculation as far as second-order quantities, averaging over $t$ is equivalent to averaging over $\xi$. For a given $x$,
+\[\dd t = \dd \xi \left( 1 - \frac{x}{u^2} \frac{\dd u}{\dd \xi} \right) \cong \dd \xi \left( 1 - \frac{x\alpha_0}{c_0^2} \frac{\dd v}{\dd \xi} \right);\]
+in the denominator $u^2$, the small quantity $v \ll c_0$ can be neglected. The effect sought is due to cumulative non-linear distortions of the profile, and is found by solving (4) for $v$. Hence
+\[\begin{aligned} \int_{t_1}^{t_2} v \dd t &= \int_{\xi_1}^{\xi_2} \left\{ F - \frac{x\alpha_0}{c_0^2} F \frac{\dd F}{\dd \xi} \right\} \dd \xi \\ &= \int_{\xi_1}^{\xi_2} F \dd \xi - \frac{x\alpha_0}{c_0^2} [F^2(\xi_2) - F^2(\xi_1)]. \end{aligned}\]
+The second term is always finite and makes no contribution when averaged over a long interval of time. Since also
+\[\begin{aligned} \xi_2 - \xi_1 &\cong t_2 - t_1 + (\alpha_0 x/c_0^2)(v_2 - v_1) \\ &\cong t_2 - t_1, \end{aligned}\]
+we reach the result that $\bar{v} = \bar{v}^\xi$, where the index beside the bar shows the variable over which the averaging is done (and will be omitted henceforward); the average over $t$ is therefore independent of $x$.
+
+For the problem with an oscillating piston, $F(\xi)$ is determined by equation (2), which may be written as
+\[v(\tau) = X'(\tau), \quad \tau = \xi + X(\tau)/u(\tau)\]
+or, since the oscillation amplitude is small,
+\[\tau \cong \xi + (1/c_0)X(\xi), \quad v(\tau) \cong U(\xi) + (1/c_0)X(\xi)\dd U(\xi)/\dd \xi.\]
+Averaging the last expression gives
+\[\bar{v} = (1/c_0) \overline{X \dd U/\dd \xi} = (1/c_0) \overline{\dd (XU)/\dd \xi} - (1/c_0) \overline{U^2}\]
+and, since the mean value of a total derivative is zero,
+\[\bar{v} = -\overline{U^2}/c_0.\tag{6}\]
+To the same accuracy, the time-averaged mass flux density is
+\[\overline{\rho v} = \rho_0 \bar{v} + \overline{\rho' v} = \rho_0 \bar{v} + \rho_0 \bar{v}^2/c_0.\]
+Using (6) and the relation (in the same approximation) $\bar{v}^2 = \overline{U^2}$, we find that $\overline{\rho v} = 0$, as it should be, according to the conservation of mass, in the purely one-dimensional case, where no mass is transferred ``sideways''. The mean energy flux density is
+\[\bar{q} = \overline{\rho w v} = w_0 \overline{\rho v} + \rho_0 \overline{w' v} = \overline{p' v} = \rho_0 c_0 \overline{v^2}\]
+(cf.~\S{}65); thus $\bar{q} = \rho_0 c_0 \overline{U^2}$.
+
+To calculate $\overline{p'}$ and $\overline{\rho'}$, we have to express $p'$ and $\rho'$ in terms of $v$ as far as $v^2$ terms. From (101.7), or from (101.4)
+% Source PDF 394
+\origpage{385}%
+and (101.6) for a non-polytropic gas, we have
+\[\rho'/\rho_0 = v/c_0 + (2-\alpha)v^2/2c_0^2, \quad p' = c^2\rho' + (\alpha-1)\rho_0v^2,\]
+and on averaging\fn{These formulae were derived, with more restrictive assumptions, by A. Eichenwald (1932).}
+\[\overline{\rho'} = -\frac{1}{2}\alpha\rho_0\overline{U^2}/c_0^2, \quad \overline{p'} = -\frac{1}{2}(2-\alpha)\rho_0\overline{U^2}.\tag{7}\]
+Note that $\overline{p'}$ here is not zero even in the quadratic approximation; cf.~the end of \S{}65.
+
+\section{Formation of discontinuities in a sound wave}
+
+A travelling plane sound wave, being an exact solution of the equations of motion, is also a simple wave. We can use the general results obtained in \S{}101 to derive some properties of small-amplitude sound waves in the second approximation (the first approximation being that which gives the ordinary linear wave equation).
+
+We must notice first of all that a discontinuity must ultimately appear in each wavelength of a sound wave. This leads to a very marked damping of the wave, as shown in \S{}101. It must be remarked, however, that this happens only for a sufficiently strong sound wave; a weak sound wave is damped by the usual effects of viscosity and thermal conduction before the effects of higher order in the amplitude can develop.
+
+The distortion of the wave profile has another effect also. If the wave is purely harmonic at some instant, it ceases to be so at later instants, on account of the change in shape of the profile. The motion, however, remains periodic, with the same period as before. When the wave is expanded in a Fourier series, terms with frequencies $n\omega$ ($n$ being integral and $\omega$ being the fundamental frequency) appear, as well as that with frequency $\omega$. Thus the distortion of the profile as the sound wave is propagated may be regarded as the appearance in it of higher harmonics in addition to the fundamental frequency.
+
+The velocity $u$ of points in the wave profile (the wave being propagated in the positive $x$-direction) is obtained, in the first approximation, by putting in (101.11) $v = 0$, i.e.~$u = c_0$, corresponding to the propagation of the wave with no change in its profile. In the next approximation we have
+\[u = c_0 + \rho' \partial u / \partial \rho_0 = c_0 + (\partial u / \partial \rho_0) \rho_0 v / c_0,\]
+or, using the expression (99.10) for the derivative $\partial u / \partial \rho$,
+\[u = c_0 + \alpha_0 v,\tag{102.1}\]
+where we have put for brevity\fn{In \S{}93, Problem 1, this quantity was denoted by $\alpha_v$.}
+\[\alpha = (c^4/2V^3)(\partial^2 V / \partial p^2)_s.\tag{102.2}\]
+For a polytropic gas, $\alpha = \frac{1}{2}(\gamma + 1)$, and formula (102.1) agrees with the exact formula (see (101.8)) for the velocity $u$.
+
+In the general case of arbitrary amplitude, the wave is no longer simple after the discontinuities have appeared. A small-amplitude wave, however, is still simple in the second approximation even when discontinuities are present. This can be seen as follows. The changes in velocity, pressure and specific volume in a shock wave are related by $v_1 - v_2 = \sqrt{[(p_2 - p_1)(V_1 - V_2)]}$. The change in the velocity $v$ over a segment of the $x$-
+% Source PDF 395
+\origpage{386}%
+axis in a simple wave is
+\[v_2 - v_1 = \int_{p_1}^{p_2} \sqrt{(-\partial V / \partial p) \dd p}.\]
+A simple calculation, using an expansion in series, shows that these two expressions differ only by terms of the third order (it must be borne in mind that the change in entropy at a discontinuity is of the third order of smallness, while in a simple wave the entropy is constant). Hence it follows that, as far as terms of the second order, a sound wave on either side of a discontinuity in it remains simple, and the appropriate boundary condition is satisfied at the discontinuity itself. In higher approximations this is no longer true, on account of the appearance of waves reflected from the surface of discontinuity.
+
+Let us now derive the condition which determines the location of the discontinuities in a travelling sound wave (again in the second approximation). Let $u$ be the velocity of the discontinuity relative to a fixed coordinate system, and $v_1, v_2$ the velocities of the gases on each side of it. Then the condition that the mass flux be continuous is $\rho_1(v_1 - u) = \rho_2(v_2 - u)$, whence $u = (\rho_1 v_1 - \rho_2 v_2) / (\rho_1 - \rho_2)$. As far as the second-order terms, this is equal to the derivative $\dd (\rho v)/\dd \rho$ at the point where $v$ is equal to $\frac{1}{2}(v_1 + v_2)$. Since, in a simple wave, $\dd (\rho v)/\dd \rho = v + c$, we have, by (102.1),
+\[u = c_0 + \frac{1}{2} \alpha_0 (v_1 + v_2).\tag{102.3}\]
+From this we can obtain the following simple geometrical condition which determines the position of the shock wave. In Fig.~82 the curve shows the velocity profile corresponding to the simple wave; let $ae$ be the discontinuity, and $x_s$ its position. The difference of the shaded areas $abc$ and $cde$ is the integral
+\[\int_{v_1}^{v_2} (x - x_s) \dd v\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig082}
+  \caption{}\label{fig:82}
+\end{figure}
+
+taken along the curve $abcde$. In the course of time, the wave profile moves; let us calculate the time derivative of the above integral. Since the velocity $\dd x/\dd t$ of points in the wave profile is given by formula (102.1), and the velocity $\dd x_s/\dd t$ of the discontinuity by (102.3), we have
+\[\frac{\dd }{\dd t} \int_{v_1}^{v_2} (x - x_s) \dd v = \alpha \left\{ \int_{v_1}^{v_2} v \dd v - \frac{1}{2} (v_1 + v_2) \int_{v_1}^{v_2} \dd v \right\} = 0;\]
+% Source PDF 396
+\origpage{387}%
+in differentiating the integral, we must notice that, although the limits of integration $v_1$ and $v_2$ also vary with time, $x - x_s$ always vanishes at the limits, and so we need only differentiate the integrand.
+
+Thus the integral $\int (x - x_s) \dd v$ remains constant in time. Since it is zero at the instant when the shock wave is formed (the points $a$ and $e$ then coinciding), it follows that we always have
+\[\int_{abcde} (x - x_s) \dd v = 0.\tag{102.4}\]
+Geometrically this means that the areas $abc$ and $cde$ are equal, a condition which determines the position of the discontinuity.
+
+The formation of discontinuities in a sound wave is an example of the spontaneous occurrence of shock waves in the absence of any singularity in the external conditions of the flow. It must be emphasized that, although a shock wave can appear spontaneously at a particular instant, it cannot disappear in the same manner. Once formed, a shock wave decays only asymptotically as the time becomes infinite.
+
+Let us consider a single one-dimensional compression pulse, in which a shock wave has already been formed, and ascertain how this shock will finally be damped. In the later stages of its propagation, a sound pulse containing a shock wave will have a triangular velocity profile, the linear profile remaining linear as it changes shape.\fn{Here and later, a distribution profile of the velocity $v$ is mentioned, simply in order not to complicate the formulae. A quantity having greater practical interest is the excess pressure $p'$, which differs from $v$ only by a constant factor, $p' = v/\rho_0 c_0$; similar results are valid for it. The sign of $v$ is the same as that of $p'$, so that $v > 0$ and $v < 0$ correspond to compression and rarefaction respectively. The rate of movement of points in the profile is expressed in terms of $p'$ by
+\[u = c_0(1 + v_0 p'/p_0), \quad v = \alpha p/\rho c^2;\]}
+
+Let the profile be given at some instant (which we take as $t = 0$) by the triangle $ABC$ in Fig.~83a; the values of quantities at this instant are denoted by the suffix 1.\fn{The suffix 0 denoting the equilibrium values will be omitted.} If the points in this profile moved with the velocities (102.1), we should obtain after time $t$ a profile $A'B'C'$ (Fig.~83b). In reality, the discontinuity moves to $E$, and the actual profile will be $A'DE$. The
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig083}
+  \caption{}\label{fig:83}
+\end{figure}
+
+for a polytropic gas, $v = \frac{1}{2}(\gamma + 1)/\gamma$.
+
+% Source PDF 397
+\origpage{388}%
+areas $DB'F$ and $C'FE$ are equal, by (102.4), and therefore the area $A'DE$ of the new profile is equal to the area $ABC$ of the original profile. Let $l$ be the length of the sound pulse at time $t$, and $\Delta v$ the velocity discontinuity in the shock wave. During a time $t$, the point $B$ moves a distance $\alpha t(\Delta v)_1$ relative to $C$; the tangent of the angle $B'AC'$ is therefore $(\Delta v)_1/[l_1 + \alpha t(\Delta v)_1]$, and we obtain the condition of equal areas $ABC$ and $A'DE$ in the form
+\[l_1(\Delta v)_1 = l^2(\Delta v)_1/[l_1 + \alpha t(\Delta v)_1],\]
+whence
+\[\left. \begin{aligned} l &= l_1 \sqrt{[1 + \alpha(\Delta v)_1 t/l_1]}, \\ \Delta v &= (\Delta v)_1/\sqrt{[1 + \alpha(\Delta v)_1 t/l_1]}. \end{aligned} \right\}\tag{102.5}\]
+The total energy of a travelling sound pulse (per unit area of its front) is
+\[E = \rho \int v^2 \dd x = E_1/\sqrt{[1 + \alpha(\Delta v)_1 t/l]}.\tag{102.6}\]
+For $t \rightarrow \infty$ the strength of the shock wave and its energy decrease asymptotically as $1/\sqrt{t}$ (or, equivalently, as $1/\sqrt{x}$ with the distance $x = ct$). The pulse length increases as $\sqrt{t}$. Note also that the limiting slope of the profile $\Delta v/l \rightarrow 1/\alpha t$ is independent of the shock strength and of the pulse length.
+
+Let us now consider the limiting properties (at large distances from the source) of shock waves formed in cylindrical and spherical sound waves (L. D. Landau 1945). We take first the cylindrical case.
+
+At sufficiently large distances $r$ from the axis, any small section of such a wave may be regarded as plane. The velocity of any point in the wave profile is then given by formula (102.1). If, however, we wish to use this formula to follow the motion of any point in the wave profile over long intervals of time, we must take into account the fact that the amplitude of a cylindrical wave falls off with distance as $1/\sqrt{r}$, even in the first approximation. This means that, at any given point in the profile, $v$ is not constant, as it is for a plane wave, but decreases as $1/\sqrt{r}$. If $v_1$ is the value of $v$ (for a given point in the profile) at a (large) distance $r_1$, we can put $v = v_1/\sqrt{(r_1/r)}$. Thus the velocity $u$ of points in the wave profile is
+\[u = c + \alpha v_1 \sqrt{(r_1/r)}.\tag{102.7}\]
+The first term is the ordinary velocity of sound, and corresponds to movement of the wave without change in the shape of the profile (apart from the general decrease of the amplitude as $1/\sqrt{r}$, that is, taking as the profile the distribution of $v\sqrt{r}$). The second term results in a distortion of the profile. The amount $\delta r$ of additional movement of points in the profile during a time $(r - r_1)/c$ is found by integrating over $\dd r/c$:
+\[\delta r = 2\alpha(v_1/c)\sqrt{r_1}(\sqrt{r} - \sqrt{r_1}).\tag{102.8}\]
+The distortion of the profile of a cylindrical wave increases more slowly than for a plane wave, where $\delta x$ is proportional to the distance $x$ traversed by the wave, but here too it does of course lead ultimately to the formation of discontinuities. Let us consider shock waves formed in a single cylindrical sound pulse which has reached a large distance from the source (the axis).
+
+The cylindrical case is distinguished from the plane case primarily by the fact that a
+% Source PDF 398
+\origpage{389}%
+single pulse cannot consist of compression only or rarefaction only; if the sound wave front is followed by a region of compression, this in turn must be followed by a region of rarefaction (see \S{}71).\fn{This type of configuration will be the one considered. It pertains, in particular, to the application of the results to shock waves formed in supersonic motion of a body with finite size (\S{}122).} The point of maximum rarefaction will lag behind all those to the rear of it, and the profile therefore turns over to form a discontinuity. Thus, in a cylindrical sound pulse, two shock waves are formed. In the leading one, the velocity increases abruptly from zero; then follows a region in which the compression gradually decreases into a rarefaction, after which the pressure again increases discontinuously in the second shock. A cylindrical sound pulse is, however, distinctive (in comparison with the plane and spherical cases) also in that it cannot have a backward front; $v$ tends to zero only asymptotically. This has the result that in the rear discontinuity $v$ increases not to zero but only to some negative non-zero value, afterwards tending asymptotically to zero. This leads to a profile of the kind shown in Fig.~84.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig084}
+  \caption{}\label{fig:84}
+\end{figure}
+
+The manner of the final damping of the shock waves with time (or, equivalently, with the distance $r$ from the axis) can be found in the same way as for the plane case discussed above. It is seen from the previous result that the limiting form corresponds to the time when the displacement $\delta r$ at the top of the profile becomes large in comparison with the ``original'' pulse width $l_1$ (by which is meant, for example, the distance from the leading shock wave to the point where $v = 0$). This displacement on the path from $r_1$ to $r \ll r_1$ is
+\[\delta r \cong (2\alpha/c)(\Delta v)_1 \sqrt{(r_1 r)},\]
+where $(\Delta v)_1$ is the ``original'' discontinuity (at distance $r_1$) on the leading shock. The ``final'' slope of the linear part of the profile between the shock waves is then $\cong \sqrt{r_1(\Delta v)_1/\delta r} \cong c/2\alpha\sqrt{r}$. The condition of constant area of the profile gives $l_1\sqrt{r_1(\Delta v)_1} = l^2 c/\alpha\sqrt{r}$, whence $l \propto r^{1/4}$, instead of $l \propto x^{1/2}$ in the plane case. The limiting decrease of $\Delta v$ in the leading shock is then given by $l\sqrt{r\Delta v} = \text{constant}$, i.e.
+\[\Delta v \propto r^{-3/4}.\tag{102.9}\]
+Lastly, let us consider the spherical case.\fn{For example, a shock wave formed in an explosion and considered at large distances from the source.} The general decrease in amplitude of the outgoing sound wave takes place as $1/r$, where $r$ is now the distance from the centre. Repeating the arguments given above for the cylindrical case, we find as the velocity of points in the wave profile
+\[u = c + \alpha v_1 r_1/r,\tag{102.10}\]
+% Source PDF 399
+\origpage{390}%
+and hence the displacement $\delta r$ of points in the profile on the path from $r_1$ to $r$:
+\[\delta r = (\alpha v_1 r_1 / c) \log(r/r_1).\tag{102.11}\]
+We see that the profile distortion in a spherical wave increases with distance only logarithmically, much more slowly than in the plane case or even the cylindrical one.
+
+Spherical propagation of a compression sound wave must be accompanied, as in the cylindrical case, by a following rarefaction (see \S{}70). Here also, two discontinuities must be formed (but a single spherical pulse can have a backward front, in which case $v$ increases discontinuously to zero).\fn{Since in practice a gas always exhibits ordinary sound absorption due to thermal conduction and viscosity, the slowness of the distortion in a spherical wave may have the result that it is absorbed before discontinuities can be formed.} By the same method as before, we find the limiting relations for the increase in the pulse length and the decrease in the strength of the shock wave:
+\[l \propto \sqrt{\log(r/a)}, \quad \Delta v \propto 1/r \sqrt{\log(r/a)},\tag{102.12}\]
+where $a$ is constant having the dimensions of length.\fn{This constant is not in general equal to $r_1$. The reason is that the argument of the logarithm has to be dimensionless, and therefore, when $r \gg r_1$, we cannot simply neglect $\log r_1$ in (102.11). The determination of the coefficient of $r$ in the large logarithm requires a more exact allowance for the original form of the profile.}
+
+\problems
+
+\problem At the initial instant, the wave profile consists of an infinite series of ``teeth'', as shown in Fig.~85.\fn{This is the asymptotic form of the profile for any periodic wave.} Determine how the profile and energy of the wave change with time.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig085}
+  \caption{}\label{fig:85}
+\end{figure}
+
+\solution It is evident that, at subsequent instants, the wave profile will have the same form, with $l_0$ unchanged but the height $v_i$ less than $v_1$. Let us consider one ``tooth'': at time $t = 0$, the ordinate through the point where $v = v_i$ cuts off a part $v_i l_1 / v_1$ of the base of the triangle. During a time $t$, this point moves forward a distance $\alpha v_i t$. The condition that the base of the triangle be unchanged in length is $v_i l_1 / v_1 + \alpha t v_i = l_1$, whence $v_i = v_1 / (1 + \alpha v_1 t / l_1)$. As $t \rightarrow \infty$, the wave amplitude diminishes as $1/t$. The energy is $E = E_0 / (1 + \alpha v_1 t / l_1)^2$, i.e.~it diminishes as $1/t^2$ for $t \rightarrow \infty$.
+
+\problem Determine the intensity of the second harmonic formed by the distortion of the profile of a monochromatic spherical wave.
+
+\solution Writing the wave in the form $rv = A \cos(kr - \omega t)$, we can allow for the distortion, in the first approximation, by adding $\delta r$ to $r$ on the right-hand side of this equation, and expanding in powers of $\delta r$. This gives, by (102.11),
+\[rv = A \cos(kr - \omega t) - (\alpha k / 2c) A^2 \log(r/r_1) \sin 2(kr - \omega t);\]
+% Source PDF 400
+\origpage{391}%
+here $r_1$ must be taken as a distance at which the wave can still be regarded, with sufficient accuracy, as strictly monochromatic. The second term in this formula is the second harmonic in the spectral resolution of the wave. Its total (time-averaged) intensity $I_2$ is
+\[I_2 = (\alpha^2 k^2 / 8\pi c^3 \rho_0) \log^2(r/r_1) I_1^2,\]
+where $I_1 = 2\pi c \rho A^2$ is the intensity of the first harmonic.
+
+\section{Characteristics}
+
+The definition of characteristics, given in \S{}82, as lines along which small disturbances are propagated (in the approximation of geometrical acoustics) has general validity, and is not restricted to the plane steady supersonic flow discussed in \S{}82.
+
+For one-dimensional non-steady flow, we can introduce the characteristics as lines in the $xt$-plane whose slope $\dd x/\dd t$ is equal to the velocity of propagation of small disturbances relative to a fixed coordinate system. Disturbances propagated relative to the gas with the velocity of sound, in the positive or negative $x$-direction, move relative to the fixed coordinate system with velocity $v \pm c$. The differential equations of the two families of characteristics, which we shall call $C_+$ and $C_-$, are accordingly
+\[(\dd x/\dd t)_+ = v + c, \quad (\dd x/\dd t)_- = v - c.\tag{103.1}\]
+Disturbances transmitted with the gas are propagated in the $xt$-plane along characteristics belonging to a third family $C_0$, for which
+\[(\dd x/\dd t)_0 = v.\tag{103.2}\]
+These are just the ``streamlines'' in the $xt$-plane; cf.~the end of \S{}82.\fn{The same equations (103.1) and (103.2) determine the characteristics for non-steady spherically symmetrical flow, if $x$ is replaced by the radial coordinate $r$ (the characteristics now being lines in the $rt$-plane).} It should be emphasized that, for characteristics to exist, it is no longer necessary for the gas flow to be supersonic. The ``directional'' propagation of disturbances, as evidenced by the characteristics, is here simply due to the causal relation between the motions at successive instants.
+
+As an example, let us consider the characteristics of a simple wave. For a wave propagated in the positive $x$-direction we have, by (101.5), $x = t(v + c) + f(v)$. Differentiating this relation, we have
+\[\dd x = (v + c) \dd t + [t + tc'(v) + f'(v)] \dd v.\]
+Along a characteristic $C_+$, we have $\dd x = (v + c) \dd t$; comparing the two equations, we find that along such a characteristic $[t + tc'(v) + f'(v)] \dd v = 0$. The expression in brackets cannot vanish identically, and therefore $\dd v = 0$, i.e.~$v = \text{constant}$. Thus we conclude that, along any characteristic $C_+$, the velocity is constant, and therefore so are all other quantities. The same property holds for the characteristics $C_-$ in a wave propagated to the left. We shall see in \S{}104 that this is no accident, but is a mathematical consequence of the nature of simple waves.
+
+From this property of the characteristics $C_+$ for a simple wave, we can in turn conclude that they are a family of straight lines in the $xt$-plane; the velocity is constant along the lines $x = t[v + c(v)] + f(v)$ (101.5). In particular, for a similarity rarefaction wave (a simple wave with $f(v) = 0$), these lines form a pencil through the origin in the $xt$-plane. For this reason, a similarity simple wave is said to be \emph{centred}.
+
+Figure 86 shows the family of characteristics $C_+$ for the simple rarefaction wave formed when a piston moves out of a pipe with acceleration. It is a family of diverging straight
+% Source PDF 401
+\origpage{392}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig086}
+  \caption{}\label{fig:86}
+\end{figure}
+
+lines, which begin from the curve $x = X(t)$ giving the motion of the piston. To the right of the characteristic $x = c_0 t$ lies a region of gas at rest, where the characteristics become parallel.
+
+Figure 87 is a similar diagram for the simple compression wave formed when a piston moves into a pipe with acceleration. In this case the characteristics are converging straight lines, which eventually intersect. Since every characteristic has a constant value of $v$, their intersection shows that the function $v(x, t)$ is many-valued, which is physically meaningless. This is the geometrical interpretation of the result obtained in \S{}101: a simple compression wave cannot exist indefinitely, and a shock wave must be formed in it. The geometrical interpretation of the conditions (101.12), which determine the time and place of formation of the shock wave, is as follows. The intersecting family of rectilinear characteristics has an envelope, which, for a certain least value of $t$, has a cusp; this gives the instant at which many-valuedness first occurs. If the equations of the characteristics are given in the parametric form $x = x(v)$, $t = t(v)$, the position of the cusp is given by equations (101.12).\fn{The whole of the region between the two branches of the envelope is occupied by three sets of characteristics, in accordance with the three-valuedness caused by the turn-over of the wave profile. The particular case where the shock wave occurs at the boundary of the gas at rest corresponds to that where one branch of the envelope is part of the characteristic $x = c_0 t$.}
+
+We shall now indicate briefly how the physical definition, given above, of the characteristics as lines along which disturbances are propagated corresponds to the
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig087}
+  \caption{}\label{fig:87}
+\end{figure}
+
+% Source PDF 402
+\origpage{393}%
+mathematical sense of the word in the theory of partial differential equations. Let us consider a partial differential equation having the form
+\[A \frac{\partial^2 \phi}{\partial x^2} + 2B \frac{\partial^2 \phi}{\partial x \partial t} + C \frac{\partial^2 \phi}{\partial t^2} + D = 0,\tag{103.3}\]
+which is linear in the second derivatives; the coefficients $A$, $B$, $C$, $D$ can be any functions, both of the independent variables $x$, $t$ and of the unknown function $\phi$ and its first derivatives.\fn{The velocity potential satisfies an equation of this form in one-dimensional non-steady flow.} Equation (103.3) is of the elliptic type if $B^2 - AC < 0$ everywhere, and of the hyperbolic type if $B^2 - AC > 0$. In the latter case, the equation
+\[A \dd t^2 - 2B \dd x \dd t + C \dd x^2 = 0,\tag{103.4}\]
+or
+\[\dd x/\dd t = [B \pm \sqrt{(B^2 - AC)}]/C,\tag{103.5}\]
+determines two families of curves in the $xt$-plane, the \emph{characteristics} (for a given solution $\phi(x, t)$ of equation (103.3)). We may point out that, if the coefficients $A$, $B$, $C$ are functions only of $x$ and $t$, then the characteristics are independent of the particular solution $\phi$.
+
+Let a given flow correspond to some solution $\phi = \phi_0(x, t)$ of equation (103.3), and let a small perturbation $\phi_1$ be applied to it. We assume that this perturbation satisfies the conditions for geometrical acoustics to be valid: it does not greatly affect the flow ($\phi_1$ and its first derivatives are small), but varies considerably over short distances (the second derivatives of $\phi_1$ are relatively large). Putting in equation (103.3) $\phi = \phi_0 + \phi_1$, we then obtain for $\phi_1$ the equation
+\[A \frac{\partial^2 \phi_1}{\partial x^2} + 2B \frac{\partial^2 \phi_1}{\partial x \partial t} + C \frac{\partial^2 \phi_1}{\partial t^2} = 0,\]
+with $\phi = \phi_0$ in the coefficients $A$, $B$, $C$. Following the method used in changing from wave optics to geometrical optics, we write $\phi_1 = a\e^{i\psi}$, where the function $\psi$ (the \emph{eikonal}) is large, and obtain for $\psi$ the equation
+\[A \left( \frac{\partial \psi}{\partial x} \right)^2 + 2B \frac{\partial \psi}{\partial x} \frac{\partial \psi}{\partial t} + C \left( \frac{\partial \psi}{\partial t} \right)^2 = 0.\tag{103.6}\]
+The equation of ray propagation in geometrical acoustics is obtained by equating $\dd x/\dd t$ to the group velocity: $\dd x/\dd t = \dd \omega/\dd k$, where $k = \partial \psi / \partial x$, $\omega = -\partial \psi / \partial t$. Differentiating the relation $Ak^2 - 2Bk\omega + C\omega^2 = 0$, we obtain $\dd x/\dd t = (B\omega - Ak)/(C\omega - Bk)$, and, eliminating $k/\omega$ by the same relation, we again arrive at equation (103.5).
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the equation of the second family of characteristics in a centred simple wave in a polytropic gas.
+
+\solution In a centred simple wave propagated into gas at rest to the right of it, we have $x/t = v + c = c_0 + \frac{1}{2}(\gamma + 1)v$. The characteristics $C_+$ form the pencil $x = \text{constant} \times t$. The characteristics $C_-$, on the other hand, are determined by the equation
+\[\frac{\dd x}{\dd t} = v - c = \frac{3 - \gamma x}{\gamma + 1} - \frac{4}{\gamma + 1} c_0.\]
+
+% Source PDF 403
+\origpage{394}%
+integrating, we find
+\[x = -\frac{2}{\gamma-1} c_0 t + \frac{\gamma+1}{\gamma-1} c_0 t_0 \left(\frac{t}{t_0}\right)^{(3-\gamma)/(\gamma+1)},\]
+where the constant of integration has been chosen so that the characteristic $C_-$ passes through the point $x = c_0 t_0$, $t = t_0$ on the characteristic $C_+$ ($x = c_0 t$) which is the boundary between the simple wave and the region at rest.
+
+The ``streamlines'' in the $xt$-plane are given by the equation
+\[\frac{\dd x}{\dd t} = v = \frac{2}{\gamma+1} \left(\frac{x}{t} - c_0\right),\]
+whence, for the characteristic $C_0$,
+\[x = -\frac{2}{\gamma-1} c_0 t + \frac{\gamma+1}{\gamma-1} c_0 t_0 \left(\frac{t}{t_0}\right)^{2/(\gamma+1)}.\]
+\section{Riemann invariants}
+
+An arbitrary small disturbance is in general propagated along all three characteristics $(C_+, C_-, C_0)$ leaving a given point in the $xt$-plane. However, an arbitrary disturbance can be separated into parts each of which is propagated along only one characteristic.
+
+Let us first consider isentropic gas flow. We write the equation of continuity and Euler's equation in the form
+\[\begin{aligned} \frac{\partial p}{\partial t} + v \frac{\partial p}{\partial x} + \rho c^2 \frac{\partial v}{\partial x} &= 0, \\ \frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} &= 0; \end{aligned}\]
+in the equation of continuity we have replaced the derivatives of the density by those of the pressure, using the formulae
+\[\frac{\partial \rho}{\partial t} = \left(\frac{\partial \rho}{\partial p}\right)_s \frac{\partial p}{\partial t} = \frac{1}{c^2} \frac{\partial p}{\partial t}, \quad \frac{\partial \rho}{\partial x} = \frac{1}{c^2} \frac{\partial p}{\partial x}.\]
+Dividing the first equation by $\pm \rho c$ and adding it to the second, we obtain
+\[\frac{\partial v}{\partial t} \pm \frac{1}{\rho c} \frac{\partial p}{\partial t} + \left(\frac{\partial v}{\partial x} \pm \frac{1}{\rho c} \frac{\partial p}{\partial x}\right) (v \pm c) = 0.\tag{104.1}\]
+We now introduce as new unknown functions
+\[J_+ = v + \int \dd p/\rho c, \quad J_- = v - \int \dd p/\rho c,\tag{104.2}\]
+which are called \emph{Riemann invariants}. It should be remembered that, in isentropic flow, $\rho$ and $c$ are definite functions of $p$, and the integrals on the right-hand sides are therefore definite functions. For a polytropic gas
+\[J_+ = v + 2c/(\gamma-1), \quad J_- = v - 2c/(\gamma-1).\tag{104.3}\]
+In terms of these quantities, the equations of motion take the simple form
+\[\left[ \frac{\partial}{\partial t} + (v+c) \frac{\partial}{\partial x} \right] J_+ = 0, \quad \left[ \frac{\partial}{\partial t} + (v-c) \frac{\partial}{\partial x} \right] J_- = 0.\tag{104.4}\]
+% Source PDF 404
+\origpage{395}%
+The differential operators acting on $J_+$ and $J_-$ are just the operators of differentiation along the characteristics $C_+$ and $C_-$ in the $xt$-plane. Thus we see that $J_+$ and $J_-$ remain constant along each characteristic $C_+$ or $C_-$ respectively. We can also say that small perturbations of $J_+$ are propagated only along the characteristics $C_+$, and those of $J_-$ only along $C_-$.
+
+In the general case of anisentropic flow, the equations (104.1) cannot be written in the form (104.4), since $\dd p/\rho c$ is not a perfect differential. These equations, however, still permit the separation of perturbations propagated along characteristics of only one family. Such perturbations are those of the form $\delta v \pm \delta p/\rho c$, where $\delta v$ and $\delta p$ are arbitrary small perturbations of the velocity and pressure. Their propagation is described by the linearized equations
+\[\left[ \frac{\partial}{\partial t} + (v \pm c) \frac{\partial}{\partial x} \right] \left( \dot{\delta} v \pm \frac{\delta p}{\rho c} \right) = 0.\tag{104.5}\]
+In order to obtain a complete system of equations of motion, these must be supplemented by the adiabatic equation
+\[\left[ \frac{\partial}{\partial t} + v \frac{\partial}{\partial x} \right] \delta s = 0,\tag{104.6}\]
+which shows that perturbations $\delta s$ are propagated along the characteristics $C_0$.
+
+An arbitrary small perturbation can always be separated into independent parts of the three kinds mentioned.
+
+A comparison with formula (101.4) shows that the Riemann invariants (104.2) are the quantities which, in simple waves, are constant throughout the region of the flow at all times: $J_-$ is constant in a simple wave propagated to the right, and $J_+$ in one travelling to the left. Mathematically, this is the fundamental property of simple waves, from which follows, in particular, the property mentioned in \S{}103: one family of characteristics consists of straight lines. For example, let the wave be propagated to the right. Each characteristic $C_+$ has a constant value of $J_+$ and, furthermore, a constant value of $J_-$, which value is the same everywhere. Since both $J_+$ and $J_-$ are constant, it follows that $v$ and $p$ are constant (and therefore so are all the other quantities), and we obtain the property of the characteristics $C_+$ deduced in \S{}103, which in turn shows that they are straight lines.
+
+If the flow in two adjoining regions of the $xt$-plane is described by two analytically different solutions of the equations of motion, then the boundary between the regions is a characteristic. For this boundary is a discontinuity in the derivatives of some quantity, i.e.~it is a weak discontinuity, and therefore must necessarily coincide with some characteristic.
+
+The following property of simple waves is of great importance in the theory of one-dimensional isentropic flow. The flow in a region adjoining a region of constant flow (in which $v = \text{constant}$, $p = \text{constant}$) must be a simple wave.
+
+This statement is very easily proved. Let the region 1 in the $xt$-plane be bounded on the right by a region (2) of constant flow (Fig.~88). Both invariants $J_+$ and $J_-$ are evidently constant in the latter region, and both families of characteristics are straight lines. The boundary between the two regions is a characteristic $C_+$, and the lines $C_+$ in one region do not enter the other region. The characteristics $C_-$ pass continuously from one region to the other, and carry the constant value of $J_-$ into region 1 from region 2. Thus $J_-$ is constant throughout region 1 also, so that the flow in the latter is a simple wave.
+
+The ability of characteristics to transmit constant values of certain quantities throws
+% Source PDF 405
+\origpage{396}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig088}
+  \caption{}\label{fig:88}
+\end{figure}
+
+some light on the general problem of initial and boundary conditions for the equations of fluid dynamics. In particular cases of physical interest, there is usually no doubt about the choice of these conditions, which is dictated by physical considerations. In more complex cases, however, mathematical considerations based on the general properties of characteristics may be useful.
+
+We shall discuss specifically a one-dimensional isentropic gas flow. Mathematically, a problem of gas dynamics usually amounts to the determination of two unknown functions (for instance, $v$ and $p$) in a region of the $xt$-plane lying between two given curves ($OA$ and $OB$ in Fig.~89a), on which the boundary conditions are known. The problem is to find how many quantities can take given values on these curves. In this respect it is very important to know how each curve is situated relative to the directions (shown by arrows in Fig.~89) of the two characteristics $C_+$ and $C_-$ leaving each point of it. Two cases can occur: either both characteristics lie on the same side of the curve, or they do not. In Fig.~89a, the curve $OA$ belongs to the first case and the curve $OB$ to the second. It is clear that, for a complete determination of the unknown functions in the region $AOB$, the values of two quantities must be given on the curve $OA$ (e.g.~the two invariants $J_+$ and $J_-$), and those of only one quantity on $OB$. For the values of the second quantity are transmitted to the curve $OB$ from the curve $OA$ by the characteristics of the corresponding family, and therefore cannot be given arbitrarily. Similarly, Figs.~89b and c show cases where one and two quantities respectively are given on each bounding curve.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig089}
+  \caption{}\label{fig:89}
+\end{figure}\fn{In the $xt$-plane, the characteristics leaving a given point are those which go in the direction of $t$ increasing.
+  ‡ An example of this case may be given as an illustration: the gas flow when a piston moves into or out of an infinite pipe. Here we are concerned with finding a solution of the equations of gas dynamics in the region of the $xt$-plane lying between two lines, the positive $x$-axis and the line $x = X(t)$ which gives the movement of the piston (Figs.~86, 87). On the first line the values of two quantities are given (the initial conditions $v = 0, p = p_0$ for $t = 0$), and on the second line those of one quantity ($v = u$, where $u(t)$ is the velocity of the piston).}
+
+% Source PDF 406
+\origpage{397}%
+It should also be mentioned that, if the bounding curve coincides with a characteristic, two independent quantities cannot be specified on it, since their values are related by the condition that the corresponding Riemann invariant be constant.
+
+The problem of specifying boundary conditions for the general case of anisentropic flow can be discussed in a similar manner.
+
+We have everywhere above spoken of the characteristics of one-dimensional flow as lines in the $xt$-plane. The characteristics can, however, also be defined in the plane of any two variables describing the flow. For example, we can consider the characteristics in the $vc$-plane. For isentropic flow, the equations of these characteristics are given simply by $J_+ = \text{constant}$, $J_- = \text{constant}$, with various constants on the right; we call these characteristics $\Gamma_+$ and $\Gamma_-$. For a polytropic gas these are, by (104.3), two families of parallel lines (Fig.~90).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig090}
+  \caption{}\label{fig:90}
+\end{figure}
+
+It should be noted that these characteristics are entirely determined by the properties of the gas, and do not depend on any particular solution of the equations of motion. This is because the equation of isentropic flow in the variables $v$, $c$ is (as we shall see in \S{}105) a linear second-order partial differential equation with coefficients which depend only on the independent variables.
+
+The characteristics in the $xt$ and $vc$ planes are transformations of one another involving the particular solution of the equations of motion. The transformation need not be one-to-one, however. In particular, only one characteristic in the $vc$-plane corresponds to a given simple wave, and all the characteristics in the $xt$-plane are transformed into it. For a wave travelling to the right (e.g.), it is one of the characteristics $\Gamma_-$; the characteristics $C_-$ are transformed into the line $\Gamma_-$, and the characteristics $C_+$ into its various points.
+
+\section{Arbitrary one-dimensional gas flow}
+
+Let us now consider the general problem of arbitrary one-dimensional isentropic gas flow (without shock waves). We shall first show that this problem can be reduced to the solution of a linear differential equation.
+
+Any one-dimensional flow (i.e.~a flow depending on only one spatial coordinate) must be a potential flow, since any function $v(x, t)$ can be written as a derivative: $v(x, t) = \partial\phi(x, t)/\partial x$. We can therefore use, as a first integral of Euler's equation, Bernoulli's equation (9.3): $\partial\phi/\partial t + \frac{1}{2}v^2 + w = 0$. From this, we find the differential
+\[\begin{aligned} \dd \phi &= \frac{\partial\phi}{\partial x} \dd x + \frac{\partial\phi}{\partial t} \dd t \\ &= v \dd x - \left(\frac{1}{2}v^2 + w\right) \dd t. \end{aligned}\]
+% Source PDF 407
+\origpage{398}%
+Here the independent variables are $x$ and $t$; we now change to the independent variables $v$ and $w$. To do so, we use Legendre's transformation; putting
+\[\dd \phi = \dd (xv) - x \dd v - d[t(w + \frac{1}{2}v^2)] + td(w + \frac{1}{2}v^2)\]
+and replacing $\phi$ by a new auxiliary function
+\[\chi = \phi - xv + t(w + \frac{1}{2}v^2),\]
+we obtain
+\[\dd \chi = -x \dd v + td(w + \frac{1}{2}v^2) = t \dd w + (vt - x) \dd v,\]
+where $\chi$ is regarded as a function of $v$ and $w$. Comparing this relation with the equation $\dd \chi = (\partial\chi/\partial w) \dd w + (\partial\chi/\partial v) \dd v$, we have $t = \partial\chi/\partial w$, $vt - x = \partial\chi/\partial v$, or
+\[t = \partial\chi/\partial w, \quad x = v \partial\chi/\partial w - \partial\chi/\partial v.\tag{105.1}\]
+If the function $\chi(v, w)$ is known, these formulae determine $v$ and $w$ as functions of the coordinate $x$ and the time $t$.
+
+We now derive an equation for $\chi$. To do so, we start from the equation of continuity, which has not yet been used:
+\[\frac{\partial\rho}{\partial t} + \frac{\partial}{\partial x}(\rho v) \equiv \frac{\partial\rho}{\partial t} + v \frac{\partial\rho}{\partial x} + \rho \frac{\partial v}{\partial x} = 0.\]
+We transform this equation to one in terms of the variables $v$, $w$. Writing the partial derivatives as Jacobians, we have
+\[\frac{\partial(\rho, x)}{\partial(t, x)} + v \frac{\partial(t, \rho)}{\partial(t, x)} + \rho \frac{\partial(t, v)}{\partial(t, x)} = 0,\]
+or, multiplying by $\partial(t, x)/\partial(w, v)$,
+\[\frac{\partial(\rho, x)}{\partial(w, v)} + v \frac{\partial(t, \rho)}{\partial(w, v)} + \rho \frac{\partial(t, v)}{\partial(w, v)} = 0.\]
+To expand these Jacobians we must use the following result. According to the equation of state of the gas, $\rho$ is a function of any two other independent thermodynamic quantities; for example, we may regard $\rho$ as a function of $w$ and $s$. If $s = \text{constant}$, we have simply $\rho = \rho(w)$, and the density is independent of $v$. Expanding the Jacobians, we therefore have
+\[\frac{\dd \rho}{\dd w} \frac{\partial x}{\partial v} - v \frac{\dd \rho}{\dd w} \frac{\partial t}{\partial v} + \rho \frac{\partial t}{\partial w} = 0.\]
+Substituting here the expressions (105.1) for $t$ and $x$, we obtain
+\[\frac{1}{\rho} \frac{\dd \rho}{\dd w} \left( \frac{\partial\chi}{\partial w} - \frac{\partial^2\chi}{\partial v^2} \right) + \frac{\partial^2\chi}{\partial w^2} = 0.\]
+If $s = \text{constant}$, we have $\dd w = \dd p/\rho$, whence $\dd \rho/\dd w = (\dd \rho/\dd p) (\dd p/\dd w) = \rho/c^2$. We finally have for $\chi$ the equation
+\[c^2 \frac{\partial^2\chi}{\partial w^2} - \frac{\partial^2\chi}{\partial v^2} + \frac{\partial\chi}{\partial w} = 0;\tag{105.2}\]
+here the velocity of sound $c$ is to be regarded as a function of $w$. The problem of integrating
+% Source PDF 408
+\origpage{399}%
+the non-linear equations of motion has thus been reduced to that of solving a linear equation.
+
+Let us apply this result to the case of a polytropic gas. We have $c^2 = (\gamma - 1)w$, and the fundamental equation (105.2) becomes
+\[(\gamma - 1)w \frac{\partial^2 \chi}{\partial w^2} - \frac{\partial^2 \chi}{\partial v^2} + \frac{\partial \chi}{\partial w} = 0.\tag{105.3}\]
+This equation has an elementary general integral if $(3 - \gamma)/(\gamma - 1)$ is an even integer:
+\[(3 - \gamma)/(\gamma - 1) = 2n, \quad \text{or} \quad \gamma = (3 + 2n)/(2n + 1), \quad n = 0, 1, 2, \dots\tag{105.4}\]
+This condition is satisfied by monatomic ($\gamma = \frac{7}{3}$, $n = 1$) and diatomic ($\gamma = \frac{7}{5}$, $n = 2$) gases. Expressing $\gamma$ in terms of $n$, we can rewrite (105.3) as
+\[\frac{2}{2n+1}w \frac{\partial^2 \chi}{\partial w^2} - \frac{\partial^2 \chi}{\partial v^2} + \frac{\partial \chi}{\partial w} = 0.\tag{105.5}\]
+We denote by $\chi_n$ a function which satisfies this equation for a given $n$. For the function $\chi_0$ we have
+\[2w \frac{\partial^2 \chi_0}{\partial w^2} - \frac{\partial^2 \chi_0}{\partial v^2} + \frac{\partial \chi_0}{\partial w} = 0.\]
+Introducing in place of $w$ the variable $u = \sqrt{(2w)}$, we obtain
+\[\frac{\partial^2 \chi_0}{\partial u^2} - \frac{\partial^2 \chi_0}{\partial v^2} = 0.\]
+This is just the ordinary wave equation, whose general solution is
+\[\chi_0 = f_1(u+v) + f_2(u-v),\]
+$f_1$ and $f_2$ being arbitrary functions. Thus
+\[\chi_0 = f_1 [\sqrt{(2w)} + v] + f_2 [\sqrt{(2w)} - v].\tag{105.6}\]
+We shall now show that, if the function $\chi_n$ is known, the function $\chi_{n+1}$ can be obtained by differentiation. For, differentiating equation (105.5) with respect to $w$, we easily find on rearrangement
+\[\frac{2}{2n+1}w \frac{\partial^2}{\partial w^2} \left( \frac{\partial \chi_n}{\partial w} \right) + \frac{2n+3}{2n+1} \frac{\partial}{\partial w} \left( \frac{\partial \chi_n}{\partial w} \right) - \frac{\partial^2}{\partial v^2} \left( \frac{\partial \chi_n}{\partial w} \right) = 0.\]
+Putting $v = v'\sqrt{[(2n+1)/(2n+3)]}$, we have for $\partial \chi_n / \partial w$ the equation
+\[\frac{2}{2n+3}w \frac{\partial^2}{\partial w^2} \left( \frac{\partial \chi_n}{\partial w} \right) + \frac{\partial}{\partial w} \left( \frac{\partial \chi_n}{\partial w} \right) - \frac{\partial^2}{\partial v'^2} \left( \frac{\partial \chi_n}{\partial w} \right) = 0,\]
+which is equation (105.5) for the function $\chi_{n+1}(w, v')$. Thus we conclude that
+\[\chi_{n+1}(w, v') = \frac{\partial}{\partial w} \chi_n(w, v) = \frac{\partial}{\partial w} \chi_n \left( w, v' \sqrt{\frac{2n+1}{2n+3}} \right).\tag{105.7}\]
+Using this formula $n$ times and taking $\chi_0$ from (105.6), we find that the general solution of
+% Source PDF 409
+\origpage{400}%
+equation (105.5) is
+\[\chi = \frac{\partial^n}{\partial w^n} \{ f_1 [\sqrt{2(2n+1)w}] + v ] + f_2 [\sqrt{2(2n+1)w}] - v ] \},\]
+or
+\[\chi = \frac{\partial^{n-1}}{\partial w^{n-1}} \left\{ \frac{F_1 [\sqrt{2(2n+1)w}] + v ] + F_2 [\sqrt{2(2n+1)w}] - v ]}{\sqrt{w}} \right\},\tag{105.8}\]
+where $F_1$ and $F_2$ are again two arbitrary functions.
+
+If we express $w$ in terms of the velocity of sound by $w = c^2/(\gamma-1) = \frac{1}{2}(2n+1)c^2$, the solution (105.8) becomes
+\[\chi = \left( \frac{\partial}{c\partial c} \right)^{n-1} \left\{ \frac{1}{c} F_1 \left( c + \frac{v}{2n+1} \right) + \frac{1}{c} F_2 \left( c - \frac{v}{2n+1} \right) \right\}.\tag{105.9}\]
+The expressions $c \pm v/(2n+1) = c \pm \frac{1}{2}(\gamma-1)v$ which are the arguments of the arbitrary functions are just the Riemann invariants (104.3), which are constant along the characteristics.
+
+In applications it is often necessary to calculate the values of the function $\chi(v, c)$ on a characteristic. The following formula\fn{It is most simply derived by using Cauchy's theorem in the theory of functions of a complex variable. For an arbitrary function $F(c+u)$ we have
+\[\begin{aligned} \left( \frac{\partial}{c\partial c} \right)^{n-1} \frac{F(c+u)}{c} &= 2^{n-1} \left( \frac{\partial}{\partial c^2} \right)^{n-1} \frac{F(c+u)}{c} \\ &= 2^{n-1} \frac{(n-1)!}{2\pi i} \oint \frac{F(\sqrt{z+u})}{\sqrt{z(z-c^2)^n}} \dd z, \end{aligned}\]} is useful for this purpose:
+\[\left( \frac{\partial}{c\partial c} \right)^{n-1} \left\{ \frac{1}{c} F \left( c \pm \frac{v}{2n+1} \right) \right\} = \frac{1}{2^{n-1}} \left( \frac{\partial}{\partial c} \right)^{n-1} \frac{F(2c+a)}{c^n},\tag{105.10}\]
+with $\pm v/(2n+1) = c + a$ ($a$ being an arbitrary constant).
+
+Let us now ascertain the relation between the general solution just found and the solution of the equations of gas dynamics which describes a simple wave. The latter is distinguished by the property that in it $v$ is a definite function of $w$: $v = v(w)$, and therefore the Jacobian $\Delta = \partial(v, w)/\partial(x, t)$ vanishes identically. In transforming to the variables $v$ and $w$, however, we divided the equation of motion by this Jacobian, and the solution for which $\Delta \equiv 0$ is therefore ``lost''. Thus a simple wave cannot be directly obtained from the general integral of the equations of motion, but is a special integral of these equations.
+
+To understand the nature of this special integral, we must observe that it can be obtained from the general integral by a certain passage to a limit, which is closely related to the physical significance of the characteristics as the paths of propagation of small disturbances. Let us suppose that the region of the $vw$-plane in which the function $\chi(v, w)$ is
+
+where the integral is taken along a contour in the complex $z$-plane which encloses the point $z = c^2$. Putting now $u = c + a$ and substituting in the integral $\sqrt{z} = 2\zeta - c$, we obtain
+\[\frac{1}{2^{n-1}} \frac{(n-1)!}{2\pi i} \oint \frac{F(2\zeta + a)}{\zeta^n (\zeta - c)^n} \dd \zeta,\]
+where the contour of integration encloses the point $\zeta = c$; again applying Cauchy's theorem, we have the result (105.10).
+
+% Source PDF 410
+\origpage{401}%
+not zero becomes a very narrow strip along a characteristic. The derivatives of $\chi$ in the direction transverse to the characteristic then take a very wide range of values, since $\chi$ diminishes very rapidly in that direction. Such solutions $\chi(v, w)$ of the equations of motion must exist. For, regarded as a perturbation in the $vw$-plane, they satisfy the conditions of geometrical acoustics, and are therefore non-zero along characteristics, as such perturbations must be.
+
+It is clear from the foregoing that, for such a function $\chi$, the time $t = \partial\chi/\partial w$ will take an arbitrarily large range of values. The derivative of $\chi$ along the characteristic, however, is finite. Along a characteristic (for instance, a characteristic $\Gamma_-$) we have
+\[\frac{\dd J_-}{\dd v} = 1 - \frac{1}{\rho c} \frac{\dd p}{\dd w} \frac{\dd w}{\dd v} = 1 - \frac{1}{c} \frac{\dd w}{\dd v} = 0.\]
+The derivative of $\chi$ with respect to $v$ along a characteristic, which we denote by $-f(v)$, is therefore
+\[\frac{\dd \chi}{\dd v} = \frac{\partial\chi}{\partial v} + \frac{\partial\chi}{\partial w} \frac{\partial w}{\partial v} = \frac{\partial\chi}{\partial v} + c \frac{\partial\chi}{\partial w} = -f(v).\]
+Expressing the partial derivatives of $\chi$ in terms of $x$ and $t$ by (105.1), we obtain the relation $x = (v + c)t + f(v)$, i.e.~the equation (101.5) for a simple wave. The relation (101.4), which gives the relation between $v$ and $c$ in a simple wave, is necessarily satisfied, since $J_-$ is constant along a characteristic $\Gamma_-$.
+
+We have shown in \S{}104 that, if the solution of the equations of motion reduces to constant flow in some part of the $xt$-plane, then there must be a simple wave in the adjoining regions. The motion described by the general solution (105.8) must therefore be separated from a region of constant flow (in particular, a region of gas at rest) by a simple wave. The boundary between the simple wave and the general solution, like any boundary between two analytically different solutions, is a characteristic. In solving particular problems, the value of the function $\chi(w, v)$ on this boundary characteristic must be determined.
+
+The joining condition at the boundary between the simple wave and the general solution is obtained by substituting the expressions (105.1) for $x$ and $t$ in the equation of the simple wave $x = (v \pm c)t + f(v)$; this gives
+\[\frac{\partial\chi}{\partial v} \pm c \frac{\partial\chi}{\partial w} + f(v) = 0.\]
+Moreover, in a simple wave (and therefore on the boundary characteristic), we have $\dd v = \pm \dd p/\rho c = \pm \dd w/c$, or $\pm c = \dd w/\dd v$. Substituting this in the above condition, we obtain
+\[\frac{\partial\chi}{\partial v} + \frac{\partial\chi}{\partial w} \frac{\dd w}{\dd v} + f(v) = \frac{\dd \chi}{\dd v} + f(v) = 0,\]
+or, finally,
+\[\chi = - \int f(v) \dd v,\tag{105.11}\]
+which determines the required boundary value of $\chi$. In particular, if the simple wave has a centre at the origin, i.e.~if $f(v) \equiv 0$, then $\chi = \text{constant}$; since the function $\chi$ is defined only to within an additive constant, we can without loss of generality take $\chi = 0$ on the boundary characteristic.
+
+% Source PDF 411
+\origpage{402}%
+\problems
+
+\problem Determine the resulting flow when a centred rarefaction wave is reflected from a solid wall.
+
+\solution Let the rarefaction wave be formed at the point $x = 0$ at time $t = 0$, and propagated in the positive $x$-direction; it reaches the wall after a time $t = l/c_0$, where $l$ is the distance to the wall. Figure 91 shows the characteristics for the reflection of the wave. In regions 1 and 1' the gas is at rest; in region 3 it moves with a constant velocity $v = -U$. Region 2 is the incident rarefaction wave (with rectilinear characteristics $C_+$), and region 5 is the reflected wave (with rectilinear characteristics $C_-$). Region 4 is the ``region of interaction'', in which the solution is required; the linear characteristics become curved on entering this region. The solution is entirely determined by the boundary conditions on the segments $ab$ and $ac$. On $ab$ (i.e.~on the wall) we must have $v = 0$ for $x = l$; by (105.1), we hence obtain the condition $\partial \chi / \partial v = -l$ for $v = 0$. The boundary $ac$ with the rarefaction wave is part of a characteristic $C_-$, and we therefore have $c - \frac{1}{2}(\gamma - 1)v = c - v/(2n + 1) = \text{constant}$; since, at the point $a$, $v = 0$ and $c = c_0$, the constant is $c_0$. On this boundary $\chi$ must be zero, so that we have the condition $\chi = 0$ for $c - v/(2n + 1) = c_0$. It is easily seen that a function of the form (105.9) which satisfies these conditions is
+\[\chi = \frac{l(2n + 1)}{2^n n!} \left( \frac{\partial}{c \partial c} \right)^{n-1} \left\{ 1 \left[ \left( c - \frac{v}{2n + 1} \right)^2 - c_0^2 \right]^n \right\},\tag{1}\]
+and this gives the required solution.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig091}
+  \caption{}\label{fig:91}
+\end{figure}
+
+The equation of the characteristic $ac$ is (see \S{}103, Problem)
+\[x = -(2n + 1)c_0 t + 2(n + 1)l(tc_0/l)^{(2n + 1)/2(n + 1)}.\]
+Its intersection with the characteristic $Oc$
+\[x/t = c_0 - \frac{1}{2}(\gamma + 1)U = c_0 - 2(n + 1)U/(2n + 1)\]
+determines the time at which the incident wave disappears:
+\[t_c = \frac{l(2n + 1)^{n+1}c_0^n}{[(2n + 1)c_0 - U]^{n+1}}.\]
+In Fig.~91 it is assumed that $U < 2c_0/(\gamma + 1)$; in the opposite case, the characteristic $Oc$ is in the negative $x$-direction (Fig.~92). The interaction of the incident and reflected waves then lasts for an infinite time (not, as in Fig.~91, for a finite time).
+
+The function (1) also describes the interaction between two equal centred rarefaction waves which leave the points $x = 0$ and $x = 2l$ at time $t = 0$ and are propagated towards each other; this is evident from symmetry (Fig.~93).\fn{If the rarefaction wave is due to a piston which begins to move out of a pipe at a constant velocity, then $U$ is the velocity of the piston.}
+
+% Source PDF 412
+\origpage{403}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig092}
+  \caption{}\label{fig:92}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig093}
+  \caption{}\label{fig:93}
+\end{figure}
+
+\problem Derive the equation analogous to (105.3) for one-dimensional isothermal flow of a perfect gas.
+
+\solution For isothermal flow, the heat function $w$ in Bernoulli's equation is replaced by
+\[\mu = \int \dd p/\rho = c_T^2 \int \dd \rho/\rho = c_T^2 \log \rho,\]
+where $c_T^2 = (\partial p/\partial \rho)_T$ is the square of the isothermal velocity of sound. For a perfect gas $c_T = \text{constant}$. Taking the quantity $\mu$ (instead of $w$) as an independent variable, we obtain, by the same method as in the text, the following linear equation with constant coefficients:
+\[c_T^2 \frac{\partial^2 \chi}{\partial \mu^2} + \frac{\partial \chi}{\partial \mu} - \frac{\partial^2 \chi}{\partial v^2} = 0.\]
+\section{A strong explosion}
+
+Let us consider the propagation of a strong spherical shock wave resulting from a strong explosion, that is, the instantaneous release of a large amount of energy $E$ in a small volume. The gas in which the wave is propagated will be assumed to be polytropic.\fn{The solution given below was found independently by L. I. Sedov (1946) and J. von Neumann (1947). The problem was treated less fully by G. I. Taylor (1941, published 1950), who did not derive an analytical solution.}
+
+% Source PDF 413
+\origpage{404}%
+We shall consider the wave at not too great distances from the source, where it is still strong. These distances are nevertheless large compared with the dimensions of the source: this enables us to assume that the energy $E$ is released at one point, the origin.
+
+The shock wave is strong, and the pressure discontinuity in it is therefore very large. We shall suppose that the pressure $p_2$ behind the shock is so much larger than the pressure $p_1$ of the undisturbed gas in front of it that
+\[p_2/p_1 \gg (\gamma + 1)/(\gamma - 1).\]
+This enables us to neglect $p_1$ everywhere in comparison with $p_2$; the density ratio $\rho_2/\rho_1$ has its limiting value $(\gamma + 1)/(\gamma - 1)$ (see \S{}89).
+
+Thus the gas flow pattern is determined by only two parameters: the initial gas density $\rho_1$, and the amount of energy $E$ released in the explosion. From these parameters and the two independent variables (the time $t$ and the radial coordinate $r$), we can form only one dimensionless combination, which we write as $r(\rho_1/Et^2)^{1/5}$. Consequently, we have a certain type of similarity flow.
+
+We can say, first of all, that the position of the shock wave itself at every instant must correspond to a certain constant value of this dimensionless combination. This gives at once the manner in which the shock wave moves with time; denoting by $R$ the distance of the shock from the origin, we have
+\[R = \beta (Et^2/\rho_1)^{1/5},\tag{106.1}\]
+where $\beta$ is a numerical constant (depending on $\gamma$), which is itself determined by solving the equations of motion. The velocity of the shock wave relative to the undisturbed gas, i.e.~relative to a fixed coordinate system, is
+\[u_1 = \dd R/\dd t = 2R/5t = 2\beta E^{1/5}/5\rho_1^{1/5} t^{3/5}.\tag{106.2}\]
+Thus in this problem the movement of the shock wave can be determined (to within a constant factor) by simple dimensional arguments.
+
+The gas pressure $p_2$, the density $\rho_2$ and the velocity $v_2 = u_2 - u_1$ (relative to a fixed coordinate system) at the back of the shock can be expressed in terms of $u_1$ by means of the formulae derived in \S{}89. According to (89.10) and (89.11),\fn{We here denote by $u_1$ and $u_2$ the velocities of the shock wave, relative to the gas, given by formulae (89.11).}
+\[v_2 = 2u_1/(\gamma + 1), \quad \rho_2 = \rho_1(\gamma + 1)/(\gamma - 1), \quad p_2 = 2\rho_1 u_1^2/(\gamma + 1).\tag{106.3}\]
+The density is constant in time, while $v_2$ and $p_2$ decrease as $t^{-3/5}$ and $t^{-6/5}$ respectively. We may also note that the pressure $p_2$ due to the shock increases with the total energy of the explosion as $E^{2/5}$.
+
+Let us next determine the gas flow throughout the region behind the shock. Instead of the gas velocity $v$, the density $\rho$ and the squared velocity of sound $c^2 = \gamma p/\rho$ (which replaces the pressure $p$ as a variable), we introduce dimensionless variables $V$, $G$, $Z$ defined by\fn{The symbol $V$ in \S{}106 and 107 should not be confused with the specific volume used elsewhere.}
+\[v = 2rV/5t, \quad \rho = \rho_1 G, \quad c^2 = 4r^2 Z/25t^2.\tag{106.4}\]
+They can be functions only of a single independent dimensionless ``similarity'' variable, which we define as
+\[\zeta = r/R(t) = (r/\beta)(\rho_1/Et^2)^{1/5}.\tag{106.5}\]
+% Source PDF 414
+\origpage{405}%
+In accordance with (106.3), their values at the discontinuity surface ($\xi = 1$) must be
+\[V(1) = 2/(\gamma + 1), \quad G(1) = (\gamma + 1)/(\gamma - 1), \quad Z(1) = 2\gamma(\gamma - 1)/(\gamma + 1)^2.\tag{106.6}\]
+The equations of centrally-symmetrical adiabatic gas flow are
+\[\left. \begin{aligned} \frac{\partial v}{\partial t} + v \frac{\partial v}{\partial r} &= -\frac{1}{\rho} \frac{\partial p}{\partial r}, & \frac{\partial \rho}{\partial t} + \frac{\partial(\rho v)}{\partial r} + \frac{2\rho v}{r} &= 0, \\ \left( \frac{\partial}{\partial t} + v \frac{\partial}{\partial r} \right) \log \frac{p}{\rho^\gamma} &= 0. \end{aligned} \right\}\tag{106.7}\]
+The last equation is the equation of conservation of entropy, with the expression (83.12) for the entropy of a polytropic gas substituted. After substituting (106.4), we obtain a set of ordinary differential equations for the functions $V$, $G$ and $Z$. The integration of these equations is facilitated by the fact that one integral can be obtained immediately, using the following arguments.
+
+The fact that we have neglected the pressure $p_1$ of the undisturbed gas means that we neglect the original energy of the gas in comparison with the energy $E$ which it acquires as a result of the explosion. It is therefore clear that the total energy of the gas within the sphere bounded by the shock wave is constant and equal to $E$. Furthermore, since we have a similarity flow, it is evident that the energy of the gas inside any sphere of a smaller radius, which increases with time in such a way that $\xi = \text{any constant (not only 1), must remain constant; the radial velocity of points on this sphere is } v_n = 2r/5t \text{ (cf. (106.2)).}$
+
+It is easy to write down the equation which expresses the constancy of this energy. On the one hand, an amount of energy $\dd t \cdot 4\pi r^2 \rho v (w + \frac{1}{2} v^2)$ leaves the sphere (whose area is $4\pi r^2$) in time $\dd t$. On the other hand, the volume of the sphere is increased in that time by $\dd t \cdot v_n \cdot 4\pi r^2$, and the energy of the gas in this extra volume is $\dd t \cdot 4\pi r^2 \rho v_n (\varepsilon + \frac{1}{2} v^2)$. Equating the two expressions, substituting $\varepsilon$ and $w$ from (83.10) and (83.11), and introducing the dimensionless functions by (106.4), we obtain
+\[Z = \frac{\gamma(\gamma - 1)(1 - V)V^2}{2(\gamma V - 1)},\tag{106.8}\]
+which is the required integral. It automatically satisfies the boundary conditions (106.6).
+
+When the integral (106.8) is known, the integration of the equations is elementary though laborious. The second and third equations (106.7) give
+\[\left. \begin{aligned} \frac{\dd V}{\dd  \log \xi} - (1 - V) \frac{\dd  \log G}{\dd  \log \xi} &= -3V, \\ \frac{\dd  \log Z}{\dd  \log \xi} - (\gamma - 1) \frac{\dd  \log G}{\dd  \log \xi} &= -\frac{5 - 2V}{1 - V}. \end{aligned} \right\}\tag{106.9}\]
+From these two equations we can express the derivatives $\dd V/\dd  \log \xi$ and $\dd  \log G/\dd V$, by means of (106.8), as functions of $V$ only, and then an integration with the boundary conditions (106.6) gives
+\[\xi^5 = [\frac{1}{2}(\gamma + 1)V]^{-2} \left\{ \frac{\gamma + 1}{7 - \gamma} [5 - (3\gamma - 1)V] \right\}^{v_1} \left[ \frac{\gamma + 1}{\gamma - 1} (\gamma V - 1) \right]^{v_2}.\]
+
+% Source PDF 415
+\origpage{406}%
+\[G = \frac{\gamma + 1}{\gamma - 1} \left[ \frac{\gamma + 1}{\gamma - 1} (\gamma V - 1) \right]^{v_3} \left\{ \frac{\gamma + 1}{7 - \gamma} [5 - (3\gamma - 1)V] \right\}^{v_4} \left[ \frac{\gamma + 1}{\gamma - 1} (1 - V) \right]^{v_5},\]
+\[v_1 = -\frac{13\gamma^2 - 7\gamma + 12}{(3\gamma - 1)(2\gamma + 1)}, \quad v_2 = \frac{5(\gamma - 1)}{2\gamma + 1}, \quad v_3 = \frac{3}{2\gamma + 1},\]
+\[v_4 = -\frac{v_1}{2 - \gamma}, \quad v_5 = -\frac{2}{2 - \gamma}.\tag{106.10}\]
+Formulae (106.8) and (106.10) give the complete solution of the problem. The constant $\beta$ in the definition of the independent variable $\xi$ is determined by the condition
+\[E = \int_0^R \rho \left[ \frac{1}{2} v^2 + c^2 / \gamma (\gamma - 1) \right] 4\pi r^2 \dd r,\]
+which states that the total energy of the gas is equal to the energy $E$ of the explosion. In terms of the dimensionless quantities, this condition becomes
+\[\beta^5 \frac{16\pi}{25} \int_0^1 G \left[ \frac{1}{2} V^2 + Z / \gamma (\gamma - 1) \right] \xi^4 \dd \xi = 1.\tag{106.11}\]
+For air ($\gamma = 7/5$), $\beta = 1.033$.
+
+It is easily seen from (106.10) that, as $\xi \rightarrow 0$, $V$ tends to a constant limit and $G$ to zero:
+\[V - 1/\gamma \propto \xi^{5/v_2}, \quad G \propto \xi^{5v_3/v_2}.\]
+Hence it follows that $v/v_2$ and $\rho/\rho_2$ as functions of $r/R = \xi$ tend to zero as $\xi \rightarrow 0$:
+\[v/v_2 \propto r/R, \quad \rho/\rho_2 \propto (r/R)^{3/(\gamma - 1)};\tag{106.12}\]
+the pressure ratio $p/p_2$ tends to a constant limit, and the temperature ratio accordingly becomes infinite.\fn{These statements relate to values $\gamma < 7$, the function $V(\xi)$ varying from $V(1) = 2/(\gamma + 1)$ to $V(0) = 1/\gamma$. For actual gases whose thermodynamic functions could be approximated by the expressions for a polytropic gas, the inequality is certainly satisfied; the upper limit of $\gamma$ in practice is 5/3 for a monatomic gas. For formal completeness, however, it may be noted that when $\gamma > 7$ the function $V(\xi)$ varies from $2/(\gamma + 1)$ for $\xi = 1$ to the limit of unity reached at a value $\xi_0 < 1$ which depends on $\gamma$; at this point, $G$ is zero, and an expanding spherical vacuum is formed.}
+
+Figure 94 shows the quantities $v/v_2$, $p/p_2$ and $\rho/\rho_2$ as functions of $r/R$ for air ($\gamma = 1.4$). The very rapid decrease of the density into the sphere is noticeable: almost all the gas is in a relatively thin layer behind the shock wave. This is, of course, due to the fact that the gas on the surface of greatest radius ($R$) has a density six times the normal density.\fn{The results of calculations for other values of $\gamma$ are given by L. I. Sedov, \emph{Similarity and Dimensional Methods in Mechanics}, Chapter IV, \S{}11, London 1959. The corresponding problem with cylindrical symmetry is also discussed.}
+
+\section{An imploding spherical shock wave}
+
+There are a number of instructive features in the problem of a strong shock wave converging to a centre.\fn{This was discussed independently by G. Guderley (1942) and by L. D. Landau and K. P. Stanyukovich (1944, published 1955).} We shall not be concerned with the specific mechanism whereby
+% Source PDF 416
+\origpage{407}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig094}
+  \caption{}\label{fig:94}
+\end{figure}
+
+such a shock wave is formed; it is sufficient to suppose it produced by some kind of ``spherical piston'' which gives the gas an initial impetus, and the shock becomes stronger as the centre is approached.
+
+We will consider the gas flow at the stage when the radius $R$ of the spherical surface of discontinuity is already much less than its initial value, the radius $R_0$ of the ``piston''. At this stage the flow is largely (to an extent described below) independent of the specific initial conditions. The shock wave will be assumed so strong that the pressure $p_1$ of the gas in front of it is (as in \S{}106) negligible in comparison with the pressure $p_2$ behind it. The total energy of the gas in the (variable) region $r \sim R \ll R_0$ considered is by no means constant; it will be shown later to decrease in the course of time.
+
+The spatial scale of the flow in question can only be determined by the time-dependent radius $R(t)$ of the shock wave, and the scale of the velocity by the derivative $\dd R/\dd t$. Under these conditions, it is reasonable to suppose that there is similarity flow with the independent variable $\xi = r/R(t)$. The function $R(t)$, however, cannot be determined by dimensional arguments alone.
+
+Let the time when the shock wave is focused (i.e.~when $R = 0$) be taken as $t = 0$. Then the times before focusing correspond to $t < 0$. We shall seek the function $R(t)$ in the form
+\[R(t) = A(-t)^\alpha,\tag{107.1}\]
+with an initially unknown \emph{similarity index} $\alpha$. It is found that this index is determined by the condition for a solution of the equations of motion to exist (in the region $r \ll R_0$) with the necessary boundary conditions. This also determines the dimensions of the constant parameter $A$, whose value, however, remains indeterminate and can in principle be found only by solving the gas flow problem as a whole, that is, by joining the similarity solution to the solution at distances $r \sim R_0$, which depends on the specific initial conditions. This parameter alone governs the flow for $R \ll R_0$ in relation to the way in which the shock wave is initially formed.
+
+We shall now show how the problem thus formulated is solved. As in \S{}106, we use
+% Source PDF 417
+\origpage{408}%
+dimensionless unknown functions defined by
+\[v = (\alpha r/t)V(\xi), \quad \rho = \rho_1 G(\xi), \quad c^2 = (\alpha^2 r^2/t^2)Z(\xi),\tag{107.2}\]
+where
+\[\xi = r/R(t) = r/A(-t)^\alpha;\tag{107.3}\]
+when $\alpha = 2/5$, these definitions are the same as (106.4). Here, $v$ is the radial velocity of the gas, relative to fixed coordinates in which the gas is at rest in a sphere with radius $r = R_0$; the gas moves with the shock wave towards the centre, corresponding to $v < 0$, so that $V(\xi) > 0$.
+
+In fact, the desired solution of the equations of motion relates only to the region $r \sim R$ behind the shock wave and to sufficiently short times $t$, for which $R \ll R_0$. But formally the solution obtained covers all space $r \geq R$, from the surface of discontinuity to infinity, and all times $t \leq 0$; the variable $\xi$ then takes all values from 1 to $\infty$. Accordingly, the boundary conditions for the functions $G$, $V$ and $Z$ must be specified for $\xi = 1$ and $\xi = \infty$.
+
+The value $\xi = 1$ corresponds to the surface of the shock wave; the boundary conditions there are the same as (106.6).
+
+To establish the conditions at infinity (for $\xi$), we note that when $t = 0$ (the shock is focused) all the quantities $v$, $\rho$ and $c^2$ must remain finite at any finite distance from the centre. When $t = 0$ and $r \neq 0$, we have $\xi = \infty$. If the functions $v(r, t)$ and $c^2(r, t)$ then remain finite, it follows that $V(\xi)$ and $Z(\xi)$ must tend to zero:
+\[V(\infty) = 0, \quad Z(\infty) = 0.\tag{107.4}\]
+Substitution of (107.2) and (107.3) brings the equations (106.7) to the form
+\[\left. \begin{aligned} (1 - V) \frac{\dd V}{\dd  \log \xi} - \frac{Z}{\gamma} \frac{\dd  \log G}{\dd  \log \xi} - \frac{1}{\gamma} \frac{\dd Z}{\dd  \log \xi} &= \frac{2}{\gamma} Z - V \left( \frac{1}{\alpha} - V \right), \\ \frac{\dd V}{\dd  \log \xi} - (1 - V) \frac{\dd  \log G}{\dd  \log \xi} &= -3V, \\ (\gamma - 1)Z \frac{\dd  \log G}{\dd  \log \xi} - \frac{\dd Z}{\dd  \log \xi} &= \frac{2Z(1/\alpha - V)}{1 - V}; \end{aligned} \right\}\tag{107.5}\]
+compare (106.9) for the last two equations. The independent variable $\xi$ appears here only as the differential $\dd  \log \xi$; the constant $\log A$ disappears from the equations entirely, as stated above.
+
+The coefficients of the derivatives in equations (107.5) and the right-hand sides involve only $V$ and $Z$, not $G$.\fn{This is the advantage of using $v$, $\rho$ and $c^2$ as the fundamental variables instead of $v$, $\rho$ and $p$.} By solving these equations for the derivatives, we can express the latter in terms of the two functions $V$ and $Z$. This gives
+\[\frac{\dd  \log \xi}{\dd V} = - \frac{Z - (1 - V)^2}{(3V - \kappa)Z - V(1 - V)(1/\alpha - V)},\tag{107.6}\]
+\[(1 - V) \frac{\dd  \log G}{\dd \xi} = 3V - \frac{(3V - \kappa)Z - V(1 - V)(1/\alpha - V)}{Z - (1 - V)^2},\tag{107.7}\]
+where $\kappa = 2(1 - \alpha)/\alpha\gamma$. As a third equation, we write the result of dividing $\dd Z/\dd  \log \xi$ by
+% Source PDF 418
+\origpage{409}%
+$\dd V/\dd  \log \xi$:
+\[\frac{\dd Z}{\dd V} = \frac{Z}{1-V} \left\{ \frac{[Z - (1-V)^2] [2/\alpha - (3\gamma - 1)V]}{(3V - \kappa)Z - V(1-V)(1/\alpha - V)} + \gamma - 1 \right\}.\tag{107.8}\]
+If the required solution of (107.8) has been found, i.e.~the functional $Z(V)$, the solution of equations (107.6) and (107.7) to find $\xi(V)$ and then $G(\xi)$ is reduced to quadratures.
+
+The whole problem thus reduces to first solving equation (107.8). The integral curve in the $VZ$-plane must start from a point $Y$ with coordinates $V(1), Z(1)$, the image of the shock wave in the $VZ$-plane. This point specifies the solution of (107.8) for a given $\alpha$: the integral curve of a first-order equation is uniquely defined by one (non-singular) point on it. Let us next ascertain the condition which establishes the value of $\alpha$ giving the ``correct'' integral curve.
+
+This condition follows from an obvious physical requirement, that the dependence of all quantities on $\xi$ must be single-valued: to each value of $\xi$ there must correspond unique values of $V, G$ and $Z$. This means that throughout the range of variation of $\xi$ ($1 \leq \xi \leq \infty$, i.e.~$0 \leq \log \xi \leq \infty$) the functions $\xi(V), \xi(G)$ and $\xi(Z)$ cannot have extrema. Thus the derivatives $\dd  \log \xi / \dd V$ etc. can nowhere be zero. In Fig.~95, curve 1 is the parabola
+\[Z = (1 - V)^2.\tag{107.9}\]
+It is easily seen that $Y$ lies above this parabola.\fn{A result which simply expresses the fact that the gas velocity at the back of the discontinuity surface is less than the velocity of sound in the gas.} The integral curve corresponding to the solution of the problem stated must reach the origin in accordance with the limiting condition (107.4), and must therefore cross the parabola (107.9). According to
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig095}
+  \caption{}\label{fig:95}
+\end{figure}
+
+% Source PDF 419
+\origpage{410}%
+(107.6)--(107.8), all the derivatives mentioned are expressed by fractions with $Z - (1 - V)^2$ in the numerator. If these do not become zero, then at the point where the integral curve intersects the parabola (107.9) we must also have
+\[(3V - \kappa)Z = V(1 - V)(1/\alpha - V).\tag{107.10}\]
+That is, the integral curve must pass through the point where the parabola (107.9) meets the curve (107.10) (curve 2 in Fig.~95); this point is a singularity of (107.8), since $\dd Z/\dd V = 0/0$. The same condition determines the value of the similarity index $\alpha$; two values given by numerical calculation are
+\[\alpha = 0.6884 \text{ for } \gamma = 5/3, \quad \alpha = 0.7172 \text{ for } \gamma = 7/5.\tag{107.11}\]
+After passing through the singular point, the integral curve goes to the origin $O$ corresponding to the limiting values (107.4). To elucidate the mathematical situation, we will briefly describe the distribution of the integral curves of equation (107.8) in the $VZ$-plane (for the ``correct'' value of $\alpha$), without going through the calculations.\fn{The procedure is to use the general methods of qualitative differential equation theory. The types of singular points for a first-order equation are classified as described by V. V. Stepanov, \emph{Differential Equations (Kurs differentsial'nykh uravnenii)}, Chapter II; G. Birkhoff and G.-C. Rota, \emph{Ordinary Differential Equations}, 2nd ed., Waltham (Mass.), 1969.}
+
+The curves (107.9) and (107.10) intersect, in general, at two points as shown by the circles in Fig.~95 (in addition to the unimportant point $V = 1$, $Z = 0$ on the abscissa axis). The equation also has a singular point $c$ where the curve (107.10) intersects the straight line $(3\gamma - 1)V = 2/\alpha$ (on which the second factor in the numerator of (107.8) is zero). The point $a$ through which the ``correct'' integral curve passes is a saddle point; $b$ and $c$ are nodes. The origin is also a node singularity. Near it, equation (107.8) becomes
+\[\frac{\dd Z}{\dd V} = \frac{2Z}{V + \kappa Z}.\]
+An elementary integration of this homogeneous equation shows that, as $V \rightarrow 0$, $Z(V)$ tends to zero faster than $V$:
+\[Z \cong \text{constant} \times V^2.\tag{107.12}\]
+There is thus an infinity of integral curves leaving the origin, with different values of the constant in (107.12). All of them go to either $b$ or $c$, except one which goes to the saddle point $a$ (one of the two separatrices, the only integral curves through the saddle point).\fn{The picture described is found to be valid only for $\gamma < \gamma_1 = 1.87 \dots$. When $\gamma = \gamma_1$ and $\alpha$ has the ``correct'' value, the points $a$ and $b$ coincide; when $\gamma > \gamma_1$, the distribution of integral curves changes and a fuller investigation is needed. However, in actual cases, $\gamma \leq 5/3$; see the penultimate footnote to \S{}106.}
+
+The origin corresponds to $\xi = \infty$, i.e.~the time when the shock wave is focused at the centre. Let us determine the limiting distributions of all quantities with respect to radial distances at this time. With (107.12), we find from (107.6)--(107.7) that
+\[V = \text{constant} \times \xi^{-1/\alpha}, \quad Z = \text{constant} \times \xi^{-2/\alpha}, \quad G = \text{constant} \text{ as } \xi \rightarrow \infty;\tag{107.13}\]
+the values of the constant coefficients can be found only by a numerical determination of the integral curve over its whole extent. Substituting these expressions in the definitions (107.2), we find\fn{The limiting value of $\rho/\rho_1$ at the time of focusing is 20.1 for $\gamma = 7/5$ and 9.55 for $\gamma = 5/3$.}
+\[|v| \propto c \propto r^{-(1/\alpha - 1)}, \quad \rho = \text{constant}, \quad p \propto r^{-2(1/\alpha - 1)}.\tag{107.14}\]
+% Source PDF 420
+\origpage{411}%
+These relations could also be derived directly from dimensional arguments (when the dimensions of $A$ are known). We have two available parameters, $\rho_1$ and $A$, and one variable, $r$; from these, only one combination with the dimensions of velocity can be formed, $A^{1/\alpha} r^{1-1/\alpha}$. The quantity with the dimensions of density must be $\rho_1$ itself.
+
+Let us also find the time dependence of the total energy of the gas in the region of similarity flow. The radial size of this region is of the order of the radius $R$ of the shock wave, and decreases with $R$. Let us arbitrarily take as the boundary of the similarity region a particular value $r/R = \xi_1$. The total energy of the gas in a spherical shell between radii $R$ and $\xi_1 R$ is given, in dimensionless variables, by
+\[E_{\text{sim}} = \frac{\alpha^2 \rho_1 R^5}{t^2} \int_1^{\xi_1} G\left[\frac{1}{2} V^2 + Z/\gamma(\gamma-1)\right] 4\pi \xi^2 \dd \xi;\]
+cf.~(106.11). The integral is a constant.\fn{The integral diverges as $\xi_1 \rightarrow \infty$. This is because the similarity regime does not apply at distances $r \gg R$.} Hence we find
+\[E_{\text{sim}} \propto R^{5-2/\alpha} \propto (-t)^{5\alpha-2}.\tag{107.15}\]
+For any actual value of $\gamma$, the exponent is positive. Although the shock wave itself becomes stronger as it approaches the centre, the volume of the region of similarity flow decreases, and this reduces the total energy contained in it.
+
+After focusing at the centre, a ``reflected'' shock wave is formed, which (when $t > 0$) expands to meet the gas moving towards the centre. This is again a similarity flow, with the same index $\alpha$, so that the expansion occurs according to $R \propto t^\alpha$. We shall not give here a more detailed analysis of this stage.\fn{But simply mention that the reflection of the shock wave is accompanied by a further compression of the gas, reaching 145 for $\gamma = 7/5$ and $32/7$ for $\gamma = 5/3$.}
+
+The problem thus provides an example of similarity flow, but one in which the similarity index (i.e.~the form of the similarity variable $\xi$) cannot be determined from dimensional arguments; it is found only by solving the equations of motion themselves, using the conditions imposed by the physical formulation of the problem. Mathematically, it is characteristic that these conditions are formulated as requiring that the integral curve of a first-order differential equation should pass through a singular point of the equation. The similarity index is in general irrational.\fn{Another example of this kind of similarity flow is the propagation of a shock wave formed by a short sharp impact on a gas-filled half-space (C. F. von Weizsäcker 1954, Ya. B. Zel'dovich 1956). The problem is also described in chapter XII of the book by Zel'dovich and Raizer cited in \S{}86, and in G. I. Barenblatt's \emph{Similarity, Self-Similarity, and Intermediate Asymptotics}, New York 1979}
+
+\section{Shallow-water theory}
+
+There is a remarkable analogy between gas flow and the flow in a gravitational field of an incompressible fluid with a free surface, when the depth of the fluid is small (compared with the characteristic dimensions of the problem, such as the dimensions of the irregularities on the bottom of the vessel). In this case the vertical component of the fluid velocity may be neglected in comparison with its velocity parallel to the surface, and the latter may be regarded as constant throughout the depth of the fluid. In this (\emph{hydraulic}) approximation, the fluid can be regarded as a ``two-dimensional'' medium having a definite
+% Source PDF 421
+\origpage{412}%
+velocity $\mathbf{v}$ at each point and also characterized at each point by a quantity $h$, the depth of the fluid.
+
+The corresponding general equations of motion differ from those obtained in \S{}12 only in that the changes in quantities during the motion need not be assumed small, as they were in \S{}12 in discussing long gravity waves with small amplitude. Consequently, the second-order velocity terms in Euler's equation must be retained. In particular, for one-dimensional flow in a channel, depending only on one coordinate $x$ (and on the time), the equations are
+\[\left. \begin{aligned} \frac{\partial h}{\partial t} + \frac{\partial(vh)}{\partial x} &= 0, \\ \frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} &= -g \frac{\partial h}{\partial x}; \end{aligned} \right\}\tag{108.1}\]
+the depth $h$ is here assumed constant across the channel.
+
+Long gravity waves are, in a general sense, small perturbations of the flow now under consideration. The results of \S{}12 show that such perturbations are propagated relative to the fluid with a finite velocity, namely
+\[c = \sqrt{(gh)}.\tag{108.2}\]
+This velocity here plays the part of the velocity of sound in gas dynamics. Just as in \S{}82, we can conclude that, if the fluid moves with velocities $v < c$ (\emph{streaming flow}), the effect of the perturbations is propagated both upstream and downstream. If the fluid moves with velocities $v > c$ (\emph{shooting flow}), however, the effect of the perturbations is propagated only into certain regions downstream.
+
+The pressure $p$ (reckoned from the atmospheric pressure at the free surface) varies with depth in the fluid according to the hydrostatic law $p = \rho g(h - z)$, where $z$ is the height above the bottom. It is useful to note that, if we introduce the quantities
+\[\bar{\rho} = ph, \quad \bar{p} = \int_0^h p \, \dd z = \frac{1}{2} \rho g h^2 = g \bar{\rho}^2 / 2 \rho,\tag{108.3}\]
+then equations (108.1) become
+\[\frac{\partial \bar{\rho}}{\partial t} + \frac{\partial(v\bar{\rho})}{\partial x} = 0, \quad \frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} = -\frac{1}{\bar{\rho}} \frac{\partial \bar{p}}{\partial x},\tag{108.4}\]
+which are formally identical with the equations of adiabatic flow of a polytropic gas with $\gamma = 2$ ($\bar{\rho} \propto \bar{\rho}^2$). This enables us to apply immediately to shallow-water theory all the results of gas dynamics for flow in the absence of shock waves. If shock waves are present, however, the results of shallow-water theory differ from those of perfect-gas dynamics.
+
+A ``shock wave'' in a fluid in a channel is a discontinuity in the fluid height $h$, and therefore in the fluid velocity $v$ (what is called a \emph{hydraulic jump}). The relations between the values of the quantities on the two sides of the discontinuity can be obtained from the conditions of continuity of the fluxes of mass and momentum. The mass flux density (per unit width of the channel) is $j = \rho vh$. The momentum flux density is obtained by
+% Source PDF 422
+\origpage{413}%
+integrating $p + \rho v^2$ over the depth of the fluid, and is
+\[\int_0^h (p + \rho v^2) \dd z = \frac{1}{2} \rho g h^2 + \rho v^2 h.\]
+The conditions of continuity therefore give two equations:
+\[\left. \begin{aligned} v_1 h_1 &= v_2 h_2, \\ v_1^2 h_1 + \frac{1}{2} g h_1^2 &= v_2^2 h_2 + \frac{1}{2} g h_2^2. \end{aligned} \right\}\tag{108.5}\]
+These give the relations between the four quantities $v_1$, $v_2$, $h_1$, $h_2$, two of which can be specified arbitrarily. Expressing the velocities $v_1$ and $v_2$ in terms of the heights $h_1$ and $h_2$, we obtain
+\[v_1^2 = \frac{1}{2} g h_2 (h_1 + h_2) / h_1, \quad v_2^2 = \frac{1}{2} g h_1 (h_1 + h_2) / h_2.\tag{108.6}\]
+The energy fluxes on the two sides of the discontinuity are not the same, and their difference is the amount of energy dissipated in the discontinuity per unit time. The energy flux density in the channel is
+\[q = \int_0^h \left( \frac{p}{\rho} + \frac{1}{2} v^2 \right) \rho v \dd z = \frac{1}{2} j (gh + v^2).\]
+Using (108.6), we find the difference to be
+\[q_1 - q_2 = j (h_1^2 + h_2^2) (h_2 - h_1) / 4 h_1 h_2.\]
+Let the fluid move through the discontinuity from side 1 to side 2. Then the fact that energy is dissipated means that $q_1 - q_2 > 0$, and we conclude that
+\[h_2 > h_1,\tag{108.7}\]
+i.e.~the fluid moves from the smaller to the greater height. We then can deduce from (108.6) that
+\[v_1 > c_1 = \sqrt{(gh_1)}, \quad v_2 < c_2 = \sqrt{(gh_2)},\tag{108.8}\]
+is complete analogy to the results for shock waves in gas dynamics. The inequalities (108.8) could also be derived as the necessary conditions for the discontinuity to be stable, as in \S{}88.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the stability condition for a tangential discontinuity in shallow water, i.e.~a line such that the liquid on either side is moving with different velocities (S. V. Bezdenkov and O. P. Pogutse 1983).
+
+\solution Because of the analogy mentioned above between the hydrodynamics of shallow water and polytropic gas dynamics, the problem is equivalent to that of the stability of a tangential discontinuity in a gas (\S{}84, Problem 1). There is a difference, however, because in the shallow-water case we have to consider perturbations depending only on the coordinates in the plane of the liquid layer (parallel and perpendicular to the velocity $v$), not on the depth coordinate $z$; the shallow-water approximation corresponds to perturbations with wavelength $\lambda \gg h$. The velocity $v_k$ found in \S{}84, Problem 1, is therefore now the limit of instability: the discontinuity is stable for $v > v_k$, where $v$ is the velocity change there. Since the density and the depth are the same on either side of the discontinuity, the velocity of sound is the same on either side, $c_1 = c_2 = \sqrt{(gh)}$, and the discontinuity is therefore stable if $v > 2\sqrt{(2gh)}$.\fn{Corresponding to $y$ in \S{}84, Problem 1.}

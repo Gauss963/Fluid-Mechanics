@@ -1,0 +1,84 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">214</div>
+<div data-bbox="371 66 628 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="839 66 877 83" data-label="Page-Header">§54</div>
+<div data-bbox="125 93 875 120" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the limiting form of the function <math>f(P)</math>, in the logarithmic temperature distribution (54.4), for large values of <math>P</math>.</p>
+</div>
+<div data-bbox="125 134 877 173" data-label="Text">
+<p><b>SOLUTION.</b> According to what was said in §42, the transverse velocity in the viscous sublayer is of the order of <math>v_*(y/y_0)^2</math>, while the scale of the turbulence is of the order of <math>y^2/y_0</math>. The turbulent thermometric conductivity is therefore</p>
+</div>
+<div data-bbox="388 179 608 195" data-label="Equation-Block">
+<math display="block">\chi_{\text{turb}} \sim v_* y_0 (y/y_0)^4 \sim v(y/y_0)^4</math>
+</div>
+<div data-bbox="125 198 877 266" data-label="Text">
+<p>(where we have used the relation (42.5)); <math>\chi_{\text{turb}}</math> is comparable in magnitude with the ordinary coefficient <math>\chi</math> at distances <math>y_1 \sim y_0 P^{-\frac{1}{2}}</math>. Since <math>\chi_{\text{turb}}</math> increases very rapidly with <math>y</math>, it is clear that most of the temperature change in the viscous sublayer occurs over distances from the wall of the order of <math>y_1</math>, and may be supposed proportional to <math>y_1</math>, being in order of magnitude <math>qy_1/\kappa \sim qy_0/\kappa P^{\frac{1}{2}} \sim qP^{\frac{1}{2}}/\rho c_p v_*</math>. Comparing with formula (54.4), we see that function <math>f(P)</math> is a numerical constant times <math>P^{\frac{1}{2}}</math>.</p>
+</div>
+<div data-bbox="142 280 625 294" data-label="Text">
+<p><b>PROBLEM 3.</b> Derive a relation between the local correlation functions</p>
+</div>
+<div data-bbox="303 298 695 314" data-label="Equation-Block">
+<math display="block">B_{TT} = \langle (T_2 - T_1)^2 \rangle, \quad B_{iTT} = \langle (v_{2i} - v_{1i})(T_2 - T_1)^2 \rangle</math>
+</div>
+<div data-bbox="125 317 569 333" data-label="Text">
+<p>in a non-uniformly heated turbulent flow (A. M. Yaglom 1949).</p>
+</div>
+<div data-bbox="125 351 875 377" data-label="Text">
+<p><b>SOLUTION.</b> The calculations are similar to those in §34. Together with <math>B_{TT}</math> and <math>B_{iTT}</math>, we use the auxiliary functions</p>
+</div>
+<div data-bbox="361 382 636 397" data-label="Equation-Block">
+<math display="block">b_{TT} = \langle T_1 T_2 \rangle, \quad b_{iTT} = \langle v_{1i} T_1 T_2 \rangle,</math>
+</div>
+<div data-bbox="129 401 871 417" data-label="Text">
+<p>and to facilitate the calculations we regard the turbulence as completely homogeneous and isotropic. Then</p>
+</div>
+<div data-bbox="369 420 875 436" data-label="Equation-Block">
+<math display="block">B_{TT} = 2 \langle T^2 \rangle - 2b_{TT}, \quad B_{iTT} = 4b_{iTT}; \quad (1)</math>
+</div>
+<div data-bbox="125 438 875 467" data-label="Text">
+<p>the mean values <math>\langle v_{1i} T_1 T_2 \rangle = - \langle v_{2i} T_1 T_2 \rangle</math>, and mean values of the type <math>\langle v_{1i} T_2^2 \rangle</math> are zero, because the fluid is incompressible—compare the derivation of (34.18). With the equations</p>
+</div>
+<div data-bbox="361 471 636 486" data-label="Equation-Block">
+<math display="block">\partial T / \partial t + (\mathbf{v} \cdot \mathbf{grad})T = \chi \Delta T, \quad \text{div } \mathbf{v} = 0,</math>
+</div>
+<div data-bbox="125 490 310 504" data-label="Text">
+<p>we calculate the derivative</p>
+</div>
+<div data-bbox="366 509 875 525" data-label="Equation-Block">
+<math display="block">\partial b_{TT} / \partial t = -2\partial b_{iTT} / \partial x_{1i} + 2\chi \Delta_1 b_{TT}. \quad (2)</math>
+</div>
+<div data-bbox="125 528 449 543" data-label="Text">
+<p>The isotropy and homogeneity also mean that</p>
+</div>
+<div data-bbox="447 548 875 563" data-label="Equation-Block">
+<math display="block">b_{iTT} = n_i b_{rTT}, \quad (3)</math>
+</div>
+<div data-bbox="125 566 875 592" data-label="Text">
+<p>where <math>n</math> is a unit vector parallel to <math>\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1</math>; <math>b_{rTT}</math> and <math>b_{iTT}</math> depend only on <math>r</math>. Using (1) and (3), we can put (2) in the form</p>
+</div>
+<div data-bbox="355 597 724 647" data-label="Equation-Block">
+<math display="block">\begin{aligned} -2\phi - \partial B_{TT} / \partial t &amp;= \frac{1}{2} \text{div}(\mathbf{n} B_{rTT}) - \chi \Delta B_{TT} \\ &amp;= \frac{1}{2r^2} \frac{\partial}{\partial r} (r^2 B_{rTT}) - \frac{\chi}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial B_{TT}}{\partial r} \right), \end{aligned}</math>
+</div>
+<div data-bbox="125 651 875 680" data-label="Text">
+<p>where <math>\phi = -\frac{1}{2} \partial \langle T^2 \rangle / \partial t</math> as in the text. Since the local turbulence may be regarded as steady, we neglect <math>\partial B_{TT} / \partial t</math>. Integration of the resulting equation with respect to <math>r</math> gives the required relation, analogous to (34.21),</p>
+</div>
+<div data-bbox="398 677 875 692" data-label="Equation-Block">
+<math display="block">B_{rTT} - 2\chi dB_{TT} / dr = -\frac{3}{4} r \phi. \quad (4)</math>
+</div>
+<div data-bbox="125 692 677 712" data-label="Text">
+<p>When <math>r \gg \lambda_0</math>, the term in <math>\chi</math> is small, since from (54.5) <math>B_{TT} \propto r^{\frac{3}{2}}</math>. Then, from (4),</p>
+</div>
+<div data-bbox="447 714 550 729" data-label="Equation-Block">
+<math display="block">B_{rTT} \cong -\frac{3}{4} r \phi.</math>
+</div>
+<div data-bbox="125 732 677 749" data-label="Text">
+<p>At distances <math>r \ll \lambda_0</math>, we have <math>B_{TT} \propto r^2</math>, and <math>B_{rTT}</math> may be neglected; in this case,</p>
+</div>
+<div data-bbox="457 751 561 767" data-label="Equation-Block">
+<math display="block">B_{TT} \cong \frac{1}{3} r^2 \phi / \chi.</math>
+</div>
+<div data-bbox="125 820 489 837" data-label="Section-Header">
+<h3>§55. Heating of a body in a moving fluid</h3>
+</div>
+<div data-bbox="125 845 875 877" data-label="Text">
+<p>A thermometer immersed in a fluid at rest indicates a temperature equal to that of the fluid. If the fluid is in motion, however, the thermometer indicates a somewhat higher</p>
+</div>

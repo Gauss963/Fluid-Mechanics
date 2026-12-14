@@ -1,0 +1,66 @@
+<div data-bbox="121 67 155 84" data-label="Page-Header">
+<p>§47</p>
+</div>
+<div data-bbox="438 67 555 84" data-label="Page-Header">
+<p><i>Induced drag</i></p>
+</div>
+<div data-bbox="838 67 876 83" data-label="Page-Header">
+<p>187</p>
+</div>
+<div data-bbox="119 93 875 110" data-label="Text">
+<p>discontinuity of the derivative <math>\partial\psi/\partial y</math> across the wake. Since <math>\partial\psi/\partial y = v_z = \partial\phi/\partial z</math>, we have</p>
+</div>
+<div data-bbox="308 116 685 154" data-label="Equation-Block">
+<math display="block">\left(\frac{\partial\psi}{\partial y}\right)_2 - \left(\frac{\partial\psi}{\partial y}\right)_1 = \left(\frac{\partial\phi}{\partial z}\right)_2 - \left(\frac{\partial\phi}{\partial z}\right)_1 = \frac{d\Gamma}{dz},</math>
+</div>
+<div data-bbox="119 163 185 177" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="396 172 596 209" data-label="Equation-Block">
+<math display="block">F_x = \frac{1}{2}\rho \int \psi (d\Gamma/dz)dz.</math>
+</div>
+<div data-bbox="119 217 542 233" data-label="Text">
+<p>Finally, we use a formula from potential theory,</p>
+</div>
+<div data-bbox="326 239 666 277" data-label="Equation-Block">
+<math display="block">\psi = -\frac{1}{2\pi} \iint \left[ \left(\frac{\partial\psi}{\partial n}\right)_2 - \left(\frac{\partial\psi}{\partial n}\right)_1 \right] \log r \, dl,</math>
+</div>
+<div data-bbox="119 284 877 350" data-label="Text">
+<p>where the integration is along a plane contour, <math>r</math> is the distance from <math>dl</math> to the point where <math>\psi</math> is to be found, and the expression in brackets is the given discontinuity of the derivative of <math>\psi</math> in the direction normal to the contour. † In our case the contour of integration is a segment of the <math>z</math>-axis, so that we can write the value of the function <math>\psi(y, z)</math> on the <math>z</math>-axis as</p>
+</div>
+<div data-bbox="300 356 692 437" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi(0, z) &amp;= \frac{1}{2\pi} \left[ \left(\frac{\partial\psi}{\partial y}\right)_1 - \left(\frac{\partial\psi}{\partial y}\right)_2 \right] \log|z - z'| \, dz' \\ &amp;= -\frac{1}{2\pi} \int \frac{d\Gamma(z')}{dz'} \log|z - z'| \, dz'. \end{aligned}</math>
+</div>
+<div data-bbox="119 444 867 462" data-label="Text">
+<p>Finally, substituting this in <math>F_x</math>, we obtain the following formula for the induced drag:</p>
+</div>
+<div data-bbox="310 464 877 520" data-label="Equation-Block">
+<math display="block">F_x = -\frac{\rho}{4\pi} \int_0^1 \int_0^1 \frac{d\Gamma(z)}{dz} \frac{d\Gamma(z')}{dz'} \log|z - z'| \, dz \, dz' \quad (47.4)</math>
+</div>
+<div data-bbox="119 528 875 561" data-label="Text">
+<p>(L. Prandtl 1918). The span of the wing is here denoted by <math>l_z = l</math>, and the origin of <math>z</math> is at one end of the wing.</p>
+</div>
+<div data-bbox="119 561 877 642" data-label="Text">
+<p>If all the dimensions in the <math>z</math>-direction are increased by some factor (<math>\Gamma</math> remaining constant), the integral (47.4) remains constant. † This shows that the total induced drag on the wing remains of the same order of magnitude when its span is increased. In other words, the induced drag per unit length of the wing decreases with increasing length. †† Unlike the drag, the total lift force</p>
+</div>
+<div data-bbox="420 636 877 674" data-label="Equation-Block">
+<math display="block">F_y = -\rho U \int \Gamma dz \quad (47.5)</math>
+</div>
+<div data-bbox="119 684 877 710" data-label="Footnote">
+<p>† This formula gives, in two-dimensional potential theory, the potential due to a charged plane contour with a charge density</p>
+</div>
+<div data-bbox="403 715 593 730" data-label="Equation-Block">
+<math display="block">[(\partial\psi/\partial n)_2 - (\partial\psi/\partial n)_1]/2\pi.</math>
+</div>
+<div data-bbox="119 735 877 776" data-label="Footnote">
+<p>† To avoid misunderstanding, we should mention that it does not matter that the logarithm in the integrand is increased by a constant when the unit of length is changed. For the integral which differs from that in (47.4) by having a constant instead of <math>\log|z - z'|</math> is zero, since</p>
+</div>
+<div data-bbox="438 780 561 810" data-label="Equation-Block">
+<math display="block">\int (d\Gamma/dz)dz = \Gamma,</math>
+</div>
+<div data-bbox="119 814 657 830" data-label="Footnote">
+<p>and the definite integral is zero because <math>\Gamma</math> vanishes at the edges of the wake.</p>
+</div>
+<div data-bbox="119 827 877 877" data-label="Footnote">
+<p>†† In the limit of infinite span, the induced drag per unit length is zero. In reality, a small amount of drag remains, determined by the discharge through the wake (i.e. the integral <math>\int \int v_x dy dz</math>), which we have neglected in deriving formula (47.3). This drag includes both the frictional drag and the remaining part due to dissipation in the wake.</p>
+</div>

@@ -1,0 +1,67 @@
+<div data-bbox="118 67 153 84" data-label="Page-Header">§34</div>
+<div data-bbox="349 67 638 84" data-label="Page-Header">The velocity correlation functions</div>
+<div data-bbox="832 67 872 83" data-label="Page-Header">143</div>
+<div data-bbox="118 93 874 159" data-label="Text">
+<p>The spectral representation of the rank-three correlation tensor is found similarly, <math>B_{ikl}(\mathbf{k})</math> being expressed in terms of <math>b_{ik,l}(\mathbf{k})</math> by (34.11); these tensors do not contain a delta function. The continuity equation <math>\partial b_{ik,l}(\mathbf{r})/\partial x_l = 0</math> gives the condition that <math>b_{ik,l}(\mathbf{k})</math> be transverse as regards the third suffix:</p>
+</div>
+<div data-bbox="435 167 874 184" data-label="Equation-Block">
+<math display="block">k_l b_{ik,l}(\mathbf{k}) = 0. \quad (34.30)</math>
+</div>
+<div data-bbox="118 192 439 209" data-label="Text">
+<p>The general form of such a tensor is</p>
+</div>
+<div data-bbox="281 215 874 233" data-label="Equation-Block">
+<math display="block">b_{ik,l}(\mathbf{k}) = i F^{(3)}(k) \{ \delta_{il} k_k / k + \delta_{kl} k_l / k - 2k_l k_k k_l / k^3 \}. \quad (34.31)</math>
+</div>
+<div data-bbox="118 240 874 274" data-label="Text">
+<p>Since <math>b_{ik,l}(-\mathbf{r}) = -b_{ik,l}(\mathbf{r})</math>, the spectral functions <math>b_{ik,l}(\mathbf{k})</math> are imaginary; a factor <math>i</math> has been included in (34.31), so as to make <math>F^{(3)}(k)</math> real.</p>
+</div>
+<div data-bbox="139 273 564 291" data-label="Text">
+<p>Equation (34.19) in the spectral representation is</p>
+</div>
+<div data-bbox="300 298 688 331" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} b_{ik}(\mathbf{k}) = i k_l [b_{il,k}(\mathbf{k}) + b_{kl,i}(\mathbf{k})] - 2v k^2 b_{ik}(\mathbf{k}).</math>
+</div>
+<div data-bbox="118 341 467 358" data-label="Text">
+<p>Substitution of (34.29) and (34.31) gives</p>
+</div>
+<div data-bbox="288 364 874 383" data-label="Equation-Block">
+<math display="block">\partial F^{(2)}(k, t) / \partial t = -2k F^{(3)}(k, t) - 2v k^2 F^{(2)}(k, t). \quad (34.32)</math>
+</div>
+<div data-bbox="118 390 874 424" data-label="Text">
+<p>The function <math>F^{(2)}(\mathbf{k})</math> has an important physical significance. To understand this, let us approach the definition of the spectral correlation function at a somewhat earlier stage.<sup>†</sup></p>
+</div>
+<div data-bbox="139 423 816 440" data-label="Text">
+<p>We use the customary Fourier expansion of the fluctuating velocity <math>\mathbf{v}(\mathbf{r})</math> itself:</p>
+</div>
+<div data-bbox="277 449 713 487" data-label="Equation-Block">
+<math display="block">\mathbf{v}(\mathbf{r}) = \int \mathbf{v}_{\mathbf{k}} e^{i\mathbf{k} \cdot \mathbf{r}} d^3 k / (2\pi)^3, \quad \mathbf{v}_{\mathbf{k}} = \int \mathbf{v}(\mathbf{r}) e^{-i\mathbf{k} \cdot \mathbf{r}} d^3 x.</math>
+</div>
+<div data-bbox="118 494 874 543" data-label="Text">
+<p>The latter integral is in fact divergent, since <math>\mathbf{v}(\mathbf{r})</math> does not tend to zero at infinity. This is unimportant, however, in the formal derivations below, whose purpose is to calculate the mean squares, which are certainly finite.</p>
+</div>
+<div data-bbox="118 543 874 576" data-label="Text">
+<p>The correlation tensor <math>b_{ik}(\mathbf{r})</math> is expressed in terms of the velocity Fourier components by the integral</p>
+</div>
+<div data-bbox="295 583 874 620" data-label="Equation-Block">
+<math display="block">b_{il}(\mathbf{r}) = \iint \langle v_{\mathbf{k}} v_{\mathbf{k}'} \rangle e^{i(\mathbf{k} \cdot \mathbf{r}_2 + \mathbf{k}' \cdot \mathbf{r}_1)} d^3 k d^3 k' / (2\pi)^6. \quad (34.33)</math>
+</div>
+<div data-bbox="118 627 874 660" data-label="Text">
+<p>For this to be a function only of <math>\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1</math>, the integrand must contain a delta function of <math>\mathbf{k} + \mathbf{k}'</math>, i.e. must be</p>
+</div>
+<div data-bbox="357 668 874 686" data-label="Equation-Block">
+<math display="block">\langle v_{\mathbf{k}} v_{\mathbf{k}'} \rangle = (2\pi)^3 (v_i v_l)_{\mathbf{k}} \delta(\mathbf{k} + \mathbf{k}'). \quad (34.34)</math>
+</div>
+<div data-bbox="118 692 874 742" data-label="Text">
+<p>This relation is to be regarded as a definition of a quantity here symbolically denoted by <math>(v_i v_l)_{\mathbf{k}}</math>. Substituting (34.34) in (34.33) and eliminating the delta function by integration over <math>d^3 k'</math>, we find</p>
+</div>
+<div data-bbox="364 749 626 786" data-label="Equation-Block">
+<math display="block">b_{il}(\mathbf{r}) = \int (v_i v_k)_{\mathbf{k}} e^{i\mathbf{k} \cdot \mathbf{r}} d^3 k (2\pi)^3;</math>
+</div>
+<div data-bbox="118 792 874 827" data-label="Text">
+<p>that is, the <math>(v_i v_l)_{\mathbf{k}}</math> are the Fourier components of <math>b_{il}(\mathbf{r})</math>, and are therefore symmetrical in <math>i</math> and <math>l</math>, and real. In particular, <math>b_{il}(\mathbf{k}) = (\mathbf{v}^2)_{\mathbf{k}}</math>, and we can now say that this quantity is</p>
+</div>
+<div data-bbox="135 862 683 878" data-label="Footnote">
+<p><sup>†</sup> The following arguments are a paraphrase of the proof given in SP 1, §122.</p>
+</div>
+<div data-bbox="118 890 146 900" data-label="Page-Footer">FH-P</div>

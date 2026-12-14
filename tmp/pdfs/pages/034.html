@@ -1,0 +1,68 @@
+<div data-bbox="124 69 159 86" data-label="Page-Header">
+<p>§10</p>
+</div>
+<div data-bbox="406 69 588 86" data-label="Page-Header">
+<p><i>Incompressible fluids</i></p>
+</div>
+<div data-bbox="849 69 879 84" data-label="Page-Header">
+<p>25</p>
+</div>
+<div data-bbox="121 97 879 123" data-label="Text">
+<p>The variables are separable; integrating with the boundary condition <math>V = 0</math> for <math>R = a</math> (the fluid being initially at rest), we have</p>
+</div>
+<div data-bbox="372 127 622 158" data-label="Equation-Block">
+<math display="block">V \equiv \frac{dR}{dt} = - \sqrt{\left[ \frac{2p_0}{3\rho} \left( \frac{a^3}{R^3} - 1 \right) \right]}.</math>
+</div>
+<div data-bbox="121 172 583 186" data-label="Text">
+<p>Hence we have for the required total time for the hole to be filled</p>
+</div>
+<div data-bbox="392 200 600 246" data-label="Equation-Block">
+<math display="block">\tau = \sqrt{\frac{3\rho}{2p_0}} \int_0^a \frac{dR}{\sqrt{[(a/R)^3 - 1]}}.</math>
+</div>
+<div data-bbox="121 242 540 257" data-label="Text">
+<p>This integral reduces to a beta function, and we have finally</p>
+</div>
+<div data-bbox="366 260 621 292" data-label="Equation-Block">
+<math display="block">\tau = \sqrt{\frac{3a^2\rho\pi\Gamma(5/6)}{2p_0}} \Gamma(1/3) = 0.915a \sqrt{\frac{\rho}{p_0}}.</math>
+</div>
+<div data-bbox="121 302 879 328" data-label="Text">
+<p><b>PROBLEM 8.</b> A sphere immersed in an incompressible fluid expands according to a given law <math>R = R(t)</math>. Determine the fluid pressure at the surface of the sphere.</p>
+</div>
+<div data-bbox="121 333 879 360" data-label="Text">
+<p><b>SOLUTION.</b> Let the required pressure be <math>P(t)</math>. Calculations exactly similar to those of Problem 7, except that the pressure at <math>r = R</math> is <math>P(t)</math> and not zero, give instead of (3) the equation</p>
+</div>
+<div data-bbox="402 366 594 395" data-label="Equation-Block">
+<math display="block">-\frac{F'(t)}{R(t)} + \frac{1}{2}V^2 = \frac{p_0}{\rho} - \frac{P(t)}{\rho}</math>
+</div>
+<div data-bbox="121 400 423 414" data-label="Text">
+<p>and accordingly instead of (4) the equation</p>
+</div>
+<div data-bbox="390 419 603 448" data-label="Equation-Block">
+<math display="block">\frac{p_0 - P(t)}{\rho} = -\frac{3V^2}{2} - RV \frac{dV}{dR}.</math>
+</div>
+<div data-bbox="121 454 748 469" data-label="Text">
+<p>Bearing in mind the fact that <math>V = dR/dt</math>, we can write the expression for <math>P(t)</math> in the form</p>
+</div>
+<div data-bbox="381 473 638 503" data-label="Equation-Block">
+<math display="block">P(t) = p_0 + \frac{1}{2}\rho \left[ \frac{d^2(R^2)}{dt^2} + \left( \frac{dR}{dt} \right)^2 \right].</math>
+</div>
+<div data-bbox="139 515 790 529" data-label="Text">
+<p><b>PROBLEM 9.</b> Determine the form of a jet emerging from an infinitely long slit in a plane wall.</p>
+</div>
+<div data-bbox="121 533 879 572" data-label="Text">
+<p><b>SOLUTION.</b> Let the wall be along the x-axis in the xy-plane, and the aperture be the segment <math>-\frac{1}{2}a \leq x \leq \frac{1}{2}a</math> of that axis, the fluid occupying the half-plane <math>y &gt; 0</math>. Far from the wall (<math>y \rightarrow \infty</math>) the fluid velocity is zero, and the pressure is <math>p_0</math>, say.</p>
+</div>
+<div data-bbox="121 570 879 657" data-label="Text">
+<p>At the free surface of the jet (<math>BC</math> and <math>B'C'</math> in Fig. 5a) the pressure <math>p = 0</math>, while the velocity takes the constant value <math>v_1 = \sqrt{(2p_0/\rho)}</math>, by Bernoulli's equation. The wall lines are streamlines, and continue into the free boundary of the jet. Let <math>\psi</math> be zero on the line <math>ABC</math>; then, on the line <math>A'B'C'</math>, <math>\psi = -Q/\rho</math>, where <math>Q = \rho a_1 v_1</math> is the rate at which the fluid emerges in the jet (<math>a_1, v_1</math> being the jet width and velocity at infinity). The potential <math>\phi</math> varies from <math>-\infty</math> to <math>+\infty</math> both along <math>ABC</math> and along <math>A'B'C'</math>; let <math>\phi</math> be zero at <math>B</math> and <math>B'</math>. Then, in the plane of the complex variable <math>w</math>, the region of flow is an infinite strip of width <math>Q/\rho</math> (Fig. 5b). (The points in Fig. 5b, c, d are named to correspond with those in Fig. 5a.)</p>
+</div>
+<div data-bbox="139 656 674 670" data-label="Text">
+<p>We introduce a new complex variable, the logarithm of the complex velocity:</p>
+</div>
+<div data-bbox="343 675 879 706" data-label="Equation-Block">
+<math display="block">\zeta = -\log \left[ \frac{1}{v_1} \frac{dw}{e^{\frac{1}{2}i\pi} dz} \right] = \log \frac{v_1}{v} + i(\frac{1}{2}\pi + \theta); \quad (1)</math>
+</div>
+<div data-bbox="121 707 879 784" data-label="Text">
+<p>here <math>v_1 e^{\frac{1}{2}i\pi}</math> is the complex velocity of the jet at infinity. On <math>A'B'</math> we have <math>\theta = 0</math>; on <math>AB</math>, <math>\theta = -\pi</math>; on <math>BC</math> and <math>B'C'</math>, <math>v = v_1</math>, while at infinity in the jet <math>\theta = -\frac{1}{2}\pi</math>. In the plane of the complex variable <math>\zeta</math>, therefore, the region of flow is a semi-infinite strip of width <math>\pi</math> in the right half-plane (Fig. 5c). If we can now find a conformal transformation which carries the strip in the w-plane into the half-strip in the <math>\zeta</math>-plane (with the points corresponding as in Fig. 5), we shall have determined <math>w</math> as a function of <math>dw/dz</math>, and <math>w</math> can then be found by a simple quadrature.</p>
+</div>
+<div data-bbox="121 783 879 846" data-label="Text">
+<p>In order to find the desired transformation, we introduce one further auxiliary complex variable, <math>u</math>, such that the region of flow in the <math>u</math>-plane is the upper half-plane, the points <math>B</math> and <math>B'</math> corresponding to <math>u = \pm 1</math>, the points <math>C</math> and <math>C'</math> to <math>u = 0</math>, and the infinitely distant points <math>A</math> and <math>A'</math> to <math>u = \pm \infty</math> (Fig. 5d). The dependence of <math>w</math> on this auxiliary variable is given by the conformal transformation which carries the upper half of th

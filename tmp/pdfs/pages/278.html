@@ -1,0 +1,48 @@
+<div data-bbox="118 67 153 84" data-label="Page-Header">
+<p>§70</p>
+</div>
+<div data-bbox="425 67 563 83" data-label="Page-Header">
+<p>Spherical waves</p>
+</div>
+<div data-bbox="832 67 872 83" data-label="Page-Header">
+<p>269</p>
+</div>
+<div data-bbox="118 95 872 184" data-label="Text">
+<p><b>SOLUTION.</b> Since the tube is narrow, in considering oscillations accompanied by the movement of gas into and out of the resonator we can suppose that only the gas in the tube has an appreciable velocity, while the gas in the vessel is almost at rest. The mass of gas in the tube is <math>S\rho l</math>, and the force on it is <math>S(p_0 - p)</math>, where <math>p</math> and <math>p_0</math> are the gas pressures inside and outside the resonator respectively. Hence we must have <math>S\rho l\dot{v} = S(p - p_0)</math>, where <math>v</math> is the gas velocity in the tube. The time derivative of the pressure is given by <math>\dot{p} = c^2\dot{\rho}</math>, and the decrease per unit time in the gas density in the resonator (<math>-\dot{\rho}</math>) can be supposed equal to the mass of gas leaving the resonator per unit time (<math>S\rho v</math>) divided by the volume <math>V</math> of the resonator. Thus we have <math>\dot{p} = -c^2S\rho v/V</math>, whence</p>
+</div>
+<div data-bbox="372 188 616 203" data-label="Equation-Block">
+<math display="block">\dot{p} = -c^2S\rho\dot{v}/V = -c^2S(p - p_0)/V.</math>
+</div>
+<div data-bbox="118 208 872 247" data-label="Text">
+<p>This equation gives <math>p - p_0 = \text{constant} \times \cos \omega_0 t</math>, where the characteristic frequency <math>\omega_0 = c\sqrt{(S/lV)}</math>. This is small compared with <math>c/L</math> (where <math>L</math> is the linear dimension of the vessel), and the wavelength is therefore large compared with <math>L</math>.</p>
+</div>
+<div data-bbox="118 246 872 284" data-label="Text">
+<p>In solving this problem we have supposed that the linear amplitude of the oscillations of gas in the tube is small compared with its length <math>l</math>. If this were not so, the oscillations would be accompanied by the outflow of a considerable fraction of the gas in the tube, and the linear equation of motion used above would be inapplicable.</p>
+</div>
+<div data-bbox="118 327 307 344" data-label="Section-Header">
+<p>§70. Spherical waves</p>
+</div>
+<div data-bbox="118 352 872 401" data-label="Text">
+<p>Let us consider a sound wave in which the distribution of density, velocity, etc., depends only on the distance from some point, i.e. is spherically symmetrical. Such a wave is called a <i>spherical wave</i>.</p>
+</div>
+<div data-bbox="118 401 872 468" data-label="Text">
+<p>Let us determine the general solution of the wave equation which represents a spherical wave. We take the wave equation for the velocity potential: <math>\Delta\phi - (1/c^2)\partial^2\phi/\partial t^2 = 0</math>. Since <math>\phi</math> is a function only of the distance <math>r</math> from the centre and of the time <math>t</math>, we have, using the expression for the Laplacian in spherical polar coordinates,</p>
+</div>
+<div data-bbox="390 480 872 518" data-label="Equation-Block">
+<math display="block">\frac{\partial^2\phi}{\partial t^2} = c^2 \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial\phi}{\partial r} \right). \quad (70.1)</math>
+</div>
+<div data-bbox="118 532 872 614" data-label="Text">
+<p>We write <math>\phi = f(r, t)/r</math>. Substituting, we have the following equation for <math>f</math>: <math>\partial^2f/\partial t^2 = c^2\partial^2f/\partial r^2</math>. This is just the ordinary one-dimensional wave equation, with the radius <math>r</math> as the coordinate. The solution of this equation has, as we know, the form <math>f = f_1(ct - r) + f_2(ct + r)</math>, where <math>f_1</math> and <math>f_2</math> are arbitrary functions. Thus the general solution of equation (70.1) has the form</p>
+</div>
+<div data-bbox="384 623 872 655" data-label="Equation-Block">
+<math display="block">\phi = \frac{f_1(ct - r)}{r} + \frac{f_2(ct + r)}{r}. \quad (70.2)</math>
+</div>
+<div data-bbox="118 674 872 771" data-label="Text">
+<p>The first term is an outgoing wave, propagated in all directions from the origin. The second term is a wave coming in to the centre. Unlike a plane wave, whose amplitude remains constant, a spherical wave has an amplitude which decreases inversely as the distance from the centre. The intensity in the wave is given by the square of the amplitude, and falls off inversely as the square of the distance, as it should, since the total energy flux in the wave is distributed over a surface whose area increases as <math>r^2</math>.</p>
+</div>
+<div data-bbox="118 770 872 836" data-label="Text">
+<p>The variable parts of the pressure and density are related to the potential by <math>p' = -\rho\partial\phi/\partial t</math>, <math>\rho' = -(\rho/c^2)\partial\phi/\partial t</math>, and their distribution is determined by formulae having the same form as (70.2). The (radial) velocity distribution, however, being given by the gradient of the potential, has the form</p>
+</div>
+<div data-bbox="358 843 872 880" data-label="Equation-Block">
+<math display="block">v = \frac{\partial}{\partial r} \left\{ \frac{f_1(ct - r) + f_2(ct + r)}{r} \right\}. \quad (70.3)</math>
+</div>

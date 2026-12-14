@@ -1,0 +1,57 @@
+<div data-bbox="127 68 163 84" data-label="Page-Header">202</div>
+<div data-bbox="373 68 630 84" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="842 68 881 84" data-label="Page-Header">§51</div>
+<div data-bbox="126 93 883 158" data-label="Text">
+<p>Formula (51.6) can also be interpreted in a somewhat different way. Let <math>l</math> be the order of magnitude of the dimension of a body. Then we can say that, if the body is heated non-uniformly, the order of magnitude <math>\tau</math> of the time required for the temperature to become more or less the same throughout the body is</p>
+</div>
+<div data-bbox="461 166 883 184" data-label="Equation-Block">
+<math display="block">\tau \sim l^2/\chi. \quad (51.8)</math>
+</div>
+<div data-bbox="126 191 883 240" data-label="Text">
+<p>The time <math>\tau</math>, which may be called the <i>relaxation time</i> for thermal conduction, is proportional to the square of the dimension of the body, and inversely proportional to the thermometric conductivity.</p>
+</div>
+<div data-bbox="126 240 883 420" data-label="Text">
+<p>The thermal conduction process described by the formulae obtained above has the property that the effect of any perturbation is propagated instantaneously through all space. It is seen from formula (51.5) that the heat from a point source is propagated in such a manner that, even at the next instant, the temperature of the medium is zero only at infinity. This property holds also for a medium in which the thermometric conductivity <math>\chi</math> depends on the temperature, provided that <math>\chi</math> does not vanish anywhere. If, however, <math>\chi</math> is a function of temperature which vanishes when <math>T = 0</math>, the propagation of heat is retarded, and at each instant the effect of a given perturbation extends only to a finite region of space (we suppose that the temperature outside this region can be taken as zero). This result, as well as the solution of the following Problems, is due to Ya. B. Zel'dovich and A. S. Kompaneets (1950).</p>
+</div>
+<div data-bbox="451 446 549 460" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="125 471 883 522" data-label="Text">
+<p><b>PROBLEM 1.</b> The specific heat and thermal conductivity of a medium vary as powers of the temperature, while its density is constant. Determine the manner in which the temperature tends to zero near the boundary of the region which, at a given instant, has received heat propagated from an arbitrary source (the temperature outside that region being zero).</p>
+</div>
+<div data-bbox="125 532 883 558" data-label="Text">
+<p><b>SOLUTION.</b> If <math>\kappa</math> and <math>c_p</math> vary as powers of the temperature, the same is true of the thermometric conductivity <math>\chi</math> and of the heat function</p>
+</div>
+<div data-bbox="455 564 546 594" data-label="Equation-Block">
+<math display="block">w = \int c_p dT</math>
+</div>
+<div data-bbox="125 601 883 628" data-label="Text">
+<p>(we omit a constant in <math>w</math>). Hence we can put <math>\chi = aW^n</math>, denoting by <math>W = \rho w</math> the heat function per unit volume. Then the thermal conduction equation</p>
+</div>
+<div data-bbox="407 633 591 648" data-label="Equation-Block">
+<math display="block">\rho c_p \partial T / \partial t = \text{div} (\kappa \text{grad } T)</math>
+</div>
+<div data-bbox="125 653 188 666" data-label="Text">
+<p>becomes</p>
+</div>
+<div data-bbox="402 666 883 681" data-label="Equation-Block">
+<math display="block">\partial W / \partial t = a \text{div} (W^n \text{grad } W). \quad (1)</math>
+</div>
+<div data-bbox="126 687 883 727" data-label="Text">
+<p>During a short interval of time, a small portion of the boundary of the region may be regarded as plane, and its rate of displacement in space, <math>v</math>, may be supposed constant. Accordingly, we seek a solution of equation (1) in the form <math>W = W(x - vt)</math>, where <math>x</math> is the coordinate in the direction perpendicular to the boundary. We have</p>
+</div>
+<div data-bbox="388 730 883 745" data-label="Equation-Block">
+<math display="block">-v dW/dx = a d(W^n dW/dx)/dx, \quad (2)</math>
+</div>
+<div data-bbox="126 751 534 766" data-label="Text">
+<p>whence we find, after two integrations, that <math>W</math> vanishes as</p>
+</div>
+<div data-bbox="462 769 883 784" data-label="Equation-Block">
+<math display="block">W \propto |x|^{1/n}, \quad (3)</math>
+</div>
+<div data-bbox="126 788 883 827" data-label="Text">
+<p>where <math>|x|</math> is the distance from the boundary of the heated region. This also confirms our conclusion that, if <math>n &gt; 0</math>, the heated region has a boundary outside which <math>W</math> and <math>T</math> are zero. If <math>n \leq 0</math>, then equation (2) has no solution vanishing at a finite distance, i.e. the heat is distributed through all space at every instant.</p>
+</div>
+<div data-bbox="126 836 883 876" data-label="Text">
+<p><b>PROBLEM 2.</b> A medium like that described in Problem 1 has, at the initial instant, an amount of heat <math>Q</math> per unit area concentrated on the plane <math>x = 0</math>, while <math>T = 0</math> everywhere else. Determine the temperature distribution at subsequent instants.</p>
+</div>

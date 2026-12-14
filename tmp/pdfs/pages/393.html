@@ -1,0 +1,87 @@
+<div data-bbox="127 67 163 83" data-label="Page-Header">384</div>
+<div data-bbox="385 67 616 83" data-label="Page-Header">One-dimensional Gas Flow</div>
+<div data-bbox="829 67 877 84" data-label="Page-Header">§101</div>
+<div data-bbox="127 94 880 133" data-label="Text">
+<p><b>PROBLEM 4.</b> For a plane (sound) wave with small amplitude, determine the time-averaged values of quantities in the approximation quadratic in the amplitude. The wave is emitted by a piston moving in accordance with some law <math>z = X(t)</math>, <math>U = X'(t)</math>, <math>X(0) = 0</math>, <math>\bar{X} = 0</math>, <math>\bar{U} = 0</math>.†</p>
+</div>
+<div data-bbox="127 144 880 170" data-label="Text">
+<p><b>SOLUTION.</b> We start from the exact solution (101.9), which we write in an equivalent form with a different choice of argument:</p>
+</div>
+<div data-bbox="388 176 880 190" data-label="Equation-Block">
+<math display="block">v = F(t - x/u), \quad u = c_0 + \alpha_0 v, \quad (4)</math>
+</div>
+<div data-bbox="127 194 704 210" data-label="Text">
+<p>where <math>\alpha_0 = \frac{1}{2}(\gamma + 1)</math>, or <math>v = F(\xi)</math>, where <math>\xi</math> is determined implicitly by the equation†</p>
+</div>
+<div data-bbox="449 214 880 228" data-label="Equation-Block">
+<math display="block">\xi = t - x/u(\xi). \quad (5)</math>
+</div>
+<div data-bbox="127 232 880 259" data-label="Text">
+<p>We shall show that, in a calculation as far as second-order quantities, averaging over <math>t</math> is equivalent to averaging over <math>\xi</math>. For a given <math>x</math>,</p>
+</div>
+<div data-bbox="355 264 647 294" data-label="Equation-Block">
+<math display="block">dt = d\xi \left( 1 - \frac{x}{u^2} \frac{du}{d\xi} \right) \cong d\xi \left( 1 - \frac{x\alpha_0}{c_0^2} \frac{dv}{d\xi} \right);</math>
+</div>
+<div data-bbox="127 298 880 327" data-label="Text">
+<p>in the denominator <math>u^2</math>, the small quantity <math>v \ll c_0</math> can be neglected. The effect sought is due to cumulative non-linear distortions of the profile, and is found by solving (4) for <math>v</math>. Hence</p>
+</div>
+<div data-bbox="364 330 678 433" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_{t_1}^{t_2} v dt &amp;= \int_{\xi_1}^{\xi_2} \left\{ F - \frac{x\alpha_0}{c_0^2} F \frac{dF}{d\xi} \right\} d\xi \\ &amp;= \int_{\xi_1}^{\xi_2} F d\xi - \frac{x\alpha_0}{c_0^2} [F^2(\xi_2) - F^2(\xi_1)]. \end{aligned}</math>
+</div>
+<div data-bbox="127 435 880 450" data-label="Text">
+<p>The second term is always finite and makes no contribution when averaged over a long interval of time. Since also</p>
+</div>
+<div data-bbox="372 454 629 488" data-label="Equation-Block">
+<math display="block">\begin{aligned} \xi_2 - \xi_1 &amp;\cong t_2 - t_1 + (\alpha_0 x/c_0^2)(v_2 - v_1) \\ &amp;\cong t_2 - t_1, \end{aligned}</math>
+</div>
+<div data-bbox="127 492 880 520" data-label="Text">
+<p>we reach the result that <math>\bar{v} = \bar{v}^\xi</math>, where the index beside the bar shows the variable over which the averaging is done (and will be omitted henceforward); the average over <math>t</math> is therefore independent of <math>x</math>.</p>
+</div>
+<div data-bbox="142 517 866 532" data-label="Text">
+<p>For the problem with an oscillating piston, <math>F(\xi)</math> is determined by equation (2), which may be written as</p>
+</div>
+<div data-bbox="388 536 614 551" data-label="Equation-Block">
+<math display="block">v(\tau) = X'(\tau), \quad \tau = \xi + X(\tau)/u(\tau)</math>
+</div>
+<div data-bbox="127 556 422 569" data-label="Text">
+<p>or, since the oscillation amplitude is small,</p>
+</div>
+<div data-bbox="302 574 698 589" data-label="Equation-Block">
+<math display="block">\tau \cong \xi + (1/c_0)X(\xi), \quad v(\tau) \cong U(\xi) + (1/c_0)X(\xi)dU(\xi)/d\xi.</math>
+</div>
+<div data-bbox="127 594 369 608" data-label="Text">
+<p>Averaging the last expression gives</p>
+</div>
+<div data-bbox="318 612 680 630" data-label="Equation-Block">
+<math display="block">\bar{v} = (1/c_0) \overline{X dU/d\xi} = (1/c_0) \overline{d(XU)/d\xi} - (1/c_0) \overline{U^2}</math>
+</div>
+<div data-bbox="127 634 500 648" data-label="Text">
+<p>and, since the mean value of a total derivative is zero,</p>
+</div>
+<div data-bbox="449 655 877 671" data-label="Equation-Block">
+<math display="block">\bar{v} = -\overline{U^2}/c_0. \quad (6)</math>
+</div>
+<div data-bbox="127 675 548 690" data-label="Text">
+<p>To the same accuracy, the time-averaged mass flux density is</p>
+</div>
+<div data-bbox="385 692 612 709" data-label="Equation-Block">
+<math display="block">\overline{\rho v} = \rho_0 \bar{v} + \overline{\rho' v} = \rho_0 \bar{v} + \rho_0 \bar{v}^2/c_0.</math>
+</div>
+<div data-bbox="127 714 878 754" data-label="Text">
+<p>Using (6) and the relation (in the same approximation) <math>\bar{v}^2 = \overline{U^2}</math>, we find that <math>\overline{\rho v} = 0</math>, as it should be, according to the conservation of mass, in the purely one-dimensional case, where no mass is transferred "sideways". The mean energy flux density is</p>
+</div>
+<div data-bbox="355 759 642 776" data-label="Equation-Block">
+<math display="block">\bar{q} = \overline{\rho w v} = w_0 \overline{\rho v} + \rho_0 \overline{w' v} = \overline{p' v} = \rho_0 c_0 \overline{v^2}</math>
+</div>
+<div data-bbox="125 780 314 798" data-label="Text">
+<p>(cf. §65); thus <math>\bar{q} = \rho_0 c_0 \overline{U^2}</math>.</p>
+</div>
+<div data-bbox="140 796 877 812" data-label="Text">
+<p>To calculate <math>\overline{p'}</math> and <math>\overline{\rho'}</math>, we have to express <math>p'</math> and <math>\rho'</math> in terms of <math>v</math> as far as <math>v^2</math> terms. From (101.7), or from (101.4)</p>
+</div>
+<div data-bbox="142 852 526 867" data-label="Footnote">
+<p>† The solution follows that by L. A. Ostrovskii (1968).</p>
+</div>
+<div data-bbox="142 863 878 879" data-label="Footnote">
+<p>‡ For waves with small amplitude, (4) is valid for any (not necessarily polytropic) gas if <math>\alpha_0</math> is defined by (102.2).</p>
+</div>

@@ -1,0 +1,55 @@
+<div data-bbox="121 69 156 86" data-label="Page-Header">§73</div>
+<div data-bbox="421 69 567 85" data-label="Page-Header">The lateral wave</div>
+<div data-bbox="835 69 876 84" data-label="Page-Header">279</div>
+<div data-bbox="141 95 683 112" data-label="Text">
+<p>From equation (73.3) we find for the function <math>\phi_\kappa</math> the equation</p>
+</div>
+<div data-bbox="333 117 876 154" data-label="Equation-Block">
+<math display="block">\frac{d^2\phi_\kappa}{dz^2} - \left( \kappa^2 - \frac{\omega^2}{c^2} \right) \phi_\kappa = -4\pi\delta(z-l). \quad (73.8)</math>
+</div>
+<div data-bbox="121 163 876 212" data-label="Text">
+<p>The delta function on the right-hand side of the equation can be eliminated by imposing on the function <math>\phi_\kappa(z)</math> (satisfying the homogeneous equation) the boundary conditions at <math>z = l</math>:</p>
+</div>
+<div data-bbox="349 213 876 254" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} [\phi_\kappa(z)]_{l+} - [\phi_\kappa(z)]_{l-} &amp;= 0, \\ [d\phi_\kappa/dz]_{l+} - [d\phi_\kappa/dz]_{l-} &amp;= -4\pi. \end{aligned} \right\} \quad (73.9)</math>
+</div>
+<div data-bbox="121 263 451 279" data-label="Text">
+<p>The boundary conditions at <math>z = 0</math> are</p>
+</div>
+<div data-bbox="358 286 876 328" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} [\rho\phi_\kappa]_{0+} - [\rho\phi_\kappa]_{0-} &amp;= 0, \\ [d\phi_\kappa/dz]_{0+} - [d\phi_\kappa/dz]_{0-} &amp;= 0. \end{aligned} \right\} \quad (73.10)</math>
+</div>
+<div data-bbox="121 336 393 352" data-label="Text">
+<p>We seek a solution in the form</p>
+</div>
+<div data-bbox="328 360 876 426" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \phi_\kappa &amp;= Ae^{-\mu_1 z} &amp; \text{for } z &gt; l, \\ \phi_\kappa &amp;= Be^{-\mu_1 z} + Ce^{\mu_1 z} &amp; \text{for } l &gt; z &gt; 0, \\ \phi_\kappa &amp;= De^{\mu_2 z} &amp; \text{for } 0 &gt; z. \end{aligned} \right\} \quad (73.11)</math>
+</div>
+<div data-bbox="121 435 169 450" data-label="Text">
+<p>Here</p>
+</div>
+<div data-bbox="251 458 738 477" data-label="Equation-Block">
+<math display="block">\mu_1^2 = \kappa^2 - k_1^2, \quad \mu_2^2 = \kappa^2 - k_2^2 \quad (k_1 = \omega/c_1, k_2 = \omega/c_2),</math>
+</div>
+<div data-bbox="121 484 270 500" data-label="Text">
+<p>and we must put</p>
+</div>
+<div data-bbox="368 506 876 558" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \mu &amp;= +\sqrt{(\kappa^2 - k^2)} \text{ for } \kappa &gt; k, \\ \mu &amp;= -i\sqrt{(k^2 - \kappa^2)} \text{ for } \kappa &lt; k. \end{aligned} \right\} \quad (73.12)</math>
+</div>
+<div data-bbox="121 564 876 614" data-label="Text">
+<p>The first of these is necessary so that <math>\phi</math> should not increase without limit as <math>z \rightarrow \infty</math>, and the second so that <math>\phi</math> should represent an outgoing wave. The conditions (73.9) and (73.10) give four equations which determine the coefficients <math>A, B, C</math> and <math>D</math>. A simple calculation gives</p>
+</div>
+<div data-bbox="321 621 876 702" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} B &amp;= C \frac{\mu_1 \rho_2 - \mu_2 \rho_1}{\mu_1 \rho_2 + \mu_2 \rho_1}, &amp; C &amp;= \frac{2\pi e^{-l\mu_1}}{\mu_1}, \\ D &amp;= C \frac{2\rho_1 \mu_1}{\mu_1 \rho_2 + \mu_2 \rho_1}, &amp; A &amp;= B + C e^{2l\mu_1}. \end{aligned} \right\} \quad (73.13)</math>
+</div>
+<div data-bbox="121 709 876 759" data-label="Text">
+<p>For <math>\rho_2 = \rho_1, c_2 = c_1</math> (i.e. when all space is occupied by one medium), <math>B</math> is zero and <math>A = C e^{2l\mu_1}</math>; the corresponding term in <math>\phi</math> is evidently the direct wave (73.1), and the reflected wave in which we are interested is therefore</p>
+</div>
+<div data-bbox="334 767 876 821" data-label="Equation-Block">
+<math display="block">\phi_1' = \frac{1}{4\pi} \int_{-\infty}^{\infty} B(\kappa) e^{-z\mu_1} H_0^{(1)}(\kappa R) \kappa d\kappa. \quad (73.14)</math>
+</div>
+<div data-bbox="121 828 876 879" data-label="Text">
+<p>In this expression the path of integration has to be specified. It passes above the singular point <math>\kappa = 0</math> (in the complex <math>\kappa</math>-plane), as already mentioned. The integrand also has singular points (branch points) at <math>\kappa = \pm k_1, \pm k_2</math>, where <math>\mu_1</math> or <math>\mu_2</math> vanishes. In accordance</p>
+</div>
+<div data-bbox="121 892 156 902" data-label="Page-Footer">PN-J*</div>

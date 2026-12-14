@@ -1,0 +1,22 @@
+\begin{tikzpicture}[mechanics,weak/.style={BodyBlue,dashed,thick},sonic/.style={FieldTeal,dash dot,thick},font=\footnotesize]
+\draw[axisline](-1.98,0)--(4.64,0)node[right]{$\eta$};
+\draw[sonic,->](0,-2.54)--(0,2.58)node[above]{$\theta$};
+\draw[weak] (0,0)..controls(1.91,0)and(3.38,.67)..(4.1,1.63)node[above]{$a$};
+\filldraw[draw=ForceRed,pattern=north east lines,pattern color=ForceRed!70] (0,0)..controls(2,-.06)and(3.48,-.72)..(4.16,-1.52)node[right]{$b_2$}--(3.73,-1.99)node[below]{$b_3$}..controls(2.97,-1.01)and(1.53,-.16)..cycle;
+\node[left]at(0,1.94){$d$};\node[left]at(0,-1.94){$c$};
+\foreach \x/\y/\k in {1.46/1.21/1,3.11/0/2,1.46/-1.47/3,-1.16/0/4}\node[fill=white,inner sep=1pt] at(\x,\y){\k};
+\node at (-1.49,-2.78){(a)};
+\draw[weak](.41,-2.71)--(1.6,-2.71)node[right]{Weak discontinuity};
+\draw[sonic](.41,-3.19)--(1.6,-3.19)node[right]{Sonic line};
+\draw[ForceRed,thick](.41,-3.67)--(1.6,-3.67)node[right]{Shock wave};
+\begin{scope}[shift={(1.28,-8.18)}]
+\draw[axisline](-3.39,0)--(3.29,0)node[right]{$x$};
+\draw[axisline](0,-3.86)--(0,3.69)node[above]{$y$};
+\draw[weak,motion=.72] (0,0)..controls(-.17,-1.84)and(-.7,-2.78)..(-1.41,-3.57)node[below]{$a$};
+\draw[ForceRed,thick](0,0)..controls(.17,-1.84)and(.7,-2.78)..(1.41,-3.57)node[below]{$b_{2,3}$};
+\foreach \s/\a in {1/c,-1/d}\draw[sonic]plot[domain=0:3.57] ({.467*\s*\x^1.2},-\s*\x)node[right]{$\a$};
+\node[fill=white]at(-1.85,0){1};\node[fill=white]at(1.61,0){4};
+\node[fill=white]at(0,-2.84){2};\draw[axisline](.51,-3.3)node[left,fill=white,inner sep=.4pt]{3}--(1.52,-3.15);
+\node at (-2.9,-3.44){(b)};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,60 @@
+<div data-bbox="125 67 160 82" data-label="Page-Header">294</div>
+<div data-bbox="471 67 528 82" data-label="Page-Header">Sound</div>
+<div data-bbox="839 67 877 84" data-label="Page-Header">§77</div>
+<div data-bbox="124 92 877 207" data-label="Text">
+<p>This equation constitutes the <i>reciprocity principle</i>: the pressure at <math>B</math> due to a source at <math>A</math> is equal to the pressure at <math>A</math> due to a similar source at <math>B</math>. It should be emphasized that this result holds, in particular, for the case where the medium is composed of several different regions, each of which is homogeneous. When sound is propagated in such a medium, it is reflected and refracted at the surfaces separating the various regions. Thus the reciprocity principle is valid also in cases where the wave undergoes reflection and refraction on its path from <math>A</math> to <math>B</math>.</p>
+</div>
+<div data-bbox="455 229 543 242" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="124 254 877 280" data-label="Text">
+<p>Derive the reciprocity principle for dipole emission of sound by a source which oscillates without change of volume.</p>
+</div>
+<div data-bbox="141 291 387 305" data-label="Text">
+<p>SOLUTION. In this case the integral</p>
+</div>
+<div data-bbox="450 308 877 350" data-label="Equation-Block">
+<math display="block">\oint_{C_A} \mathbf{v}_A \cdot d\mathbf{f} = 0, \quad (1)</math>
+</div>
+<div data-bbox="124 353 877 379" data-label="Text">
+<p>and the next approximation must be taken in calculating the integrals in (76.3). To do so, we write, as far as the first-order terms,</p>
+</div>
+<div data-bbox="410 380 877 396" data-label="Equation-Block">
+<math display="block">p'_B = p'_B(A) + \mathbf{r} \cdot \mathbf{grad} p'_B, \quad (2)</math>
+</div>
+<div data-bbox="124 399 481 414" data-label="Text">
+<p>where <math>\mathbf{r}</math> is the radius vector from <math>A</math>. In the integral</p>
+</div>
+<div data-bbox="381 426 877 467" data-label="Equation-Block">
+<math display="block">\oint_{C_A} \left( p'_B \frac{\mathbf{grad} p'_A}{\rho} - p'_A \frac{\mathbf{grad} p'_B}{\rho} \right) \cdot d\mathbf{f}, \quad (3)</math>
+</div>
+<div data-bbox="124 471 874 487" data-label="Text">
+<p>the two terms are now of the same order of magnitude. Substituting here for <math>p'_B</math> from (2) and using (1), we get</p>
+</div>
+<div data-bbox="349 497 647 540" data-label="Equation-Block">
+<math display="block">\oint_{C_A} \left\{ (\mathbf{r} \cdot \mathbf{grad} p'_B) \frac{\mathbf{grad} p'_A}{\rho} - p'_A \frac{\mathbf{grad} p'_B}{\rho} \right\} \cdot d\mathbf{f}.</math>
+</div>
+<div data-bbox="124 542 876 558" data-label="Text">
+<p>Next, we take the almost constant quantity <math>\mathbf{grad} p'_B = -\rho \dot{\mathbf{v}}_B</math> outside the integral, replacing it by its value at <math>A</math>:</p>
+</div>
+<div data-bbox="359 561 636 603" data-label="Equation-Block">
+<math display="block">\rho_A \dot{\mathbf{v}}_B(A) \cdot \oint_{C_A} \left\{ \frac{p'_A}{\rho} d\mathbf{f} - \mathbf{r} \left( \frac{\mathbf{grad} p'_A}{\rho} \cdot d\mathbf{f} \right) \right\},</math>
+</div>
+<div data-bbox="121 605 876 682" data-label="Text">
+<p>where <math>\rho_A</math> is the density of the medium at the point <math>A</math>. To calculate this integral, we notice that near a source the fluid can be supposed incompressible (see §74), and hence we can write for the pressure inside the small sphere <math>C_A</math>, by (11.1), <math>p'_A = -\rho \dot{\phi} = \rho \dot{\mathbf{A}} \cdot \mathbf{r}/r^3</math>. In a monochromatic wave <math>\dot{\mathbf{v}} = -i\omega\mathbf{v}</math>, <math>\dot{\mathbf{A}} = -i\omega\mathbf{A}</math>; introducing also the unit vector <math>\mathbf{n}_A</math> in the direction of the vector <math>\mathbf{A}</math> for a source at <math>A</math>, we find that the integral (3) is proportional to <math>\rho_A \mathbf{v}_B(A) \cdot \mathbf{n}_A</math>. Similarly, the integral over the sphere <math>C_B</math> is proportional to <math>-\rho_B \mathbf{v}_A(B) \cdot \mathbf{n}_B</math>, with the same factor of proportionality. Equating the sum to zero, we find the required relation</p>
+</div>
+<div data-bbox="401 687 592 701" data-label="Equation-Block">
+<math display="block">\rho_A \mathbf{v}_B(A) \cdot \mathbf{n}_A = \rho_B \mathbf{v}_A(B) \cdot \mathbf{n}_B,</math>
+</div>
+<div data-bbox="122 705 611 720" data-label="Text">
+<p>which expresses the reciprocity principle for dipole emission of sound.</p>
+</div>
+<div data-bbox="125 740 446 756" data-label="Section-Header">
+<h3>§77. Propagation of sound in a tube</h3>
+</div>
+<div data-bbox="123 765 877 846" data-label="Text">
+<p>Let us now consider the propagation of a sound wave in a long narrow tube. By a “narrow” tube we mean one whose width is small compared with the wavelength. The cross-section of the tube may vary along its length in both shape and area. It is important, however, that this variation should occur fairly slowly: the cross-sectional area <math>S</math> must vary only slightly over distances of the order of the width of the tube.</p>
+</div>
+<div data-bbox="123 846 877 878" data-label="Text">
+<p>Under these conditions we can suppose that all quantities (velocity, density, etc.) are constant over any transverse cross-section of the tube. The direction of propagation of the</p>
+</div>

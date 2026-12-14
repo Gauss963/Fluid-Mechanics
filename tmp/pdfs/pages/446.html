@@ -1,0 +1,57 @@
+<div data-bbox="122 69 167 86" data-label="Page-Header">§114</div>
+<div data-bbox="395 68 594 86" data-label="Page-Header">Potential flow of a gas</div>
+<div data-bbox="834 69 876 85" data-label="Page-Header">437</div>
+<div data-bbox="118 94 876 144" data-label="Text">
+<p>In this expression the term in the squared transverse velocity must in general be retained, since, in the region near the <math>x</math>-axis (and, in particular, on the surface of the body itself), the derivatives <math>\partial\phi'/\partial y</math>, <math>\partial\phi'/\partial z</math> may be large compared with <math>\partial\phi'/\partial x</math>.</p>
+</div>
+<div data-bbox="118 144 876 226" data-label="Text">
+<p>Equation (114.4), however, is not valid if the number <math>M_1</math> is very close to unity (<i>transonic</i> flow), so that the coefficient of the first term is small. It is clear that, in this case, terms of higher order in the <math>x</math>-derivatives of <math>\phi</math> must be retained. To derive the corresponding equation, we return to the original equation (114.2); when the terms which are certainly small are neglected, this becomes</p>
+</div>
+<div data-bbox="360 231 876 269" data-label="Equation-Block">
+<math display="block">\left(1 - \frac{\phi_x^2}{c^2}\right)\phi_{xx} + \phi_{yy} + \phi_{zz} = 0. \quad (114.6)</math>
+</div>
+<div data-bbox="118 276 876 345" data-label="Text">
+<p>In the present case, the velocity <math>v_x \cong v</math>, and the velocity of sound <math>c</math> is close to the critical velocity <math>c_*</math>. We can therefore put <math>c - c_* = (v - c_*)</math> (<math>dc/dv)_{v=c_*}</math>, or <math>c - v = (c_* - v)</math> [<math>1 - (dc/dv)_{v=c_*}</math>]. Using the fact that, for <math>v = c = c_*</math>, we have by (83.4) <math>d\rho/dv = -\rho/c</math>, we put (for <math>v = c_*</math>)</p>
+</div>
+<div data-bbox="392 350 595 385" data-label="Equation-Block">
+<math display="block">\frac{dc}{dv} = \frac{dc}{d\rho} \frac{d\rho}{\rho v} = -\frac{\rho}{c} \frac{dc}{d\rho},</math>
+</div>
+<div data-bbox="118 395 184 411" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="315 417 876 436" data-label="Equation-Block">
+<math display="block">c - v = [(c_* - v)/c] d(\rho c)/d\rho = \alpha_*(c_* - v). \quad (114.7)</math>
+</div>
+<div data-bbox="118 442 876 493" data-label="Text">
+<p>We have here used the expression (99.9) for the derivative <math>d(\rho c)/d\rho</math>, while <math>\alpha_*</math> denotes the value of <math>\alpha</math> (102.2) for <math>v = c_*</math>; for a polytropic gas, <math>\alpha</math> is constant, so that <math>\alpha_* = \alpha = \frac{1}{2}(\gamma + 1)</math>. To the same accuracy, this equation can be written as</p>
+</div>
+<div data-bbox="397 500 876 517" data-label="Equation-Block">
+<math display="block">v/c - 1 = \alpha_*(v/c_* - 1). \quad (114.8)</math>
+</div>
+<div data-bbox="118 523 876 541" data-label="Text">
+<p>This gives the general relation between the Mach numbers <math>M</math> and <math>M_*</math> in transonic flow.</p>
+</div>
+<div data-bbox="140 541 413 558" data-label="Text">
+<p>Using this formula, we can put</p>
+</div>
+<div data-bbox="301 564 688 601" data-label="Equation-Block">
+<math display="block">1 - \frac{v_x^2}{c^2} \cong 1 - \frac{v^2}{c^2} \cong 2\left(1 - \frac{v}{c}\right) \cong 2\alpha_*\left(1 - \frac{v}{c_*}\right).</math>
+</div>
+<div data-bbox="118 607 810 627" data-label="Text">
+<p>Finally, we introduce a new potential by the substitution <math>\phi \rightarrow c_*(x + \phi)</math>, so that</p>
+</div>
+<div data-bbox="315 633 876 669" data-label="Equation-Block">
+<math display="block">\frac{\partial\phi}{\partial x} = \frac{v_x}{c_*} - 1, \quad \frac{\partial\phi}{\partial y} = \frac{v_y}{c_*}, \quad \frac{\partial\phi}{\partial z} = \frac{v_z}{c_*}. \quad (114.9)</math>
+</div>
+<div data-bbox="118 676 876 727" data-label="Text">
+<p>Substituting these formulae in (114.6), we obtain the following final equation for the velocity potential in a transonic flow (with the velocity everywhere almost parallel to the <math>x</math>-axis):</p>
+</div>
+<div data-bbox="381 732 876 767" data-label="Equation-Block">
+<math display="block">2\alpha_* \frac{\partial\phi}{\partial x} \frac{\partial^2\phi}{\partial x^2} = \frac{\partial^2\phi}{\partial y^2} + \frac{\partial^2\phi}{\partial z^2}. \quad (114.10)</math>
+</div>
+<div data-bbox="118 775 876 826" data-label="Text">
+<p>The properties of the gas appear here only through the constant <math>\alpha_*</math>. We shall see later that this constant governs the entire dependence of the properties of transonic flow on the nature of the gas.</p>
+</div>
+<div data-bbox="118 823 878 875" data-label="Text">
+<p>The linearized equation (114.4) becomes invalid also in another limiting case, that of very large values of <math>M_1</math>; however, the appearance of strong shock waves has the result that potential flow cannot actually occur for such values of <math>M_1</math> (see §127).</p>
+</div>

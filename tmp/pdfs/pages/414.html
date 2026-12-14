@@ -1,0 +1,42 @@
+<div data-bbox="120 68 165 85" data-label="Page-Header">§106</div>
+<div data-bbox="410 68 577 86" data-label="Page-Header"><i>A strong explosion</i></div>
+<div data-bbox="832 68 875 85" data-label="Page-Header">405</div>
+<div data-bbox="116 93 843 111" data-label="Text">
+<p>In accordance with (106.3), their values at the discontinuity surface (<math>\xi = 1</math>) must be</p>
+</div>
+<div data-bbox="187 126 875 144" data-label="Equation-Block">
+<math display="block">V(1) = 2/(\gamma + 1), \quad G(1) = (\gamma + 1)/(\gamma - 1), \quad Z(1) = 2\gamma(\gamma - 1)/(\gamma + 1)^2. \quad (106.6)</math>
+</div>
+<div data-bbox="136 159 673 177" data-label="Text">
+<p>The equations of centrally-symmetrical adiabatic gas flow are</p>
+</div>
+<div data-bbox="287 185 872 273" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \frac{\partial v}{\partial t} + v \frac{\partial v}{\partial r} &amp;= -\frac{1}{\rho} \frac{\partial p}{\partial r}, &amp; \frac{\partial \rho}{\partial t} + \frac{\partial(\rho v)}{\partial r} + \frac{2\rho v}{r} &amp;= 0, \\ \left( \frac{\partial}{\partial t} + v \frac{\partial}{\partial r} \right) \log \frac{p}{\rho^\gamma} &amp;= 0. \end{aligned} \right\} \quad (106.7)</math>
+</div>
+<div data-bbox="116 283 875 366" data-label="Text">
+<p>The last equation is the equation of conservation of entropy, with the expression (83.12) for the entropy of a polytropic gas substituted. After substituting (106.4), we obtain a set of ordinary differential equations for the functions <math>V</math>, <math>G</math> and <math>Z</math>. The integration of these equations is facilitated by the fact that one integral can be obtained immediately, using the following arguments.</p>
+</div>
+<div data-bbox="116 365 875 482" data-label="Text">
+<p>The fact that we have neglected the pressure <math>p_1</math> of the undisturbed gas means that we neglect the original energy of the gas in comparison with the energy <math>E</math> which it acquires as a result of the explosion. It is therefore clear that the total energy of the gas within the sphere bounded by the shock wave is constant and equal to <math>E</math>. Furthermore, since we have a similarity flow, it is evident that the energy of the gas inside any sphere of a smaller radius, which increases with time in such a way that <math>\xi = \text{any constant (not only 1), must remain constant; the radial velocity of points on this sphere is } v_n = 2r/5t \text{ (cf. (106.2)).}</math></p>
+</div>
+<div data-bbox="116 481 875 581" data-label="Text">
+<p>It is easy to write down the equation which expresses the constancy of this energy. On the one hand, an amount of energy <math>dt \cdot 4\pi r^2 \rho v (w + \frac{1}{2} v^2)</math> leaves the sphere (whose area is <math>4\pi r^2</math>) in time <math>dt</math>. On the other hand, the volume of the sphere is increased in that time by <math>dt \cdot v_n \cdot 4\pi r^2</math>, and the energy of the gas in this extra volume is <math>dt \cdot 4\pi r^2 \rho v_n (\varepsilon + \frac{1}{2} v^2)</math>. Equating the two expressions, substituting <math>\varepsilon</math> and <math>w</math> from (83.10) and (83.11), and introducing the dimensionless functions by (106.4), we obtain</p>
+</div>
+<div data-bbox="387 589 875 624" data-label="Equation-Block">
+<math display="block">Z = \frac{\gamma(\gamma - 1)(1 - V)V^2}{2(\gamma V - 1)}, \quad (106.8)</math>
+</div>
+<div data-bbox="116 634 875 651" data-label="Text">
+<p>which is the required integral. It automatically satisfies the boundary conditions (106.6).</p>
+</div>
+<div data-bbox="116 650 875 685" data-label="Text">
+<p>When the integral (106.8) is known, the integration of the equations is elementary though laborious. The second and third equations (106.7) give</p>
+</div>
+<div data-bbox="346 692 875 780" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \frac{dV}{d \log \xi} - (1 - V) \frac{d \log G}{d \log \xi} &amp;= -3V, \\ \frac{d \log Z}{d \log \xi} - (\gamma - 1) \frac{d \log G}{d \log \xi} &amp;= -\frac{5 - 2V}{1 - V}. \end{aligned} \right\} \quad (106.9)</math>
+</div>
+<div data-bbox="118 787 877 837" data-label="Text">
+<p>From these two equations we can express the derivatives <math>dV/d \log \xi</math> and <math>d \log G/dV</math>, by means of (106.8), as functions of <math>V</math> only, and then an integration with the boundary conditions (106.6) gives</p>
+</div>
+<div data-bbox="216 843 776 881" data-label="Equation-Block">
+<math display="block">\xi^5 = [\frac{1}{2}(\gamma + 1)V]^{-2} \left\{ \frac{\gamma + 1}{7 - \gamma} [5 - (3\gamma - 1)V] \right\}^{v_1} \left[ \frac{\gamma + 1}{\gamma - 1} (\gamma V - 1) \right]^{v_2}.</math>
+</div>

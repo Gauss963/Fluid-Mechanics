@@ -1,0 +1,72 @@
+<div data-bbox="125 69 150 86" data-label="Page-Header">§6</div>
+<div data-bbox="427 69 567 86" data-label="Page-Header">The energy flux</div>
+<div data-bbox="858 69 879 84" data-label="Page-Header">9</div>
+<div data-bbox="141 95 453 111" data-label="Text">
+<p>Thus we obtain from equation (5.1)</p>
+</div>
+<div data-bbox="421 120 567 152" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial l} (\frac{1}{2}v^2 + w) = 0.</math>
+</div>
+<div data-bbox="121 162 672 181" data-label="Text">
+<p>It follows from this that <math>\frac{1}{2}v^2 + w</math> is constant along a streamline:</p>
+</div>
+<div data-bbox="407 187 878 204" data-label="Equation-Block">
+<math display="block">\frac{1}{2}v^2 + w = \text{constant.} \quad (5.3)</math>
+</div>
+<div data-bbox="121 212 878 244" data-label="Text">
+<p>In general the constant takes different values for different streamlines. Equation (5.3) is called <i>Bernoulli's equation</i>.†</p>
+</div>
+<div data-bbox="121 244 879 310" data-label="Text">
+<p>If the flow takes place in a gravitational field, the acceleration <math>\mathbf{g}</math> due to gravity must be added to the right-hand side of equation (5.1). Let us take the direction of gravity as the <math>z</math>-axis, with <math>z</math> increasing upwards. Then the cosine of the angle between the directions of <math>\mathbf{g}</math> and <math>\mathbf{1}</math> is equal to the derivative <math>-dz/dl</math>, so that the projection of <math>\mathbf{g}</math> on <math>\mathbf{1}</math> is</p>
+</div>
+<div data-bbox="453 317 539 334" data-label="Equation-Block">
+<math display="block">-g dz/dl.</math>
+</div>
+<div data-bbox="121 334 351 351" data-label="Text">
+<p>Accordingly, we now have</p>
+</div>
+<div data-bbox="401 352 588 384" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial l} (\frac{1}{2}v^2 + w + gz) = 0.</math>
+</div>
+<div data-bbox="121 394 607 411" data-label="Text">
+<p>Thus Bernoulli's equation states that along a streamline</p>
+</div>
+<div data-bbox="389 417 878 436" data-label="Equation-Block">
+<math display="block">\frac{1}{2}v^2 + w + gz = \text{constant.} \quad (5.4)</math>
+</div>
+<div data-bbox="123 458 299 475" data-label="Section-Header">
+<h3>§6. The energy flux</h3>
+</div>
+<div data-bbox="121 483 878 517" data-label="Text">
+<p>Let us choose some volume element fixed in space, and find how the energy of the fluid contained in this volume element varies with time. The energy of unit volume of fluid is</p>
+</div>
+<div data-bbox="448 523 540 542" data-label="Equation-Block">
+<math display="block">\frac{1}{2}\rho v^2 + \rho \varepsilon,</math>
+</div>
+<div data-bbox="121 549 879 583" data-label="Text">
+<p>where the first term is the kinetic energy and the second the internal energy, <math>\varepsilon</math> being the internal energy per unit mass. The change in this energy is given by the partial derivative</p>
+</div>
+<div data-bbox="432 591 557 623" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \varepsilon).</math>
+</div>
+<div data-bbox="121 633 429 650" data-label="Text">
+<p>To calculate this quantity, we write</p>
+</div>
+<div data-bbox="375 658 614 691" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2) = \frac{1}{2}v^2 \frac{\partial \rho}{\partial t} + \rho \mathbf{v} \cdot \frac{\partial \mathbf{v}}{\partial t},</math>
+</div>
+<div data-bbox="121 701 770 719" data-label="Text">
+<p>or, using the equation of continuity (1.2) and the equation of motion (2.3),</p>
+</div>
+<div data-bbox="267 727 723 758" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2) = -\frac{1}{2}v^2 \operatorname{div}(\rho \mathbf{v}) - \mathbf{v} \cdot \mathbf{grad} p - \rho \mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v}.</math>
+</div>
+<div data-bbox="121 767 878 802" data-label="Text">
+<p>In the last term we replace <math>\mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v}</math> by <math>\frac{1}{2}\mathbf{v} \cdot \mathbf{grad} v^2</math>, and <math>\mathbf{grad} p</math> by <math>\rho \mathbf{grad} w - \rho T \mathbf{grad} s</math> (using the thermodynamic relation <math>dw = Tds + (1/\rho)dp</math>), obtaining</p>
+</div>
+<div data-bbox="238 809 753 841" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2) = -\frac{1}{2}v^2 \operatorname{div}(\rho \mathbf{v}) - \rho \mathbf{v} \cdot \mathbf{grad} (\frac{1}{2}v^2 + w) + \rho T \mathbf{v} \cdot \mathbf{grad} s.</math>
+</div>
+<div data-bbox="137 863 657 879" data-label="Footnote">
+<p>† It was derived for an incompressible fluid (§10) by D. Bernoulli in 1738.</p>
+</div>

@@ -1,0 +1,69 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§12</div>
+<div data-bbox="434 67 558 84" data-label="Page-Header">Gravity waves</div>
+<div data-bbox="845 67 875 83" data-label="Page-Header">35</div>
+<div data-bbox="118 93 785 110" data-label="Text">
+<p>If the channel cross-section is the same at all points, then <math>S_0 = \text{constant}</math> and</p>
+</div>
+<div data-bbox="410 116 875 151" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \zeta}{\partial t^2} - \frac{g S_0}{b} \frac{\partial^2 \zeta}{\partial x^2} = 0. \quad (12.15)</math>
+</div>
+<div data-bbox="118 162 875 212" data-label="Text">
+<p>This is called a <i>wave equation</i>: as we shall show in §64, it corresponds to the propagation of waves with a velocity <math>U</math> which is independent of frequency and is the square root of the coefficient of <math>\partial^2 \zeta / \partial x^2</math>. Thus the velocity of propagation of long gravity waves in channels is</p>
+</div>
+<div data-bbox="426 222 875 242" data-label="Equation-Block">
+<math display="block">U = \sqrt{(g S_0 / b)}. \quad (12.16)</math>
+</div>
+<div data-bbox="118 254 875 319" data-label="Text">
+<p>In an entirely similar manner, we can consider long waves in a large tank, which we suppose infinite in two directions (those of <math>x</math> and <math>y</math>). The depth of liquid in the tank is denoted by <math>h</math>. The component <math>v_z</math> of the velocity is now small. Euler's equations take a form similar to (12.11):</p>
+</div>
+<div data-bbox="345 327 875 362" data-label="Equation-Block">
+<math display="block">\frac{\partial v_x}{\partial t} + g \frac{\partial \zeta}{\partial x} = 0, \quad \frac{\partial v_y}{\partial t} + g \frac{\partial \zeta}{\partial y} = 0. \quad (12.17)</math>
+</div>
+<div data-bbox="118 371 737 389" data-label="Text">
+<p>The equation of continuity is derived in the same way as (12.12) and is</p>
+</div>
+<div data-bbox="384 400 603 435" data-label="Equation-Block">
+<math display="block">\frac{\partial h}{\partial t} + \frac{\partial(hv_x)}{\partial x} + \frac{\partial(hv_y)}{\partial y} = 0.</math>
+</div>
+<div data-bbox="120 449 747 467" data-label="Text">
+<p>We write the depth <math>h</math> as <math>h_0 + \zeta</math>, where <math>h_0</math> is the equilibrium depth. Then</p>
+</div>
+<div data-bbox="377 478 875 513" data-label="Equation-Block">
+<math display="block">\frac{\partial \zeta}{\partial t} + \frac{\partial(h_0 v_x)}{\partial x} + \frac{\partial(h_0 v_y)}{\partial y} = 0. \quad (12.18)</math>
+</div>
+<div data-bbox="120 522 875 556" data-label="Text">
+<p>Let us assume that the tank has a horizontal bottom (<math>h_0 = \text{constant}</math>). Differentiating (12.18) with respect to <math>t</math> and substituting (12.17), we obtain</p>
+</div>
+<div data-bbox="373 561 875 598" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \zeta}{\partial t^2} - g h_0 \left( \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \zeta}{\partial y^2} \right) = 0. \quad (12.19)</math>
+</div>
+<div data-bbox="120 605 875 639" data-label="Text">
+<p>This is again a (two-dimensional) wave equation; it corresponds to waves propagated with a velocity</p>
+</div>
+<div data-bbox="437 645 875 665" data-label="Equation-Block">
+<math display="block">U = \sqrt{(g h_0)}. \quad (12.20)</math>
+</div>
+<div data-bbox="448 695 547 710" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="120 720 875 748" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the velocity of propagation of gravity waves on an unbounded surface of liquid with depth <math>h</math>.</p>
+</div>
+<div data-bbox="120 752 875 780" data-label="Text">
+<p><b>SOLUTION.</b> At the bottom of the liquid, the normal velocity component must be zero, i.e. <math>v_z = \partial \phi / \partial z = 0</math> for <math>z = -h</math>. From this condition we find the ratio of the constants <math>A</math> and <math>B</math> in the general solution</p>
+</div>
+<div data-bbox="380 787 614 803" data-label="Equation-Block">
+<math display="block">\phi = [A e^{kx} + B e^{-kx}] \cos(kx - \omega t).</math>
+</div>
+<div data-bbox="120 807 213 821" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="383 825 613 840" data-label="Equation-Block">
+<math display="block">\phi = A \cos(kx - \omega t) \cosh k(z + h).</math>
+</div>
+<div data-bbox="120 844 681 860" data-label="Text">
+<p>From the boundary condition (12.5) we find the relation between <math>k</math> and <math>\omega</math> to be</p>
+</div>
+<div data-bbox="438 862 557 878" data-label="Equation-Block">
+<math display="block">\omega^2 = g k \tanh kh.</math>
+</div>

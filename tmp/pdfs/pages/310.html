@@ -1,0 +1,63 @@
+<div data-bbox="118 67 153 84" data-label="Page-Header">§79</div>
+<div data-bbox="406 67 583 84" data-label="Page-Header">Absorption of sound</div>
+<div data-bbox="832 67 870 83" data-label="Page-Header">301</div>
+<div data-bbox="117 93 870 125" data-label="Text">
+<p>This formula generalizes formula (16.3) to the case of a compressible fluid which conducts heat.</p>
+</div>
+<div data-bbox="117 125 867 159" data-label="Text">
+<p>Let the x-axis be in the direction of propagation of the sound wave. Then <math>v_x = v_0 \cos(kx - \omega t)</math>, <math>v_y = v_z = 0</math>. The last two terms in (79.1) give</p>
+</div>
+<div data-bbox="234 164 756 202" data-label="Equation-Block">
+<math display="block">-\left(\frac{4}{3}\eta + \zeta\right) \int \left(\frac{\partial v_x}{\partial x}\right)^2 dV = -k^2 \left(\frac{4}{3}\eta + \zeta\right) v_0^2 \int \sin^2(kx - \omega t) dV.</math>
+</div>
+<div data-bbox="117 210 870 244" data-label="Text">
+<p>We are, of course, interested only in the time average; taking this average, we have <math>-k^2 \left(\frac{4}{3}\eta + \zeta\right) \cdot \frac{1}{2} v_0^2 V_0</math>, where <math>V_0</math> is the volume of the fluid.</p>
+</div>
+<div data-bbox="117 242 870 292" data-label="Text">
+<p>Next we calculate the first term in (79.1). The deviation <math>T'</math> of the temperature in the sound wave from its equilibrium value is related to the velocity by formula (64.13), so that the temperature gradient is</p>
+</div>
+<div data-bbox="257 298 728 317" data-label="Equation-Block">
+<math display="block">\partial T / \partial x = (\beta c T / c_p) \partial v / \partial x = -(\beta c T / c_p) v_0 k \sin(kx - \omega t).</math>
+</div>
+<div data-bbox="117 321 870 357" data-label="Text">
+<p>For the time average of the first term in (79.1) we obtain <math>-\kappa c^2 T \beta^2 v_0^2 k^2 V_0 / 2c_p^2</math>. Using the thermodynamic formulae</p>
+</div>
+<div data-bbox="239 363 870 383" data-label="Equation-Block">
+<math display="block">c_p - c_v = T \beta^2 (\partial p / \partial \rho)_T = T \beta^2 (c_v / c_p) (\partial p / \partial \rho)_s = T \beta^2 c^2 c_v / c_p, \quad (79.2)</math>
+</div>
+<div data-bbox="117 388 630 408" data-label="Text">
+<p>we can rewrite this expression as <math>-\frac{1}{2} \kappa (1/c_v - 1/c_p) k^2 v_0^2 V_0</math>.</p>
+</div>
+<div data-bbox="137 405 816 423" data-label="Text">
+<p>Collecting the above results, we find the mean value of the energy dissipation:</p>
+</div>
+<div data-bbox="287 426 870 448" data-label="Equation-Block">
+<math display="block">\overline{\dot{E}_{\text{mech}}} = -\frac{1}{2} k^2 v_0^2 V_0 [(\frac{4}{3}\eta + \zeta) + \kappa (1/c_v - 1/c_p)]. \quad (79.3)</math>
+</div>
+<div data-bbox="117 454 450 472" data-label="Text">
+<p>The total energy of the sound wave is</p>
+</div>
+<div data-bbox="431 477 870 497" data-label="Equation-Block">
+<math display="block">\overline{E} = \frac{1}{2} \rho v_0^2 V_0. \quad (79.4)</math>
+</div>
+<div data-bbox="117 503 870 587" data-label="Text">
+<p>The damping coefficient derived in §25 for gravity waves gives the manner of decrease of the intensity with time. For sound, however, the problem is usually stated somewhat differently: a sound wave is propagated through a fluid, and its intensity decreases with the distance <math>x</math> traversed. It is evident that this decrease will occur according to a law <math>e^{-2\gamma x}</math>, and the amplitude will decrease as <math>e^{-\gamma x}</math>, where the <i>absorption coefficient</i> <math>\gamma</math> is defined by</p>
+</div>
+<div data-bbox="417 590 870 611" data-label="Equation-Block">
+<math display="block">\gamma = |\overline{\dot{E}_{\text{mech}}}| / 2cE. \quad (79.5)</math>
+</div>
+<div data-bbox="117 617 870 652" data-label="Text">
+<p>Substituting here (79.3) and (79.4), we find the following expression for the sound absorption coefficient:</p>
+</div>
+<div data-bbox="311 657 870 696" data-label="Equation-Block">
+<math display="block">\gamma = \frac{\omega^2}{2\rho c^3} \left[ (\frac{4}{3}\eta + \zeta) + \kappa \left( \frac{1}{c_v} - \frac{1}{c_p} \right) \right] \equiv a\omega^2. \quad (79.6)</math>
+</div>
+<div data-bbox="117 702 870 720" data-label="Text">
+<p>We may point out that it is proportional to the square of the frequency of the sound.†</p>
+</div>
+<div data-bbox="117 719 870 784" data-label="Text">
+<p>This formula is applicable so long as the absorption coefficient determined by it is small: the amplitude must decrease relatively little over distances of the order of a wavelength (i.e. we must have <math>\gamma c / \omega \ll 1</math>). The above derivation is essentially founded on this assumption, since we have calculated the energy dissipation by using the expression for an undamped</p>
+</div>
+<div data-bbox="117 813 873 878" data-label="Footnote">
+<p>† M. A. Isakovich (1948) has shown that there must be a special absorption when sound is propagated in a two-phase system (an <i>emulsion</i>). Because of the different thermodynamic properties of the two components, their temperature changes during the passage of the sound wave will in general be different. The resulting heat exchange between the components leads to an additional absorption of sound. On account of the relative slowness of this heat exchange, a considerable dispersion of the sound takes place comparatively quickly.</p>
+</div>

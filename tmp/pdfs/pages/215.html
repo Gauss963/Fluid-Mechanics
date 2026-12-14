@@ -1,0 +1,51 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">206</div>
+<div data-bbox="371 67 629 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="840 67 880 84" data-label="Page-Header">§52</div>
+<div data-bbox="123 92 879 125" data-label="Text">
+<p>given function of time) enter a medium through its bounding plane <math>x = 0</math>. The boundary and initial conditions are then</p>
+</div>
+<div data-bbox="268 133 879 150" data-label="Equation-Block">
+<math display="block">-\kappa \partial T / \partial x = q(t) \text{ for } x = 0; T = 0 \text{ for } t = -\infty, x &gt; 0, \quad (52.9)</math>
+</div>
+<div data-bbox="123 158 386 175" data-label="Text">
+<p>where <math>q(t)</math> is a given function.</p>
+</div>
+<div data-bbox="123 175 880 274" data-label="Text">
+<p>We first solve an auxiliary problem, in which <math>q(t) = \delta(t)</math>. It is easy to see that this problem is physically equivalent to that of the propagation of heat in an infinite medium from a point source which generates a given amount of heat. For the boundary condition <math>-\kappa \partial T / \partial x = \delta(t)</math> for <math>x = 0</math> signifies physically that a unit of heat enters through each unit area of the plane <math>x = 0</math> at the instant <math>t = 0</math>. In the problem where the condition is <math>T = 2\delta(x)/\rho c_p</math> for <math>t = 0</math>, an amount of heat</p>
+</div>
+<div data-bbox="438 279 562 316" data-label="Equation-Block">
+<math display="block">\int \rho c_p T \, dx = 2</math>
+</div>
+<div data-bbox="123 324 879 392" data-label="Text">
+<p>is concentrated on this area at time <math>t = 0</math>; half of this is then propagated in the positive <math>x</math>-direction, and the other half in the negative <math>x</math>-direction. Hence it is clear that the solutions of the two problems are identical, and we find from (51.7) <math>\kappa T(x, t) = \sqrt{(\chi/\pi t)} \exp(-x^2/4\chi t)</math>.</p>
+</div>
+<div data-bbox="123 391 879 440" data-label="Text">
+<p>Since the equations are linear, the effects of the heat entering at different moments are simply additive, and therefore the required general solution of the equation of thermal conduction with the conditions (52.9) is</p>
+</div>
+<div data-bbox="275 447 879 502" data-label="Equation-Block">
+<math display="block">\kappa T(x, t) = \int_{-\infty}^t \sqrt{\frac{\chi}{\pi(t-\tau)}} q(\tau) \exp[-x^2/4\chi(t-\tau)] \, d\tau. \quad (52.10)</math>
+</div>
+<div data-bbox="123 510 723 528" data-label="Text">
+<p>In particular, the temperature on the plane <math>x = 0</math> varies according to</p>
+</div>
+<div data-bbox="359 533 879 586" data-label="Equation-Block">
+<math display="block">\kappa T(0, t) = \int_{-\infty}^t \sqrt{\frac{\chi}{\pi(t-\tau)}} q(\tau) \, d\tau. \quad (52.11)</math>
+</div>
+<div data-bbox="123 594 877 629" data-label="Text">
+<p>Using these results, we can obtain at once the solution of another problem, in which the temperature <math>T</math> on the plane <math>x = 0</math> is a given function of time:</p>
+</div>
+<div data-bbox="279 636 877 653" data-label="Equation-Block">
+<math display="block">T = T_0(t) \text{ for } x = 0; \quad T = 0 \text{ for } t = -\infty, \quad x &gt; 0. \quad (52.12)</math>
+</div>
+<div data-bbox="121 660 877 708" data-label="Text">
+<p>To do so, we notice that, if some function <math>T(x, t)</math> satisfies the equation of thermal conduction, then so does its derivative <math>\partial T / \partial x</math>. Differentiating (52.10) with respect to <math>x</math>, we obtain</p>
+</div>
+<div data-bbox="256 702 740 756" data-label="Equation-Block">
+<math display="block">-\kappa \frac{\partial T(x, t)}{\partial x} = \int_{-\infty}^t \frac{x q(\tau)}{2\sqrt{[\pi\chi(t-\tau)^3]}} \exp[-x^2/4\chi(t-\tau)] \, d\tau.</math>
+</div>
+<div data-bbox="121 764 877 814" data-label="Text">
+<p>This function satisfies the equation of thermal conduction and (by (52.9)) its value for <math>x = 0</math> is <math>q(t)</math>; it therefore gives the required solution of the problem whose conditions are (52.12). Writing <math>T(x, t)</math> instead of <math>-\kappa \partial T / \partial x</math>, and <math>T_0(t)</math> instead of <math>q(t)</math>, we thus have</p>
+</div>
+<div data-bbox="273 820 877 874" data-label="Equation-Block">
+<math display="block">T(x, t) = \frac{x}{2\sqrt{(\pi\chi)}} \int_{-\infty}^t \frac{T_0(\tau)}{(t-\tau)^3} \exp[-x^2/4\chi(t-\tau)] \, d\tau. \quad (52.13)</math>
+</div>

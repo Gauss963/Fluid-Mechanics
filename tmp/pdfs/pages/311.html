@@ -1,0 +1,60 @@
+<div data-bbox="125 69 161 85" data-label="Page-Header">
+<p>302</p>
+</div>
+<div data-bbox="468 69 527 85" data-label="Page-Header">
+<p><i>Sound</i></p>
+</div>
+<div data-bbox="838 69 879 86" data-label="Page-Header">
+<p>§79</p>
+</div>
+<div data-bbox="125 94 880 191" data-label="Text">
+<p>sound wave. For gases this condition is in practice always satisfied. Let us consider, for example, the first term in (79.6). The condition <math>\gamma c/\omega \ll 1</math> means that <math>v\omega/c^2 \ll 1</math>. It is known from the kinetic theory of gases, however, that the viscosity coefficient <math>v</math> for a gas is of the order of product of the mean free path <math>l</math> and the mean thermal velocity of the molecules; the latter is of the same order as the velocity of sound in the gas, so that <math>v \sim lc</math>. Hence we have</p>
+</div>
+<div data-bbox="395 199 879 217" data-label="Equation-Block">
+<math display="block">v\omega/c^2 \sim l\omega/c \sim l/\lambda \ll 1, \quad (79.7)</math>
+</div>
+<div data-bbox="125 224 879 259" data-label="Text">
+<p>since we know that <math>l \ll \lambda</math>. The thermal-conduction term in (79.6) gives the same result, since <math>\chi \sim v</math>.</p>
+</div>
+<div data-bbox="125 258 880 357" data-label="Text">
+<p>In liquids, the condition of small absorption is always fulfilled when the problem of sound absorption, as stated here, is significant at all. The absorption over one wavelength can become large only if the viscous forces are comparable with the pressure forces which occur when the substance is compressed. In these conditions, however, the Navier–Stokes equation itself (with the viscosity coefficients independent of frequency) becomes invalid and a considerable dispersion of sound, due to processes of internal friction, occurs.<sup>†</sup></p>
+</div>
+<div data-bbox="125 356 879 390" data-label="Text">
+<p>For absorption of sound, the relation between the wave number and the frequency can evidently be written</p>
+</div>
+<div data-bbox="429 396 879 414" data-label="Equation-Block">
+<math display="block">k = \omega/c + ia\omega^2, \quad (79.8)</math>
+</div>
+<div data-bbox="125 421 880 504" data-label="Text">
+<p>where <math>a</math> denotes the coefficient in (79.6). It is easy to see from this how the equation for a travelling sound wave must be modified in order to take absorption into account. To do so, we notice that, in the absence of absorption, the differential equation for (say) the pressure <math>p' = p'(x - ct)</math> can be written <math>\partial p' / \partial x = -(1/c)\partial p' / \partial t</math>. The equation whose solution is <math>e^{i(kx - \omega t)}</math>, with <math>k</math> given by (79.8), must clearly be</p>
+</div>
+<div data-bbox="398 511 879 546" data-label="Equation-Block">
+<math display="block">\frac{\partial p'}{\partial x} = -\frac{1}{c} \frac{\partial p'}{\partial t} + a \frac{\partial^2 p'}{\partial t^2}. \quad (79.9)</math>
+</div>
+<div data-bbox="125 555 546 573" data-label="Text">
+<p>If we replace <math>t</math> by <math>\tau + x/c</math>, this equation becomes</p>
+</div>
+<div data-bbox="411 578 584 596" data-label="Equation-Block">
+<math display="block">\partial p' / \partial x = a \partial^2 p' / \partial \tau^2,</math>
+</div>
+<div data-bbox="125 603 599 621" data-label="Text">
+<p>i.e. a one-dimensional equation of thermal conduction.</p>
+</div>
+<div data-bbox="145 619 682 637" data-label="Text">
+<p>The general solution of this equation can be written (see §51)</p>
+</div>
+<div data-bbox="275 644 879 681" data-label="Equation-Block">
+<math display="block">p'(x, \tau) = \frac{1}{2\sqrt{(\pi ax)}} \int_0^{p'_0(\tau')} \exp[-(\tau' - \tau)^2/4ax] d\tau', \quad (79.10)</math>
+</div>
+<div data-bbox="125 687 879 721" data-label="Text">
+<p>where <math>p'_0(\tau) = p'(0, \tau)</math>. If the wave is emitted during a finite time interval, this expression becomes, at sufficiently large distances from the source,</p>
+</div>
+<div data-bbox="302 727 879 764" data-label="Equation-Block">
+<math display="block">p'(x, \tau) = \frac{1}{2\sqrt{(\pi ax)}} \exp(-\tau^2/4ax) \int_0^{p'_0(\tau')} d\tau'. \quad (79.11)</math>
+</div>
+<div data-bbox="125 770 879 805" data-label="Text">
+<p>In other words, the wave profile at large distances is Gaussian. Its width is of the order of <math>\sqrt{(ax)}</math>, i.e. it increases as the square root of the distance travelled by the wave, while the</p>
+</div>
+<div data-bbox="125 836 879 877" data-label="Footnote">
+<p><sup>†</sup> A special case where strong absorption is possible but can be discussed by the usual methods is that of a gas with a thermal conductivity which is unusually large compared with its viscosity, on account of effects such as radiative transfer at very high temperatures (see Problem 3).</p>
+</div>

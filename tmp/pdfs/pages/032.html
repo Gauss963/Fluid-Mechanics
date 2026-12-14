@@ -1,0 +1,74 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§10</div>
+<div data-bbox="405 67 587 84" data-label="Page-Header">Incompressible fluids</div>
+<div data-bbox="846 67 876 83" data-label="Page-Header">23</div>
+<div data-bbox="119 95 507 109" data-label="Text">
+<p>Integrating over the volume <math>V</math> of the ellipsoid, we have</p>
+</div>
+<div data-bbox="417 112 573 142" data-label="Equation-Block">
+<math display="block">M = \frac{\Omega \rho V (a^2 - b^2)^2}{5 a^2 + b^2}.</math>
+</div>
+<div data-bbox="118 149 876 200" data-label="Text">
+<p>Formula (1) gives the absolute motion of the fluid relative to the instantaneous position of the axes <math>x, y, z</math> which are fixed to the rotating vessel. The motion relative to the vessel (i.e. relative to a rotating system of coordinates <math>x, y, z</math>) is found by subtracting the velocity <math>\Omega \mathbf{xr}</math> from the absolute velocity; denoting the relative velocity of the fluid by <math>v'</math>, we have</p>
+</div>
+<div data-bbox="282 205 708 234" data-label="Equation-Block">
+<math display="block">v'_x = \frac{\partial \phi}{\partial x} + y \Omega = \frac{2\Omega a^2}{a^2 + b^2} y, \quad v'_y = -\frac{2\Omega b^2}{a^2 + b^2} x, \quad v'_z = 0.</math>
+</div>
+<div data-bbox="119 240 876 267" data-label="Text">
+<p>The paths of the relative motion are found by integrating the equations <math>\dot{x} = v'_x</math>, <math>\dot{y} = v'_y</math>, and are the ellipses <math>x^2/a^2 + y^2/b^2 = \text{constant}</math>, which are similar to the boundary ellipse.</p>
+</div>
+<div data-bbox="134 277 590 292" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the flow near a stagnation point (Fig. 2).</p>
+</div>
+<div data-bbox="118 296 875 323" data-label="Text">
+<p><b>SOLUTION.</b> A small part of the surface of the body near the stagnation point may be regarded as plane. Let us take it as the <math>xy</math>-plane. Expanding <math>\phi</math> for <math>x, y, z</math> small, we have as far as the second-order terms</p>
+</div>
+<div data-bbox="300 327 688 342" data-label="Equation-Block">
+<math display="block">\phi = ax + by + cz + Ax^2 + By^2 + Cz^2 + Dxy + Eyz + Fzx;</math>
+</div>
+<div data-bbox="118 347 875 398" data-label="Text">
+<p>a constant term in <math>\phi</math> is immaterial. The constant coefficients are determined so that <math>\phi</math> satisfies the equation <math>\Delta \phi = 0</math> and the boundary conditions <math>v_z = \partial \phi / \partial z = 0</math> for <math>z = 0</math> and all <math>x, y, \partial \phi / \partial x = \partial \phi / \partial y = 0</math> for <math>x = y = z = 0</math> (the stagnation point). This gives <math>a = b = c = 0</math>; <math>C = -A - B</math>, <math>E = F = 0</math>. The term <math>Dxy</math> can always be removed by an appropriate rotation of the <math>x</math> and <math>y</math> axes. We then have</p>
+</div>
+<div data-bbox="395 402 875 417" data-label="Equation-Block">
+<math display="block">\phi = Ax^2 + By^2 - (A + B)z^2. \quad (1)</math>
+</div>
+<div data-bbox="118 422 875 448" data-label="Text">
+<p>If the flow is axially symmetrical about the <math>z</math>-axis (symmetrical flow past a solid of revolution), we must have <math>A = B</math>, so that</p>
+</div>
+<div data-bbox="417 453 572 468" data-label="Equation-Block">
+<math display="block">\phi = A(x^2 + y^2 - 2z^2).</math>
+</div>
+<div data-bbox="118 473 875 500" data-label="Text">
+<p>The velocity components are <math>v_x = 2Ax, v_y = 2Ay, v_z = -4Az</math>. The streamlines are given by equations (5.2), from which we find <math>x^2z = c_1, y^2z = c_2</math>, i.e. the streamlines are cubical hyperbolae.</p>
+</div>
+<div data-bbox="118 499 875 524" data-label="Text">
+<p>If the flow is uniform in the <math>y</math>-direction (e.g. flow in the <math>z</math>-direction past a cylinder with its axis in the <math>y</math>-direction), we must have <math>B = 0</math> in (1), so that</p>
+</div>
+<div data-bbox="438 528 550 543" data-label="Equation-Block">
+<math display="block">\phi = A(x^2 - z^2).</math>
+</div>
+<div data-bbox="118 548 469 562" data-label="Text">
+<p>The streamlines are the hyperbolae <math>xz = \text{constant}</math>.</p>
+</div>
+<div data-bbox="134 572 772 587" data-label="Text">
+<p><b>PROBLEM 6.</b> Determine the potential flow near an angle formed by two intersecting planes.</p>
+</div>
+<div data-bbox="118 592 876 655" data-label="Text">
+<p><b>SOLUTION.</b> Let us take polar coordinates <math>r, \theta</math> in the cross-sectional plane (perpendicular to the line of intersection), with the origin at the vertex of the angle; <math>\theta</math> is measured from one of the arms of the angle. Let the angle be <math>\alpha</math> radians; for <math>\alpha &lt; \pi</math> the flow takes place within the angle, for <math>\alpha &gt; \pi</math> outside it. The boundary condition that the normal velocity component vanish means that <math>\partial \phi / \partial \theta = 0</math> for <math>\theta = 0</math> and <math>\theta = \alpha</math>. The solution of Laplace's equation satisfying these conditions can be written†</p>
+</div>
+<div data-bbox="395 660 594 674" data-label="Equation-Block">
+<math display="block">\phi = Ar^n \cos n\theta, \quad n = \pi/\alpha,</math>
+</div>
+<div data-bbox="118 674 171 686" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="347 685 660 699" data-label="Equation-Block">
+<math display="block">v_r = nAr^{n-1} \cos n\theta, \quad v_\theta = -nAr^{n-1} \sin n\theta.</math>
+</div>
+<div data-bbox="118 703 875 730" data-label="Text">
+<p>For <math>n &lt; 1</math> (flow outside an angle; Fig. 3), <math>v_r</math> becomes infinite as <math>1/r^{1-n}</math> at the origin. For <math>n &gt; 1</math> (flow inside an angle; Fig. 4), <math>v_r</math> becomes zero for <math>r = 0</math>.</p>
+</div>
+<div data-bbox="118 728 875 755" data-label="Text">
+<p>The stream function, which gives the form of the streamlines, is <math>\psi = Ar^n \sin n\theta</math>. The expressions obtained for <math>\phi</math> and <math>\psi</math> are the real and imaginary parts of the complex potential <math>w = Az^n</math>.†</p>
+</div>
+<div data-bbox="118 765 873 791" data-label="Text">
+<p><b>PROBLEM 7.</b> A spherical hole with radius <math>a</math> is suddenly formed in an incompressible fluid filling all space. Determine the 

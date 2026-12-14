@@ -1,0 +1,84 @@
+<div data-bbox="125 67 150 82" data-label="Page-Header">42</div>
+<div data-bbox="446 67 552 82" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="838 67 877 83" data-label="Page-Header">§14</div>
+<div data-bbox="123 92 877 141" data-label="Text">
+<p>where <math>x</math> and <math>y</math> are Cartesian coordinates in the plane perpendicular to the axis of rotation. Hence we see that <math>P</math>, and therefore <math>v_x</math> and <math>v_y</math>, are independent of the longitudinal coordinate <math>z</math>. Next, eliminating <math>P</math> from the first two equations, we get</p>
+</div>
+<div data-bbox="435 149 562 183" data-label="Equation-Block">
+<math display="block">\frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} = 0,</math>
+</div>
+<div data-bbox="123 192 877 258" data-label="Text">
+<p>and the equation <math>\operatorname{div} \mathbf{v} = 0</math> then shows that <math>\partial v_z / \partial z = 0</math>. Thus steady motion (in rotating coordinates) in a rapidly rotating fluid is a superposition of two independent motions: two-dimensional flow in the transverse plane and axial flow independent of <math>z</math> (J. Proudman 1916).</p>
+</div>
+<div data-bbox="451 297 549 310" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="123 320 877 348" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the motion in an axially symmetrical wave propagated along the axis of an incompressible fluid rotating as a whole (W. Thomson 1880).</p>
+</div>
+<div data-bbox="123 353 877 394" data-label="Text">
+<p><b>SOLUTION.</b> We take cylindrical polar coordinates <math>r</math>, <math>\phi</math>, <math>z</math>, with the <math>z</math>-axis parallel to <math>\Omega</math>. In an axially symmetrical wave, all quantities are independent of the angle variable <math>\phi</math>. The dependence on time and on the coordinate <math>z</math> is given by a factor <math>\exp[i(kz - \omega t)]</math>. Taking components in (14.3), we get</p>
+</div>
+<div data-bbox="393 397 877 412" data-label="Equation-Block">
+<math display="block">-i\omega v_r - 2\Omega v_\phi = -(1/\rho)\partial p' / \partial r, \quad (1)</math>
+</div>
+<div data-bbox="393 416 877 431" data-label="Equation-Block">
+<math display="block">-i\omega v_\phi + 2\Omega v_r = 0, \quad -i\omega v_z = -(ik/\rho)p'. \quad (2)</math>
+</div>
+<div data-bbox="123 436 528 450" data-label="Text">
+<p>These are to be combined with the equation of continuity</p>
+</div>
+<div data-bbox="429 456 877 484" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{\partial}{\partial r} (r v_r) + ik v_z = 0. \quad (3)</math>
+</div>
+<div data-bbox="123 490 845 507" data-label="Text">
+<p>Expressing <math>v_\phi</math> and <math>p'</math> in terms of <math>v_r</math> by means of (2) and (3) and substituting in (1), we find the equation</p>
+</div>
+<div data-bbox="363 509 877 539" data-label="Equation-Block">
+<math display="block">\frac{d^2 F}{dr^2} + \frac{1}{r} \frac{dF}{dr} + \left[ \frac{4\Omega^2 k^2}{\omega^2} - k^2 - \frac{1}{r^2} \right] F = 0 \quad (4)</math>
+</div>
+<div data-bbox="123 546 593 560" data-label="Text">
+<p>for the function <math>F(r)</math> which determines the radial dependence of <math>v_r</math>:</p>
+</div>
+<div data-bbox="437 563 561 578" data-label="Equation-Block">
+<math display="block">v_r = F(r) e^{i(\omega t - kz)}.</math>
+</div>
+<div data-bbox="123 584 393 598" data-label="Text">
+<p>The solution that vanishes for <math>r = 0</math> is</p>
+</div>
+<div data-bbox="357 601 877 617" data-label="Equation-Block">
+<math display="block">F = \text{constant} \times J_1[kr\sqrt{\{(4\Omega^2/\omega^2) - 1\}}], \quad (5)</math>
+</div>
+<div data-bbox="123 622 407 637" data-label="Text">
+<p>where <math>J_1</math> is a Bessel function of order 1.</p>
+</div>
+<div data-bbox="140 635 703 649" data-label="Text">
+<p>The motion comprises regions between coaxial cylinders with radius <math>r_n</math> such that</p>
+</div>
+<div data-bbox="405 652 593 668" data-label="Equation-Block">
+<math display="block">kr_n \sqrt{\{(4\Omega^2/\omega^2) - 1\}} = x_n,</math>
+</div>
+<div data-bbox="123 672 877 699" data-label="Text">
+<p>where <math>x_1, x_2, \dots</math> are the successive zeros of <math>J_1(x)</math>. On these cylindrical surfaces <math>v_r = 0</math>, and the fluid therefore does not cross them.</p>
+</div>
+<div data-bbox="123 697 877 735" data-label="Text">
+<p>For these waves in an infinite fluid, <math>\omega</math> is independent of <math>k</math>. The possible values of the frequency are, however, restricted by the condition <math>\omega &lt; 2\Omega</math>; if this is not satisfied, (4) has no solution satisfying the necessary conditions of finiteness.</p>
+</div>
+<div data-bbox="123 733 877 760" data-label="Text">
+<p>If the rotating fluid is bounded by a cylindrical wall with radius <math>R</math>, we have to use the condition <math>v_r = 0</math> at the wall. This gives the relation</p>
+</div>
+<div data-bbox="411 763 587 779" data-label="Equation-Block">
+<math display="block">ka \sqrt{\{(4\Omega^2/\omega^2) - 1\}} = x_n</math>
+</div>
+<div data-bbox="123 784 686 798" data-label="Text">
+<p>between <math>\omega</math> and <math>k</math> for a wave with a given <math>n</math> (the number of coaxial regions in it).</p>
+</div>
+<div data-bbox="140 808 877 822" data-label="Text">
+<p><b>PROBLEM 2.</b> Derive an equation describing an arbitrary small perturbation of the pressure in a rotating fluid.</p>
+</div>
+<div data-bbox="140 828 454 843" data-label="Text">
+<p><b>SOLUTION.</b> Equation (14.3) in components is</p>
+</div>
+<div data-bbox="268 847 877 877" data-label="Equation-Block">
+<math display="block">\frac{\partial v_x}{\partial t} - 2\Omega v_y = -\frac{1}{\rho} \frac{\partial p'}{\partial x}, \quad \frac{\partial v_y}{\partial t} + 2\Omega v_x = -\frac{1}{\rho} \frac{\partial p'}{\partial y}, \quad \frac{\partial v_z}{\partial t} = -\frac{1}{\rho} \frac{\partial p'}{\partial z}. \quad (1)</math>
+</div>

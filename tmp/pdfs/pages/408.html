@@ -1,0 +1,70 @@
+<div data-bbox="122 69 167 86" data-label="Page-Header">§105</div>
+<div data-bbox="345 68 647 85" data-label="Page-Header">Arbitrary one-dimensional gas flow</div>
+<div data-bbox="836 68 876 84" data-label="Page-Header">399</div>
+<div data-bbox="119 94 876 127" data-label="Text">
+<p>the non-linear equations of motion has thus been reduced to that of solving a linear equation.</p>
+</div>
+<div data-bbox="119 126 876 160" data-label="Text">
+<p>Let us apply this result to the case of a polytropic gas. We have <math>c^2 = (\gamma - 1)w</math>, and the fundamental equation (105.2) becomes</p>
+</div>
+<div data-bbox="367 168 876 201" data-label="Equation-Block">
+<math display="block">(\gamma - 1)w \frac{\partial^2 \chi}{\partial w^2} - \frac{\partial^2 \chi}{\partial v^2} + \frac{\partial \chi}{\partial w} = 0. \quad (105.3)</math>
+</div>
+<div data-bbox="119 212 850 230" data-label="Text">
+<p>This equation has an elementary general integral if <math>(3 - \gamma)/(\gamma - 1)</math> is an even integer:</p>
+</div>
+<div data-bbox="216 236 876 253" data-label="Equation-Block">
+<math display="block">(3 - \gamma)/(\gamma - 1) = 2n, \quad \text{or} \quad \gamma = (3 + 2n)/(2n + 1), \quad n = 0, 1, 2, \dots \quad (105.4)</math>
+</div>
+<div data-bbox="119 259 876 295" data-label="Text">
+<p>This condition is satisfied by monatomic (<math>\gamma = \frac{7}{3}</math>, <math>n = 1</math>) and diatomic (<math>\gamma = \frac{7}{5}</math>, <math>n = 2</math>) gases. Expressing <math>\gamma</math> in terms of <math>n</math>, we can rewrite (105.3) as</p>
+</div>
+<div data-bbox="364 301 876 335" data-label="Equation-Block">
+<math display="block">\frac{2}{2n+1}w \frac{\partial^2 \chi}{\partial w^2} - \frac{\partial^2 \chi}{\partial v^2} + \frac{\partial \chi}{\partial w} = 0. \quad (105.5)</math>
+</div>
+<div data-bbox="119 345 876 378" data-label="Text">
+<p>We denote by <math>\chi_n</math> a function which satisfies this equation for a given <math>n</math>. For the function <math>\chi_0</math> we have</p>
+</div>
+<div data-bbox="380 386 609 419" data-label="Equation-Block">
+<math display="block">2w \frac{\partial^2 \chi_0}{\partial w^2} - \frac{\partial^2 \chi_0}{\partial v^2} + \frac{\partial \chi_0}{\partial w} = 0.</math>
+</div>
+<div data-bbox="119 428 647 448" data-label="Text">
+<p>Introducing in place of <math>w</math> the variable <math>u = \sqrt{(2w)}</math>, we obtain</p>
+</div>
+<div data-bbox="417 454 571 488" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \chi_0}{\partial u^2} - \frac{\partial^2 \chi_0}{\partial v^2} = 0.</math>
+</div>
+<div data-bbox="119 500 692 516" data-label="Text">
+<p>This is just the ordinary wave equation, whose general solution is</p>
+</div>
+<div data-bbox="384 523 606 540" data-label="Equation-Block">
+<math display="block">\chi_0 = f_1(u+v) + f_2(u-v),</math>
+</div>
+<div data-bbox="117 548 475 565" data-label="Text">
+<p><math>f_1</math> and <math>f_2</math> being arbitrary functions. Thus</p>
+</div>
+<div data-bbox="330 570 876 589" data-label="Equation-Block">
+<math display="block">\chi_0 = f_1 [\sqrt{(2w)} + v] + f_2 [\sqrt{(2w)} - v]. \quad (105.6)</math>
+</div>
+<div data-bbox="119 596 876 646" data-label="Text">
+<p>We shall now show that, if the function <math>\chi_n</math> is known, the function <math>\chi_{n+1}</math> can be obtained by differentiation. For, differentiating equation (105.5) with respect to <math>w</math>, we easily find on rearrangement</p>
+</div>
+<div data-bbox="257 652 733 689" data-label="Equation-Block">
+<math display="block">\frac{2}{2n+1}w \frac{\partial^2}{\partial w^2} \left( \frac{\partial \chi_n}{\partial w} \right) + \frac{2n+3}{2n+1} \frac{\partial}{\partial w} \left( \frac{\partial \chi_n}{\partial w} \right) - \frac{\partial^2}{\partial v^2} \left( \frac{\partial \chi_n}{\partial w} \right) = 0.</math>
+</div>
+<div data-bbox="121 705 720 726" data-label="Text">
+<p>Putting <math>v = v'\sqrt{[(2n+1)/(2n+3)]}</math>, we have for <math>\partial \chi_n / \partial w</math> the equation</p>
+</div>
+<div data-bbox="283 737 711 773" data-label="Equation-Block">
+<math display="block">\frac{2}{2n+3}w \frac{\partial^2}{\partial w^2} \left( \frac{\partial \chi_n}{\partial w} \right) + \frac{\partial}{\partial w} \left( \frac{\partial \chi_n}{\partial w} \right) - \frac{\partial^2}{\partial v'^2} \left( \frac{\partial \chi_n}{\partial w} \right) = 0,</math>
+</div>
+<div data-bbox="123 787 792 806" data-label="Text">
+<p>which is equation (105.5) for the function <math>\chi_{n+1}(w, v')</math>. Thus we conclude that</p>
+</div>
+<div data-bbox="278 814 879 853" data-label="Equation-Block">
+<math display="block">\chi_{n+1}(w, v') = \frac{\partial}{\partial w} \chi_n(w, v) = \frac{\partial}{\partial w} \chi_n \left( w, v' \sqrt{\frac{2n+1}{2n+3}} \right). \quad (105.7)</math>
+</div>
+<div data-bbox="123 859 881 879" data-label="Text">
+<p>Using this formula <math>n</math> times and taking <math>\chi_0</math> from (105.6), we find that the general solution of</p>
+</div>
+<div data-bbox="123 893 152 903" data-label="Page-Footer">FM-N</div>

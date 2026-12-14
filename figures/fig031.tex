@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\begin{semilogxaxis}[width=8.6cm,height=8.8cm,xmin=1,xmax=18300,ymin=0,ymax=30,
+ xtick={1,10,100,1000,10000},xticklabels={$1$,$10$,$10^2$,$10^3$,$10^4$},
+ ytick distance=4,tick style={Guide},tick pos=left,tick label style={font=\footnotesize},
+ xlabel={$\xi$},ylabel={$f(\xi)$}]
+\addplot[BodyBlue,very thick,domain=1:11.085,samples=60] {x};
+\addplot[FieldTeal,very thick] coordinates {(11.085,11.085) (18300,29.637)};
+\addplot[ForceRed,dashed,thick,smooth] coordinates {(4.5,4.5) (6.5,6.08) (9,7.65) (13,9.65) (18,11.58) (24,12.94) (31,13.69)};
+\node[BodyBlue] at (axis cs:2.55,4.8) {1};
+\node[FieldTeal] at (axis cs:410,18.6) {2};
+\end{semilogxaxis}
+\end{tikzpicture}

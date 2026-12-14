@@ -1,0 +1,48 @@
+<div data-bbox="125 68 151 84" data-label="Page-Header">52</div>
+<div data-bbox="435 67 561 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="837 67 876 84" data-label="Page-Header">§17</div>
+<div data-bbox="125 93 879 126" data-label="Text">
+<p>motion of the fluid. The Navier–Stokes equations give, since the velocity clearly depends only on <math>y</math>,</p>
+</div>
+<div data-bbox="393 133 606 169" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 v}{\partial y^2} = \frac{1}{\eta} \frac{\partial p}{\partial x}, \quad \frac{\partial p}{\partial y} = 0.</math>
+</div>
+<div data-bbox="125 184 879 266" data-label="Text">
+<p>The second equation shows that the pressure is independent of <math>y</math>, i.e. it is constant across the depth of the fluid between the planes. The right-hand side of the first equation is therefore a function of <math>x</math> only, while the left-hand side is a function of <math>y</math> only; this can be true only if both sides are constant. Thus <math>dp/dx = \text{constant}</math>, i.e. the pressure is a linear function of the coordinate <math>x</math> along the direction of flow. For the velocity we now obtain</p>
+</div>
+<div data-bbox="403 273 593 308" data-label="Equation-Block">
+<math display="block">v = \frac{1}{2\eta} \frac{dp}{dx} y^2 + ay + b.</math>
+</div>
+<div data-bbox="125 315 879 350" data-label="Text">
+<p>The constants <math>a</math> and <math>b</math> are determined from the boundary conditions, <math>v = 0</math> for <math>y = 0</math> and <math>y = h</math>. The result is</p>
+</div>
+<div data-bbox="402 358 879 392" data-label="Equation-Block">
+<math display="block">v = -\frac{1}{2\eta} \frac{dp}{dx} y(y - h). \quad (17.4)</math>
+</div>
+<div data-bbox="125 400 879 435" data-label="Text">
+<p>Thus the velocity varies parabolically across the fluid, reaching its maximum value in the middle. The mean fluid velocity (averaged over the depth of the fluid) is</p>
+</div>
+<div data-bbox="435 441 879 476" data-label="Equation-Block">
+<math display="block">\bar{v} = -\frac{h^2}{12\eta} \frac{dp}{dx}. \quad (17.5)</math>
+</div>
+<div data-bbox="125 485 606 502" data-label="Text">
+<p>The frictional force acting on one of the fixed planes is</p>
+</div>
+<div data-bbox="356 509 879 528" data-label="Equation-Block">
+<math display="block">\sigma_{xy} = \eta(\partial v / \partial y)_{y=0} = -\frac{1}{2} h dp / dx. \quad (17.6)</math>
+</div>
+<div data-bbox="125 540 881 639" data-label="Text">
+<p>Finally, let us consider steady flow in a pipe with arbitrary cross-section (the same along the whole length of the pipe, however). We take the axis of the pipe as the <math>x</math>-axis. The fluid velocity is evidently along the <math>x</math>-axis at all points, and is a function of <math>y</math> and <math>z</math> only. The equation of continuity is satisfied identically, while the <math>y</math> and <math>z</math> components of the Navier–Stokes equation again give <math>\partial p / \partial y = \partial p / \partial z = 0</math>, i.e. the pressure is constant over the cross-section of the pipe. The <math>x</math>-component of equation (15.7) gives</p>
+</div>
+<div data-bbox="418 645 879 681" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2} = \frac{1}{\eta} \frac{dp}{dx}. \quad (17.7)</math>
+</div>
+<div data-bbox="125 689 879 738" data-label="Text">
+<p>Hence we again conclude that <math>dp/dx = \text{constant}</math>; the pressure gradient may therefore be written <math>-\Delta p/l</math>, where <math>\Delta p</math> is the pressure difference between the ends of the pipe and <math>l</math> is its length.</p>
+</div>
+<div data-bbox="125 737 880 836" data-label="Text">
+<p>Thus the velocity distribution for flow in a pipe is determined by a two-dimensional equation of the form <math>\Delta v = \text{constant}</math>. This equation has to be solved with the boundary condition <math>v = 0</math> at the circumference of the cross-section of the pipe. We shall solve the equation for a pipe with circular cross-section. Taking the origin at the centre of the circle and using polar coordinates, we have by symmetry <math>v = v(r)</math>. Using the expression for the Laplacian in polar coordinates, we have</p>
+</div>
+<div data-bbox="410 842 590 878" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{d}{dr} \left( r \frac{dv}{dr} \right) = -\frac{\Delta p}{\eta l}.</math>
+</div>

@@ -1,0 +1,45 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">140</div>
+<div data-bbox="450 67 548 83" data-label="Page-Header">Turbulence</div>
+<div data-bbox="838 67 877 84" data-label="Page-Header">§34</div>
+<div data-bbox="125 92 879 208" data-label="Text">
+<p>The value of <math>B_{rr}</math> varies considerably with time only over an interval corresponding to the fundamental scale of turbulence (<math>\sim l/u</math>). In relation to local turbulence the unperturbed flow may be regarded as steady, as already mentioned in §33. This means that for local turbulence it is sufficiently accurate to neglect the derivative <math>\partial B_{rr}/\partial t</math> on the left-hand side of (34.20) in comparison with <math>\varepsilon</math>. Multiplying the resulting equation by <math>r^4</math> and integrating with respect to <math>r</math> we find, since the correlation functions are zero when <math>r = 0</math>, the following relation between <math>B_{rr}</math> and <math>B_{rrr}</math>:</p>
+</div>
+<div data-bbox="404 203 877 235" data-label="Equation-Block">
+<math display="block">B_{rrr} = -\frac{4}{3}\varepsilon r + 6v \frac{dB_{rr}}{dr} \quad (34.21)</math>
+</div>
+<div data-bbox="125 241 877 275" data-label="Text">
+<p>(A. N. Kolmogorov 1941). This is valid when <math>r</math> is either greater or less than <math>\lambda_0</math>. When <math>r \gg \lambda_0</math>, the viscosity term is small, and we have simply</p>
+</div>
+<div data-bbox="442 281 877 299" data-label="Equation-Block">
+<math display="block">B_{rrr} = -\frac{4}{3}\varepsilon r. \quad (34.22)</math>
+</div>
+<div data-bbox="125 306 877 341" data-label="Text">
+<p>If we substitute in (34.21) for <math>r \ll \lambda_0</math> the expression (34.8) for <math>B_{rr}</math>, the result is zero, because in this case we must have <math>B_{rrr} \propto r^3</math>, and so the first-order terms must cancel.</p>
+</div>
+<div data-bbox="125 340 877 455" data-label="Text">
+<p>The one equation (34.20) relates two independent functions <math>B_{rr}</math> and <math>B_{rrr}</math>, and therefore does not by itself enable us to find these. The presence of the correlation functions of two orders is due to the non-linearity of the Navier–Stokes equation. For the same reason, calculating the time derivative of the third-order correlation function would give an equation containing also a fourth-order one, and so on. This leads to an infinite sequence of equations. It is not possible to arrive in this way at a closed system of equations without making some additional assumptions.</p>
+</div>
+<div data-bbox="125 455 877 603" data-label="Text">
+<p>One further general remark† should be made. It might be thought that the possibility exists in principle of obtaining a universal formula, applicable to any turbulent flow, which should give <math>B_{rr}</math> and <math>B_{ll}</math> for all distances <math>r</math> that are small compared with <math>l</math>. In fact, however, there can be no such formula, as we see from the following argument. The instantaneous value of <math>(v_{2i} - v_{1i})(v_{2k} - v_{1k})</math> might in principle be expressed as a universal function of the energy dissipation <math>\varepsilon</math> at the instant considered. When we average these expressions, however, an important part will be played by the manner of variation of <math>\varepsilon</math> over times of the order of the periods of the large eddies (with size <math>\sim l</math>), and this variation is different for different flows. The result of the averaging therefore cannot be universal.‡</p>
+</div>
+<div data-bbox="125 616 329 634" data-label="Section-Header">
+<h4>LOÝTSYANSKIÝS INTEGRAL</h4>
+</div>
+<div data-bbox="144 634 783 652" data-label="Text">
+<p>We can rewrite equation (34.20) with <math>b_{rr}</math> and <math>b_{rr,r}</math> in place of <math>B_{rr}</math> and <math>B_{rrr}</math>:</p>
+</div>
+<div data-bbox="354 657 877 694" data-label="Equation-Block">
+<math display="block">\frac{\partial b_{rr}}{\partial t} = \frac{1}{r^4} \frac{\partial}{\partial r} \left[ 2vr^4 \frac{\partial b_{rr}}{\partial r} + r^4 b_{rr,r} \right]. \quad (34.23)</math>
+</div>
+<div data-bbox="125 701 877 735" data-label="Text">
+<p>We multiply this by <math>r^4</math> and integrate over <math>r</math> from 0 to <math>\infty</math>. The expression in square brackets is zero when <math>r = 0</math>. Assuming that it tends also to zero as <math>r \rightarrow \infty</math>, we find</p>
+</div>
+<div data-bbox="383 738 877 792" data-label="Equation-Block">
+<math display="block">\Lambda \equiv \int_0^\infty r^4 b_{rr} dr = \text{constant} \quad (34.24)</math>
+</div>
+<div data-bbox="142 801 360 816" data-label="Footnote">
+<p>† Due to L. D. Landau (1944).</p>
+</div>
+<div data-bbox="125 813 877 878" data-label="Footnote">
+<p>‡ The question whether fluctuations of <math>\varepsilon</math> should be reflected in the form of the correlation functions in the inertial range can scarcely be resolved with certainty until we have a consistent theory of turbulence; it has been posed by A. N. Kolmogorov (<i>Journal of Fluid Mechanics</i> 13, 82, 1962) and A. M. Obukhov (<i>ibid.</i> 77). Existing attempts to apply relevant corrections to Kolmogorov and Obukhov's law are based on hypotheses about the statistical properties of the dissipation, whose correctness it is difficult to assess.</p>
+</div>

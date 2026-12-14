@@ -1,0 +1,51 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§72</div>
+<div data-bbox="316 67 676 84" data-label="Page-Header">The general solution of the wave equation</div>
+<div data-bbox="835 67 876 83" data-label="Page-Header">273</div>
+<div data-bbox="120 93 876 126" data-label="Text">
+<p>This result is obvious, since the total energy flux is distributed over a cylindrical surface, whose area increases proportionally to <math>R</math> as the wave is propagated.</p>
+</div>
+<div data-bbox="120 126 876 208" data-label="Text">
+<p>An outgoing cylindrical wave differs from a spherical or plane wave in the important respect that it has a forward front but no backward front: once the sound disturbance has reached a given point, it does not cease, but diminishes comparatively slowly as <math>t \rightarrow \infty</math>. Suppose that the function <math>f_1(\xi)</math> in the first term of (71.2) is different from zero only in some finite range <math>\xi_1 \leq \xi \leq \xi_2</math>. Then, at times such that <math>ct &gt; R + \xi_2</math>, we have</p>
+</div>
+<div data-bbox="375 214 616 273" data-label="Equation-Block">
+<math display="block">\phi = \int_{\xi_1}^{\xi_2} \frac{f_1(\xi) d\xi}{\sqrt{[(ct - \xi)^2 - R^2]}}.</math>
+</div>
+<div data-bbox="120 278 488 295" data-label="Text">
+<p>As <math>t \rightarrow \infty</math>, this expression tends to zero as</p>
+</div>
+<div data-bbox="414 301 577 360" data-label="Equation-Block">
+<math display="block">\phi = \frac{1}{ct} \int_{\xi_1}^{\xi_2} f_1(\xi) d\xi,</math>
+</div>
+<div data-bbox="120 365 334 382" data-label="Text">
+<p>i.e. inversely as the time.</p>
+</div>
+<div data-bbox="120 382 876 431" data-label="Text">
+<p>Thus the potential in an outgoing cylindrical wave, due to a source which operates only for a finite time, vanishes, though slowly, as <math>t \rightarrow \infty</math>. This means that, as in the spherical case, the integral of <math>p'</math> over all time is zero:</p>
+</div>
+<div data-bbox="440 439 876 493" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} p' dt = 0. \quad (71.9)</math>
+</div>
+<div data-bbox="120 501 876 533" data-label="Text">
+<p>Hence a cylindrical wave, like a spherical wave, must necessarily include both condensations and rarefactions.</p>
+</div>
+<div data-bbox="122 570 537 588" data-label="Section-Header">
+<h3>§72. The general solution of the wave equation</h3>
+</div>
+<div data-bbox="120 595 876 644" data-label="Text">
+<p>We shall now derive a general formula giving the solution of the wave equation in an infinite fluid for any initial conditions, i.e. giving the velocity and pressure distribution in the fluid at any instant in terms of their initial distribution.</p>
+</div>
+<div data-bbox="120 644 876 678" data-label="Text">
+<p>We first obtain some auxiliary formulae. Let <math>\phi(x, y, \dot{z}, t)</math> and <math>\psi(x, y, z, t)</math> be any two solutions of the wave equation which vanish at infinity. We consider the integral</p>
+</div>
+<div data-bbox="406 689 585 727" data-label="Equation-Block">
+<math display="block">I = \int (\phi \dot{\psi} - \psi \dot{\phi}) dV,</math>
+</div>
+<div data-bbox="120 733 876 767" data-label="Text">
+<p>taken over all space, and calculate its time derivative. Since <math>\phi</math> and <math>\psi</math> satisfy the equations <math>\Delta \phi - \ddot{\phi}/c^2 = 0</math> and <math>\Delta \psi - \ddot{\psi}/c^2 = 0</math>, we have</p>
+</div>
+<div data-bbox="232 772 733 853" data-label="Equation-Block">
+<math display="block">\begin{aligned} dI/dt &amp;= \int (\phi \ddot{\psi} - \psi \ddot{\phi}) dV = c^2 \int (\phi \Delta \psi - \psi \Delta \phi) dV \\ &amp;= c^2 \int \operatorname{div}(\phi \mathbf{grad} \psi - \psi \mathbf{grad} \phi) dV. \end{aligned}</math>
+</div>
+<div data-bbox="120 860 876 878" data-label="Text">
+<p>The last integral can be transformed into an integral over an infinitely distant surface, and</p>
+</div>

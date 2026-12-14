@@ -1,0 +1,63 @@
+<div data-bbox="125 67 160 82" data-label="Page-Header">254</div>
+<div data-bbox="470 67 527 82" data-label="Page-Header">Sound</div>
+<div data-bbox="837 67 874 82" data-label="Page-Header">§64</div>
+<div data-bbox="125 92 873 124" data-label="Text">
+<p>is called the <i>wave vector</i>, and its magnitude <math>k</math> the <i>wave number</i>. In terms of this vector (64.18) can be written</p>
+</div>
+<div data-bbox="375 133 873 149" data-label="Equation-Block">
+<math display="block">\phi = \text{re}\{A \exp[i(\mathbf{k} \cdot \mathbf{r} - \omega t)]\}. \quad (64.21)</math>
+</div>
+<div data-bbox="125 158 874 254" data-label="Text">
+<p>Monochromatic waves are very important, because any wave whatsoever can be represented as a sum of superposed monochromatic plane waves with various wave vectors and frequencies. This decomposition of a wave into monochromatic waves is simply an expansion as a Fourier series or integral (called also <i>spectral resolution</i>). The terms of this expansion are called the <i>monochromatic components</i> or <i>Fourier components</i> of the wave.</p>
+</div>
+<div data-bbox="451 282 547 295" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="125 307 874 345" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the velocity of sound in a nearly homogeneous two-phase system consisting of a vapour with small liquid droplets suspended in it (a "wet vapour"), or a liquid with small vapour bubbles in it. The wavelength of the sound is supposed large compared with the size of the inhomogeneities in the system.</p>
+</div>
+<div data-bbox="125 355 874 394" data-label="Text">
+<p><b>SOLUTION.</b> In a two-phase system, <math>p</math> and <math>T</math> are not independent variables, but are related by the equation of equilibrium of the phases. A compression or rarefaction of the system is accompanied by a change from one phase to the other. Let <math>x</math> be the fraction (by mass) of phase 2 in the system. We have</p>
+</div>
+<div data-bbox="425 398 874 432" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} s &amp;= (1-x)s_1 + xs_2, \\ V &amp;= (1-x)V_1 + xV_2, \end{aligned} \right\} \quad (1)</math>
+</div>
+<div data-bbox="125 437 874 477" data-label="Text">
+<p>where the suffixes 1 and 2 distinguish quantities pertaining to the pure phases 1 and 2. To calculate the derivative <math>(\partial V/\partial p)_s</math>, we transform it from the variables <math>p</math>, <math>s</math> to <math>p</math>, <math>x</math>, obtaining <math>(\partial V/\partial p)_s = (\partial V/\partial p)_x - (\partial V/\partial x)_p(\partial s/\partial p)_x(\partial s/\partial x)_p</math>. The substitution (1) then gives</p>
+</div>
+<div data-bbox="271 480 874 511" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial V}{\partial p} \right)_s = x \left[ \frac{dV_2}{dp} - \frac{V_2 - V_1}{s_2 - s_1} \frac{ds_2}{dp} \right] + (1-x) \left[ \frac{dV_1}{dp} - \frac{V_2 - V_1}{s_2 - s_1} \frac{ds_1}{dp} \right]. \quad (2)</math>
+</div>
+<div data-bbox="125 520 626 534" data-label="Text">
+<p>The velocity of sound is obtained from (1) and (2), using formula (64.8).</p>
+</div>
+<div data-bbox="125 532 874 583" data-label="Text">
+<p>Expanding the total derivatives with respect to the pressure, introducing the latent heat of the transition from phase 1 to phase 2 (<math>q = T(s_2 - s_1)</math>), and using the Clapeyron–Clausius equation for the derivative <math>dp/dT</math> along the curve of equilibrium (<math>dp/dT = q/T(V_2 - V_1)</math>; see SP1, §82), we obtain the expression in the first brackets in (2) in the form</p>
+</div>
+<div data-bbox="318 586 676 619" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial V_2}{\partial p} \right)_T + \frac{2T}{q} \left( \frac{\partial V_2}{\partial T} \right)_p (V_2 - V_1) - \frac{Tc_{p2}}{q^2} (V_2 - V_1)^2.</math>
+</div>
+<div data-bbox="125 624 435 638" data-label="Text">
+<p>The second bracket is transformed similarly.</p>
+</div>
+<div data-bbox="125 636 874 673" data-label="Text">
+<p>Let phase 1 be the liquid and phase 2 the vapour; we suppose the latter to be a perfect gas, and neglect the specific volume <math>V_1</math> in comparison with <math>V_2</math>. If <math>x \ll 1</math> (a liquid containing some bubbles of vapour), the velocity of sound is found to be</p>
+</div>
+<div data-bbox="412 678 874 693" data-label="Equation-Block">
+<math display="block">c = q\mu p V_1 / RT \sqrt{(c_{p1} T)}, \quad (3)</math>
+</div>
+<div data-bbox="125 698 874 725" data-label="Text">
+<p>where <math>R</math> is the gas constant and <math>\mu</math> the molecular weight. This velocity is in general very small; thus, when vapour bubbles form in a liquid (<i>cavitation</i>), the velocity of sound undergoes a sudden sharp decrease.</p>
+</div>
+<div data-bbox="140 723 620 737" data-label="Text">
+<p>If <math>1 - x \ll 1</math> (a vapour containing some droplets of liquid), we obtain</p>
+</div>
+<div data-bbox="426 742 874 771" data-label="Equation-Block">
+<math display="block">\frac{1}{c^2} = \frac{\mu}{RT} - \frac{2}{q} + \frac{c_{p2} T}{q^2}. \quad (4)</math>
+</div>
+<div data-bbox="125 776 874 803" data-label="Text">
+<p>Comparing this with the velocity of sound in the pure gas (64.15), we find that here also the addition of a second phase reduces the value of <math>c</math>, though by no means so markedly.</p>
+</div>
+<div data-bbox="125 801 874 875" data-label="Text">
+<p>As <math>x</math> increases from 0 to 1, the velocity of sound increases monotonically from the value (3) to the value (4). For <math>x = 0</math> and <math>x = 1</math> it changes discontinuously as we go from a one-phase system to a two-phase system. This has the result that, for values of <math>x</math> very close to zero or unity, the usual linear theory of sound is no longer applicable, even when the amplitude of the sound wave is small; the compressions and rarefactions produced by the wave are in this case accompanied by a change between a one-phase and a two-phase system, and the essential assumption of a constant velocity of sound no longer holds good.</p>
+</div>

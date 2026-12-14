@@ -1,0 +1,45 @@
+<div data-bbox="125 67 161 84" data-label="Page-Header">§23</div>
+<div data-bbox="237 67 762 84" data-label="Page-Header">Exact solutions of the equations of motion for a viscous fluid</div>
+<div data-bbox="848 67 876 83" data-label="Page-Header">81</div>
+<div data-bbox="120 92 876 322" data-label="Text">
+<p><math>(u_0 - u)</math> (<math>u + u_0'</math>) (<math>u + u_0''</math>), where <math>u_0 &gt; 0</math>, <math>u_0' &gt; 0</math>, <math>u_0'' &gt; 0</math>; we suppose <math>u_0' &lt; u_0''</math>. The function <math>u(\phi)</math> can evidently vary in the range <math>u_0 \geq u \geq -u_0'</math>, <math>u = u_0</math> corresponding to a positive maximum of <math>u(\phi)</math>, and <math>u = -u_0'</math> to a negative minimum. Without pausing to make a detailed investigation of the solutions obtained in this way, we may mention that for <math>\mathbf{R} &gt; \mathbf{R}_{\max}</math> a solution appears in which the velocity has one maximum and one minimum, the flow being asymmetric about the plane <math>\phi = 0</math> (Fig. 11b). When <math>\mathbf{R}</math> increases further, a symmetrical solution with one maximum and two minima appears (Fig. 11c), and so on. In all these solutions, therefore, there are regions of both outward and inward flow (though of course the total discharge <math>Q</math> is positive). As <math>\mathbf{R} \rightarrow \infty</math> the number of alternating minima and maxima increases without limit, so that there is no definite limiting solution. We may emphasize that in divergent flow as <math>\mathbf{R} \rightarrow \infty</math> the solution does not, therefore, tend to the solution of Euler's equations as it does for convergent flow. Finally, it may be mentioned that, as <math>\mathbf{R}</math> increases, the steady divergent flow of the kind described becomes unstable soon after <math>\mathbf{R}</math> exceeds <math>\mathbf{R}_{\max}</math>, and in practice a non-steady or <i>turbulent</i> flow occurs (Chapter III).</p>
+</div>
+<div data-bbox="120 330 253 345" data-label="Section-Header">
+<h4>SUBMERGED JET</h4>
+</div>
+<div data-bbox="120 346 876 380" data-label="Text">
+<p>Determine the flow in a jet emerging from the end of a narrow tube into an infinite space filled with the fluid—the <i>submerged jet</i> (L. Landau 1943).</p>
+</div>
+<div data-bbox="120 379 876 478" data-label="Text">
+<p>We take spherical polar coordinates <math>r</math>, <math>\theta</math>, <math>\phi</math>, with the polar axis in the direction of the jet at its point of emergence, and with this point as origin. The flow is symmetrical about the polar axis, so that <math>v_\phi = 0</math> and <math>v_\theta, v_r</math> are functions of <math>r</math> and <math>\theta</math> only. The same total momentum flux (the “momentum of the jet”) must pass through any closed surface surrounding the origin (in particular, through an infinitely distant surface). For this to be so, the velocity must be inversely proportional to <math>r</math>, so that</p>
+</div>
+<div data-bbox="371 485 875 502" data-label="Equation-Block">
+<math display="block">v_r = F(\theta)/r, \quad v_\theta = f(\theta)/r, \quad (23.16)</math>
+</div>
+<div data-bbox="118 516 766 533" data-label="Text">
+<p>where <math>F</math> and <math>f</math> are some functions of <math>\theta</math> only. The equation of continuity is</p>
+</div>
+<div data-bbox="340 546 648 580" data-label="Equation-Block">
+<math display="block">\frac{1}{r^2} \frac{\partial(r^2 v_r)}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (v_\theta \sin \theta) = 0.</math>
+</div>
+<div data-bbox="120 590 289 606" data-label="Text">
+<p>Hence we find that</p>
+</div>
+<div data-bbox="387 613 875 631" data-label="Equation-Block">
+<math display="block">F(\theta) = -df/d\theta - f \cot \theta. \quad (23.17)</math>
+</div>
+<div data-bbox="118 646 876 729" data-label="Text">
+<p>The components <math>\Pi_{r\phi}</math>, <math>\Pi_{\theta\phi}</math> of the momentum flux density tensor in the jet vanish identically by symmetry. We assume that the components <math>\Pi_{\theta\theta}</math> and <math>\Pi_{\phi\phi}</math> also vanish; this assumption is justified when we obtain a solution satisfying all the necessary conditions. Using the expressions (15.20) for the components of the tensor <math>\sigma_{ik}</math>, and formulae (23.16), (23.17), we easily see that the relation</p>
+</div>
+<div data-bbox="327 737 656 770" data-label="Equation-Block">
+<math display="block">\sin^2 \theta \Pi_{r\theta} = \frac{1}{2} \frac{\partial}{\partial \theta} [\sin^2 \theta (\Pi_{\phi\phi} - \Pi_{\theta\theta})]</math>
+</div>
+<div data-bbox="118 787 875 837" data-label="Text">
+<p>holds between the components of the momentum flux density tensor in the jet. Hence it follows that <math>\Pi_{r\theta} = 0</math>. Thus only the component <math>\Pi_{rr}</math> is non-zero, and it varies as <math>1/r^2</math>. It is easy to see that the equations of motion <math>\partial \Pi_{ik} / \partial x_k = 0</math> are automatically satisfied.</p>
+</div>
+<div data-bbox="139 836 270 852" data-label="Text">
+<p>Next, we write</p>
+</div>
+<div data-bbox="288 859 700 878" data-label="Equation-Block">
+<math display="block">(\Pi_{\theta\theta} - \Pi_{\phi\phi})/\rho = (f^2 + 2vf \cot \theta - 2vf')/r^2 = 0,</math>
+</div>

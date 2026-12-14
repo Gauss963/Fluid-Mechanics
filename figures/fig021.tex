@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics,x=5.4cm,y=5.4cm]
+% Eq. (32.7); abscissae solve phi(next)=previous.
+\draw[Guide] (0,-.34)--(0,1.65) node[below right] {$\phi(\lambda)$}
+ (0,0)--(1.65,0) node[above right] {$\lambda$};
+\draw[FieldTeal] (0,0)--(1.58,1.58);
+\draw[track] plot[domain=0:1.405,samples=100] (\x,{2*\x*\x*(\x-1)});
+\draw[ForceRed,dashed,thin] (.75,0)--(.75,.75)--(1.242792,.75)--(1.242792,1.242792)--(1.344006,1.242792)--(1.344006,1.344006);
+\draw[ForceRed,dashed,thin] (1.58,1.58)--(1.40194,1.58)--(1.40194,1.40194)--(1.37225,1.40194)--(1.37225,1.37225);
+\foreach \x/\lab/\z in {.75/\Lambda_1/.75,1.242792/\Lambda_2/1.16,1.344006/\Lambda_3/1.303,1.40194/{\bar\Lambda_2}/1.455,1.58/{\bar\Lambda_1}/1.61}
+ \draw[Guide,thin] (\x,.024)--(\x,0)--(\z,-.045) node[below] {$\lab$};
+\draw[Guide,thin] (1.366,0)--(1.366,.06) node[above] {$\Lambda_\infty$};
+\end{tikzpicture}

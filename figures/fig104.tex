@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics,weak/.style={Guide,densely dotted,thick},contact/.style={ForceRed,dashed}]
+\foreach \y/\l in {0/a,-4.4/b}{
+\begin{scope}[yshift=\y cm]
+\draw[track] (-1.94,-1.68)--(2.07,1.79);
+\draw[contact] (0,0)--(3.19,1.04);
+\draw[weak,motion=.4](-1.84,1.99)--(0,0);
+\draw[FieldTeal,motion=.43](-3.96,.95)--(1.1,.95);
+\draw[FieldTeal,motion] (1.1,.95)--(3.04,1.59);
+\draw[FieldTeal,motion](-4.06,-1.04)--(-1.2,-1.04);
+\draw[FieldTeal,motion](-1.2,-1.04)--(3.14,.37);
+\node at (-4.15,0){(\l)};
+\end{scope}}
+\draw[weak,motion=.63] (0,0)--(3.04,-.95);
+\draw[contact] (-3.3,-6.9)--++(2.34,0)node[midway,below,black,align=center]{Weak tangential\\discontinuity};
+\draw[weak](.64,-6.9)--++(2.34,0)node[midway,below,black,align=center]{Weak\\discontinuity};
+\end{tikzpicture}

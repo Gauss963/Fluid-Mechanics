@@ -1,0 +1,78 @@
+<div data-bbox="125 68 160 83" data-label="Page-Header">304</div>
+<div data-bbox="469 68 527 83" data-label="Page-Header">Sound</div>
+<div data-bbox="839 68 877 84" data-label="Page-Header">§79</div>
+<div data-bbox="125 95 879 157" data-label="Text">
+<p>The deviation <math>T'</math> of the temperature from its mean value (which is the temperature of the wall), if calculated without using the correct boundary conditions at the wall, would be found to be (see (64.13)) <math>T' = 2Ac^2T\beta e^{-i\omega/c_p\rho}</math>. In reality, however, the temperature distribution is determined by the equation of thermal conduction, with the boundary condition <math>T' = 0</math> for <math>x = 0</math>, and is accordingly given by a formula entirely similar to (24.13).</p>
+</div>
+<div data-bbox="125 156 877 183" data-label="Text">
+<p>On calculating the energy dissipation due to thermal conduction as the first term in formula (79.1), we obtain for the total energy dissipation per unit area of the wall</p>
+</div>
+<div data-bbox="315 186 680 217" data-label="Equation-Block">
+<math display="block">\bar{E}_{\text{mech}} = -\frac{A^2 c^2 \sqrt{(2\omega)}}{\rho} \left[ \sqrt{\chi} \left( \frac{c_p}{c_v} - 1 \right) + \sqrt{v \sin^2 \theta} \right].</math>
+</div>
+<div data-bbox="125 225 875 253" data-label="Text">
+<p>The mean energy flux density incident on unit area of the wall from the incident wave is <math>c\rho v_1^{-2} \cos \theta = (c^3 A^2 / 2\rho) \cos \theta</math>. Hence the fraction of energy absorbed on reflection is</p>
+</div>
+<div data-bbox="367 257 625 289" data-label="Equation-Block">
+<math display="block">\frac{2\sqrt{(2\omega)}}{c \cos \theta} \left[ \sqrt{v \sin^2 \theta} + \sqrt{\chi} \left( \frac{c_p}{c_v} - 1 \right) \right].</math>
+</div>
+<div data-bbox="125 295 877 334" data-label="Text">
+<p>This expression is valid only if its value is small (since in deriving it we have supposed the amplitudes of the incident and reflected waves to be the same). This condition means that the angle of incidence <math>\theta</math> must not be too near <math>\frac{1}{2}\pi</math>.</p>
+</div>
+<div data-bbox="142 345 799 359" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the coefficient of absorption of sound propagated in a cylindrical pipe.</p>
+</div>
+<div data-bbox="125 372 877 424" data-label="Text">
+<p><b>SOLUTION.</b> The main contribution to the absorption is due to the presence of the walls. The absorption coefficient <math>\gamma</math> is equal to the energy dissipated at the walls per unit time and per unit length of the pipe, divided by twice the total energy flux through a cross-section of the pipe. A calculation similar to that given in Problem 1 leads to the result</p>
+</div>
+<div data-bbox="377 429 618 460" data-label="Equation-Block">
+<math display="block">\gamma = \frac{\sqrt{\omega}}{\sqrt{2Rc}} \left[ \sqrt{v} + \sqrt{\chi} \left( \frac{c_p}{c_v} - 1 \right) \right],</math>
+</div>
+<div data-bbox="125 467 359 481" data-label="Text">
+<p>where <math>R</math> is the radius of the pipe.</p>
+</div>
+<div data-bbox="125 491 877 518" data-label="Text">
+<p><b>PROBLEM 3.</b> Find the dispersion relation for sound propagated in a medium with very high thermal conductivity.</p>
+</div>
+<div data-bbox="125 528 877 555" data-label="Text">
+<p><b>SOLUTION.</b> In the presence of a large thermal conductivity the flow in a sound wave is not adiabatic. Hence, instead of the condition of constant entropy, we now have</p>
+</div>
+<div data-bbox="443 559 877 573" data-label="Equation-Block">
+<math display="block">\dot{s}' = \kappa \Delta T' / \rho T, \quad (1)</math>
+</div>
+<div data-bbox="125 579 855 593" data-label="Text">
+<p>which is the linearized form of equation (49.4) without the viscosity terms. As a second equation we take</p>
+</div>
+<div data-bbox="462 598 877 611" data-label="Equation-Block">
+<math display="block">\ddot{p}' = \Delta p', \quad (2)</math>
+</div>
+<div data-bbox="125 616 877 643" data-label="Text">
+<p>which is obtained by eliminating <math>v</math> from equations (64.2) and (64.3). Taking as the fundamental variables <math>p'</math> and <math>T'</math>, we write <math>\rho'</math> and <math>s'</math> in the form</p>
+</div>
+<div data-bbox="277 648 719 664" data-label="Equation-Block">
+<math display="block">\rho' = (\partial \rho / \partial T)_p T' + (\partial \rho / \partial p)_T p', \quad s' = (\partial s / \partial T)_p T' + (\partial s / \partial p)_T p'.</math>
+</div>
+<div data-bbox="125 667 877 707" data-label="Text">
+<p>We substitute these expressions in (1) and (2), and then seek <math>T'</math> and <math>p'</math> in a form proportional to <math>e^{i(kx - \omega t)}</math>. The compatibility condition for the resulting two equations for <math>p'</math> and <math>T'</math> can (by using various relations between the derivatives of thermodynamic quantities) be brought to the form</p>
+</div>
+<div data-bbox="391 710 877 741" data-label="Equation-Block">
+<math display="block">k^4 - k^2 \left( \frac{\omega^2}{c_T^2} + \frac{i\omega}{\chi} \right) + \frac{i\omega^3}{\chi c_s^2} = 0, \quad (3)</math>
+</div>
+<div data-bbox="125 747 704 761" data-label="Text">
+<p>which gives the required relation between <math>k</math> and <math>\omega</math>. We have here used the notation</p>
+</div>
+<div data-bbox="362 765 634 780" data-label="Equation-Block">
+<math display="block">c_s^2 = (\partial p / \partial \rho)_s, \quad c_T^2 = (\partial p / \partial \rho)_T = c_s^2 / \gamma,</math>
+</div>
+<div data-bbox="125 785 430 800" data-label="Text">
+<p>where <math>\gamma = c_p / c_v</math> is the ratio of specific heats.</p>
+</div>
+<div data-bbox="139 796 614 811" data-label="Text">
+<p>In the limiting case of low frequencies (<math>\omega \ll c^2 / \chi</math>), equation (3) gives</p>
+</div>
+<div data-bbox="402 814 593 845" data-label="Equation-Block">
+<math display="block">k = \frac{\omega}{c_s} + i \frac{\omega^2 \chi}{2c_s} \left( \frac{1}{c_T^2} - \frac{1}{c_s^2} \right),</math>
+</div>
+<div data-bbox="125 850 877 877" data-label="Text">
+<p>which corresponds to the propagation of sound with the ordinary “adiabatic” velocity <math>c_s</math> and a small absorption coefficient which is the second term in (79.6). This is as it should be, since the condition <math>\omega \ll c^2 / \chi</math> means that,</p>
+</div>

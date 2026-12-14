@@ -1,0 +1,69 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">218</div>
+<div data-bbox="370 67 628 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="838 67 877 83" data-label="Page-Header">§56</div>
+<div data-bbox="125 93 808 110" data-label="Text">
+<p>and <math>\rho_0</math> respectively. It varies with height according to the hydrostatic equation</p>
+</div>
+<div data-bbox="305 117 876 134" data-label="Equation-Block">
+<math display="block">p_0 = \rho_0 \mathbf{g} \cdot \mathbf{r} + \text{constant} = -\rho_0 gz + \text{constant}, \quad (56.2)</math>
+</div>
+<div data-bbox="125 142 576 158" data-label="Text">
+<p>the coordinate <math>z</math> being measured vertically upwards.</p>
+</div>
+<div data-bbox="125 158 877 224" data-label="Text">
+<p>In a fluid column with height <math>h</math>, the hydrostatic pressure drop is <math>\rho_0 gh</math>. This causes a density change <math>\sim \rho gh/c^2</math>, where <math>c</math> is the velocity of sound; see (64.4). According to the condition stated, this change must be negligible, not only in comparison with the density itself, but also in comparison with the thermal change (56.1). That is, we must have</p>
+</div>
+<div data-bbox="442 231 876 249" data-label="Equation-Block">
+<math display="block">gh/c^2 \ll \beta \Theta, \quad (56.3)</math>
+</div>
+<div data-bbox="125 257 561 273" data-label="Text">
+<p>where <math>\Theta</math> is a characteristic temperature difference.</p>
+</div>
+<div data-bbox="125 272 876 305" data-label="Text">
+<p>We start by transforming the Navier–Stokes equation, which has, in the presence of a gravitational field, the form</p>
+</div>
+<div data-bbox="301 313 696 330" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = -(1/\rho) \mathbf{grad} p + \mathbf{v} \Delta \mathbf{v} + \mathbf{g};</math>
+</div>
+<div data-bbox="125 337 876 386" data-label="Text">
+<p>this is obtained by adding the force <math>\mathbf{g}</math> per unit mass to the right-hand side of equation (15.7). We now substitute <math>p = p_0 + p'</math>, <math>\rho = \rho_0 + \rho'</math>; to the first order of small quantities, we have</p>
+</div>
+<div data-bbox="332 395 665 431" data-label="Equation-Block">
+<math display="block">\frac{\mathbf{grad} p}{\rho} = \frac{\mathbf{grad} p_0}{\rho_0} + \frac{\mathbf{grad} p'}{\rho_0} - \frac{\mathbf{grad} p_0}{\rho_0^2} \rho',</math>
+</div>
+<div data-bbox="125 439 408 456" data-label="Text">
+<p>or, substituting (56.1) and (56.2),</p>
+</div>
+<div data-bbox="375 465 621 500" data-label="Equation-Block">
+<math display="block">\frac{\mathbf{grad} p}{\rho} = \mathbf{g} + \frac{\mathbf{grad} p'}{\rho_0} + \mathbf{g} T' \beta.</math>
+</div>
+<div data-bbox="125 508 603 525" data-label="Text">
+<p>With this expression, the Navier–Stokes equation gives</p>
+</div>
+<div data-bbox="285 532 876 549" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = -\mathbf{grad}(p'/\rho) + \mathbf{v} \Delta \mathbf{v} - \beta T' \mathbf{g}, \quad (56.4)</math>
+</div>
+<div data-bbox="125 557 876 606" data-label="Text">
+<p>where the suffix has been dropped from <math>\rho_0</math>. In the thermal conduction equation (50.2), the viscosity term can be shown to be small in free convection compared with the other terms, and may therefore be omitted. We thus obtain</p>
+</div>
+<div data-bbox="373 613 876 631" data-label="Equation-Block">
+<math display="block">\partial T' / \partial t + \mathbf{v} \cdot \mathbf{grad} T' = \chi \Delta T'. \quad (56.5)</math>
+</div>
+<div data-bbox="125 639 876 687" data-label="Text">
+<p>Equations (56.4) and (56.5), together with the equation of continuity <math>\text{div} \mathbf{v} = 0</math>, form a complete system of equations governing free convection (A. Oberbeck 1879, J. Boussinesq 1903).</p>
+</div>
+<div data-bbox="145 687 606 704" data-label="Text">
+<p>For steady flow, the equations of convection become</p>
+</div>
+<div data-bbox="317 711 876 729" data-label="Equation-Block">
+<math display="block">(\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = -\mathbf{grad}(p'/\rho) - \beta T' \mathbf{g} + \mathbf{v} \Delta \mathbf{v}, \quad (56.6)</math>
+</div>
+<div data-bbox="413 736 876 753" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \mathbf{grad} T' = \chi \Delta T', \quad (56.7)</math>
+</div>
+<div data-bbox="462 760 876 776" data-label="Equation-Block">
+<math display="block">\text{div} \mathbf{v} = 0. \quad (56.8)</math>
+</div>
+<div data-bbox="125 785 877 883" data-label="Text">
+<p>This system of five equations for the unknown functions <math>\mathbf{v}</math>, <math>p'/\rho</math> and <math>T'</math> contains three parameters, <math>\mathbf{v}</math>, <math>\chi</math> and <math>\beta g</math>. Moreover, the solution will involve the characteristic length <math>h</math> and the temperature difference <math>\Theta</math>. There is here no characteristic velocity, since there is no flow due to external forces, and the whole motion of the fluid is due to its non-uniform heating. From these quantities we can form two independent dimensionless combinations (the temperature is to be regarded as having a dimension of its own; see §53), which are usually</p>
+</div>

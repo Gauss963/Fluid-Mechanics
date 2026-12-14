@@ -1,0 +1,54 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§67</div>
+<div data-bbox="401 67 591 84" data-label="Page-Header">Geometrical acoustics</div>
+<div data-bbox="835 67 875 84" data-label="Page-Header">261</div>
+<div data-bbox="118 93 875 142" data-label="Text">
+<p>regarded as plane in any small region of space. For this to be so it is necessary that the amplitude and the direction of propagation should vary only slightly over distances of the order of the wavelength.</p>
+</div>
+<div data-bbox="118 143 875 240" data-label="Text">
+<p>If this condition holds, we can introduce the idea of <i>rays</i>, these being lines such that the tangent to them at any point is in the same direction as the direction of propagation; and we can say that the sound is propagated along the rays, and ignore its wave nature. The study of the laws of propagation of sound in such cases is the task of <i>geometrical acoustics</i>. We may say that geometrical acoustics corresponds to the limit of short wavelengths, <math>\lambda \rightarrow 0</math>.</p>
+</div>
+<div data-bbox="118 241 873 274" data-label="Text">
+<p>Let us derive the basic equation of geometrical acoustics, which determines the direction of the rays. We write the wave velocity potential as</p>
+</div>
+<div data-bbox="453 281 873 298" data-label="Equation-Block">
+<math display="block">\phi = ae^{i\psi}. \quad (67.1)</math>
+</div>
+<div data-bbox="118 306 875 389" data-label="Text">
+<p>In the case where the wave is not plane but geometrical acoustics can be applied, the amplitude <math>a</math> is a slowly varying function of the coordinates and the time, while the wave phase <math>\psi</math> is “almost linear” (we recall that in a plane wave <math>\psi = \mathbf{k} \cdot \mathbf{r} - \omega t + \alpha</math>, with constant <math>\mathbf{k}</math> and <math>\omega</math>). Over small regions of space and short intervals of time, the phase <math>\psi</math> may be expanded in series; up to terms of the first order we have</p>
+</div>
+<div data-bbox="368 396 619 413" data-label="Equation-Block">
+<math display="block">\psi = \psi_0 + \mathbf{r} \cdot \mathbf{grad} \psi + t \partial \psi / \partial t.</math>
+</div>
+<div data-bbox="118 421 875 471" data-label="Text">
+<p>In accordance with the fact that, in any small region of space (and during short intervals of time), the wave may be regarded as plane, we define the wave vector and the frequency at each point as</p>
+</div>
+<div data-bbox="325 478 873 495" data-label="Equation-Block">
+<math display="block">\mathbf{k} = \partial \psi / \partial \mathbf{r} \equiv \mathbf{grad} \psi, \quad \omega = -\partial \psi / \partial t. \quad (67.2)</math>
+</div>
+<div data-bbox="118 503 436 520" data-label="Text">
+<p>The quantity <math>\psi</math> is called the <i>eikonal</i>.</p>
+</div>
+<div data-bbox="118 519 873 553" data-label="Text">
+<p>In a sound wave we have <math>\omega^2/c^2 = k^2 = k_x^2 + k_y^2 + k_z^2</math>. Substituting (67.2), we obtain the basic equation of geometrical acoustics:</p>
+</div>
+<div data-bbox="309 559 873 597" data-label="Equation-Block">
+<math display="block">\left(\frac{\partial \psi}{\partial x}\right)^2 + \left(\frac{\partial \psi}{\partial y}\right)^2 + \left(\frac{\partial \psi}{\partial z}\right)^2 - \frac{1}{c^2} \left(\frac{\partial \psi}{\partial t}\right)^2 = 0. \quad (67.3)</math>
+</div>
+<div data-bbox="118 603 855 621" data-label="Text">
+<p>If the fluid is not homogeneous, the coefficient <math>1/c^2</math> is a function of the coordinates.</p>
+</div>
+<div data-bbox="118 620 875 719" data-label="Text">
+<p>As we know from mechanics, the motion of material particles can be determined by means of the Hamilton-Jacobi equation, which, like (67.3), is a first-order partial differential equation. The quantity analogous to <math>\psi</math> is the action <math>S</math> of the particle, and the derivatives of the action determine the momentum <math>\mathbf{p} = \partial S / \partial \mathbf{r}</math> and the Hamilton’s function (the energy) <math>H = -\partial S / \partial t</math> of the particle; these formulae are similar to (67.2). We know, also, that the Hamilton-Jacobi equation is equivalent to Hamilton’s equations</p>
+</div>
+<div data-bbox="351 729 640 746" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{p}} = -\partial H / \partial \mathbf{r}, \quad \mathbf{v} \equiv \dot{\mathbf{r}} = \partial H / \partial \mathbf{p}.</math>
+</div>
+<div data-bbox="118 757 875 790" data-label="Text">
+<p>From the above analogy between the mechanics of a material particle and geometrical acoustics, we can write down similar equations for rays:</p>
+</div>
+<div data-bbox="371 800 875 818" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{k}} = -\partial \omega / \partial \mathbf{r}, \quad \dot{\mathbf{r}} = \partial \omega / \partial \mathbf{k}. \quad (67.4)</math>
+</div>
+<div data-bbox="118 829 875 880" data-label="Text">
+<p>In a homogeneous isotropic medium <math>\omega = ck</math> with <math>c</math> constant, so that <math>\dot{\mathbf{k}} = 0</math>, <math>\dot{\mathbf{r}} = c\mathbf{n}</math> (<math>\mathbf{n}</math> being a unit vector in the direction of <math>\mathbf{k}</math>), i.e. the rays are propagated in straight lines with a constant frequency <math>\omega</math>, as we should expect.</p>
+</div>

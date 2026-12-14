@@ -1,0 +1,66 @@
+<div data-bbox="121 67 158 84" data-label="Page-Header">§25</div>
+<div data-bbox="382 67 609 84" data-label="Page-Header">Damping of gravity waves</div>
+<div data-bbox="845 67 875 83" data-label="Page-Header">93</div>
+<div data-bbox="119 93 376 109" data-label="Text">
+<p>The potential <math>\phi</math> has the form</p>
+</div>
+<div data-bbox="375 116 613 134" data-label="Equation-Block">
+<math display="block">\phi = \phi_0 \cos(kx - \omega t + \alpha)e^{kz}.</math>
+</div>
+<div data-bbox="117 142 875 191" data-label="Text">
+<p>We are interested, of course, not in the instantaneous value of the energy dissipation, but in its mean value with respect to time. Noticing that the mean values of the squared sine and cosine are the same, we find</p>
+</div>
+<div data-bbox="384 198 875 234" data-label="Equation-Block">
+<math display="block">\bar{E}_{\text{mech}} = -8\eta k^4 \int \bar{\phi}^2 dV. \quad (25.2)</math>
+</div>
+<div data-bbox="117 242 875 308" data-label="Text">
+<p>The energy <math>E_{\text{mech}}</math> itself may be calculated for a gravity wave by using a theorem of mechanics that, in any system executing small oscillations (with small amplitude, that is), the mean kinetic and potential energies are equal. We can therefore write <math>\bar{E}_{\text{mech}}</math> simply as twice the kinetic energy:</p>
+</div>
+<div data-bbox="327 313 660 352" data-label="Equation-Block">
+<math display="block">\bar{E}_{\text{mech}} = \rho \int \bar{v}^2 dV = \rho \int \overline{(\partial \phi / \partial x_i)^2} dV,</math>
+</div>
+<div data-bbox="117 359 187 375" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="394 382 875 419" data-label="Equation-Block">
+<math display="block">\bar{E}_{\text{mech}} = 2\rho k^2 \int \bar{\phi}^2 dV. \quad (25.3)</math>
+</div>
+<div data-bbox="117 427 873 459" data-label="Text">
+<p>The damping of the waves is conveniently characterized by the <i>damping coefficient</i> <math>\gamma</math>, defined as</p>
+</div>
+<div data-bbox="407 465 873 486" data-label="Equation-Block">
+<math display="block">\gamma = |\bar{E}_{\text{mech}}| / 2\bar{E}_{\text{mech}}. \quad (25.4)</math>
+</div>
+<div data-bbox="117 491 873 541" data-label="Text">
+<p>In the course of time, the energy of the wave decreases according to the law <math>\bar{E}_{\text{mech}} = \text{constant} \times e^{-2\gamma t}</math>; since the energy is proportional to the square of the amplitude, the latter decreases with time as <math>e^{-\gamma t}</math>.</p>
+</div>
+<div data-bbox="139 541 378 558" data-label="Text">
+<p>Using (25.2), (25.3), we find</p>
+</div>
+<div data-bbox="450 565 873 583" data-label="Equation-Block">
+<math display="block">\gamma = 2vk^2. \quad (25.5)</math>
+</div>
+<div data-bbox="117 590 873 608" data-label="Text">
+<p>Substituting here (12.7), we obtain the damping coefficient for gravity waves in the form</p>
+</div>
+<div data-bbox="433 613 873 632" data-label="Equation-Block">
+<math display="block">\gamma = 2v\omega^4/g^2. \quad (25.6)</math>
+</div>
+<div data-bbox="446 651 544 665" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="117 676 875 715" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the damping coefficient for long gravity waves propagated in a channel with constant cross-section; the frequency is supposed so large that <math>\sqrt{(v/\omega)}</math> is small compared with the depth of the fluid in the channel and the width of the channel.</p>
+</div>
+<div data-bbox="117 719 875 798" data-label="Text">
+<p><b>SOLUTION.</b> The principal dissipation of energy occurs in the surface layer of fluid, where the velocity changes from zero at the boundary to the value <math>v = v_0 e^{-l\omega t}</math> which it has in the wave. The mean energy dissipation per unit length of the channel is by (24.14) <math>l|v_0|^2/(\eta\rho\omega/8)</math>, where <math>l</math> is the perimeter of the part of the channel cross-section occupied by the fluid. The mean energy of the fluid (again per unit length) is <math>S\rho v^2 = \frac{1}{2}S\rho|v_0|^2</math>, where <math>S</math> is the cross-sectional area of the fluid in the channel. The damping coefficient is <math>\gamma = l\sqrt{(v\omega/8S^2)}</math>. For a channel with rectangular section, therefore,</p>
+</div>
+<div data-bbox="424 802 563 831" data-label="Equation-Block">
+<math display="block">\gamma = \frac{2h+a}{2\sqrt{2ah}} \sqrt{(v\omega)},</math>
+</div>
+<div data-bbox="117 836 465 851" data-label="Text">
+<p>where <math>a</math> is the width and <math>h</math> the depth of the fluid.</p>
+</div>
+<div data-bbox="135 859 723 876" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the flow in a gravity wave on a very viscous fluid (<math>v \gtrsim \omega \lambda^2</math>).</p>
+</div>

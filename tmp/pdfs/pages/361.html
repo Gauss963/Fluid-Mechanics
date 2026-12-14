@@ -1,0 +1,72 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">352</div>
+<div data-bbox="438 67 558 83" data-label="Page-Header">Shock Waves</div>
+<div data-bbox="838 67 876 84" data-label="Page-Header">§93</div>
+<div data-bbox="125 92 772 109" data-label="Text">
+<p>equations of fluid dynamics for an ideal (dissipationless) fluid; the result is</p>
+</div>
+<div data-bbox="394 115 879 134" data-label="Equation-Block">
+<math display="block">\alpha_p = \frac{1}{2}(c^3/V^2)(\partial^2 V/\partial p^2)_s \quad (93.8)</math>
+</div>
+<div data-bbox="125 142 294 158" data-label="Text">
+<p>(see the Problem).†</p>
+</div>
+<div data-bbox="123 157 879 256" data-label="Text">
+<p>Equation (93.7) describes the propagation of disturbances in a medium with slight dissipation and slight non-linearity. In the case of a weak shock wave, it describes the propagation in a frame of reference where the unperturbed gas (in front of the shock) is at rest. We need to find a solution with a steady (time-independent) profile in which the pressure far from the wave (<math>x \rightarrow \pm\infty</math>) has limiting values <math>p_2</math> and <math>p_1</math>; the difference <math>p_2 - p_1</math> is the pressure discontinuity.‡</p>
+</div>
+<div data-bbox="144 256 658 273" data-label="Text">
+<p>A steady profile is described by a solution having the form</p>
+</div>
+<div data-bbox="411 280 879 297" data-label="Equation-Block">
+<math display="block">p'(x, t) = p'(x + v_1 t), \quad (93.9)</math>
+</div>
+<div data-bbox="125 304 570 322" data-label="Text">
+<p>where <math>v_1</math> is the velocity. Substitution in (93.7) gives</p>
+</div>
+<div data-bbox="266 327 732 365" data-label="Equation-Block">
+<math display="block">\frac{d}{d\xi} \left[ (v_1 - c)p' - \frac{1}{2}\alpha_p p'^2 - ac^3 \frac{dp'}{d\xi} \right] = 0, \quad \xi = x + v_1 t,</math>
+</div>
+<div data-bbox="125 373 313 390" data-label="Text">
+<p>whose first integral is</p>
+</div>
+<div data-bbox="308 396 879 416" data-label="Equation-Block">
+<math display="block">ac^3 dp'/d\xi = -\frac{1}{2}\alpha_p p'^2 + (v_1 - c)p' + \text{constant}. \quad (93.10)</math>
+</div>
+<div data-bbox="123 422 879 488" data-label="Text">
+<p>The quadratic trinomial on the right must be zero for the values of <math>p'</math> which correspond to the limiting conditions at infinity, where <math>dp'/d\xi = 0</math>. These values are <math>p_2 - p_1</math> and 0, if <math>p'</math> is measured from the unperturbed value <math>p_1</math> in front of the shock. The trinomial must therefore be representable as</p>
+</div>
+<div data-bbox="398 496 601 514" data-label="Equation-Block">
+<math display="block">-\frac{1}{2}\alpha_p [p' - (p_2 - p_1)] p',</math>
+</div>
+<div data-bbox="123 520 580 539" data-label="Text">
+<p>the constant <math>v_1</math> being given in terms of <math>p_1</math> and <math>p_2</math> by</p>
+</div>
+<div data-bbox="404 545 879 563" data-label="Equation-Block">
+<math display="block">v_1 = c + \frac{1}{2}\alpha_p (p_2 - p_1). \quad (93.11)</math>
+</div>
+<div data-bbox="123 569 702 588" data-label="Text">
+<p>Equation (93.10) takes the following form for the pressure <math>p</math> itself:</p>
+</div>
+<div data-bbox="353 593 643 612" data-label="Equation-Block">
+<math display="block">ac^3 dp/d\xi = -\frac{1}{2}\alpha_p (p - p_1)(p - p_2).</math>
+</div>
+<div data-bbox="144 618 723 636" data-label="Text">
+<p>The solution of this equation satisfying the necessary conditions is</p>
+</div>
+<div data-bbox="270 644 713 680" data-label="Equation-Block">
+<math display="block">p = \frac{1}{2}(p_1 + p_2) + \frac{1}{2}(p_2 - p_1) \tanh \frac{(p_2 - p_1)(x + v_1 t)}{4ac^3/\alpha_p}.</math>
+</div>
+<div data-bbox="123 686 877 704" data-label="Text">
+<p>This solves the problem. Returning to the frame of reference in which the shock wave is at</p>
+</div>
+<div data-bbox="125 732 879 761" data-label="Footnote">
+<p>† With a new unknown function <math>u = -p'\alpha_p</math>, a new independent variable (instead of <math>x</math>) <math>\zeta = x + ct</math>, and the notation <math>\mu = ac^3</math>, the equation (93.7) can be brought to the form</p>
+</div>
+<div data-bbox="434 764 879 794" data-label="Equation-Block">
+<math display="block">\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial \zeta} = \mu \frac{\partial^2 u}{\partial \zeta^2}, \quad (93.7a)</math>
+</div>
+<div data-bbox="125 800 469 816" data-label="Footnote">
+<p>known as <i>Burgers' equation</i> (J. M. Burgers 1940).</p>
+</div>
+<div data-bbox="123 812 879 875" data-label="Footnote">
+<p>‡ It will be seen later (§102) that in the absence of dissipation the non-linear effects distort the profile as propagation proceeds, the front becoming gradually steeper. This in turn enhances the dissipative effects, which tend to make the profile less steep (to reduce the gradients of the variable quantities). The mutual compensation of these opposite tendencies makes possible the propagation with a steady profile in a non-linear dissipative medium.</p>
+</div>

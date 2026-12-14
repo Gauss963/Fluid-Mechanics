@@ -1,0 +1,63 @@
+<div data-bbox="124 68 167 85" data-label="Page-Header">§101</div>
+<div data-bbox="353 68 640 85" data-label="Page-Header">One-dimensional travelling waves</div>
+<div data-bbox="837 68 878 85" data-label="Page-Header">379</div>
+<div data-bbox="120 94 513 111" data-label="Text">
+<p><math>\partial\rho/\partial t + \partial(\rho v)/\partial x = 0</math>, and Euler's equation is</p>
+</div>
+<div data-bbox="398 118 592 153" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} = 0.</math>
+</div>
+<div data-bbox="120 162 787 180" data-label="Text">
+<p>Using the fact that <math>v</math> is a function of <math>\rho</math> only, we can write these equations as</p>
+</div>
+<div data-bbox="410 187 878 222" data-label="Equation-Block">
+<math display="block">\frac{\partial \rho}{\partial t} + \frac{d(\rho v)}{d\rho} \frac{\partial \rho}{\partial x} = 0, \quad (101.1)</math>
+</div>
+<div data-bbox="385 229 878 266" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} + \left( v + \frac{1}{\rho} \frac{dp}{dv} \right) \frac{\partial v}{\partial x} = 0. \quad (101.2)</math>
+</div>
+<div data-bbox="120 274 171 290" data-label="Text">
+<p>Since</p>
+</div>
+<div data-bbox="404 297 584 336" data-label="Equation-Block">
+<math display="block">\frac{\partial \rho}{\partial \rho} \frac{\partial t}{\partial x} = - \left( \frac{\partial x}{\partial t} \right)_\rho,</math>
+</div>
+<div data-bbox="120 342 306 358" data-label="Text">
+<p>we have from (101.1)</p>
+</div>
+<div data-bbox="372 365 617 402" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial x}{\partial t} \right)_\rho = \frac{d(\rho v)}{d\rho} = v + \rho \frac{dv}{d\rho},</math>
+</div>
+<div data-bbox="120 410 348 427" data-label="Text">
+<p>and similarly from (101.2)</p>
+</div>
+<div data-bbox="406 434 878 471" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial x}{\partial t} \right)_v = v + \frac{1}{\rho} \frac{dp}{dv}. \quad (101.3)</math>
+</div>
+<div data-bbox="118 478 876 528" data-label="Text">
+<p>Since the value of <math>\rho</math> uniquely determines that of <math>v</math>, the derivatives for constant <math>\rho</math> and constant <math>v</math> are the same, i.e. <math>(\partial x/\partial t)_\rho = (\partial x/\partial t)_v</math>, so that <math>\rho dv/d\rho = (1/\rho)dp/dv = (c^2/\rho)d\rho/dv</math>. Thus <math>dv/d\rho = \pm c/\rho</math>, whence</p>
+</div>
+<div data-bbox="382 535 878 572" data-label="Equation-Block">
+<math display="block">v = \pm \int \frac{c}{\rho} d\rho = \pm \int \frac{dp}{\rho c}. \quad (101.4)</math>
+</div>
+<div data-bbox="118 579 876 611" data-label="Text">
+<p>This gives the general relation between the velocity and the density or pressure in the wave.†</p>
+</div>
+<div data-bbox="118 611 876 645" data-label="Text">
+<p>Next, we can combine (101.3) and (101.4) to give <math>(\partial x/\partial t)_v = v + (1/\rho)dp/dv = v \pm c(v)</math>, or, integrating,</p>
+</div>
+<div data-bbox="395 652 876 670" data-label="Equation-Block">
+<math display="block">x = t[v \pm c(v)] + f(v), \quad (101.5)</math>
+</div>
+<div data-bbox="118 677 798 695" data-label="Text">
+<p>where <math>f(v)</math> is an arbitrary function of the velocity, and <math>c(v)</math> is given by (101.4).</p>
+</div>
+<div data-bbox="118 693 876 792" data-label="Text">
+<p>Formulae (101.4) and (101.5) give the required general solution (B. Riemann 1860). They determine the velocity (and therefore all other quantities) as an implicit function of <math>x</math> and <math>t</math>, i.e. the wave profile at every instant. For any given value of <math>v</math>, we have <math>x = at + b</math>, i.e. the point where the velocity has a given value moves with constant velocity; in this sense, the solution obtained is a travelling wave. The two signs in (101.5) correspond to waves propagated (relative to the gas) in the positive and negative <math>x</math>-directions.</p>
+</div>
+<div data-bbox="118 791 876 824" data-label="Text">
+<p>The flow described by the solution (101.4) and (101.5) is often called a <i>simple wave</i>, and we shall use this expression below. It should be noticed that the similarity flow discussed in</p>
+</div>
+<div data-bbox="118 851 876 879" data-label="Footnote">
+<p>† In a wave with small amplitude we have <math>\rho = \rho_0 + \rho'</math>, and (101.4) gives in the first approximation <math>v = c_0 \rho' / \rho_0</math> (where <math>c_0 = c(\rho_0)</math>), i.e. the usual formula (64.12).</p>
+</div>

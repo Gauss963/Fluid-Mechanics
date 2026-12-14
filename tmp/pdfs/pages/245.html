@@ -1,0 +1,60 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">236</div>
+<div data-bbox="459 67 540 83" data-label="Page-Header">Diffusion</div>
+<div data-bbox="839 67 877 83" data-label="Page-Header">§60</div>
+<div data-bbox="125 92 877 173" data-label="Text">
+<p>The mobility <math>b</math> is simply related to the diffusion coefficient <math>D</math>. To derive this relation, we write down the diffusion flux <math>\mathbf{i}</math>, which contains the usual term <math>-\rho D \mathbf{grad} c</math> due to the concentration gradient (we suppose the temperature constant), and also a term involving the velocity acquired by the particle owing to the external forces. This latter term is evidently <math>\rho c \mathbf{v} = \rho c \mathbf{bf}</math>. Thus†</p>
+</div>
+<div data-bbox="395 182 877 198" data-label="Equation-Block">
+<math display="block">\mathbf{i} = -\rho D \mathbf{grad} c + \rho c \mathbf{bf}. \quad (60.7)</math>
+</div>
+<div data-bbox="125 206 338 222" data-label="Text">
+<p>This can be rewritten as</p>
+</div>
+<div data-bbox="364 231 634 268" data-label="Equation-Block">
+<math display="block">\mathbf{i} = -\frac{\rho D}{(\partial \mu / \partial c)_{T,p}} \mathbf{grad} \mu + \rho c \mathbf{bf},</math>
+</div>
+<div data-bbox="125 274 877 308" data-label="Text">
+<p>where <math>\mu</math> is now the chemical potential of the suspended particles (which act as the solute). The dependence of this potential on the concentration (in a weak solution) is</p>
+</div>
+<div data-bbox="402 314 596 332" data-label="Equation-Block">
+<math display="block">\mu = T \log c + \psi(p, T)</math>
+</div>
+<div data-bbox="125 339 328 356" data-label="Text">
+<p>(see SP 1, §87), so that</p>
+</div>
+<div data-bbox="370 364 627 381" data-label="Equation-Block">
+<math display="block">\mathbf{i} = -(\rho D c / T) \mathbf{grad} \mu + \rho c \mathbf{bf}.</math>
+</div>
+<div data-bbox="125 389 877 455" data-label="Text">
+<p>In thermodynamic equilibrium, there is no diffusion, and <math>\mathbf{i}</math> must be zero. On the other hand, when an external field is present, the condition of equilibrium requires <math>\mu + U</math> to be constant throughout the solution, where <math>U</math> is the potential energy of a suspended particle in that field. Then <math>\mathbf{grad} \mu = -\mathbf{grad} U = -\mathbf{f}</math>, and the equation <math>\mathbf{i} = 0</math> gives</p>
+</div>
+<div data-bbox="462 463 877 479" data-label="Equation-Block">
+<math display="block">D = Tb. \quad (60.8)</math>
+</div>
+<div data-bbox="125 487 783 504" data-label="Text">
+<p>This is <i>Einstein's relation</i> between the diffusion coefficient and the mobility.</p>
+</div>
+<div data-bbox="125 504 877 536" data-label="Text">
+<p>Substituting (60.5) in (60.8), we find the following expression for the diffusion coefficient for spherical particles:</p>
+</div>
+<div data-bbox="439 538 877 554" data-label="Equation-Block">
+<math display="block">D = T/6\pi\eta R. \quad (60.9)</math>
+</div>
+<div data-bbox="125 562 877 643" data-label="Text">
+<p>Besides the translatory Brownian motion and diffusion of suspended particles, we may consider also their rotary Brownian motion and diffusion. Just as the translatory diffusion coefficient is calculated in terms of the drag force, so the rotary diffusion coefficient can be expressed in terms of the moment of the forces on a particle executing a rotary movement in the fluid.</p>
+</div>
+<div data-bbox="452 671 550 684" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="125 695 877 733" data-label="Text">
+<p><b>PROBLEM 1.</b> Particles execute Brownian motion in a fluid bounded on one side by a plane wall; particles incident on the wall "adhere" to it. Determine the probability that a particle which is at a distance <math>x_0</math> from the wall at time <math>t = 0</math> will have adhered to it after a time <math>t</math>.</p>
+</div>
+<div data-bbox="125 744 877 796" data-label="Text">
+<p><b>SOLUTION.</b> The probability distribution <math>w(x, t)</math> (where <math>x</math> is the distance from the wall) is determined by the diffusion equation, with the boundary condition <math>w = 0</math> for <math>x = 0</math> and the initial condition <math>w = \delta(x - x_0)</math> for <math>t = 0</math>. Such a solution is given by formula (52.4) when <math>T</math> is replaced by <math>w, \chi</math> by <math>D</math>, and <math>w_0(x')</math> in the integrand by <math>\delta(x' - x_0)</math>. We then obtain</p>
+</div>
+<div data-bbox="263 800 737 829" data-label="Equation-Block">
+<math display="block">w(x, t) = \frac{1}{2\sqrt{(\pi Dt)}} \{ \exp[-(x - x_0)^2/4Dt] - \exp[-(x + x_0)^2/4Dt] \}.</math>
+</div>
+<div data-bbox="125 848 877 875" data-label="Footnote">
+<p>† Here <math>c</math> may be defined as the number of suspended particles per unit mass of the fluid, and <math>\mathbf{i}</math> as their number flux density.</p>
+</div>

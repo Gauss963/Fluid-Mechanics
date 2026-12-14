@@ -1,0 +1,57 @@
+<div data-bbox="121 68 875 86" data-label="Page-Header">
+<p>§136 <i>Relativistic equations for flow with viscosity and thermal conduction</i> 513</p>
+</div>
+<div data-bbox="389 95 875 111" data-label="Equation-Block">
+<math display="block">n_i = nu_i + v_i. \quad (136.2)</math>
+</div>
+<div data-bbox="119 118 767 137" data-label="Text">
+<p>The equations of motion are again contained in <math>\partial T_i^k / \partial x^k = 0</math>, <math>\partial n^i / \partial x^i = 0</math>.</p>
+</div>
+<div data-bbox="118 135 876 284" data-label="Text">
+<p>First of all, however, we must discuss more closely the concept of the velocity <math>u^i</math> itself. In relativistic mechanics, an energy flux necessarily involves a mass flux. Hence, when there is (e.g.) a heat flux, the definition of the velocity in terms of the mass flux density (as in non-relativistic fluid dynamics) has no direct meaning. We now define the velocity by the condition that, in the proper frame of any given fluid element, the momentum of the element be zero and its energy expressible in terms of the other thermodynamic quantities by the same formulae as when dissipative processes are absent. This means that, in the proper frame, the components <math>\tau_{00}</math> and <math>\tau_{0\alpha}</math> of the tensor <math>\tau_{ik}</math> are zero; since, in this frame, <math>u^\alpha = 0</math> also, we have (in any frame) the tensor equation</p>
+</div>
+<div data-bbox="450 290 875 308" data-label="Equation-Block">
+<math display="block">\tau_{ik} u^k = 0. \quad (136.3)</math>
+</div>
+<div data-bbox="118 307 279 323" data-label="Text">
+<p>A similar relation,</p>
+</div>
+<div data-bbox="456 321 875 340" data-label="Equation-Block">
+<math display="block">v_i u^i = 0, \quad (136.4)</math>
+</div>
+<div data-bbox="118 346 875 382" data-label="Text">
+<p>must hold for the vector <math>v_i</math>, since the component <math>n^0</math> of the particle flux 4-vector <math>n^i</math> in the proper frame must, by definition, equal the particle number density <math>n</math>.</p>
+</div>
+<div data-bbox="118 381 876 463" data-label="Text">
+<p>The required form of the tensor <math>\tau_{ik}</math> and the vector <math>v_i</math> can be established from the requirements of the law of increase of entropy. This law must be contained in the equations of motion (in the same way as the condition of constant entropy for an ideal fluid was obtained in §134 from these equations). By simple transformations, using the equation of continuity, we easily obtain the equation</p>
+</div>
+<div data-bbox="332 470 655 504" data-label="Equation-Block">
+<math display="block">u^i \frac{\partial T_i^k}{\partial x^k} = T \frac{\partial}{\partial x^i} (\sigma u^i) + \mu \frac{\partial v^i}{\partial x^i} + u^i \frac{\partial \tau_i^k}{\partial x^k},</math>
+</div>
+<div data-bbox="118 514 875 548" data-label="Text">
+<p>where <math>\mu = (w - T\sigma)/n</math> is the relativistic chemical potential, and we have used the thermodynamic relation</p>
+</div>
+<div data-bbox="386 556 875 572" data-label="Equation-Block">
+<math display="block">d\mu = (1/n) dp - (\sigma/n) dT \quad (136.5)</math>
+</div>
+<div data-bbox="118 579 852 597" data-label="Text">
+<p>for its differential. Finally, using the relation (136.3), we can rewrite this equation as</p>
+</div>
+<div data-bbox="308 602 875 640" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x^i} \left( \sigma u^i - \frac{\mu}{T} v^i \right) = - v^i \frac{\partial}{\partial x^i} \left( \frac{\mu}{T} \right) + \frac{\tau_i^k}{T} \frac{\partial u^i}{\partial x^k}. \quad (136.6)</math>
+</div>
+<div data-bbox="118 647 875 696" data-label="Text">
+<p>The expression on the left must be the 4-divergence of the entropy flux, and that on the right the increase in entropy owing to dissipative processes. Thus the entropy flux density 4-vector is</p>
+</div>
+<div data-bbox="410 703 875 721" data-label="Equation-Block">
+<math display="block">\sigma^i = \sigma u^i - (\mu/T) v^i, \quad (136.7)</math>
+</div>
+<div data-bbox="118 728 875 795" data-label="Text">
+<p>and <math>\tau_{ik}</math> and <math>v^i</math> must be linear functions of the gradients of velocity and thermodynamic quantities, such as to make the right-hand side of equation (136.6) necessarily positive. This condition, together with (136.3) and (136.4), uniquely determines the form of the symmetrical 4-tensor <math>\tau_{ik}</math> and the 4-vector <math>v_i</math>:</p>
+</div>
+<div data-bbox="193 800 875 837" data-label="Equation-Block">
+<math display="block">\tau_{ik} = -c\eta \left( \frac{\partial u_i}{\partial x^k} + \frac{\partial u_k}{\partial x^i} - u_k u^i \frac{\partial u_i}{\partial x^i} - u_i u^i \frac{\partial u_k}{\partial x^i} \right) - c(\zeta - \frac{2}{3}\eta) \frac{\partial u^i}{\partial x^i} (g_{ik} - u_i u_k), \quad (136.8)</math>
+</div>
+<div data-bbox="316 842 875 881" data-label="Equation-Block">
+<math display="block">v_i = \frac{\kappa}{c} \left( \frac{nT}{w} \right)^2 \left[ \frac{\partial}{\partial x^i} \left( \frac{\mu}{T} \right) - u_i u^k \frac{\partial}{\partial x^k} \left( \frac{\mu}{T} \right) \right]. \quad (136.9)</math>
+</div>

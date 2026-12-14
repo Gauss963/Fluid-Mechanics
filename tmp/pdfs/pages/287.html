@@ -1,0 +1,48 @@
+<div data-bbox="125 69 160 85" data-label="Page-Header">278</div>
+<div data-bbox="468 69 527 85" data-label="Page-Header">Sound</div>
+<div data-bbox="838 68 877 85" data-label="Page-Header">§73</div>
+<div data-bbox="125 94 879 159" data-label="Text">
+<p>It is easy to see by a simple calculation that the time along the path <math>QBCP</math> (Fig. 46) is less than along the path <math>QAP</math> to the same point <math>P</math>. This means that a sound signal from the source <math>Q</math> reaches an observer at <math>P</math> first as the lateral wave, and only later as the ordinary reflected wave.</p>
+</div>
+<div data-bbox="125 159 879 224" data-label="Text">
+<p>It must be borne in mind that the lateral wave is an effect of wave acoustics, despite the fact that it follows the above simple interpretation in terms of the concepts of geometrical acoustics. We shall see below that the amplitude of the lateral wave tends to zero in the limit <math>\lambda \rightarrow 0</math>.</p>
+</div>
+<div data-bbox="125 224 879 258" data-label="Text">
+<p>Let us now make a quantitative calculation. The propagation of a monochromatic sound wave from a point source is described by equation (70.7):</p>
+</div>
+<div data-bbox="385 265 878 282" data-label="Equation-Block">
+<math display="block">\Delta\phi + k^2\phi = -4\pi\delta(\mathbf{r} - \mathbf{1}), \quad (73.3)</math>
+</div>
+<div data-bbox="125 289 879 372" data-label="Text">
+<p>where <math>k = \omega/c</math> and <math>\mathbf{1}</math> is the position vector of the source. The coefficient of the delta function is chosen so that the direct wave has the form (73.1). In what follows we take a system of coordinates with the <math>xy</math>-plane as the plane of separation and the <math>z</math>-axis along <math>QQ'</math>, with the first medium in <math>z &gt; 0</math>. At the surface of separation the pressure and the <math>z</math>-component of the velocity, or (equivalently) <math>\rho\phi</math> and <math>\partial\phi/\partial z</math>, must be continuous.</p>
+</div>
+<div data-bbox="146 371 754 389" data-label="Text">
+<p>Using the general Fourier method, we obtain the solution in the form</p>
+</div>
+<div data-bbox="295 396 879 451" data-label="Equation-Block">
+<math display="block">\phi = \frac{1}{4\pi^2} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \phi_{\kappa}(z) \exp[i(\kappa_x x + \kappa_y y)] d\kappa_x d\kappa_y, \quad (73.4)</math>
+</div>
+<div data-bbox="125 460 182 475" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="310 466 879 520" data-label="Equation-Block">
+<math display="block">\phi_{\kappa}(z) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \phi \exp[-i(\kappa_x x + \kappa_y y)] dx dy. \quad (73.5)</math>
+</div>
+<div data-bbox="125 527 879 562" data-label="Text">
+<p>From the symmetry relative to the <math>xy</math>-plane it is evident that <math>\phi_{\kappa}</math> can depend only on the quantity <math>|\kappa| = \sqrt{(\kappa_x^2 + \kappa_y^2)}</math>. Using the formula</p>
+</div>
+<div data-bbox="371 568 626 622" data-label="Equation-Block">
+<math display="block">J_0(u) = \frac{1}{2\pi} \int_0^{2\pi} \cos(u \sin \phi) d\phi,</math>
+</div>
+<div data-bbox="125 631 399 648" data-label="Text">
+<p>we can therefore write (73.4) as</p>
+</div>
+<div data-bbox="377 656 879 710" data-label="Equation-Block">
+<math display="block">\phi = \frac{1}{2\pi} \int_0^{\infty} \phi_{\kappa}(z) J_0(\kappa R) \kappa d\kappa, \quad (73.6)</math>
+</div>
+<div data-bbox="125 716 879 816" data-label="Text">
+<p>where <math>R = \sqrt{(x^2 + y^2)}</math> is the cylindrical coordinate (the distance from the <math>z</math>-axis). It is convenient for the subsequent calculations to transform this formula into one in which the integral is taken from <math>-\infty</math> to <math>\infty</math>, expressing the integrand in terms of the Hankel function <math>H_0^{(1)}(u)</math>. The latter has a logarithmic singularity at <math>u = 0</math>; if we agree to go from positive to negative real <math>u</math> by passing above the point <math>u = 0</math> in the complex <math>u</math>-plane, then <math>H_0^{(1)}(-u) = H_0^{(1)}(ue^{i\pi}) = H_0^{(1)}(u) - 2J_0(u)</math>. Using this relation, we can rewrite (73.6) as</p>
+</div>
+<div data-bbox="361 822 879 876" data-label="Equation-Block">
+<math display="block">\phi = \frac{1}{4\pi} \int_{-\infty}^{\infty} \phi_{\kappa}(z) H_0^{(1)}(\kappa R) \kappa d\kappa. \quad (73.7)</math>
+</div>

@@ -1,0 +1,63 @@
+<div data-bbox="125 67 161 82" data-label="Page-Header">224</div>
+<div data-bbox="370 67 627 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="838 67 876 84" data-label="Page-Header">§57</div>
+<div data-bbox="125 93 193 107" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="429 116 876 133" data-label="Equation-Block">
+<math display="block">N(t) \leq N(0)e^{2\gamma_1 t} \quad (57.11)</math>
+</div>
+<div data-bbox="125 142 876 190" data-label="Text">
+<p>Below the critical value (<math>\mathcal{R} &lt; \mathcal{R}_c</math>), all growth rates are negative in the linear theory, including the largest one <math>\gamma_1</math>. It therefore follows from (57.11) that <math>N(t) \rightarrow 0</math> as <math>t \rightarrow \infty</math>, and, since the integrand in <math>N</math> is positive definite, the functions <math>\mathbf{v}</math> and <math>\tau</math> tend to zero also.</p>
+</div>
+<div data-bbox="125 190 876 239" data-label="Text">
+<p>Let us now return to the calculation of <math>\mathcal{R}_c</math>. Since all the eigenvalues <math>i\omega</math> are real, the equation <math>\gamma = 0</math> for <math>\mathcal{R} = \mathcal{R}_c</math> implies that <math>\omega = 0</math>. The value of <math>\mathcal{R}_c</math> is then found as the smallest eigenvalue of <math>\mathcal{R}</math> in the equations</p>
+</div>
+<div data-bbox="387 248 876 287" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \Delta \mathbf{v} - \mathbf{grad} w + \mathcal{R} \tau \mathbf{n} &amp;= 0, \\ \Delta \tau = -v_z, \quad \operatorname{div} \mathbf{v} &amp;= 0; \end{aligned} \right\} \quad (57.12)</math>
+</div>
+<div data-bbox="125 296 876 361" data-label="Text">
+<p>this problem too can have a variational formulation (see Problem 2). Note that P does not appear in the equations (57.12) or in the boundary conditions. Thus the critical Rayleigh number which they yield for a given configuration of the fluid and the solid walls is independent of the fluid substance.</p>
+</div>
+<div data-bbox="125 361 876 411" data-label="Text">
+<p>The simplest problem, which is also of theoretical importance†, is that of the stability of a layer of fluid between two infinite horizontal planes, of which the upper one is maintained at a lower temperature than the other.‡</p>
+</div>
+<div data-bbox="125 411 876 460" data-label="Text">
+<p>Here it is convenient to reduce (57.12) to a single equation. Taking the <b>curl</b> <math>\mathbf{curl} = \mathbf{grad} \operatorname{div} - \Delta</math> of the first equation, then the <math>z</math>-component, and using the other two equations, we get</p>
+</div>
+<div data-bbox="432 468 876 485" data-label="Equation-Block">
+<math display="block">\Delta^3 \tau = \mathcal{R} \Delta_2 \tau, \quad (57.13)</math>
+</div>
+<div data-bbox="125 492 876 525" data-label="Text">
+<p>where <math>\Delta_2 = \partial^2 / \partial x^2 + \partial^2 / \partial y^2</math> is the two-dimensional Laplacian. The boundary conditions on the two planes are</p>
+</div>
+<div data-bbox="347 534 648 550" data-label="Equation-Block">
+<math display="block">\tau = 0, \quad v_z = 0, \quad \partial v_z / \partial z = 0 \text{ and } 1;</math>
+</div>
+<div data-bbox="125 559 876 606" data-label="Text">
+<p>the last is equivalent to <math>v_x = v_y = 0</math> for all <math>x</math> and <math>y</math>, by the equation of continuity. From the second equation (57.12), the conditions on <math>v_z</math> can be replaced by conditions on higher derivatives of <math>\tau</math>:</p>
+</div>
+<div data-bbox="380 614 612 648" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \tau}{\partial z^2} = 0, \quad \frac{\partial^3 \tau}{\partial z^3} - k^2 \frac{\partial \tau}{\partial z} = 0.</math>
+</div>
+<div data-bbox="144 659 340 674" data-label="Text">
+<p>We seek <math>\tau</math> in the form</p>
+</div>
+<div data-bbox="384 684 876 700" data-label="Equation-Block">
+<math display="block">\tau = f(z)\phi(x, y), \quad \phi = e^{ik \cdot \tau}, \quad (57.14)</math>
+</div>
+<div data-bbox="125 708 701 725" data-label="Text">
+<p>where <math>\mathbf{k}</math> is a vector in the <math>xy</math>-plane, obtaining for <math>f(z)</math> the equation</p>
+</div>
+<div data-bbox="383 730 609 767" data-label="Equation-Block">
+<math display="block">\left( \frac{d^2}{dz^2} - k^2 \right)^3 f + \mathcal{R} k^2 f = 0.</math>
+</div>
+<div data-bbox="123 774 876 811" data-label="Text">
+<p>The general solution is a linear combination of <math>\cosh \mu z</math> and <math>\sinh \mu z</math>, where <math>\mu^2 = k^2 - \mathcal{R}^2 k^2 \sqrt{3}/1</math>, with the three different values of the cube root. The coefficients in this</p>
+</div>
+<div data-bbox="140 847 839 864" data-label="Footnote">
+<p>† First proposed experimentally by H. Bénard (1900) and discussed theoretically by Rayleigh (1916).</p>
+</div>
+<div data-bbox="140 860 756 875" data-label="Footnote">
+<p>‡ It has been shown by A. Pellew and R. V. Southwell (1940) that <math>i\omega</math> is real in this case.</p>
+</div>

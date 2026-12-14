@@ -1,0 +1,63 @@
+<div data-bbox="125 68 160 84" data-label="Page-Header">208</div>
+<div data-bbox="370 68 627 84" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="839 68 879 84" data-label="Page-Header">§53</div>
+<div data-bbox="142 95 879 110" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for the case where the temperature of the spherical surface is <math>T_0 e^{-\omega t}</math>.</p>
+</div>
+<div data-bbox="142 120 433 134" data-label="Text">
+<p><b>SOLUTION.</b> Similarly to (52.15), we obtain</p>
+</div>
+<div data-bbox="305 138 693 153" data-label="Equation-Block">
+<math display="block">T = T_0 \exp(-\omega t) (R/r) \exp[-(1-i)(r-R)\sqrt{\omega/2\chi}].</math>
+</div>
+<div data-bbox="125 164 879 190" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the temperature equalization time for a cube with side <math>a</math> whose surface is (a) maintained at a temperature <math>T = 0</math>, (b) an insulator.</p>
+</div>
+<div data-bbox="142 201 833 216" data-label="Text">
+<p><b>SOLUTION.</b> In case (a) the smallest value of <math>\lambda</math> is given by the following solution of equation (52.16):</p>
+</div>
+<div data-bbox="377 220 621 234" data-label="Equation-Block">
+<math display="block">T_1 = \sin(\pi x/a) \sin(\pi y/a) \sin(\pi z/a)</math>
+</div>
+<div data-bbox="125 238 879 266" data-label="Text">
+<p>(the origin being at one corner of the cube), when <math>\tau = 1/\lambda_1 = a^2/3\pi^2 \chi</math>. In case (b) we have <math>T_1 = \cos(\pi x/a)</math> (or the same function of <math>y</math> or <math>z</math>), when <math>\tau = a^2/\pi^2 \chi</math>.</p>
+</div>
+<div data-bbox="142 275 620 290" data-label="Text">
+<p><b>PROBLEM 4.</b> The same as Problem 3, but for a sphere with radius <math>R</math>.</p>
+</div>
+<div data-bbox="125 300 879 339" data-label="Text">
+<p><b>SOLUTION.</b> The smallest value of <math>\lambda</math> is given by the centrally symmetrical solution of (52.16) <math>T_1 = (1/r) \sin kr</math>; in case (a), <math>k = \pi/R</math>, and <math>\tau = 1/\chi k^2 = R^2/\chi \pi^2</math>. In case (b) <math>k</math> is the smallest non-zero root of the equation <math>kR = \tan kR</math>, whence we find <math>kR = 4.493</math> and <math>\tau = 0.050 R^2/\chi</math>.</p>
+</div>
+<div data-bbox="125 355 484 372" data-label="Section-Header">
+<h3>§53. The similarity law for heat transfer</h3>
+</div>
+<div data-bbox="125 380 879 445" data-label="Text">
+<p>The processes of heat transfer in a fluid are more complex than those in solids, because the fluid may be in motion. A heated body immersed in a moving fluid cools considerably more rapidly than one in a fluid at rest, where the heat transfer is accomplished only by conduction. The motion of a non-uniformly heated fluid is called <i>convection</i>.</p>
+</div>
+<div data-bbox="125 445 879 528" data-label="Text">
+<p>We shall suppose that the temperature differences in the fluid are so small that its physical properties may be supposed independent of temperature, but are at the same time so large that we can neglect in comparison with them the temperature changes caused by the heat from the energy dissipation by internal friction (see §55). Then the viscosity term in equation (50.2) may be omitted, leaving</p>
+</div>
+<div data-bbox="384 535 879 553" data-label="Equation-Block">
+<math display="block">\partial T / \partial t + \mathbf{v} \cdot \mathbf{grad} T = \chi \Delta T, \quad (53.1)</math>
+</div>
+<div data-bbox="125 561 879 609" data-label="Text">
+<p>where <math>\chi = \kappa / \rho c_p</math> is the thermometric conductivity. This equation, together with the Navier–Stokes equation and the equation of continuity, completely determines the convection in the conditions considered.</p>
+</div>
+<div data-bbox="125 609 879 643" data-label="Text">
+<p>In what follows we shall be interested only in steady convective flow.† Then all the time derivatives are zero, and we have the following fundamental equations:</p>
+</div>
+<div data-bbox="421 650 879 667" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \mathbf{grad} T = \chi \Delta T, \quad (53.2)</math>
+</div>
+<div data-bbox="307 675 879 691" data-label="Equation-Block">
+<math display="block">(\mathbf{v} \cdot \mathbf{grad})\mathbf{v} = -\mathbf{grad}(p/\rho) + \mathbf{v} \Delta \mathbf{v}, \quad \text{div} \mathbf{v} = 0. \quad (53.3)</math>
+</div>
+<div data-bbox="125 699 879 797" data-label="Text">
+<p>This system of equations, in which the unknown functions are <math>\mathbf{v}</math>, <math>T</math> and <math>p/\rho</math>, contains only two constant parameters, <math>\mathbf{v}</math> and <math>\chi</math>. Furthermore, the solution of these equations depends also, through the boundary conditions, on some characteristic length <math>l</math>, velocity <math>U</math>, and temperature difference <math>T_1 - T_0</math>. The first two of these are given as usual by the dimension of the solid bodies which appear in the problem and the velocity of the main stream, while the third is given by the temperature difference between the fluid and these bodies.</p>
+</div>
+<div data-bbox="125 797 879 829" data-label="Text">
+<p>In forming dimensionless quantities from the parameters at our disposal, the question arises of the dimensions to be ascribed to the temperature. To resolve this, we notice that</p>
+</div>
+<div data-bbox="125 851 880 877" data-label="Footnote">
+<p>† In order that the convection can be steady, it is, strictly speaking, necessary that the solid bodies adjoining the fluid should contain sources of heat which maintain these bodies at a constant temperature.</p>
+</div>

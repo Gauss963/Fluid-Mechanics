@@ -1,0 +1,46 @@
+PREFACE TO THE SECOND ENGLISH EDITION 
+The content and treatment in this edition remain in accordance with what was said in 
+the preface to the first edition (see below). My chief care in revising and augmenting has 
+been to comply with this principle. 
+Despite the lapse of thirty years, the previous edition has, with very slight exceptions, 
+not gone out of date. Its material has been only fairly slightly supplemented and modified. 
+About ten new sections have been added. 
+In recent decades, fluid mechanics has undergone extremely rapid development, and 
+there has accordingly been a great increase in the literature of the subject. The 
+development has been mainly in applications, however, and in an increasing complexity of 
+the problems accessible to theoretical calculation (with or without computers). These 
+include, in particular, various problems of instability and its development, including non-
+linear regimes. All such topics are beyond the scope of our book; in particular, stability 
+problems are discussed, as previously, mainly in terms of results. 
+There is also no treatment of non-linear waves in dispersive media, which is by now a 
+significant branch of mathematical physics. The purely hydrodynamic subject of this 
+theory consists in waves with large amplitude on the surface of a liquid. Its principal 
+physical applications are in plasma physics, non-linear optics, various problems of 
+electrodynamics, and so on, and in that respect they belong in other volumes of the Course. 
+There have been important changes in our understanding of the mechanism whereby 
+turbulence occurs. Although a consistent theory of turbulence is still a thing of the future, 
+there is reason to suppose that the right path has finally been found. The basic ideas now 
+available and the results obtained are discussed in three sections (§§30-32) written jointly 
+with M. I. Rabinovich, to whom I am deeply grateful for this valuable assistance. A new 
+area in continuum mechanics over the last few decades is that of liquid crystals. This 
+combines features of the mechanics of liquid and elastic media. Its principles are discussed 
+in the new edition of Theory of Elasticity. 
+This book has a special place among those I had occasion to write jointly with L. D. 
+Landau. He gave it a part of his soul. That branch of theoretical physics, new to him at the 
+time, caught his fancy, and in a very typical way he set about thinking through it ab initio 
+and deriving its basic results. This led to a number of original papers which appeared in 
+various journals, but several of his conclusions or ideas were not published elsewhere than 
+in the book, and in some instances even his priority was not established till later. In the new 
+edition, I have added an appropriate reference to his authorship in all such cases that are 
+known to me. 
+In the revision of this book, as in other volumes of the Course, I have had the help and 
+advice of many friends and colleagues. I should like to mention in particular numerous 
+discussions with G. I. Barenblatt, L. P. Pitaevskiï, Ya. G. Sinai, and Ya. B. Zel'dovich. 
+Several useful comments came from A. A. Andronov, S. I. Anisimov, V. A. Belokon', A. L. 
+Fabrikant, V. P. Kraïnov, A. G. Kulikovskiï, M. A. Liberman, R. V. Polovin, and A. V. 
+Timofeev. To all of them I express my sincere gratitude. 
+Institute of Physical Problems 
+E. M. LIFSHITZ 
+August 1984 
+ix 
+FM-A* 

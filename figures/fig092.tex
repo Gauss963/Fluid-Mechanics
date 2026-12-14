@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-2.34,0)--(5.53,0)node[right]{$x$};
+\draw[axisline] (0,0)--(0,7.07)node[left]{$t$};
+\fill[pattern=north east lines,pattern color=Guide] (4.8,0)rectangle(5.05,6.04);
+\draw (4.8,0)node[below]{$l$}--(4.8,6.04);
+\node[below] at (0,0){$O$};
+\foreach \x/\y/\h/\u in {4.799/1.87/1.87/-2.19,3.55/2.21/2.72/-1.77,2.53/2.68/3.64/-.88,1.56/3.32/4.5/.26,.65/4/5.38/1.82,-.79/5.54/6/3.22}{
+\draw[track] (0,0)--(\x,\y) \ifdim\x pt<4pt ..controls +(1.03,.51) and +(-.62,-.18).. (4.8,\h)\fi;
+\draw[FieldTeal,thick] (4.8,\h) ..controls(3.95,\h+.23)and(\u+.34,6.21)..(\u,6.51);}
+\node at (3.59,.67){1};\node[fill=white,inner sep=1pt] at (1.29,2.27){2};
+\node at (-1.68,3.3){3};\node[fill=white,inner sep=1pt]at(2.92,4.65){4};
+\node at (-2.19,5.58){5};
+\end{tikzpicture}

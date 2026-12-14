@@ -1,0 +1,39 @@
+<div data-bbox="119 67 152 84" data-label="Page-Header">§31</div>
+<div data-bbox="415 67 576 84" data-label="Page-Header">Strange attractors</div>
+<div data-bbox="835 67 873 82" data-label="Page-Header">117</div>
+<div data-bbox="119 93 873 272" data-label="Text">
+<p>The following point is important. If turbulent flow is already established (the strange attractor has been reached), then the flow in a dissipative system (a viscous fluid) is the same in principle as stochastic flow of a non-dissipative system with a space of states having fewer dimensions. This is because, for steady flow, the viscous dissipation of energy is compensated on the average over a long time by the energy coming from the average flow (or from some other source of disequilibrium). Consequently, if we trace the development in time of a “volume” element belonging to the attractor (in some space whose dimension is determined by that of the attractor), it will be conserved on average, the compression in some directions being compensated by the extension due to the divergence of adjacent paths in other directions. This property can be used to obtain a different estimate of the attractor dimension.</p>
+</div>
+<div data-bbox="119 272 873 339" data-label="Text">
+<p>Because the motion on the strange attractor is ergodic, as mentioned above, its average properties can be established by analysing the motion along one unstable path belonging to the attractor in the space of states. That is, we assume that an individual path reproduces the properties of the attractor if the motion along it lasts for a sufficient time.</p>
+</div>
+<div data-bbox="119 338 873 421" data-label="Text">
+<p>Let <math>\mathbf{x} = \mathbf{x}_0(t)</math> be the equation of such a path, a solution of (31.1). Let us consider the deformation of a “spherical” volume element as it moves along this path. The deformation is given by the equations (31.1) linearized with respect to the difference <math>\xi = \mathbf{x} - \mathbf{x}_0(t)</math>, i.e. the deviation of paths adjacent to the one considered. These equations, written in components, are</p>
+</div>
+<div data-bbox="278 424 873 449" data-label="Equation-Block">
+<math display="block">\dot{\xi}^{(i)} = A_{ik}(t) \xi^{(k)}, \quad A_{ik}(t) = [\partial F^{(i)} / \partial \mathbf{x}^{(k)}]_{\mathbf{x} = \mathbf{x}_0(t)}. \quad (31.4)</math>
+</div>
+<div data-bbox="119 453 873 519" data-label="Text">
+<p>In the movement along the path, the volume element is compressed in some directions and stretched in others, the sphere becoming an ellipsoid. Both the directions and the lengths of the semi-axes vary; let the latter be <math>l_s(t)</math>, where <math>s</math> labels the directions. The <i>Lyapunov characteristic indices</i> are</p>
+</div>
+<div data-bbox="406 527 871 563" data-label="Equation-Block">
+<math display="block">L_s = \lim_{t \rightarrow \infty} \frac{1}{t} \log \frac{l_s(t)}{l(0)}, \quad (31.5)</math>
+</div>
+<div data-bbox="119 569 873 620" data-label="Text">
+<p>where <math>l(0)</math> is the radius of the original sphere, at a time arbitrarily chosen as <math>t = 0</math>. The quantities thus determined are real, and equal in number to the dimension <math>n</math> of the space. One of them (corresponding to the direction along the path) is zero.†</p>
+</div>
+<div data-bbox="119 619 873 686" data-label="Text">
+<p>The sum of the Lyapunov indices gives the mean change, along the path, in the volume element in the space of states. The relative local change in volume at any point on the path is given by the divergence <math>\operatorname{div} \mathbf{x} = \operatorname{div} \xi = A_{ii}(t)</math>. It can be shown that the mean divergence along the path is‡</p>
+</div>
+<div data-bbox="376 693 873 748" data-label="Equation-Block">
+<math display="block">\lim_{t \rightarrow \infty} \frac{1}{t} \int_0^t \operatorname{div} \xi \, dt = \sum_{s=1}^n L_s. \quad (31.6)</math>
+</div>
+<div data-bbox="119 759 876 792" data-label="Text">
+<p>For a dissipative system, this sum is negative; volumes in an <math>n</math>-dimensional space of states are compressed. The dimension of the strange attractor is defined so that volumes are</p>
+</div>
+<div data-bbox="119 817 876 869" data-label="Footnote">
+<p>† Of course, the solution of (31.4), with specified initial conditions at <math>t = 0</math>, actually represents an adjacent path only if all the distances <math>l_s(t)</math> remain small. This, however, does not make meaningless the definition (31.5), which involves indefinitely long times: for any large <math>t</math>, we can choose <math>l(0)</math> so small that the linearized equations remain valid throughout the time concerned.</p>
+</div>
+<div data-bbox="136 867 738 882" data-label="Footnote">
+<p>‡ See V. I. Oseledets, <i>Transactions of the Moscow Mathematical Society</i> <b>19</b>, 197, 1969.</p>
+</div>

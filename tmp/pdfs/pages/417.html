@@ -1,0 +1,60 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">
+<p>408</p>
+</div>
+<div data-bbox="383 67 614 83" data-label="Page-Header">
+<p><i>One-dimensional Gas Flow</i></p>
+</div>
+<div data-bbox="828 67 877 84" data-label="Page-Header">
+<p>§107</p>
+</div>
+<div data-bbox="125 93 516 109" data-label="Text">
+<p>dimensionless unknown functions defined by</p>
+</div>
+<div data-bbox="286 116 879 134" data-label="Equation-Block">
+<math display="block">v = (\alpha r/t)V(\xi), \quad \rho = \rho_1 G(\xi), \quad c^2 = (\alpha^2 r^2/t^2)Z(\xi), \quad (107.2)</math>
+</div>
+<div data-bbox="125 143 181 157" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="398 166 879 183" data-label="Equation-Block">
+<math display="block">\xi = r/R(t) = r/A(-t)^\alpha; \quad (107.3)</math>
+</div>
+<div data-bbox="125 191 879 257" data-label="Text">
+<p>when <math>\alpha = 2/5</math>, these definitions are the same as (106.4). Here, <math>v</math> is the radial velocity of the gas, relative to fixed coordinates in which the gas is at rest in a sphere with radius <math>r = R_0</math>; the gas moves with the shock wave towards the centre, corresponding to <math>v &lt; 0</math>, so that <math>V(\xi) &gt; 0</math>.</p>
+</div>
+<div data-bbox="125 257 879 338" data-label="Text">
+<p>In fact, the desired solution of the equations of motion relates only to the region <math>r \sim R</math> behind the shock wave and to sufficiently short times <math>t</math>, for which <math>R \ll R_0</math>. But formally the solution obtained covers all space <math>r \geq R</math>, from the surface of discontinuity to infinity, and all times <math>t \leq 0</math>; the variable <math>\xi</math> then takes all values from 1 to <math>\infty</math>. Accordingly, the boundary conditions for the functions <math>G</math>, <math>V</math> and <math>Z</math> must be specified for <math>\xi = 1</math> and <math>\xi = \infty</math>.</p>
+</div>
+<div data-bbox="125 337 879 371" data-label="Text">
+<p>The value <math>\xi = 1</math> corresponds to the surface of the shock wave; the boundary conditions there are the same as (106.6).</p>
+</div>
+<div data-bbox="125 370 879 436" data-label="Text">
+<p>To establish the conditions at infinity (for <math>\xi</math>), we note that when <math>t = 0</math> (the shock is focused) all the quantities <math>v</math>, <math>\rho</math> and <math>c^2</math> must remain finite at any finite distance from the centre. When <math>t = 0</math> and <math>r \neq 0</math>, we have <math>\xi = \infty</math>. If the functions <math>v(r, t)</math> and <math>c^2(r, t)</math> then remain finite, it follows that <math>V(\xi)</math> and <math>Z(\xi)</math> must tend to zero:</p>
+</div>
+<div data-bbox="400 444 879 461" data-label="Equation-Block">
+<math display="block">V(\infty) = 0, \quad Z(\infty) = 0. \quad (107.4)</math>
+</div>
+<div data-bbox="144 469 794 486" data-label="Text">
+<p>Substitution of (107.2) and (107.3) brings the equations (106.7) to the form</p>
+</div>
+<div data-bbox="248 492 879 614" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} (1 - V) \frac{dV}{d \log \xi} - \frac{Z}{\gamma} \frac{d \log G}{d \log \xi} - \frac{1}{\gamma} \frac{dZ}{d \log \xi} &amp;= \frac{2}{\gamma} Z - V \left( \frac{1}{\alpha} - V \right), \\ \frac{dV}{d \log \xi} - (1 - V) \frac{d \log G}{d \log \xi} &amp;= -3V, \\ (\gamma - 1)Z \frac{d \log G}{d \log \xi} - \frac{dZ}{d \log \xi} &amp;= \frac{2Z(1/\alpha - V)}{1 - V}; \end{aligned} \right\} \quad (107.5)</math>
+</div>
+<div data-bbox="125 624 879 672" data-label="Text">
+<p>compare (106.9) for the last two equations. The independent variable <math>\xi</math> appears here only as the differential <math>d \log \xi</math>; the constant <math>\log A</math> disappears from the equations entirely, as stated above.</p>
+</div>
+<div data-bbox="125 673 879 722" data-label="Text">
+<p>The coefficients of the derivatives in equations (107.5) and the right-hand sides involve only <math>V</math> and <math>Z</math>, not <math>G</math>.† By solving these equations for the derivatives, we can express the latter in terms of the two functions <math>V</math> and <math>Z</math>. This gives</p>
+</div>
+<div data-bbox="309 728 879 765" data-label="Equation-Block">
+<math display="block">\frac{d \log \xi}{dV} = - \frac{Z - (1 - V)^2}{(3V - \kappa)Z - V(1 - V)(1/\alpha - V)}, \quad (107.6)</math>
+</div>
+<div data-bbox="261 771 879 807" data-label="Equation-Block">
+<math display="block">(1 - V) \frac{d \log G}{d\xi} = 3V - \frac{(3V - \kappa)Z - V(1 - V)(1/\alpha - V)}{Z - (1 - V)^2}, \quad (107.7)</math>
+</div>
+<div data-bbox="125 815 879 833" data-label="Text">
+<p>where <math>\kappa = 2(1 - \alpha)/\alpha\gamma</math>. As a third equation, we write the result of dividing <math>dZ/d \log \xi</math> by</p>
+</div>
+<div data-bbox="142 860 802 876" data-label="Footnote">
+<p>† This is the advantage of using <math>v</math>, <math>\rho</math> and <math>c^2</math> as the fundamental variables instead of <math>v</math>, <math>\rho</math> and <math>p</math>.</p>
+</div>

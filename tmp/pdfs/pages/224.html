@@ -1,0 +1,37 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§55</div>
+<div data-bbox="341 67 650 85" data-label="Page-Header">Heating of a body in a moving fluid</div>
+<div data-bbox="832 67 875 84" data-label="Page-Header">215</div>
+<div data-bbox="121 94 875 127" data-label="Text">
+<p>temperature. This is because the fluid brought to rest at the surface of the thermometer is heated by internal friction.</p>
+</div>
+<div data-bbox="121 127 875 193" data-label="Text">
+<p>The general problem may be formulated as follows. A body of arbitrary shape is immersed in a moving fluid; thermal equilibrium is established after a sufficient length of time, and it is required to determine the temperature difference <math>T_1 - T_0</math> then existing between the body and the fluid.</p>
+</div>
+<div data-bbox="121 193 875 243" data-label="Text">
+<p>The solution of this problem is given by equation (50.2), in which, however, we cannot now neglect the term containing the viscosity as we did in (53.1); it is this term which is responsible for the effect under consideration. Thus we have for a steady state</p>
+</div>
+<div data-bbox="328 257 873 294" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot \mathbf{grad} T = \chi \Delta T + \frac{v}{2c_p} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2. \quad (55.1)</math>
+</div>
+<div data-bbox="119 309 875 523" data-label="Text">
+<p>This must be supplemented by the equations of motion (53.3) of the fluid itself and also, strictly speaking, by the equation of thermal conduction in the body. In the limiting case where the body has a sufficiently small thermal conductivity, we can neglect the latter and suppose the temperature at any point on the surface of the body to be simply equal to the fluid temperature at that point, obtained by solving equation (55.1) with the boundary condition <math>\partial T / \partial n = 0</math>, i.e. the condition that there be no heat flux through the surface of the body. In the opposite limiting case where the body has a sufficiently large thermal conductivity, we can use the approximate condition that the temperature should be the same at every point of its surface; the derivative <math>\partial T / \partial n</math> will not then in general vanish over the whole surface, and we must require only that the total heat flux through the surface of the body (i.e. the integral of <math>\partial T / \partial n</math> over the surface) should be zero. In both these limiting cases the thermal conductivity of the body does not appear explicitly in the solution of the problem, and we shall suppose in what follows that one of these cases holds.</p>
+</div>
+<div data-bbox="121 522 875 653" data-label="Text">
+<p>Equations (55.1) and (53.3) contain the constant parameters <math>\chi</math>, <math>v</math> and <math>c_p</math>, and their solutions involve also the dimension <math>l</math> of the body and the velocity <math>U</math> of the main stream. (The temperature difference <math>T_1 - T_0</math> is not now an arbitrary parameter, but must itself be determined by solving the equations.) From these parameters we can construct two independent dimensionless quantities, which we take to be <b>R</b> and <b>P</b>. Then we can say that the required temperature difference <math>T_1 - T_0</math> is equal to some quantity having the dimensions of temperature (which we take to be <math>U^2/c_p</math>), multiplied by a function of <b>R</b> and <b>P</b>:</p>
+</div>
+<div data-bbox="381 660 875 679" data-label="Equation-Block">
+<math display="block">T_1 - T_0 = (U^2/c_p) f(\mathbf{R}, \mathbf{P}). \quad (55.2)</math>
+</div>
+<div data-bbox="121 693 873 744" data-label="Text">
+<p>It is easy to determine the form of this function for very small Reynolds numbers, i.e. for sufficiently small velocities <math>U</math>. In this case the term <math>\mathbf{v} \cdot \mathbf{grad} T</math> in (55.1) is small compared with <math>\chi \Delta T</math>, so that this equation becomes</p>
+</div>
+<div data-bbox="369 757 875 795" data-label="Equation-Block">
+<math display="block">\chi \Delta T = -\frac{v}{2c_p} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2. \quad (55.3)</math>
+</div>
+<div data-bbox="121 808 873 857" data-label="Text">
+<p>The temperature and velocity vary considerably over distances of the order of <math>l</math>. Hence an estimate of the two sides of equation (55.3) gives <math>\chi(T_1 - T_0)/l^2 \sim vU^2/c_p l^2</math>. Thus we conclude that, for small <b>R</b>,</p>
+</div>
+<div data-bbox="363 863 873 883" data-label="Equation-Block">
+<math display="block">T_1 - T_0 = \text{constant} \times \text{P}U^2/c_p, \quad (55.4)</math>
+</div>
+<div data-bbox="121 893 156 903" data-label="Page-Footer">FM-B*</div>

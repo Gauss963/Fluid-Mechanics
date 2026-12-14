@@ -1,0 +1,72 @@
+<div data-bbox="125 68 151 83" data-label="Page-Header">40</div>
+<div data-bbox="445 67 552 83" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="838 67 877 84" data-label="Page-Header">§14</div>
+<div data-bbox="124 92 870 109" data-label="Text">
+<p>where <math>\mathbf{v}</math> is a unit vector in the vertically upward direction, and differentiating, we find</p>
+</div>
+<div data-bbox="353 116 877 134" data-label="Equation-Block">
+<math display="block">\mathbf{U} = -(\omega_0^2/\omega k) (\mathbf{n} \cdot \mathbf{v}) [\mathbf{v} - (\mathbf{n} \cdot \mathbf{v})\mathbf{n}] \quad (13.9)</math>
+</div>
+<div data-bbox="124 141 688 158" data-label="Text">
+<p>(where <math>\mathbf{n} = \mathbf{k}/k</math>). This is perpendicular to <math>\mathbf{k}</math>, and its magnitude is</p>
+</div>
+<div data-bbox="423 165 575 182" data-label="Equation-Block">
+<math display="block">U = (\omega_0/k) \cos \theta.</math>
+</div>
+<div data-bbox="124 190 342 207" data-label="Text">
+<p>Its vertical component is</p>
+</div>
+<div data-bbox="382 214 617 231" data-label="Equation-Block">
+<math display="block">\mathbf{U} \cdot \mathbf{v} = -(\omega_0/k) \cos \theta \sin \theta.</math>
+</div>
+<div data-bbox="124 263 394 280" data-label="Section-Header">
+<h4>§14. Waves in a rotating fluid</h4>
+</div>
+<div data-bbox="124 287 877 320" data-label="Text">
+<p>Another kind of internal wave can be propagated in an incompressible fluid uniformly rotating as a whole. These waves are due to the Coriolis forces which occur in rotation.</p>
+</div>
+<div data-bbox="124 319 877 420" data-label="Text">
+<p>We shall consider the fluid in coordinates rotating with it. With this treatment, the mechanical equations of motion must include additional (centrifugal and Coriolis) terms. Correspondingly, forces (per unit mass of fluid) must be added on the right of Euler's equation. The centrifugal force can be written as <math>\mathbf{grad} \frac{1}{2}(\Omega \times \mathbf{r})^2</math>, where <math>\Omega</math> is the angular velocity vector of the fluid rotation. This term can be combined with the force <math>-(1/\rho) \mathbf{grad} p</math> by using an effective pressure</p>
+</div>
+<div data-bbox="415 425 877 444" data-label="Equation-Block">
+<math display="block">P = p - \frac{1}{2}\rho(\Omega \times \mathbf{r})^2. \quad (14.1)</math>
+</div>
+<div data-bbox="124 451 877 501" data-label="Text">
+<p>The Coriolis force is <math>2\mathbf{v} \times \Omega</math>, and occurs only when the fluid has a motion relative to the rotating coordinates, <math>\mathbf{v}</math> being the velocity in those coordinates. We can transfer this term to the left-hand side of Euler's equation, writing the equation as</p>
+</div>
+<div data-bbox="310 508 877 525" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{grad})\mathbf{v} + 2\Omega \times \mathbf{v} = -(1/\rho)\mathbf{grad} P. \quad (14.2)</math>
+</div>
+<div data-bbox="124 533 877 550" data-label="Text">
+<p>The equation of continuity is unchanged; for an incompressible fluid, it is simply <math>\operatorname{div} \mathbf{v} = 0</math>.</p>
+</div>
+<div data-bbox="124 550 877 583" data-label="Text">
+<p>We shall again assume the wave amplitude to be small, and neglect the term quadratic in the velocity in (14.2), which becomes</p>
+</div>
+<div data-bbox="359 590 877 607" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + 2\Omega \times \mathbf{v} = -(1/\rho)\mathbf{grad} p', \quad (14.3)</math>
+</div>
+<div data-bbox="124 615 877 665" data-label="Text">
+<p>where <math>p'</math> is the variable part of the pressure in the wave, and <math>\rho</math> is a constant. The pressure can be eliminated by taking the curl of both sides. The right-hand side gives zero, and on the left-hand side, since the fluid is incompressible,</p>
+</div>
+<div data-bbox="355 672 644 713" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{curl}(\Omega \times \mathbf{v}) &amp;= \Omega \operatorname{div} \mathbf{v} - (\Omega \cdot \mathbf{grad})\mathbf{v} \\ &amp;= -(\Omega \cdot \mathbf{grad})\mathbf{v}. \end{aligned}</math>
+</div>
+<div data-bbox="124 721 767 738" data-label="Text">
+<p>Taking the direction of <math>\Omega</math> as the <math>z</math>-axis, we write the resulting equation as</p>
+</div>
+<div data-bbox="420 746 877 779" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \mathbf{curl} \mathbf{v} = 2\Omega \frac{\partial \mathbf{v}}{\partial z}. \quad (14.4)</math>
+</div>
+<div data-bbox="145 789 473 806" data-label="Text">
+<p>We seek the solution as a plane wave</p>
+</div>
+<div data-bbox="429 811 877 829" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \mathbf{A} e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}, \quad (14.5)</math>
+</div>
+<div data-bbox="124 837 634 854" data-label="Text">
+<p>which, since <math>\operatorname{div} \mathbf{v} = 0</math>, satisfies the transversality condition</p>
+</div>
+<div data-bbox="457 860 877 877" data-label="Equation-Block">
+<math display="block">\mathbf{k} \cdot \mathbf{A} = 0. \quad (14.6)</math>
+</div>

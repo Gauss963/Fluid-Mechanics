@@ -1,0 +1,52 @@
+<div data-bbox="125 67 160 82" data-label="Page-Header">246</div>
+<div data-bbox="415 67 585 83" data-label="Page-Header">Surface Phenomena</div>
+<div data-bbox="840 67 876 82" data-label="Page-Header">§62</div>
+<div data-bbox="125 92 688 108" data-label="Text">
+<p>Let us find the variation <math>\delta f</math> in the area when <math>\zeta</math> changes. We have</p>
+</div>
+<div data-bbox="237 115 759 171" data-label="Equation-Block">
+<math display="block">\delta f = \int_0^{2\pi} \int_0^\pi \left\{ 2(R + \zeta) \delta\zeta + \frac{\partial\zeta}{\partial\theta} \frac{\partial\delta\zeta}{\partial\theta} + \frac{1}{\sin^2\theta} \frac{\partial\zeta}{\partial\phi} \frac{\partial\delta\zeta}{\partial\phi} \right\} \sin\theta \, d\theta \, d\phi.</math>
+</div>
+<div data-bbox="125 180 876 212" data-label="Text">
+<p>Integrating the second term by parts with respect to <math>\theta</math>, and the third by parts with respect to <math>\phi</math>, we obtain</p>
+</div>
+<div data-bbox="203 220 794 274" data-label="Equation-Block">
+<math display="block">\delta f = \int_0^{2\pi} \int_0^\pi \left\{ 2(R + \zeta) - \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\zeta}{\partial\theta} \right) - \frac{1}{\sin^2\theta} \frac{\partial^2\zeta}{\partial\phi^2} \right\} \delta\zeta \sin\theta \, d\theta \, d\phi.</math>
+</div>
+<div data-bbox="123 282 876 332" data-label="Text">
+<p>If we divide the expression in braces by <math>R(R + 2\zeta)</math>, the resulting coefficient of <math>\delta\zeta df \cong \delta\zeta R(R + 2\zeta) \sin\theta \, d\theta \, d\phi</math> in the integrand is, by formula (61.2), just the required sum of the curvatures, correct to terms of the first order in <math>\zeta</math>. Thus we find</p>
+</div>
+<div data-bbox="245 346 875 384" data-label="Equation-Block">
+<math display="block">\frac{1}{R_1} + \frac{1}{R_2} = \frac{2}{R} - \frac{2\zeta}{R^2} - \frac{1}{R^2} \left\{ \frac{1}{\sin^2\theta} \frac{\partial^2\zeta}{\partial\phi^2} + \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\zeta}{\partial\theta} \right) \right\}. \quad (62.5)</math>
+</div>
+<div data-bbox="125 397 770 414" data-label="Text">
+<p>The first term corresponds to a spherical surface, for which <math>R_1 = R_2 = R</math>.</p>
+</div>
+<div data-bbox="125 413 874 446" data-label="Text">
+<p>The velocity potential <math>\psi</math> satisfies Laplace's equation <math>\Delta\psi = 0</math>, with a boundary condition at <math>r = R</math> like that for a plane surface:</p>
+</div>
+<div data-bbox="210 459 785 496" data-label="Equation-Block">
+<math display="block">\rho \frac{\partial\psi}{\partial t} + \alpha \left\{ \frac{2}{R} - \frac{2\zeta}{R^2} - \frac{1}{R^2} \left[ \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\zeta}{\partial\theta} \right) + \frac{1}{\sin^2\theta} \frac{\partial^2\zeta}{\partial\phi^2} \right] \right\} + p_0 = 0.</math>
+</div>
+<div data-bbox="123 508 874 542" data-label="Text">
+<p>The constant <math>p_0 + 2\alpha/R</math> can again be omitted; differentiating with respect to time and putting <math>\partial\zeta/\partial t = v_r = \partial\psi/\partial r</math>, we have finally the boundary condition on <math>\psi</math>:</p>
+</div>
+<div data-bbox="232 554 875 614" data-label="Equation-Block">
+<math display="block">\rho \frac{\partial^2\psi}{\partial t^2} - \frac{\alpha}{R^2} \left\{ 2 \frac{\partial\psi}{\partial r} + \frac{\partial}{\partial r} \left[ \frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial\psi}{\partial\theta} \right) + \frac{1}{\sin^2\theta} \frac{\partial^2\psi}{\partial\phi^2} \right] \right\} = 0</math>
+<p style="text-align: right;">for <math>r = R</math>. (62.6)</p>
+</div>
+<div data-bbox="123 622 876 754" data-label="Text">
+<p>We shall seek a solution in the form of a stationary wave: <math>\psi = e^{-i\omega t} f(r, \theta, \phi)</math>, where the function <math>f</math> satisfies Laplace's equation, <math>\Delta f = 0</math>. As is well known, any solution of Laplace's equation can be represented as a linear combination of what are called <i>volume spherical harmonic functions</i> <math>r^l Y_{lm}(\theta, \phi)</math>, where <math>Y_{lm}(\theta, \phi)</math> are Laplace's spherical harmonics: <math>Y_{lm}(\theta, \phi) = P_l^m(\cos\theta) e^{im\phi}</math>. Here <math>P_l^m(\cos\theta) = \sin^m \theta \, d^m P_l(\cos\theta)/d(\cos\theta)^m</math> is what is called an <i>associated Legendre function</i>, <math>P_l(\cos\theta)</math> being the Legendre polynomial of order <math>l</math>. As is well known, <math>l</math> takes all integral values from zero upwards, while <math>m</math> takes the values <math>0, \pm 1, \pm 2, \dots, \pm l</math>.</p>
+</div>
+<div data-bbox="145 753 752 770" data-label="Text">
+<p>Accordingly, we seek a particular solution of the problem in the form</p>
+</div>
+<div data-bbox="376 775 875 793" data-label="Equation-Block">
+<math display="block">\psi = A e^{-i\omega t} r^l P_l^m(\cos\theta) e^{im\phi}. \quad (62.7)</math>
+</div>
+<div data-bbox="125 801 876 835" data-label="Text">
+<p>The frequency <math>\omega</math> must be such as to satisfy the boundary condition (62.6). Substituting the expression (62.7) and using the fact that the spherical harmonics <math>Y_{lm}</math> satisfy</p>
+</div>
+<div data-bbox="279 841 716 877" data-label="Equation-Block">
+<math display="block">\frac{1}{\sin\theta} \frac{\partial}{\partial\theta} \left( \sin\theta \frac{\partial Y_{lm}}{\partial\theta} \right) + \frac{1}{\sin^2\theta} \frac{\partial^2 Y_{lm}}{\partial\phi^2} + l(l+1) Y_{lm} = 0,</math>
+</div>

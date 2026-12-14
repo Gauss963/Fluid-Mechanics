@@ -1,0 +1,51 @@
+<div data-bbox="125 67 150 83" data-label="Page-Header">48</div>
+<div data-bbox="436 67 561 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="838 67 876 84" data-label="Page-Header">§15</div>
+<div data-bbox="125 92 876 142" data-label="Text">
+<p>If we have a surface of separation between two immiscible fluids, the conditions at the surface are that the velocities of the fluids must be equal and the forces which they exert on each other must be equal and opposite. The latter condition is written</p>
+</div>
+<div data-bbox="395 150 601 167" data-label="Equation-Block">
+<math display="block">n_{1,k}\sigma_{1,ik} + n_{2,k}\sigma_{2,ik} = 0,</math>
+</div>
+<div data-bbox="125 180 876 215" data-label="Text">
+<p>where the suffixes 1 and 2 refer to the two fluids. The normal vectors <math>\mathbf{n}_1</math> and <math>\mathbf{n}_2</math> are in opposite directions, i.e. <math>\mathbf{n}_1 = -\mathbf{n}_2 \equiv \mathbf{n}</math>, so that we can write</p>
+</div>
+<div data-bbox="426 222 876 238" data-label="Equation-Block">
+<math display="block">n_i \sigma_{1,ik} = n_i \sigma_{2,ik}. \quad (15.15)</math>
+</div>
+<div data-bbox="125 246 494 262" data-label="Text">
+<p>At a free surface of the fluid the condition</p>
+</div>
+<div data-bbox="399 270 876 287" data-label="Equation-Block">
+<math display="block">\sigma_{ik} \mathbf{n}_k \equiv \sigma'_{ik} \mathbf{n}_k - p \mathbf{n}_i = 0 \quad (15.16)</math>
+</div>
+<div data-bbox="125 296 220 311" data-label="Text">
+<p>must hold.</p>
+</div>
+<div data-bbox="125 332 557 347" data-label="Section-Header">
+<h4>EQUATIONS OF MOTION IN CURVILINEAR COORDINATES</h4>
+</div>
+<div data-bbox="125 347 879 397" data-label="Text">
+<p>We give below, for reference, the equations of motion for a viscous incompressible fluid in frequently used curvilinear coordinates. In cylindrical polar coordinates <math>r</math>, <math>\phi</math>, <math>z</math> the components of the stress tensor are</p>
+</div>
+<div data-bbox="226 403 879 527" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sigma_{rr} &amp;= -p + 2\eta \frac{\partial v_r}{\partial r}, &amp; \sigma_{r\phi} &amp;= \eta \left( \frac{1}{r} \frac{\partial v_r}{\partial \phi} + \frac{\partial v_\phi}{\partial r} - \frac{v_\phi}{r} \right), \\ \sigma_{\phi\phi} &amp;= -p + 2\eta \left( \frac{1}{r} \frac{\partial v_\phi}{\partial \phi} + \frac{v_r}{r} \right), &amp; \sigma_{\phi z} &amp;= \eta \left( \frac{\partial v_\phi}{\partial z} + \frac{1}{r} \frac{\partial v_z}{\partial \phi} \right), \\ \sigma_{zz} &amp;= -p + 2\eta \frac{\partial v_z}{\partial z}, &amp; \sigma_{zr} &amp;= \eta \left( \frac{\partial v_z}{\partial r} + \frac{\partial v_r}{\partial z} \right). \end{aligned} \quad (15.17)</math>
+</div>
+<div data-bbox="125 544 626 561" data-label="Text">
+<p>The three components of the Navier-Stokes equation are</p>
+</div>
+<div data-bbox="246 575 879 698" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial v_r}{\partial t} + (\mathbf{v} \cdot \mathbf{grad}) v_r - \frac{v_\phi^2}{r} &amp;= -\frac{1}{\rho} \frac{\partial p}{\partial r} + v \left( \Delta v_r - \frac{2}{r^2} \frac{\partial v_\phi}{\partial \phi} - \frac{v_r}{r^2} \right), \\ \frac{\partial v_\phi}{\partial t} + (\mathbf{v} \cdot \mathbf{grad}) v_\phi + \frac{v_r v_\phi}{r} &amp;= -\frac{1}{\rho r} \frac{\partial p}{\partial \phi} + v \left( \Delta v_\phi + \frac{2}{r^2} \frac{\partial v_r}{\partial \phi} - \frac{v_\phi}{r^2} \right), \\ \frac{\partial v_z}{\partial t} + (\mathbf{v} \cdot \mathbf{grad}) v_z &amp;= -\frac{1}{\rho} \frac{\partial p}{\partial z} + v \Delta v_z, \end{aligned} \quad (15.18)</math>
+</div>
+<div data-bbox="125 707 184 723" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="356 730 644 810" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\mathbf{v} \cdot \mathbf{grad}) f &amp;= v_r \frac{\partial f}{\partial r} + \frac{v_\phi}{r} \frac{\partial f}{\partial \phi} + v_z \frac{\partial f}{\partial z}, \\ \Delta f &amp;= \frac{1}{r} \frac{\partial}{\partial r} \left( r \frac{\partial f}{\partial r} \right) + \frac{1}{r^2} \frac{\partial^2 f}{\partial \phi^2} + \frac{\partial^2 f}{\partial z^2}. \end{aligned}</math>
+</div>
+<div data-bbox="125 816 384 834" data-label="Text">
+<p>The equation of continuity is</p>
+</div>
+<div data-bbox="385 841 879 875" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{\partial (r v_r)}{\partial r} + \frac{1}{r} \frac{\partial v_\phi}{\partial \phi} + \frac{\partial v_z}{\partial z} = 0. \quad (15.19)</math>
+</div>

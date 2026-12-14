@@ -1,0 +1,60 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§32</div>
+<div data-bbox="310 67 683 84" data-label="Page-Header">Transition to turbulence by period doubling</div>
+<div data-bbox="835 67 876 83" data-label="Page-Header">125</div>
+<div data-bbox="119 92 876 125" data-label="Text">
+<p>use the function <math>\sigma_m(t)</math>, a scale factor which determines the change in the intervals (32.14) from one cycle to the next†:</p>
+</div>
+<div data-bbox="402 133 876 150" data-label="Equation-Block">
+<math display="block">\xi_{m+1}(t)/\xi_m(t) = \sigma_m(t). \quad (32.15)</math>
+</div>
+<div data-bbox="121 158 207 174" data-label="Text">
+<p>Evidently</p>
+</div>
+<div data-bbox="383 183 876 199" data-label="Equation-Block">
+<math display="block">\xi_{m+1}(t + T_m) = -\xi_{m+1}(t), \quad (32.16)</math>
+</div>
+<div data-bbox="121 207 241 222" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="403 231 876 248" data-label="Equation-Block">
+<math display="block">\sigma_m(t + T_m) = -\sigma_m(t). \quad (32.17)</math>
+</div>
+<div data-bbox="119 256 876 289" data-label="Text">
+<p>The function <math>\sigma_m(t)</math> has complicated properties, but it can be shown that its limiting form for large <math>m</math> is very closely approximated by the simple expressions</p>
+</div>
+<div data-bbox="372 292 876 338" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \sigma_m(t) &amp;= 1/\alpha \text{ for } 0 &lt; t &lt; \frac{1}{2}T_m, \\ &amp;= 1/\alpha^2 \text{ for } \frac{1}{2}T_m &lt; t &lt; T_m, \end{aligned} \right\} \quad (32.18)</math>
+</div>
+<div data-bbox="121 345 491 362" data-label="Text">
+<p>with the appropriate choice of zero for <math>t</math>.‡</p>
+</div>
+<div data-bbox="119 362 876 493" data-label="Text">
+<p>These formulae yield some conclusions as to the change in the flow frequency spectrum when period doubling occurs. In fluid dynamics terms, <math>x_m(t)</math> is to be regarded as a characteristic of the fluid velocity. For a flow with period <math>T</math>, the spectrum of the function <math>x_m(t)</math> of the continuous time <math>t</math> contains frequencies <math>k\omega_m</math> (<math>k = 1, 2, 3, \dots</math>), i.e. the fundamental frequency <math>\omega_m = 2\pi/T_m</math> and its harmonics. After the period doubling, the flow is described by the function <math>x_{m+1}(t)</math> with period <math>T_{m+1} = 2T_m</math>. Its spectrum contains not only the same frequencies <math>k\omega_m</math> but also the subharmonics of <math>\omega_m</math>, the frequencies <math>\frac{1}{2}l\omega_m</math>, <math>l = 1, 3, 5, \dots</math>.</p>
+</div>
+<div data-bbox="141 493 251 508" data-label="Text">
+<p>Let us write</p>
+</div>
+<div data-bbox="358 517 634 535" data-label="Equation-Block">
+<math display="block">x_{m+1}(t) = \frac{1}{2}\{\xi_{m+1}(t) + \eta_{m+1}(t)\},</math>
+</div>
+<div data-bbox="121 541 468 559" data-label="Text">
+<p>where <math>\xi_{m+1}</math> is the difference (32.14) and</p>
+</div>
+<div data-bbox="351 567 641 584" data-label="Equation-Block">
+<math display="block">\eta_{m+1}(t) = x_{m+1}(t) + x_{m+1}(t + T_m).</math>
+</div>
+<div data-bbox="119 590 876 623" data-label="Text">
+<p>The spectrum of <math>\eta_{m+1}(t)</math> contains only the frequencies <math>k\omega_m</math>; the Fourier components for the subharmonics,</p>
+</div>
+<div data-bbox="186 629 790 686" data-label="Equation-Block">
+<math display="block">\frac{1}{T_{m+1}} \int_0^{T_m} \eta_{m+1}(t) e^{i\pi l t/T_m} dt = \frac{1}{2T_m} \int_0^{T_m} \{ \eta_{m+1}(t) - \eta_{m+1}(t + T_m) \} e^{i\pi l t/T_m} dt</math>
+</div>
+<div data-bbox="119 693 876 744" data-label="Text">
+<p>are zero, since <math>\eta_{m+1}(t + T_m) = \eta_{m+1}(t)</math>. On the other hand, in the first approximation the quantities <math>\eta_m(t)</math> are unchanged in the bifurcation: <math>\eta_{m+1}(t) \cong \eta_m(t)</math>; this means that the strength of the oscillations with frequencies <math>k\omega_m</math> also remains unchanged.</p>
+</div>
+<div data-bbox="121 801 876 852" data-label="Footnote">
+<p>† Since the two cycles exist in different ranges of values of <math>\lambda</math>, <math>(\Lambda_{m-1}, \Lambda_m)</math> and <math>(\Lambda_m, \Lambda_{m+1})</math>, and the quantities (32.14) vary considerably in these ranges, their significance in the definition (32.15) needs to be made more precise. We shall take them for the values of <math>\lambda</math> where the cycles are superstable (see the footnote following (32.5)); one such value occurs in the range where each cycle exists.</p>
+</div>
+<div data-bbox="121 851 876 877" data-label="Footnote">
+<p>‡ We shall not give here the study of the properties of <math>\sigma_m(t)</math>, which is simple in principle but laborious; see M. J. Feigenbaum, <i>Los Alamos Science</i> 1, 4, 1980.</p>
+</div>

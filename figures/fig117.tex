@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics,scale=1.23]
+\draw[axisline] (0,0)--(4.73,0)node[right]{$v_x$};
+\draw[axisline] (0,0)--(0,4.73)node[left]{$v_y$};
+\draw[Guide](4.3,0)arc(0:90:4.3);
+\begin{scope}
+\clip (0,0)rectangle(4.3,4.3);
+\foreach \r in {0,-30,-60,-90,30,60,90}{
+\foreach \sign/\colorname in {-1/FieldTeal,1/BodyBlue}{\begin{scope}[rotate={\r},xscale=\sign]
+\draw[\colorname,thick] plot[domain=0:90,samples=75] ({1.43333*(3*sin(\x)*cos(3*\x)-cos(\x)*sin(3*\x))},{1.43333*(3*sin(\x)*sin(3*\x)+cos(\x)*cos(3*\x))});
+\end{scope}}}
+\end{scope}
+\end{tikzpicture}

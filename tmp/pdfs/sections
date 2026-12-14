@@ -1,0 +1,143 @@
+10 §1. The equation of continuity
+14 §3. Hydrostatics
+16 §4. The condition that convection be absent
+17 §5. Bernoulli's equation
+18 §6. The energy flux
+20 §7. The momentum flux
+21 §8. The conservation of circulation
+23 §9. Potential flow
+26 §10. Incompressible fluids
+35 §11. The drag force in potential flow past a body
+40 §12. Gravity waves
+46 §13. Internal waves in an incompressible fluid
+49 §14. Waves in a rotating fluid
+53 §15. The equations of motion of a viscous fluid
+59 §16. Energy dissipation in an incompressible fluid
+60 §17. Flow in a pipe
+64 §18. Flow between rotating cylinders
+65 §19. The law of similarity
+67 §20. Flow with small Reynolds numbers
+76 §21. The laminar wake
+82 §22. The viscosity of suspensions
+84 §23. Exact solutions of the equations of motion for a viscous fluid
+92 §24. Oscillatory motion in a viscous fluid
+101 §25. Damping of gravity waves
+101 §12. Since we have potential flow,
+104 §26. Stability of steady flow
+108 §27. Stability of rotary flow
+112 §28. Stability of flow in a pipe
+115 §29. Instability of tangential discontinuities
+117 §30. Quasi-periodic flow and frequency locking! t
+122 §31. Strange attractors
+127 §32. Transition to turbulence by period doubling
+138 §33. Fully developed turbulence
+144 §34. The velocity correlation functions
+155 §35. The turbulent region and the phenomenon of separation
+156 §36. The turbulent jet
+161 §37. The turbulent wake
+162 §38. Zhukovskii's theorem
+166 §39. The laminar boundary layer
+172 §40. Flow near the line of separation
+176 §41. Stability of flow in the laminar boundary layer
+181 §42. The logarithmic velocity profile
+185 §43. Turbulent flow in pipes
+187 §44. The turbulent boundary layer
+189 §45. The drag crisis
+192 §46. Flow past streamlined bodies
+194 §47. Induced drag
+198 §48. The lift of a thin wing
+201 §49. The general equation of heat transfer
+205 §50. Thermal conduction in an incompressible fluid
+209 §51. Thermal conduction in an infinite medium
+212 §52. Thermal conduction in a finite medium
+217 §53. The similarity law for heat transfer
+219 §54. Heat transfer in a boundary layer
+223 §55. Heating of a body in a moving fluid
+226 §56. Free convection
+230 §57. Convective instability of a fluid at rest
+230 §26. The treatment will be repeated here for the case now in question.
+236 §58. The equations of fluid dynamics for a mixture of fluids
+239 §59. Coefficients of mass transfer and thermal diffusion
+244 §60. Diffusion of particles suspended in a fluid
+247 §61. Laplace's formula
+253 §62. Capillary waves
+257 §63. The effect of adsorbed films on the motion of a liquid
+260 §64. Sound waves
+264 §65. The energy and momentum of sound waves
+268 §66. Reflection and refraction of sound waves
+272 §68. Propagation of sound in a moving medium
+275 §69. Characteristic vibrations
+278 §70. Spherical waves
+280 §71. Cylindrical waves
+282 §72. The general solution of the wave equation
+285 §73. The lateral wave
+290 §74. The emission of sound
+298 §75. Sound excitation by turbulence
+301 §76. The reciprocity principle
+303 §77. Propagation of sound in a tube
+306 §78. Scattering of sound
+309 §79. Absorption of sound
+314 §80. Acoustic streaming
+317 §81. Second viscosity
+322 §82. Propagation of disturbances in a moving gas
+325 §83. Steady flow of a gas
+329 §84. Surfaces of discontinuity
+333 §85. The shock adiabatic
+336 §86. Weak shock waves
+338 §87. The direction of variation of quantities in a shock wave
+340 §88. Evolutionary shock waves
+342 §89. Shock waves in a polytropic gas
+345 §90. Corrugation instability of shock waves
+352 §91. Shock wave propagation in a pipe
+354 §92. Oblique shock waves
+359 §93. The thickness of shock waves
+364 §94. Shock waves in a relaxing medium
+365 §95. The isothermal discontinuity
+367 §96. Weak discontinuities
+370 §97. Flow of gas through a nozzle
+373 §98. Flow of a viscous gas in a pipe
+375 §99. One-dimensional similarity flow
+382 §100. Discontinuities in the initial conditions
+387 §101. One-dimensional travelling waves
+394 §102. Formation of discontinuities in a sound wave
+394 § 101. It must be remarked, however, that this happens only for a sufficiently strong sound
+400 §103. Characteristics
+403 §104. Riemann invariants
+406 §105. Arbitrary one-dimensional gas flow
+412 §106. A strong explosion
+415 §107. An imploding spherical shock wave
+420 §108. Shallow-water theory
+423 §109. Rarefaction waves
+428 §110. Classification of intersections of surfaces of discontinuity
+434 §111. The intersection of shock waves with a solid surface
+436 §112. Supersonic flow round an angle
+441 §113. Flow past, a conical obstacle
+444 §114. Potential flow of a gas
+447 §115. Steady simple waves
+451 §116. Chaplygin's equation: the general problem of steady two-dimensional gas flow
+454 §117. Characteristics in steady two-dimensional flow
+456 §118. The Euler-Tricomi equation. Transonic flow
+461 §119. Solutions of the Ëuler-Tricomi equation near non-singular points of the
+465 §120. Flow at the velocity of sound
+470 §121. The reflection of a weak discontinuity from the sonic line
+476 §122. The formation of shock waves in supersonic flow past bodies
+479 §123. Supersonic flow past a pointed body
+483 §124. Subsonic flow past a thin wing
+485 §125. Supersonic flow past a wing
+488 §126. The law of transonic similarity
+490 §127. The law of hypersonic similarity
+493 §128. Slow combustion
+498 §129. Detonation
+503 §130. The propagation of a detonation wave
+509 §131. The relation between the different modes of combustion
+512 §132. Condensation discontinuities
+514 §133. The energy-momentum tensor
+515 §134. The equations of relativistic fluid dynamics
+519 §135. Shock waves in relativistic fluid dynamics
+521 §87.tt
+521 §136. Relativistic equations for flow with viscosity and thermal conduction
+524 §137. Principal properties of superfluids
+526 §138. The thermo-mechanical effect
+527 §139. The equations of superfluid dynamics
+532 §140. Dissipative processes in superfluids
+535 §141. The propagation of sound in superfluids

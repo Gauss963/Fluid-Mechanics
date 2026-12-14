@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-3.6,0)--(5.83,0)node[below]{$x$};
+\draw[guide](0,-4.4)--(0,4.55);
+\foreach \s in {-1,1}{
+\begin{scope}[yscale=\s]
+\fill[pattern=north west lines,pattern color=Guide] (0,0)--(4.97,3.06)--(4.97,2.82)--(.39,0)--cycle;
+\draw[track](0,0)--(4.97,3.06) (0,0)--(1.55,4.23);
+\foreach \y/\u/\v in {1.52/.557/3.22,3.04/1.114/3.94}{
+\draw[FieldTeal,motion](-3.03,\y)--(\u,\y);
+\draw[FieldTeal,motion=.74](\u,\y)..controls(1.62,\y)and(3.55,\v-.48)..(4.51,\v);}
+\end{scope}}
+\draw[AngleInk](1.12,0)arc(0:31.62:1.12)node[midway,right]{$\chi$};
+\end{tikzpicture}

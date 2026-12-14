@@ -1,0 +1,63 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§57</div>
+<div data-bbox="329 67 661 84" data-label="Page-Header">Convective instability of a fluid at rest</div>
+<div data-bbox="832 67 873 83" data-label="Page-Header">221</div>
+<div data-bbox="121 93 510 110" data-label="Section-Header">
+<h3>§57. Convective instability of a fluid at rest</h3>
+</div>
+<div data-bbox="121 117 873 216" data-label="Text">
+<p>If the Rayleigh number is gradually increased in a given configuration of a fluid and solid walls, a point is reached when the fluid at rest becomes unstable with respect to infinitesimal perturbations.<sup>†</sup> This gives rise to convection; the transition from pure thermal conduction in the fluid at rest to the convective regime takes place continuously. The dependence of the Nusselt number on <math>\mathcal{R}</math> therefore has only a kink at the transition, not a discontinuity.</p>
+</div>
+<div data-bbox="121 216 873 250" data-label="Text">
+<p>The theoretical determination of the critical value <math>\mathcal{R}_{cr}</math> is to be carried out as described in §26. The treatment will be repeated here for the case now in question.</p>
+</div>
+<div data-bbox="142 250 225 264" data-label="Text">
+<p>We write</p>
+</div>
+<div data-bbox="367 265 873 282" data-label="Equation-Block">
+<math display="block">T' = T'_0 + \tau, \quad p' = p'_0 + \rho w, \quad (57.1)</math>
+</div>
+<div data-bbox="121 289 873 322" data-label="Text">
+<p>where <math>T'_0</math> and <math>p'_0</math> refer to the fluid at rest; <math>\tau</math> and <math>w</math> are perturbations. <math>T'_0</math> and <math>p'_0</math> satisfy the equations</p>
+</div>
+<div data-bbox="305 325 686 343" data-label="Equation-Block">
+<math display="block">\Delta T'_0 = d^2 T'_0 / dz^2 = 0, \quad dp'_0 / dz = \rho \beta g T'_0.</math>
+</div>
+<div data-bbox="121 351 873 384" data-label="Text">
+<p>The first of these gives <math>T'_0 = -Az</math>, where <math>A</math> is a constant; in the case considered here, where the fluid is heated from below, <math>A &gt; 0</math>.</p>
+</div>
+<div data-bbox="121 384 873 434" data-label="Text">
+<p>In equations (56.4) and (56.5), the small quantities are <math>\mathbf{v}</math> (the unperturbed velocity is zero), <math>\tau</math> and <math>w</math>. Omitting quadratic terms and considering perturbations which vary with time as <math>e^{-i\omega t}</math>, we get the equations</p>
+</div>
+<div data-bbox="362 441 638 458" data-label="Equation-Block">
+<math display="block">-i\omega \mathbf{v} = -\mathbf{grad} w + \mathbf{v} \Delta \mathbf{v} - \beta \tau \mathbf{g},</math>
+</div>
+<div data-bbox="360 466 634 483" data-label="Equation-Block">
+<math display="block">-i\omega \tau - Av_z = \chi \Delta \tau, \quad \text{div } \mathbf{v} = 0.</math>
+</div>
+<div data-bbox="121 490 873 557" data-label="Text">
+<p>It is useful to write these in dimensionless form, measuring lengths in terms of <math>h</math>, frequencies of <math>v/h^2</math>, velocities of <math>v/h</math>, pressures of <math>\rho v^2/h^2</math>, and temperatures of <math>Ahv/\chi</math>. In the rest of this section and in the Problems, all symbols denote the appropriate dimensionless quantities. The equations become</p>
+</div>
+<div data-bbox="359 563 873 581" data-label="Equation-Block">
+<math display="block">-i\omega \mathbf{v} = -\mathbf{grad} w + \Delta \mathbf{v} + \mathcal{R} \tau \mathbf{n}, \quad (57.2)</math>
+</div>
+<div data-bbox="346 588 873 605" data-label="Equation-Block">
+<math display="block">-i\omega \tau \mathbf{P} = \Delta \tau + v_z, \quad (57.3)</math>
+</div>
+<div data-bbox="365 612 873 629" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{v} = 0, \quad (57.4)</math>
+</div>
+<div data-bbox="121 638 873 687" data-label="Text">
+<p><math>\mathbf{n}</math> being a unit vector in the <math>z</math>-direction, vertically upwards. The dimensionless parameters <math>\mathcal{R}</math> and <math>\mathbf{P}</math> now appear explicitly. If the solid surfaces bounding the fluid are kept at constant temperatures, the following conditions must be satisfied there:</p>
+</div>
+<div data-bbox="433 694 873 711" data-label="Equation-Block">
+<math display="block">\mathbf{v} = 0, \quad \tau = 0. \quad (57.5)</math>
+</div>
+<div data-bbox="121 720 873 786" data-label="Text">
+<p>Equations (57.2)–(57.4) with the boundary conditions (57.5) determine the spectrum of eigenfrequencies <math>\omega</math>. When <math>\mathcal{R} &lt; \mathcal{R}_{cr}</math>, their imaginary parts <math>\gamma \equiv \text{im } \omega &lt; 0</math>, and the perturbations are damped. The value of <math>\mathcal{R}_{cr}</math> is given by the point at which, with increasing <math>\mathcal{R}</math>, an eigenfrequency with <math>\gamma &gt; 0</math> first appears; at <math>\mathcal{R} = \mathcal{R}_{cr}</math>, <math>\gamma</math> passes through zero.</p>
+</div>
+<div data-bbox="138 814 669 830" data-label="Footnote">
+<p><sup>†</sup> This is not to be confused with the convected instability discussed in §28.</p>
+</div>
+<div data-bbox="121 827 873 879" data-label="Footnote">
+<p><sup>‡</sup> We are considering the simplest boundary conditions, appropriate to perfectly conducting walls. When the conductivity of the walls is finite, the equation of heat transfer in the wall has to be included. Cases where the fluid has a free surface will also not be discussed. Here it would, strictly speaking, be necessary to take into account the deformation of the surface by the perturbation and the resulting surface tension forces.</p>
+</div>

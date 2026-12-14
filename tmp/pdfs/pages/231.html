@@ -1,0 +1,51 @@
+<div data-bbox="125 69 161 85" data-label="Page-Header">
+<p>222</p>
+</div>
+<div data-bbox="369 69 627 85" data-label="Page-Header">
+<p>Thermal Conduction in Fluids</p>
+</div>
+<div data-bbox="838 69 879 85" data-label="Page-Header">
+<p>§57</p>
+</div>
+<div data-bbox="125 94 879 176" data-label="Text">
+<p>The problem of convective instability of a fluid at rest has the particular feature that all the eigenvalues <math>i\omega</math> are real, so that the perturbations decay or are amplified monotonically, without oscillations. Accordingly, the stable flow resulting from the instability of the fluid at rest is steady. We shall show this for a fluid occupying a closed cavity with the boundary conditions (57.5) at its walls.†</p>
+</div>
+<div data-bbox="125 176 879 241" data-label="Text">
+<p>We multiply equations (57.2) and (57.3) by <math>\mathbf{v}^*</math> and <math>\tau^*</math> respectively, and integrate them over the volume of the cavity. On integrating by parts‡ for the terms <math>\mathbf{v}^* \cdot \Delta \mathbf{v}</math> and <math>\tau^* \Delta \tau</math>, and noting that the integrals over the cavity surface are zero on account of the boundary conditions, we find</p>
+</div>
+<div data-bbox="298 252 876 334" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} -i\omega \int |\mathbf{v}|^2 \, dV &amp;= \int (-|\mathbf{curl} \mathbf{v}|^2 + \mathcal{R} \tau v^*_z) \, dV, \\ -i\omega P \int |\tau|^2 \, dV &amp;= \int (-|\mathbf{grad} \tau|^2 + \tau^* v_z) \, dV. \end{aligned} \right\} \quad (57.6)</math>
+</div>
+<div data-bbox="125 347 663 365" data-label="Text">
+<p>Subtracting from these the complex conjugate equations gives</p>
+</div>
+<div data-bbox="300 371 697 452" data-label="Equation-Block">
+<math display="block">\begin{aligned} -i(\omega + \omega^*) \int |\mathbf{v}|^2 \, dV &amp;= \mathcal{R} \int (\tau v^*_z - \tau^* v_z) \, dV, \\ -i(\omega + \omega^*) P \int |\tau|^2 \, dV &amp;= -\int (\tau v^*_z - \tau^* v_z) \, dV. \end{aligned}</math>
+</div>
+<div data-bbox="125 457 694 475" data-label="Text">
+<p>Lastly, we multiply the second equation by <math>\mathcal{R}</math> and add, obtaining</p>
+</div>
+<div data-bbox="369 484 627 521" data-label="Equation-Block">
+<math display="block">re \, \omega \int (|\mathbf{v}|^2 + \mathcal{R} P |\tau|^2) \, dV = 0.</math>
+</div>
+<div data-bbox="125 535 882 586" data-label="Text">
+<p>Since the integral is positive definite, it follows that <math>re \, \omega = 0</math>, as was to be proved.†† When <math>A &lt; 0</math> (the fluid is heated from above), formally corresponding to <math>\mathcal{R} &lt; 0</math>, the integral can be zero, and <math>i\omega</math> may be complex.</p>
+</div>
+<div data-bbox="125 585 879 619" data-label="Text">
+<p>Let us now return to the equations (57.6). Multiplying the second equation by <math>\mathcal{R}</math> and adding, we find for the growth rate <math>\gamma = -i\omega</math> the expression</p>
+</div>
+<div data-bbox="449 625 879 643" data-label="Equation-Block">
+<math display="block">-\gamma = J/N, \quad (57.7)</math>
+</div>
+<div data-bbox="125 678 879 705" data-label="Footnote">
+<p>† We follow V. S. Sorokin (1953) in this derivation and in the subsequent formulation of the variational principle.</p>
+</div>
+<div data-bbox="143 703 301 718" data-label="Footnote">
+<p>‡ Using the equations</p>
+</div>
+<div data-bbox="314 721 692 774" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{v}^* \cdot \Delta \mathbf{v} &amp;= -\mathbf{v}^* \cdot \mathbf{curl} \mathbf{curl} \mathbf{v} = \operatorname{div} (\mathbf{v}^* \times \mathbf{curl} \mathbf{v}) - |\mathbf{curl} \mathbf{v}|^2, \\ \tau^* \Delta \tau &amp;= \operatorname{div} (\tau^* \mathbf{grad} \tau) - |\mathbf{grad} \tau|^2, \\ \mathbf{v} \cdot \mathbf{grad} w &amp;= \operatorname{div} (w \mathbf{v}). \end{aligned}</math>
+</div>
+<div data-bbox="125 778 880 878" data-label="Footnote">
+<p>†† Mathematically, this proof amounts to showing that equations (57.2)–(57.4) are self-adjoint. Physically, the result can be interpreted as follows. Let a perturbation cause a fluid element to move upwards, say. It is then surrounded by cooler fluid, and its temperature is reduced by conduction, but remains above that of the environment. The buoyancy force on it is therefore upwards, and it continues to move in the same direction, more slowly or more quickly according to the relation between the temperature gradient and the dissipative coefficients. In either case, there is no “restoring force” and therefore no oscillations. When a free surface is present, a restoring force is provided by surface tension, which seeks to smooth the deformed surface; if this force is taken into account, the statements made are no longer correct.</p>
+</div>

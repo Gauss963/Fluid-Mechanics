@@ -1,0 +1,69 @@
+<div data-bbox="125 67 150 84" data-label="Page-Header">§7</div>
+<div data-bbox="412 67 588 84" data-label="Page-Header">The momentum flux</div>
+<div data-bbox="849 67 876 83" data-label="Page-Header">11</div>
+<div data-bbox="121 93 339 109" data-label="Section-Header">
+<h3>§7. The momentum flux</h3>
+</div>
+<div data-bbox="119 118 874 167" data-label="Text">
+<p>We shall now give a similar series of arguments for the momentum of the fluid. The momentum of unit volume is <math>\rho v</math>. Let us determine its rate of change, <math>\partial(\rho v)/\partial t</math>. We shall use tensor notation. We have</p>
+</div>
+<div data-bbox="394 177 596 209" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t}(\rho v_i) = \rho \frac{\partial v_i}{\partial t} + \frac{\partial \rho}{\partial t} v_i.</math>
+</div>
+<div data-bbox="119 219 557 236" data-label="Text">
+<p>Using the equation of continuity (1.2) in the form</p>
+</div>
+<div data-bbox="425 244 565 279" data-label="Equation-Block">
+<math display="block">\frac{\partial \rho}{\partial t} = -\frac{\partial(\rho v_k)}{\partial x_k},</math>
+</div>
+<div data-bbox="119 287 451 305" data-label="Text">
+<p>and Euler's equation (2.3) in the form</p>
+</div>
+<div data-bbox="393 312 598 347" data-label="Equation-Block">
+<math display="block">\frac{\partial v_i}{\partial t} = -v_k \frac{\partial v_i}{\partial x_k} - \frac{1}{\rho} \frac{\partial p}{\partial x_i},</math>
+</div>
+<div data-bbox="119 348 209 363" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="339 364 651 442" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial t}(\rho v_i) &amp;= -\rho v_k \frac{\partial v_i}{\partial x_k} - \frac{\partial p}{\partial x_i} - v_i \frac{\partial(\rho v_k)}{\partial x_k} \\ &amp;= -\frac{\partial p}{\partial x_i} - \frac{\partial}{\partial x_k}(\rho v_i v_k). \end{aligned}</math>
+</div>
+<div data-bbox="119 451 537 468" data-label="Text">
+<p>We write the first term on the right in the form</p>
+</div>
+<div data-bbox="434 477 556 511" data-label="Equation-Block">
+<math display="block">\frac{\partial p}{\partial x_i} = \delta_{ik} \frac{\partial p}{\partial x_k},</math>
+</div>
+<div data-bbox="119 512 277 528" data-label="Text">
+<p>and finally obtain</p>
+</div>
+<div data-bbox="414 528 874 563" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t}(\rho v_i) = -\frac{\partial \Pi_{ik}}{\partial x_k}, \quad (7.1)</math>
+</div>
+<div data-bbox="119 572 414 589" data-label="Text">
+<p>where the tensor <math>\Pi_{ik}</math> is defined as</p>
+</div>
+<div data-bbox="414 596 874 613" data-label="Equation-Block">
+<math display="block">\Pi_{ik} = p \delta_{ik} + \rho v_i v_k. \quad (7.2)</math>
+</div>
+<div data-bbox="119 621 417 638" data-label="Text">
+<p>This tensor is clearly symmetrical.</p>
+</div>
+<div data-bbox="139 638 874 655" data-label="Text">
+<p>To see the meaning of the tensor <math>\Pi_{ik}</math>, we integrate equation (7.1) over some volume:</p>
+</div>
+<div data-bbox="378 661 612 698" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \rho v_i dV = - \int \frac{\partial \Pi_{ik}}{\partial x_k} dV.</math>
+</div>
+<div data-bbox="119 705 854 723" data-label="Text">
+<p>The integral on the right is transformed into a surface integral by Green's formula:†</p>
+</div>
+<div data-bbox="385 729 874 767" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \rho v_i dV = -\oint \Pi_{ik} df_k. \quad (7.3)</math>
+</div>
+<div data-bbox="119 772 874 806" data-label="Text">
+<p>The left-hand side is the rate of change of the <math>i</math>th component of the momentum contained in the volume considered. The surface integral on the right is therefore the</p>
+</div>
+<div data-bbox="119 840 876 879" data-label="Footnote">
+<p>† The rule for transforming an integral over a closed surface into one over the volume bounded by that surface can be formulated as follows: the surface element <math>df_i</math> must be replaced by the operator <math>dV \cdot \partial/\partial x_i</math>, which is to be applied to the whole of the integrand.</p>
+</div>

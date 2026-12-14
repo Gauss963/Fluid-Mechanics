@@ -1,0 +1,48 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">158</div>
+<div data-bbox="423 67 576 84" data-label="Page-Header">Boundary Layers</div>
+<div data-bbox="840 67 879 84" data-label="Page-Header">§39</div>
+<div data-bbox="125 92 879 142" data-label="Text">
+<p>Since the boundary layer is thin, it is clear that the flow in it takes place mainly parallel to the surface, i.e. the velocity <math>v_y</math> is small compared with <math>v_x</math> (as is seen immediately from the equation of continuity).</p>
+</div>
+<div data-bbox="125 142 879 289" data-label="Text">
+<p>The velocity varies rapidly along the <math>y</math>-axis, an appreciable change in it occurring at distances of the order of the thickness <math>\delta</math> of the boundary layer. Along the <math>x</math>-axis, on the other hand, the velocity varies slowly, an appreciable change in it occurring only over distances of the order of a length <math>l</math> characteristic of the problem (the dimension of the body, say). Hence the <math>y</math>-derivatives of the velocity are large in comparison with the <math>x</math>-derivatives. It follows that, in equation (39.1), the derivative <math>\partial^2 v_x / \partial x^2</math> may be neglected in comparison with <math>\partial^2 v_x / \partial y^2</math>; comparing (39.1) with (39.2), we see that the derivative <math>\partial p / \partial y</math> is small in comparison with <math>\partial p / \partial x</math> (the ratio being of the same order as <math>v_y / v_x</math>). In the approximation considered we can put simply</p>
+</div>
+<div data-bbox="450 296 879 313" data-label="Equation-Block">
+<math display="block">\partial p / \partial y = 0, \quad (39.4)</math>
+</div>
+<div data-bbox="125 320 879 437" data-label="Text">
+<p>i.e. suppose that there is no transverse gradient in the boundary layer. In other words the pressure in the boundary layer is equal to the pressure <math>p(x)</math> in the main stream, and is a given function of <math>x</math> for the purpose of solving the boundary-layer problem. In equation (39.1) we can now write, instead of <math>\partial p / \partial x</math>, the total derivative <math>dp(x)/dx</math>; this derivative can be expressed in terms of the velocity <math>U(x)</math> of the main stream. Since we have potential flow outside the boundary layer, Bernoulli's equation, <math>p + \frac{1}{2}\rho U^2 = \text{constant}</math>, holds, whence <math>(1/\rho)dp/dx = -U dU/dx</math>.</p>
+</div>
+<div data-bbox="125 436 879 469" data-label="Text">
+<p>Thus we obtain the equations of motion in the laminar boundary layer in the form of <i>Prandtl's equations</i>:</p>
+</div>
+<div data-bbox="357 471 881 548" data-label="Equation-Block">
+<math display="block">\begin{aligned} v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} - v \frac{\partial^2 v_x}{\partial y^2} &amp;= -\frac{1}{\rho} \frac{dp}{dx} \\ &amp;= U \frac{dU}{dx}, \end{aligned} \quad (39.5)</math>
+</div>
+<div data-bbox="435 558 881 593" data-label="Equation-Block">
+<math display="block">\frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} = 0. \quad (39.6)</math>
+</div>
+<div data-bbox="147 601 880 619" data-label="Text">
+<p>The boundary conditions on these equations are that the velocity be zero at the wall:</p>
+</div>
+<div data-bbox="397 626 880 644" data-label="Equation-Block">
+<math display="block">v_x = v_y = 0 \quad \text{for } y = 0. \quad (39.7)</math>
+</div>
+<div data-bbox="125 650 880 683" data-label="Text">
+<p>Away from the wall, the longitudinal velocity must tend asymptotically to that of the main stream:</p>
+</div>
+<div data-bbox="397 682 880 698" data-label="Equation-Block">
+<math display="block">v_x = U(x) \quad \text{for } y \rightarrow \infty. \quad (39.8)</math>
+</div>
+<div data-bbox="125 705 704 723" data-label="Text">
+<p>It is not necessary to specify a separate condition for <math>v_y</math> at infinity.</p>
+</div>
+<div data-bbox="125 722 880 803" data-label="Text">
+<p>It can easily be shown that equations (39.5) and (39.6), though derived for flow along a plane wall, remain valid in the more general case of any two-dimensional flow (transverse flow past a cylinder with infinite length and arbitrary cross-section). Here <math>x</math> is the distance measured along the circumference of the cross-section from some point on it, and <math>y</math> is the distance from the surface along the normal.</p>
+</div>
+<div data-bbox="125 802 880 853" data-label="Text">
+<p>Let <math>U_0</math> be a velocity characteristic of the problem (for example, the velocity of the main stream at infinity). Instead of the coordinates <math>x</math>, <math>y</math> and the velocities <math>v_x</math>, <math>v_y</math>, we introduce the dimensionless variables <math>x'</math>, <math>y'</math>, <math>v'_x</math>, <math>v'_y</math>:</p>
+</div>
+<div data-bbox="239 856 880 877" data-label="Equation-Block">
+<math display="block">x = lx', \quad y = ly'/\sqrt{R}, \quad v_x = U_0 v'_x, \quad v_y = U_0 v'_y / \sqrt{R} \quad (39.9)</math>
+</div>

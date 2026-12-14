@@ -1,0 +1,40 @@
+<div data-bbox="124 68 160 85" data-label="Page-Header">§24</div>
+<div data-bbox="341 68 654 85" data-label="Page-Header">Oscillatory motion in a viscous fluid</div>
+<div data-bbox="848 68 879 84" data-label="Page-Header">87</div>
+<div data-bbox="120 94 879 224" data-label="Text">
+<p>Hence it follows that <math>\Delta \mathbf{v} = 0</math>, and the Navier–Stokes equation reduces to Euler’s equation. The flow is therefore ideal everywhere except in the surface layer. Since this layer is thin, in solving equations (24.12) to determine the flow of the rest of the fluid we should take as boundary conditions those which must be satisfied at the surface of the body, i.e. that the fluid velocity be equal to that of the body. The solutions of the equations of motion for an ideal fluid cannot satisfy these conditions, however. We can require only the fulfilment of the corresponding condition for the fluid velocity component normal to the surface.</p>
+</div>
+<div data-bbox="120 225 879 502" data-label="Text">
+<p>Although equations (24.12) are inapplicable in the surface layer of fluid, the velocity distribution obtained by solving them satisfies the necessary boundary condition for the normal velocity component, and the actual variation of this component near the surface therefore has no significant properties. The tangential component would be found, by solving the equations (24.12), to have some value different from the corresponding velocity component of the body, whereas these velocity components should be equal also. Hence the tangential velocity component must change rapidly in the surface layer. The nature of this variation is easily determined. Let us consider any portion of the surface of the body, with dimension large compared with <math>\delta</math>, but small compared with the dimension of the body. Such a portion may be regarded as approximately plane, and therefore we can use the results obtained above for a plane surface. Let the <math>x</math>-axis be directed along the normal to the portion considered, and the <math>y</math>-axis parallel to the tangential velocity component of the surface there. We denote by <math>v_y</math> the tangential component of the fluid velocity relative to the body; <math>v_y</math> must vanish on the surface. Lastly, let <math>v_0 e^{-i\omega t}</math> be the value of <math>v_y</math> found by solving equations (24.12). From the results obtained at the beginning of this section, we can say that in the surface layer the quantity <math>v_y</math> will fall off towards the surface according to the law <math>\dagger</math></p>
+</div>
+<div data-bbox="352 500 879 519" data-label="Equation-Block">
+<math display="block">v_y = v_0 e^{-i\omega t} [1 - e^{-(1-i)x\sqrt{(\omega/2v)}}]. \quad (24.13)</math>
+</div>
+<div data-bbox="121 525 879 543" data-label="Text">
+<p>Finally, the total amount of energy dissipated in unit time will be given by the integral</p>
+</div>
+<div data-bbox="364 549 879 586" data-label="Equation-Block">
+<math display="block">\bar{E}_{\text{kin}} = -\frac{1}{2} \sqrt{(\frac{1}{2} \omega \eta \rho)} \oint |v_0|^2 df \quad (24.14)</math>
+</div>
+<div data-bbox="121 590 522 607" data-label="Text">
+<p>taken over the surface of the oscillating body.</p>
+</div>
+<div data-bbox="121 605 879 704" data-label="Text">
+<p>In the Problems at the end of this section we calculate the drag on various bodies oscillating in a viscous fluid. Here we shall make the following general remark regarding these forces. Writing the velocity of the body in the complex form <math>u = u_0 e^{-i\omega t}</math>, we obtain a drag <math>F</math> proportional to the velocity <math>u</math>, and also complex: <math>F = \beta u</math>, where <math>\beta = \beta_1 + i\beta_2</math> is a complex constant. This expression can be written as the sum of two terms with real coefficients:</p>
+</div>
+<div data-bbox="357 703 879 721" data-label="Equation-Block">
+<math display="block">F = (\beta_1 + i\beta_2)u = \beta_1 u - \beta_2 \dot{u}/\omega, \quad (24.15)</math>
+</div>
+<div data-bbox="121 728 731 745" data-label="Text">
+<p>one proportional to the velocity <math>u</math> and the other to the acceleration <math>\dot{u}</math>.</p>
+</div>
+<div data-bbox="121 744 879 810" data-label="Text">
+<p>The (time) average of the energy dissipation is given by the mean product of the drag and the velocity, where of course we must first take the real parts of the expressions given above, i.e. <math>u = \frac{1}{2}(u_0 e^{-i\omega t} + u_0^* e^{i\omega t})</math>, <math>F = \frac{1}{2}(u_0 \beta e^{-i\omega t} + u_0^* \beta^* e^{i\omega t})</math>. Noticing that the mean values of <math>e^{\pm 2i\omega t}</math> are zero, we have</p>
+</div>
+<div data-bbox="323 814 879 837" data-label="Equation-Block">
+<math display="block">\bar{E}_{\text{kin}} = \overline{Fu} = \frac{1}{4}(\beta + \beta^*)|u_0|^2 = \frac{1}{2}\beta_1|u_0|^2. \quad (24.16)</math>
+</div>
+<div data-bbox="125 850 883 878" data-label="Footnote">
+<p><math>\dagger</math> The velocity distribution (24.13) is written in a frame where the solid body is at rest (<math>v_y = 0</math> when <math>x = 0</math>). Hence <math>v_0</math> must be taken as the solution of the problem of potential flow past a body at rest.</p>
+</div>
+<div data-bbox="125 890 160 901" data-label="Page-Footer">FH-D*</div>

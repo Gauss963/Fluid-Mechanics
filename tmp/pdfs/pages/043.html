@@ -1,0 +1,60 @@
+<div data-bbox="125 68 151 84" data-label="Page-Header">34</div>
+<div data-bbox="444 68 550 84" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="837 68 878 85" data-label="Page-Header">§12</div>
+<div data-bbox="125 93 879 125" data-label="Text">
+<p>We denote <math>v_x</math> by <math>v</math> simply, and omit small terms. The <math>x</math>-component of Euler's equation can then be written in the form</p>
+</div>
+<div data-bbox="437 134 560 169" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} = -\frac{1}{\rho} \frac{\partial p}{\partial x},</math>
+</div>
+<div data-bbox="125 178 417 194" data-label="Text">
+<p>and the <math>z</math>-component in the form</p>
+</div>
+<div data-bbox="445 202 552 237" data-label="Equation-Block">
+<math display="block">\frac{1}{\rho} \frac{\partial p}{\partial z} = -g;</math>
+</div>
+<div data-bbox="125 245 879 295" data-label="Text">
+<p>we omit terms quadratic in the velocity, since the amplitude of the wave is again supposed small. From the second equation we have, since the pressure at the free surface (<math>z = \zeta</math>) must be <math>p_0</math>,</p>
+</div>
+<div data-bbox="417 295 579 311" data-label="Equation-Block">
+<math display="block">p = p_0 + g\rho(\zeta - z).</math>
+</div>
+<div data-bbox="125 326 639 343" data-label="Text">
+<p>Substituting this expression in the first equation, we obtain</p>
+</div>
+<div data-bbox="428 350 879 367" data-label="Equation-Block">
+<math display="block">\partial v / \partial t = -g \partial \zeta / \partial x. \quad (12.11)</math>
+</div>
+<div data-bbox="125 381 881 480" data-label="Text">
+<p>The second equation needed to determine the two unknowns <math>v</math> and <math>\zeta</math> can be derived similarly to the equation of continuity; it is essentially the equation of continuity for the case in question. Let us consider a volume of liquid bounded by two plane cross-sections of the channel at a distance <math>dx</math> apart. In unit time a volume <math>(Sv)_x</math> of liquid flows through one plane, and a volume <math>(Sv)_{x+dx}</math> through the other. Hence the volume of liquid between the two planes changes by</p>
+</div>
+<div data-bbox="375 489 625 521" data-label="Equation-Block">
+<math display="block">(Sv)_{x+dx} - (Sv)_x = \frac{\partial(Sv)}{\partial x} dx.</math>
+</div>
+<div data-bbox="125 531 881 581" data-label="Text">
+<p>Since the liquid is incompressible, however, this change must be due simply to the change in the level of the liquid. The change per unit time in the volume of liquid between the two planes considered is <math>(\partial S / \partial t) dx</math>. We can therefore write</p>
+</div>
+<div data-bbox="409 589 589 622" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial t} dx = -\frac{\partial(Sv)}{\partial x} dx,</math>
+</div>
+<div data-bbox="125 625 151 640" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="428 641 881 674" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial t} + \frac{\partial(Sv)}{\partial x} = 0. \quad (12.12)</math>
+</div>
+<div data-bbox="125 683 501 700" data-label="Text">
+<p>This is the required equation of continuity.</p>
+</div>
+<div data-bbox="125 699 881 766" data-label="Text">
+<p>Let <math>S_0</math> be the equilibrium cross-sectional area of the liquid in the channel. Then <math>S = S_0 + S'</math>, where <math>S'</math> is the change in the cross-sectional area caused by the wave. Since the change in the liquid level is small, we can write <math>S'</math> in the form <math>b\zeta</math>, where <math>b</math> is the width of the channel at the surface of the liquid. Equation (12.12) then becomes</p>
+</div>
+<div data-bbox="420 772 881 806" data-label="Equation-Block">
+<math display="block">b \frac{\partial \zeta}{\partial t} + \frac{\partial(S_0 v)}{\partial x} = 0. \quad (12.13)</math>
+</div>
+<div data-bbox="146 814 881 833" data-label="Text">
+<p>Differentiating (12.13) with respect to <math>t</math> and substituting <math>\partial v / \partial t</math> from (12.11), we obtain</p>
+</div>
+<div data-bbox="396 839 881 875" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \zeta}{\partial t^2} - \frac{g}{b} \frac{\partial}{\partial x} \left( S_0 \frac{\partial \zeta}{\partial x} \right) = 0. \quad (12.14)</math>
+</div>

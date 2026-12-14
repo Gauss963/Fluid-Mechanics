@@ -1,0 +1,72 @@
+<div data-bbox="120 67 154 84" data-label="Page-Header">
+<p>§63</p>
+</div>
+<div data-bbox="268 67 723 85" data-label="Page-Header">
+<p><i>The effect of adsorbed films on the motion of a liquid</i></p>
+</div>
+<div data-bbox="835 67 875 83" data-label="Page-Header">
+<p>249</p>
+</div>
+<div data-bbox="115 93 875 240" data-label="Text">
+<p>the bubble is covered by a film of adsorbed material, it is clear from symmetry that the film remains at rest when the bubble moves. For a motion in the film could occur only along meridian lines on the bubble surface, and the result would be that material would continually accumulate at one of the poles (since the adsorbed material does not penetrate into the liquid or the gas); this is impossible. Besides the velocity of the film, the gas velocity at the surface of the bubble must also be zero, and with this boundary condition the gas in the bubble must be entirely at rest. Thus a bubble covered by a film moves like a solid sphere and, in particular, the drag on it (for small Reynolds numbers) is given by Stokes' formula. This result is due to V. G. Levich.</p>
+</div>
+<div data-bbox="446 275 544 288" data-label="Section-Header">
+<p>PROBLEMS</p>
+</div>
+<div data-bbox="118 296 875 347" data-label="Text">
+<p><b>PROBLEM 1.</b> Two vessels are joined by a long deep channel with width <math>a</math> and length <math>l</math>, with plane parallel walls. The surface of the liquid in the system is covered by an adsorbed film, and the surface concentrations <math>\gamma_1</math> and <math>\gamma_2</math> of the film in the two vessels are different. There results a motion near the surface of the liquid in the channel. Determine the amount of film material transported by this motion.</p>
+</div>
+<div data-bbox="118 357 875 396" data-label="Text">
+<p><b>SOLUTION.</b> We take the plane of one wall of the channel as the <math>xz</math>-plane, and the surface of the liquid as the <math>xy</math>-plane, so that the <math>x</math>-axis is along the channel; the liquid is in the region <math>z &lt; 0</math>. There is no pressure gradient, so that the equation of steady flow is (cf. §17)</p>
+</div>
+<div data-bbox="440 400 875 430" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2} = 0, \quad (1)</math>
+</div>
+<div data-bbox="118 436 875 463" data-label="Text">
+<p>where <math>v</math> is the liquid velocity, which is evidently in the <math>x</math>-direction. There is a concentration gradient <math>d\gamma/dx</math> along the channel. At the surface of the liquid in the channel we have the boundary condition</p>
+</div>
+<div data-bbox="390 468 875 482" data-label="Equation-Block">
+<math display="block">\eta \partial v / \partial z = d\alpha/dx \quad \text{for } z = 0. \quad (2)</math>
+</div>
+<div data-bbox="118 488 470 502" data-label="Text">
+<p>At the channel walls the liquid must be at rest, i.e.</p>
+</div>
+<div data-bbox="380 507 875 521" data-label="Equation-Block">
+<math display="block">v = 0 \quad \text{for } y = 0 \quad \text{and} \quad y = a. \quad (3)</math>
+</div>
+<div data-bbox="118 526 444 540" data-label="Text">
+<p>The channel depth is supposed infinite, and so</p>
+</div>
+<div data-bbox="415 546 875 559" data-label="Equation-Block">
+<math display="block">v = 0 \quad \text{for } z \rightarrow -\infty. \quad (4)</math>
+</div>
+<div data-bbox="118 564 668 578" data-label="Text">
+<p>Particular solutions of equation (1) which satisfy the conditions (3) and (4) are</p>
+</div>
+<div data-bbox="317 583 674 597" data-label="Equation-Block">
+<math display="block">v_n = \text{constant} \times \exp [(2n+1)\pi z/a] \sin (2n+1)\pi y/a,</math>
+</div>
+<div data-bbox="118 602 511 616" data-label="Text">
+<p>with <math>n</math> integral. The condition (2) is satisfied by the sum</p>
+</div>
+<div data-bbox="313 620 677 652" data-label="Equation-Block">
+<math display="block">v = \frac{4a}{\eta\pi^2} dx \sum_{n=0}^{\infty} \frac{\exp [(2n+1)\pi z/a] \sin (2n+1)\pi y/a}{(2n+1)^2}.</math>
+</div>
+<div data-bbox="118 657 513 671" data-label="Text">
+<p>The amount of film material transferred per unit time is</p>
+</div>
+<div data-bbox="332 677 658 723" data-label="Equation-Block">
+<math display="block">Q = \int_0^a \gamma[v]_{z=0} dy = \frac{8a^2}{\eta\pi^3} \left( \sum_{n=0}^{\infty} \frac{1}{(2n+1)^3} \right) \gamma \frac{d\alpha}{dx},</math>
+</div>
+<div data-bbox="118 727 875 753" data-label="Text">
+<p>the motion being in the direction of <math>\alpha</math> increasing. The value of <math>Q</math> must obviously be constant along the channel. Hence we can write</p>
+</div>
+<div data-bbox="345 759 645 807" data-label="Equation-Block">
+<math display="block">\gamma \frac{d\alpha}{dx} = \text{constant} \equiv \frac{1}{l} \int_0^l \gamma \frac{d\alpha}{dx} dx = \frac{1}{l} \int_{\alpha_2}^{\alpha_1} \gamma d\alpha,</math>
+</div>
+<div data-bbox="118 810 675 825" data-label="Text">
+<p>where <math>\alpha_1 = \alpha(\gamma_1)</math>, <math>\alpha_2 = \alpha(\gamma_2)</math>, and we assume that <math>\alpha_1 &gt; \alpha_2</math>. Thus we have finally</p>
+</div>
+<div data-bbox="317 828 673 878" data-label="Equation-Block">
+<math display="block">Q = \frac{8a^2}{\eta l\pi^3} \left( \sum_{n=0}^{\infty} \frac{1}{(2n+1)^3} \right) \int_{\alpha_2}^{\alpha_1} \gamma d\alpha = 0.27 \frac{a^2}{\eta l} \int_{\alpha_2}^{\alpha_1} \gamma d\alpha.</math>
+</div>

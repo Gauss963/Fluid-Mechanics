@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (Q) at (0,1.65); \coordinate (P) at (6.51,3);
+\coordinate (A) at (2.31,0); \coordinate (B) at (.5,0); \coordinate (C) at (5.601,0);
+\draw (-.71,0)--(7.16,0);
+\draw[guide] (Q)--(0,-1.65) node[below] {$Q'$}--(A);
+\draw[guide] (P)--(6.51,0);
+\draw[track] (Q) node[above] {$Q$}--(A) node[below] {$A$}--(P) node[above] {$P$};
+\draw[ForceRed,thick] (Q)--(B) node[below] {$B$}--(C) node[below] {$C$}--(P);
+\draw[ang] (0,1) arc(-90:-35.54:.65) node[midway,below right] {$\theta$};
+\draw[ang] (0,-1.02) arc(90:35.54:.63) node[midway,above right] {$\theta$};
+\draw[ang] (0,.41) arc(-90:-73.14:1.24) node[pos=0,left] {$\theta_0$};
+\draw[ang] (6.51,1.42) arc(-90:-106.86:1.58) node[pos=0,right] {$\theta_0$};
+\node at (-.53,1.09) {1}; \node at (-.53,-.9) {2};
+\end{tikzpicture}

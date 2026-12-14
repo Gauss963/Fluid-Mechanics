@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x in {-3,-2.8,...,-.12}\draw[Guide,thin] (\x,0)--++(-.14,-.16);
+\foreach \y in {0,.19,...,2.5}\draw[Guide,thin] (-74:\y)--++(-.14,-.16);
+\draw[very thick] (-3,0) node[above] {$A$}--(0,0) node[above left] {$O$}--(-74:2.5) node[below] {$B$};
+\draw[Guide,dash dot] (0,0)--(0,2.6) node[left] {$y$} (0,0)--(3.8,0) node[below] {$x$};
+\fill[FieldTeal!9] (0,0)--(14:3.33)--(-23:3.33)--cycle;
+\draw[FieldTeal,dashed] (14:3.33)--(0,0)--(-23:3.33);
+\draw[dim] (1.53,0) arc(0:14:1.53) node[midway,right,AngleInk] {$\alpha_1$};
+\draw[dim] (1.53,0) arc(0:-23:1.53) node[midway,right,AngleInk] {$\alpha_2$};
+\foreach \h in {.54,1,1.46}\draw[vec] (-2.68,\h)--++(1,0);
+\foreach \x in {1.07,1.57}\draw[vec] (\x,-2.17)--++(106:1);
+\end{tikzpicture}

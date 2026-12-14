@@ -1,0 +1,48 @@
+<div data-bbox="124 69 159 86" data-label="Page-Header">§57</div>
+<div data-bbox="331 69 662 86" data-label="Page-Header">Convective instability of a fluid at rest</div>
+<div data-bbox="837 69 879 85" data-label="Page-Header">223</div>
+<div data-bbox="124 96 181 110" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="300 107 876 193" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} J &amp;= \int [(\mathbf{curl} \mathbf{v})^2 + \mathcal{R}(\mathbf{grad} \tau)^2 - 2\mathcal{R}\tau v_z] dV, \\ N &amp;= \int (\mathbf{v}^2 + \mathcal{R}P\tau^2) dV; \end{aligned} \right\} \quad (57.8)</math>
+</div>
+<div data-bbox="120 200 877 298" data-label="Text">
+<p><math>\mathbf{v}</math> and <math>\tau</math> are assumed to be real. It is well known that the eigenvalue problem for self-adjoint linear differential operators allows a variational formulation based on expressions having the form (57.7), (57.8). Regarding <math>J</math> and <math>N</math> as functionals of <math>\mathbf{v}</math> and <math>\tau</math>, we make <math>J</math> an extremum under the constraints <math>\operatorname{div} \mathbf{v} = 0</math> and <math>N = 1</math>, the latter acting as a “normalization condition”. Following the general rules of the variational calculus, we form the variational equation</p>
+</div>
+<div data-bbox="354 294 876 330" data-label="Equation-Block">
+<math display="block">\delta J + \gamma \delta N - \int 2w\delta(\operatorname{div} \mathbf{v}) dV = 0. \quad (57.9)</math>
+</div>
+<div data-bbox="120 338 877 454" data-label="Text">
+<p>where the constant <math>\gamma</math> and the function <math>w(\mathbf{r})</math> act as undetermined Lagrange multipliers. Calculating the variations (with integration by parts, using the boundary conditions (57.5)) and equating to zero the expressions with the independent variations <math>\delta \mathbf{v}</math> and <math>\delta \tau</math>, we in fact get equations (57.2) and (57.3). The value of <math>J</math> calculated from this variational problem determines, by (57.7), the lowest value of <math>-\gamma = -\gamma_1</math>, that is, the growth rate of the most rapidly amplified perturbations (or the decay rate of the least rapidly damped ones, depending on the sign of <math>\gamma</math>).</p>
+</div>
+<div data-bbox="120 453 877 552" data-label="Text">
+<p>According to its derivation, the critical value <math>\mathcal{R}_{cr}</math> defines the limit of stability with respect to infinitesimal perturbations. For the case of convective instability of a fluid at rest, however, this value proves to be also the limit of stability with respect to any finite perturbations.† That is, when <math>\mathcal{R} &lt; \mathcal{R}_{cr}</math> there are no solutions of the equations of motion, other than the state of rest, which do not decay in the course of time. We shall now prove this result (V. S. Sorokin 1954).</p>
+</div>
+<div data-bbox="141 552 840 568" data-label="Text">
+<p>For finite perturbations, the equations of motion have to be written in the form</p>
+</div>
+<div data-bbox="294 573 876 608" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \partial \mathbf{v} / \partial t &amp;= -\mathbf{grad} w + \Delta \mathbf{v} + \mathcal{R}\tau \mathbf{n} - (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v}, \\ P\partial\tau / \partial t &amp;= \Delta \tau + v_z - \mathbf{P} \mathbf{v} \cdot \mathbf{grad} \tau, \end{aligned} \right\} \quad (57.10)</math>
+</div>
+<div data-bbox="120 616 877 666" data-label="Text">
+<p>which differ from (57.2) and (57.3) by containing non-linear terms. We carry out with these equations just the same operations as we did with (57.2) and (57.3) when deriving (57.6) and (57.7). Since <math>\operatorname{div} \mathbf{v} = 0</math>, the non-linear terms reduce to divergences:</p>
+</div>
+<div data-bbox="278 672 713 691" data-label="Equation-Block">
+<math display="block">\mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = \operatorname{div}(\frac{1}{2}v^2 \mathbf{v}), \quad \tau(\mathbf{v} \cdot \mathbf{grad})\tau = \operatorname{div}(\frac{1}{2}\tau^2 \mathbf{v}),</math>
+</div>
+<div data-bbox="120 698 694 715" data-label="Text">
+<p>and give zero when integrated. We therefore arrive at the relation</p>
+</div>
+<div data-bbox="428 722 563 739" data-label="Equation-Block">
+<math display="block">\frac{1}{2}dN/dt = -J,</math>
+</div>
+<div data-bbox="120 747 876 795" data-label="Text">
+<p>which differs from <math>\gamma N = -J</math> (57.7) only by having the time derivative instead of the product <math>\gamma N</math>. According to the variational principle formulated above, <math>-J \leq \gamma_1 N</math> for any functions <math>\mathbf{v}</math> and <math>\tau</math>. Hence</p>
+</div>
+<div data-bbox="407 803 582 820" data-label="Equation-Block">
+<math display="block">dN(t)/dt \leq 2\gamma_1 N(t),</math>
+</div>
+<div data-bbox="120 840 876 878" data-label="Footnote">
+<p>† When referring to perturbations with finite amplitude we mean here those for which the non-linear terms in (56.4) and (56.5) cannot be neglected, while at the same time the conditions imposed when deriving these equations are still satisfied.</p>
+</div>

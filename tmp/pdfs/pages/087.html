@@ -1,0 +1,45 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">78</div>
+<div data-bbox="436 67 561 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 67 875 84" data-label="Page-Header">§23</div>
+<div data-bbox="125 93 260 108" data-label="Text">
+<p>Hence we have</p>
+</div>
+<div data-bbox="320 115 879 153" data-label="Equation-Block">
+<math display="block">2\phi = \pm \int \frac{du}{\sqrt{(-u^3 - u^2 + C_1 u + C_2)}} + C_3, \quad (23.9)</math>
+</div>
+<div data-bbox="123 166 878 215" data-label="Text">
+<p>which gives the required dependence of the velocity on <math>\phi</math>; the function <math>u(\phi)</math> can be expressed in terms of elliptic functions. The three constants <math>C_1, C_2, C_3</math> are determined from the boundary conditions at the walls</p>
+</div>
+<div data-bbox="445 222 878 240" data-label="Equation-Block">
+<math display="block">u(\pm \frac{1}{2}\alpha) = 0 \quad (23.10)</math>
+</div>
+<div data-bbox="123 248 877 280" data-label="Text">
+<p>and from the condition that the same mass <math>Q</math> of fluid passes in unit time through any cross-section <math>r = \text{constant}</math>:</p>
+</div>
+<div data-bbox="352 286 878 344" data-label="Equation-Block">
+<math display="block">Q = \rho \int_{-\alpha/2}^{\alpha/2} vr \, d\phi = 6v\rho \int_{-\alpha/2}^{\alpha/2} u \, d\phi. \quad (23.11)</math>
+</div>
+<div data-bbox="123 355 879 438" data-label="Text">
+<p><math>Q</math> may be either positive or negative. If <math>Q &gt; 0</math>, the line of intersection of the planes is a source, i.e. the fluid emerges from the vertex of the angle: this is called <i>flow in a diverging channel</i>. If <math>Q &lt; 0</math>, the line of intersection is a sink, and we have <i>flow in a converging channel</i>. The ratio <math>|Q|/v\rho</math> is dimensionless and plays the part of the Reynolds number in the problem considered.</p>
+</div>
+<div data-bbox="123 437 879 554" data-label="Text">
+<p>Let us first discuss converging flow (<math>Q &lt; 0</math>). To investigate the solution (23.9)–(23.11) we make the assumptions, which will be justified later, that the flow is symmetrical about the plane <math>\phi = 0</math> (i.e. <math>u(\phi) = u(-\phi)</math>), and that the function <math>u(\phi)</math> is everywhere negative (i.e. the velocity is everywhere towards the vertex) and decreases monotonically from <math>u = 0</math> at <math>\phi = \pm \frac{1}{2}\alpha</math> to <math>u = -u_0 &lt; 0</math> at <math>\phi = 0</math>, so that <math>u_0</math> is the maximum value of <math>|u|</math>. Then for <math>u = -u_0</math> we must have <math>du/d\phi = 0</math>, whence it follows that <math>u = -u_0</math> is a zero of the cubic expression under the radical in the integrand of (23.9). We can therefore write</p>
+</div>
+<div data-bbox="269 565 734 584" data-label="Equation-Block">
+<math display="block">-u^3 - u^2 + C_1 u + C_2 = (u + u_0) \{ -u^2 - (1 - u_0)u + q \},</math>
+</div>
+<div data-bbox="123 591 423 608" data-label="Text">
+<p>where <math>q</math> is another constant. Thus</p>
+</div>
+<div data-bbox="295 615 879 672" data-label="Equation-Block">
+<math display="block">2\phi = \pm \int_{-u_0}^u \frac{du}{\sqrt{[(u + u_0)\{ -u^2 - (1 - u_0)u + q \}]}}, \quad (23.12)</math>
+</div>
+<div data-bbox="123 678 657 695" data-label="Text">
+<p>the constants <math>u_0</math> and <math>q</math> being determined from the conditions</p>
+</div>
+<div data-bbox="292 700 879 820" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \alpha &amp;= \int_{-u_0}^0 \frac{du}{\sqrt{[(u + u_0)\{ -u^2 - (1 - u_0)u + q \}]}}, \\ \frac{1}{6} R &amp;= \int_{-u_0}^0 \frac{u \, du}{\sqrt{[(u + u_0)\{ -u^2 - (1 - u_0)u + q \}]}} \end{aligned} \right\} \quad (23.13)</math>
+</div>
+<div data-bbox="123 825 879 875" data-label="Text">
+<p>(<math>R = |Q|/v\rho</math>); the constant <math>q</math> must be positive, since otherwise these integrals would be complex. The two equations just given may be shown to have solutions <math>u_0</math> and <math>q</math> for any <math>R</math> and <math>\alpha &lt; \pi</math>. In other words, convergent symmetrical flow (Fig. 9) is possible for any aperture</p>
+</div>

@@ -1,0 +1,66 @@
+<div data-bbox="125 69 160 85" data-label="Page-Header">160</div>
+<div data-bbox="422 69 575 85" data-label="Page-Header">Boundary Layers</div>
+<div data-bbox="840 69 879 85" data-label="Page-Header">§39</div>
+<div data-bbox="124 94 879 159" data-label="Text">
+<p>longitudinal velocity <math>v_x</math> in it (since <math>v_y</math> is small). The velocity <math>v_x</math> increases from zero at the surface of the plate to a definite fraction of <math>U</math> for a given value of <math>\xi</math>. Hence we can conclude that the thickness of the boundary layer in flow along a plate (defined as the value of <math>y</math> for which <math>v_x/U</math> reaches a certain value <math>\sim 1</math>) is given in order of magnitude by</p>
+</div>
+<div data-bbox="433 165 879 183" data-label="Equation-Block">
+<math display="block">\delta \sim \sqrt{(vx/U)}. \quad (39.17)</math>
+</div>
+<div data-bbox="124 191 879 224" data-label="Text">
+<p>Thus, as we move away from the edge of the plate, <math>\delta</math> increases as the square root of the distance from the edge.</p>
+</div>
+<div data-bbox="145 224 812 241" data-label="Text">
+<p>Substituting (39.16) in the first equation (39.13), we get an equation for <math>f(\xi)</math>:</p>
+</div>
+<div data-bbox="433 248 879 265" data-label="Equation-Block">
+<math display="block">ff'' + 2f''' = 0. \quad (39.18)</math>
+</div>
+<div data-bbox="125 273 563 290" data-label="Text">
+<p>The boundary conditions (39.7) and (39.8) become</p>
+</div>
+<div data-bbox="357 297 879 313" data-label="Equation-Block">
+<math display="block">f(0) = f'(0) = 0, \quad f'(\infty) = 1; \quad (39.19)</math>
+</div>
+<div data-bbox="124 321 879 388" data-label="Text">
+<p>the velocity distribution is evidently symmetrical about the plane <math>y = 0</math>, and it is therefore sufficient to consider the side <math>y &gt; 0</math>. Equation (39.18) has to be solved numerically; a graph of the function <math>f'(\xi)</math> thus obtained is shown in Fig. 27. We see that <math>f'(\xi)</math> tends very rapidly to its limiting value of unity. The limiting form of <math>f(\xi)</math> itself for small <math>\xi</math> is</p>
+</div>
+<div data-bbox="346 399 879 417" data-label="Equation-Block">
+<math display="block">f(\xi) = \frac{1}{2}\alpha\xi^2 + O(\xi^5), \quad \alpha = 0.332; \quad (39.20)</math>
+</div>
+<div data-bbox="124 430 879 463" data-label="Text">
+<p>there cannot be terms in <math>\xi^3</math> or <math>\xi^4</math>, as is easily seen from (39.18). The limiting form for large <math>\xi</math> is</p>
+</div>
+<div data-bbox="383 471 879 488" data-label="Equation-Block">
+<math display="block">f(\xi) = \xi - \beta, \quad \beta = 1.72; \quad (39.21)</math>
+</div>
+<div data-bbox="125 496 747 513" data-label="Text">
+<p>it can be shown that the error in this expression in exponentially small.</p>
+</div>
+<div data-bbox="147 513 680 529" data-label="Text">
+<p>The frictional force on unit area of the surface of the plate is</p>
+</div>
+<div data-bbox="328 535 673 555" data-label="Equation-Block">
+<math display="block">\sigma_{xy} = \eta(\partial v_x/\partial y)_{y=0} = \eta\sqrt{(U^3/vx)}f''(0)</math>
+</div>
+<div data-bbox="125 564 150 578" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="394 583 879 603" data-label="Equation-Block">
+<math display="block">\sigma_{xy} = 0.332\sqrt{(\eta\rho U^3/x)}. \quad (39.22)</math>
+</div>
+<div data-bbox="125 609 879 643" data-label="Text">
+<p>If the plate has a length <math>l</math> (in the <math>x</math>-direction), then the total frictional force on it per unit length along the edge is</p>
+</div>
+<div data-bbox="352 650 879 705" data-label="Equation-Block">
+<math display="block">F = 2 \int_0^l \sigma_{xy} dx = 1.328\sqrt{(\eta\rho lU^3)}. \quad (39.23)</math>
+</div>
+<div data-bbox="125 713 879 793" data-label="Text">
+<p>The factor 2 is due to the fact that the plate has two sides exposed to the fluid.† The frictional force is proportional to the <math>\frac{3}{2}</math> power of the velocity of the main stream. Formula (39.23) can be applied, of course, only to long plates, for which <math>R = Ul/v</math> is sufficiently large. Instead of the force, it is customary to define the <i>drag coefficient</i> as the dimensionless ratio</p>
+</div>
+<div data-bbox="427 800 879 818" data-label="Equation-Block">
+<math display="block">C = F/\frac{1}{2}\rho U^2 \cdot 2l. \quad (39.24)</math>
+</div>
+<div data-bbox="125 849 879 876" data-label="Footnote">
+<p>† The boundary layer approximation is not valid near the leading edge of the plate, where <math>\delta \gtrsim x</math>. This, however, is not important in calculating the total force <math>F</math>, because the integral converges rapidly at the lower limit.</p>
+</div>

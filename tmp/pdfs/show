@@ -1,0 +1,13 @@
+from PIL import Image,ImageChops,ImageDraw
+import fitz,sys
+d=fitz.open("tmp/pdfs/test.pdf")
+w,c=355,4
+out=Image.new("RGB",(c*w,((len(d)+c-1)//c)*245),"#eee")
+for i,p in enumerate(d):
+ q=p.get_pixmap(matrix=fitz.Matrix(1.9,1.9))
+ im=Image.frombytes("RGB",(q.width,q.height),q.samples)
+ im=im.crop(ImageChops.invert(im).getbbox());im.thumbnail((w-12,223));x=i%c*w;y=i//c*245
+ ImageDraw.Draw(out).rectangle((x,y,x+w-3,y+242),fill='white')
+ out.paste(im,(x+(w-im.width)//2,y+(242-im.height)//2))
+ ImageDraw.Draw(out).text((x+3,y+2),str(i+int(sys.argv[1])),fill='gray')
+out.save("tmp/pdfs/sh.png")

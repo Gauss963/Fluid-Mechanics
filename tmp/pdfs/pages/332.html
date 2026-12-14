@@ -1,0 +1,84 @@
+<div data-bbox="124 69 159 85" data-label="Page-Header">
+<p>§84</p>
+</div>
+<div data-bbox="391 67 604 84" data-label="Page-Header">
+<p>Surfaces of discontinuity</p>
+</div>
+<div data-bbox="838 67 877 83" data-label="Page-Header">
+<p>323</p>
+</div>
+<div data-bbox="119 95 877 121" data-label="Text">
+<p><math>v \cos \phi</math>: whatever the value of <math>v</math>, there must be angles <math>\phi</math> for which <math>v \cos \phi \ll c</math>, and the fluid therefore behaves like an incompressible one with respect to such perturbations.†</p>
+</div>
+<div data-bbox="119 132 877 169" data-label="Text">
+<p><b>PROBLEM 2.</b> A plane sound wave is incident on a tangential discontinuity in a homogeneous compressible medium. Determine the intensity of the waves reflected and refracted by the discontinuity (J. W. Miles 1957; H. S. Ribner 1957).</p>
+</div>
+<div data-bbox="119 181 877 231" data-label="Text">
+<p><b>SOLUTION.</b> We take the coordinate axes as in Problem 1, the velocity <math>v</math> (in medium 1; <math>z &gt; 0</math>) being in the <math>x</math>-direction. Let the sound wave be incident from the medium at rest (medium 2; <math>z &lt; 0</math>), the direction of its wave vector <math>\mathbf{k}</math> being specified by the angle <math>\theta</math> between <math>\mathbf{k}</math> and the <math>z</math>-axis and the angle <math>\phi</math> between the projection <math>\mathbf{q}</math> of <math>\mathbf{k}</math> on the <math>xy</math>-plane and the velocity <math>v</math>:</p>
+</div>
+<div data-bbox="339 236 652 269" data-label="Equation-Block">
+<math display="block">k_x = q \cos \phi, \quad k_y = q \sin \phi, \quad k_z = (\omega/c) \cos \theta, \\ q = (\omega/c) \sin \theta = k \sin \theta,</math>
+</div>
+<div data-bbox="119 273 877 289" data-label="Text">
+<p>with <math>0 &lt; \theta &lt; \frac{1}{2}\pi</math> (the wave is incident in the positive <math>z</math>-direction). In medium 2, we seek the pressure in the form</p>
+</div>
+<div data-bbox="307 293 683 308" data-label="Equation-Block">
+<math display="block">p'_2 = \exp(ik_x x + ik_y y - i\omega t) [\exp(ik_z z + A \exp(-ik_z z))],</math>
+</div>
+<div data-bbox="119 311 877 338" data-label="Text">
+<p>where <math>A</math> is the reflected wave amplitude, the incident wave amplitude being arbitrarily taken as unity. In medium 1, there is just the refracted wave</p>
+</div>
+<div data-bbox="370 343 619 357" data-label="Equation-Block">
+<math display="block">p'_1 = B \exp(ik_x x + ik_y y + i\kappa z - i\omega t),</math>
+</div>
+<div data-bbox="119 362 327 376" data-label="Text">
+<p>where <math>\kappa</math> satisfies the equation</p>
+</div>
+<div data-bbox="388 380 602 395" data-label="Equation-Block">
+<math display="block">(\omega - vk_x)^2 = c^2 (k_x^2 + k_y^2 + \kappa^2);</math>
+</div>
+<div data-bbox="119 400 877 438" data-label="Text">
+<p>cf. (2). The amplitudes <math>A</math> and <math>B</math> are found from the continuity conditions for the pressure and the vertical displacement of the fluid particles on either side of the discontinuity: <math>p'_1 = p'_2</math> for <math>z = 0</math>, <math>\zeta_1 = \zeta_2 \equiv \zeta</math>. This gives two equations:</p>
+</div>
+<div data-bbox="357 444 633 473" data-label="Equation-Block">
+<math display="block">1 + A = B, \quad \frac{\kappa}{(\omega - vk_x)^2} B = \frac{k_z}{\omega^2} (1 - A),</math>
+</div>
+<div data-bbox="119 479 174 492" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="309 500 875 528" data-label="Equation-Block">
+<math display="block">A = \frac{(\omega - vk_x)^2/\kappa - \omega^2/k_z}{(\omega - vk_x)^2/\kappa + \omega^2/k_z}, \quad B = \frac{2(\omega - vk_x)^2/\kappa}{(\omega - vk_x)^2/\kappa + \omega^2/k_z}, \quad (8)</math>
+</div>
+<div data-bbox="119 534 441 548" data-label="Text">
+<p>and the problem is thus solved. The sign of <math>\kappa</math>,</p>
+</div>
+<div data-bbox="311 552 678 567" data-label="Equation-Block">
+<math display="block">\kappa^2 = (\omega/c)^2 [(1 - M \sin \theta \cos \phi)^2 - \sin^2 \theta], \quad M = v/c,</math>
+</div>
+<div data-bbox="119 571 875 597" data-label="Text">
+<p>must be chosen in accordance with the limiting conditions for <math>z \rightarrow \infty</math>: the velocity of the refracted wave is away from the discontinuity, i.e.</p>
+</div>
+<div data-bbox="381 600 875 615" data-label="Equation-Block">
+<math display="block">U_z = \partial \omega / \partial \kappa = c^2 \kappa / (\omega - vk_x) &gt; 0. \quad (9)</math>
+</div>
+<div data-bbox="136 620 579 634" data-label="Text">
+<p>These formulae show that three types of reflection are possible.</p>
+</div>
+<div data-bbox="119 633 875 658" data-label="Text">
+<p>(1) When <math>M \cos \phi &lt; \cos \theta - 1</math>, <math>\kappa</math> is real, and since <math>\omega - vk_x &gt; 0</math> it follows from (9) that <math>\kappa &gt; 0</math>. Then, from (8), <math>|A| &lt; 1</math>, and the reflected wave is weaker.</p>
+</div>
+<div data-bbox="119 657 877 683" data-label="Text">
+<p>(2) When <math>\cos \theta - 1 &lt; M \cos \phi &lt; \cos \theta + 1</math>, <math>\kappa</math> is imaginary and <math>|A| = 1</math>; there is total internal reflection of the sound wave.</p>
+</div>
+<div data-bbox="119 682 877 792" data-label="Text">
+<p>(3) When <math>M \cos \phi &gt; \cos \theta + 1</math>, which can occur only if <math>M &gt; 2</math>, <math>\kappa</math> is again real, but we must now take <math>\kappa &lt; 0</math>. Then, from (8), <math>|A| &gt; 1</math>, and the reflected wave is stronger. Moreover, the denominator of the expressions (8) may be zero for certain angles of incidence; the reflection coefficient then becomes infinite. Since this denominator is, apart from the notation, the same as the left-hand side of (3) in Problem 1, we can conclude immediately that the “resonance” angles of incidence are given by equations (5) and (6), the latter for <math>M &gt; \sqrt{8}</math>. In turn the infinite reflection (and transmission) coefficient, i.e. the non-zero amplitude of the reflected wave when the incident wave amplitude tends to zero, signifies that there can be spontaneous emission of sound by a surface of discontinuity: a perturbation (ripples) once formed on it will continue to emit sound waves indefinitely, being neither damped nor amplified; the energy carried away by the emitted sound is drawn from the whole of the medium in motion.</p>
+</div>
+<div data-bbox="136 791 613 804" data-label="Text">
+<p>The energy flux density (averaged over time) in the refracted wave is</p>
+</div>
+<div data-bbox="371 809 618 839" data-label="Equation-Block">
+<math display="block">\bar{q}_2 = U_2 \bar{E}_2 = \frac{c^2 \kappa}{\omega - vk_x} \frac{\omega}{\omega - vk_x} \frac{|B|^2}{2\rho c^2},</math>
+</div>
+<div data-bbox="119 847 875 874" data-label="Footnote">
+<p>† The value (7) was derived by L. D. Landau (1944). The need to allow for the non-collinearity of <math>v</math> and <math>q</math> in this problem was noted by S. I. Syrovat'ski<sup>ii</sup> (1954).</p>
+</div>

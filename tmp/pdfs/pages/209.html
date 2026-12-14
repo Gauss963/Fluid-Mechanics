@@ -1,0 +1,66 @@
+<div data-bbox="127 67 163 83" data-label="Page-Header">200</div>
+<div data-bbox="372 67 630 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="840 67 877 84" data-label="Page-Header">§51</div>
+<div data-bbox="127 92 544 108" data-label="Section-Header">
+<h3>§51. Thermal conduction in an infinite medium</h3>
+</div>
+<div data-bbox="124 116 877 165" data-label="Text">
+<p>Let us consider thermal conduction in an infinite medium at rest. The most general problem of this kind is as follows. The temperature distribution is given in all space at the initial instant <math>t = 0</math>:</p>
+</div>
+<div data-bbox="410 174 587 190" data-label="Equation-Block">
+<math display="block">T = T_0(\mathbf{r}) \text{ for } t = 0,</math>
+</div>
+<div data-bbox="124 198 877 231" data-label="Text">
+<p>where <math>T_0(\mathbf{r})</math> is a given function of the coordinates. It is required to determine the temperature distribution at all subsequent instants.</p>
+</div>
+<div data-bbox="124 230 877 263" data-label="Text">
+<p>We expand the required function <math>T(\mathbf{r}, t)</math> as a Fourier integral with respect to the coordinates:</p>
+</div>
+<div data-bbox="202 270 877 307" data-label="Equation-Block">
+<math display="block">T(\mathbf{r}, t) = \int T_{\mathbf{k}}(t) \exp(i\mathbf{k} \cdot \mathbf{r}) d^3k/(2\pi)^3, \quad T_{\mathbf{k}}(t) = \int T(\mathbf{r}, t) \exp(-i\mathbf{k} \cdot \mathbf{r}) d^3x. \quad (51.1)</math>
+</div>
+<div data-bbox="144 313 699 333" data-label="Text">
+<p>For each Fourier component <math>T_{\mathbf{k}} \exp(i\mathbf{k} \cdot \mathbf{r})</math>, equation (50.4) gives</p>
+</div>
+<div data-bbox="410 338 587 356" data-label="Equation-Block">
+<math display="block">dT_{\mathbf{k}}/dt + k^2\chi T_{\mathbf{k}} = 0.</math>
+</div>
+<div data-bbox="124 363 514 382" data-label="Text">
+<p>This equation gives <math>T_{\mathbf{k}}</math> as a function of time:</p>
+</div>
+<div data-bbox="404 388 593 406" data-label="Equation-Block">
+<math display="block">T_{\mathbf{k}} = \exp(-k^2\chi t)T_{0\mathbf{k}}.</math>
+</div>
+<div data-bbox="124 416 877 451" data-label="Text">
+<p>Since we must have <math>T = T_0(\mathbf{r})</math> for <math>t = 0</math>, it is clear that the <math>T_{0\mathbf{k}}</math> are the expansion coefficients of the function <math>T_0</math> as a Fourier integral:</p>
+</div>
+<div data-bbox="362 457 636 494" data-label="Equation-Block">
+<math display="block">T_{0\mathbf{k}} = \int T_0(\mathbf{r}') \exp(-i\mathbf{k} \cdot \mathbf{r}') d^3x'.</math>
+</div>
+<div data-bbox="125 502 174 518" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="259 524 740 562" data-label="Equation-Block">
+<math display="block">T = \iint T_0(\mathbf{r}') \exp(-k^2\chi t) \exp[i\mathbf{k} \cdot (\mathbf{r} - \mathbf{r}')] d^3x' d^3k/(2\pi)^3.</math>
+</div>
+<div data-bbox="125 569 830 587" data-label="Text">
+<p>The integral over <math>k</math> is the product of three simple integrals, each having the form</p>
+</div>
+<div data-bbox="295 595 710 649" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \exp(-\alpha\xi^2) \cos \beta\xi d\xi = \sqrt{(\pi/\alpha)} \exp(-\beta^2/4\alpha),</math>
+</div>
+<div data-bbox="125 656 877 689" data-label="Text">
+<p>where <math>\xi</math> is one component of <math>\mathbf{k}</math>; the similar integral with <math>\sin</math> in place of <math>\cos</math> is zero, since the sine function is odd. Thus we have finally</p>
+</div>
+<div data-bbox="274 702 877 740" data-label="Equation-Block">
+<math display="block">T(\mathbf{r}, t) = \frac{1}{8(\pi\chi t)^{\frac{3}{2}}} \int T_0(\mathbf{r}') \exp\{-[(\mathbf{r} - \mathbf{r}')^2/4\chi t\} d^3x'. \quad (51.2)</math>
+</div>
+<div data-bbox="125 747 877 781" data-label="Text">
+<p>This formula gives the complete solution of the problem; it determines the temperature distribution at any instant in terms of the given initial distribution.</p>
+</div>
+<div data-bbox="125 780 877 813" data-label="Text">
+<p>If the initial temperature distribution is a function of only one coordinate, <math>x</math>, then we can integrate over <math>y'</math> and <math>z'</math> in (51.2) and obtain</p>
+</div>
+<div data-bbox="271 820 877 874" data-label="Equation-Block">
+<math display="block">T(x, t) = \frac{1}{2\sqrt{(\pi\chi t)}} \int_{-\infty}^{\infty} T_0(x') \exp[-(x - x')^2/4\chi t] dx'. \quad (51.3)</math>
+</div>

@@ -1,0 +1,87 @@
+<div data-bbox="121 68 157 85" data-label="Page-Header">
+<p>§50</p>
+</div>
+<div data-bbox="300 67 694 84" data-label="Page-Header">
+<p>Thermal conduction in an incompressible fluid</p>
+</div>
+<div data-bbox="837 67 877 83" data-label="Page-Header">
+<p>199</p>
+</div>
+<div data-bbox="118 93 877 126" data-label="Text">
+<p>where <math>T_0</math> is the external temperature. The problem thus leads to a study of the equation of thermal conduction with a volume density of heat sources</p>
+</div>
+<div data-bbox="428 133 875 150" data-label="Equation-Block">
+<math display="block">Q = Q_0 e^{\alpha(T-T_0)} \quad (50.11)</math>
+</div>
+<div data-bbox="118 157 533 175" data-label="Text">
+<p>(D.A. Frank-Kamenetski<sup>X</sup> 1939); see Problem 1.</p>
+</div>
+<div data-bbox="446 202 544 215" data-label="Section-Header">
+<p>PROBLEMS</p>
+</div>
+<div data-bbox="118 227 875 265" data-label="Text">
+<p><b>PROBLEM 1.</b> Heat sources with the strength (50.11) are distributed in a layer of material bounded by two parallel planes, which are kept at a constant temperature. Find the condition for a steady temperature distribution to be possible (D. A. Frank-Kamenetski<sup>X</sup> 1939).†</p>
+</div>
+<div data-bbox="133 275 554 289" data-label="Text">
+<p><b>SOLUTION.</b> The equation for steady heat conduction is here</p>
+</div>
+<div data-bbox="397 293 590 308" data-label="Equation-Block">
+<math display="block">\kappa d^2 T/dx^2 = -Q_0 e^{\alpha(T-T_0)},</math>
+</div>
+<div data-bbox="116 312 875 340" data-label="Text">
+<p>with the boundary conditions <math>T = T_0</math> for <math>x = 0</math> and <math>x = 2l</math> (<math>2l</math> being the thickness of the layer). We introduce the dimensionless variables <math>\tau = \alpha(T-T_0)</math> and <math>\xi = x/l</math>. Then</p>
+</div>
+<div data-bbox="389 344 597 359" data-label="Equation-Block">
+<math display="block">\tau'' + \lambda e^\tau = 0, \quad \lambda = Q_0 \alpha l^2 / \kappa.</math>
+</div>
+<div data-bbox="116 364 567 379" data-label="Text">
+<p>Integrating this equation once (after multiplying by <math>2\tau'</math>), we find</p>
+</div>
+<div data-bbox="432 384 554 398" data-label="Equation-Block">
+<math display="block">\tau'^2 = 2\lambda(e^{\tau_0} - e^\tau),</math>
+</div>
+<div data-bbox="116 403 875 431" data-label="Text">
+<p>where <math>\tau_0</math> is a constant, which is evidently the maximum value of <math>\tau</math>; by symmetry, this value must be attained halfway through the layer, i.e. for <math>\xi = 1</math>. Hence a second integration, with the condition <math>\tau = 0</math> for <math>\xi = 0</math>, gives</p>
+</div>
+<div data-bbox="375 435 609 482" data-label="Equation-Block">
+<math display="block">\frac{1}{\sqrt{(2\lambda)}} \int_0^{\tau_0} \frac{d\tau}{\sqrt{(e^{\tau_0} - e^\tau)}} = \int_0^1 d\xi = 1.</math>
+</div>
+<div data-bbox="116 487 354 501" data-label="Text">
+<p>Effecting the integration, we have</p>
+</div>
+<div data-bbox="399 500 873 515" data-label="Equation-Block">
+<math display="block">e^{-\frac{1}{2}\tau_0} \cosh^{-1} e^{\frac{1}{2}\tau_0} = \sqrt{(\frac{1}{2}\lambda)}. \quad (1)</math>
+</div>
+<div data-bbox="116 520 873 548" data-label="Text">
+<p>The function <math>\lambda(\tau_0)</math> determined by this equation has a maximum <math>\lambda = \lambda_{cr}</math> for a definite value <math>\tau_0 = \tau_{0,cr}</math>; if <math>\lambda &gt; \lambda_{cr}</math>, there is no solution satisfying the boundary conditions.‡ The numerical values are <math>\lambda_{cr} = 0.88</math>, <math>\tau_{0,cr} = 1.2</math>.††</p>
+</div>
+<div data-bbox="116 557 873 584" data-label="Text">
+<p><b>PROBLEM 2.</b> A sphere is immersed in a fluid at rest, in which a constant temperature gradient is maintained. Determine the resulting steady temperature distribution in the fluid and the sphere.</p>
+</div>
+<div data-bbox="116 594 873 619" data-label="Text">
+<p><b>SOLUTION.</b> The temperature distribution satisfies the equation <math>\Delta T = 0</math> in all space, with the boundary conditions</p>
+</div>
+<div data-bbox="369 620 616 635" data-label="Equation-Block">
+<math display="block">T_1 = T_2, \quad \kappa_1 \partial T_1 / \partial r = \kappa_2 \partial T_2 / \partial r</math>
+</div>
+<div data-bbox="116 640 875 703" data-label="Text">
+<p>for <math>r = R</math> (where <math>R</math> is the radius of the sphere; quantities with the suffixes 1 and 2 refer to the sphere and the fluid respectively), and <math>\mathbf{grad} T = \mathbf{A}</math> at infinity, where <math>\mathbf{A}</math> is the given temperature gradient. By the symmetry of the problem, <math>\mathbf{A}</math> is the only vector which can determine the required solution. Such solutions of Laplace's equation are constant <math>\times \mathbf{A} \cdot \mathbf{r}</math> and constant <math>\times \mathbf{A} \cdot \mathbf{grad} (1/r)</math>. Noticing also that the solution must remain finite at the centre of the sphere, we seek the temperatures <math>T_1</math> and <math>T_2</math> in the forms</p>
+</div>
+<div data-bbox="356 707 628 722" data-label="Equation-Block">
+<math display="block">T_1 = c_1 \mathbf{A} \cdot \mathbf{r}, \quad T_2 = c_2 \mathbf{A} \cdot \mathbf{r} / r^3 + \mathbf{A} \cdot \mathbf{r}.</math>
+</div>
+<div data-bbox="116 728 723 742" data-label="Text">
+<p>The constants <math>c_1</math> and <math>c_2</math> are determined from the conditions for <math>r = R</math>, the result being</p>
+</div>
+<div data-bbox="298 747 686 778" data-label="Equation-Block">
+<math display="block">T_1 = \frac{3\kappa_2}{\kappa_1 + 2\kappa_2} \mathbf{A} \cdot \mathbf{r}, \quad T_2 = \left[ 1 + \frac{\kappa_2 - \kappa_1}{\kappa_1 + 2\kappa_2} \left( \frac{R}{r} \right)^3 \right] \mathbf{A} \cdot \mathbf{r}.</math>
+</div>
+<div data-bbox="116 802 873 828" data-label="Footnote">
+<p>† A more detailed discussion of related topics is given by Frank-Kamenetski<sup>X</sup> in <i>Diffusion and Heat Transfer in Chemical Kinetics</i>, New York 1969.</p>
+</div>
+<div data-bbox="116 827 873 853" data-label="Footnote">
+<p>‡ Only the smaller of the two roots of equation (1) for <math>\lambda &lt; \lambda_{cr}</math> corresponds to a stable temperature distribution.</p>
+</div>
+<div data-bbox="116 852 873 879" data-label="Footnote">
+<p>†† The corresponding values for a spherical region (with radius <math>l</math>) are <math>\lambda_{cr} = 3.32</math>, <math>\tau_{0,cr} = 1.47</math>, and for an infinite cylinder <math>\lambda_{cr} = 2.00</math>, <math>\tau_{0,cr} = 1.36</math>.</p>
+</div>

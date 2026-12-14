@@ -1,0 +1,75 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">
+<p>398</p>
+</div>
+<div data-bbox="382 66 613 83" data-label="Page-Header">
+<p><i>One-dimensional Gas Flow</i></p>
+</div>
+<div data-bbox="826 66 876 83" data-label="Page-Header">
+<p>§105</p>
+</div>
+<div data-bbox="125 92 877 126" data-label="Text">
+<p>Here the independent variables are <math>x</math> and <math>t</math>; we now change to the independent variables <math>v</math> and <math>w</math>. To do so, we use Legendre's transformation; putting</p>
+</div>
+<div data-bbox="290 131 708 150" data-label="Equation-Block">
+<math display="block">d\phi = d(xv) - x dv - d[t(w + \frac{1}{2}v^2)] + td(w + \frac{1}{2}v^2)</math>
+</div>
+<div data-bbox="125 157 507 175" data-label="Text">
+<p>and replacing <math>\phi</math> by a new auxiliary function</p>
+</div>
+<div data-bbox="393 181 603 199" data-label="Equation-Block">
+<math display="block">\chi = \phi - xv + t(w + \frac{1}{2}v^2),</math>
+</div>
+<div data-bbox="125 207 214 223" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="297 229 700 248" data-label="Equation-Block">
+<math display="block">d\chi = -x dv + td(w + \frac{1}{2}v^2) = t dw + (vt - x) dv,</math>
+</div>
+<div data-bbox="125 255 876 290" data-label="Text">
+<p>where <math>\chi</math> is regarded as a function of <math>v</math> and <math>w</math>. Comparing this relation with the equation <math>d\chi = (\partial\chi/\partial w) dw + (\partial\chi/\partial v) dv</math>, we have <math>t = \partial\chi/\partial w</math>, <math>vt - x = \partial\chi/\partial v</math>, or</p>
+</div>
+<div data-bbox="341 296 876 313" data-label="Equation-Block">
+<math display="block">t = \partial\chi/\partial w, \quad x = v \partial\chi/\partial w - \partial\chi/\partial v. \quad (105.1)</math>
+</div>
+<div data-bbox="125 320 876 354" data-label="Text">
+<p>If the function <math>\chi(v, w)</math> is known, these formulae determine <math>v</math> and <math>w</math> as functions of the coordinate <math>x</math> and the time <math>t</math>.</p>
+</div>
+<div data-bbox="125 353 876 387" data-label="Text">
+<p>We now derive an equation for <math>\chi</math>. To do so, we start from the equation of continuity, which has not yet been used:</p>
+</div>
+<div data-bbox="338 395 658 429" data-label="Equation-Block">
+<math display="block">\frac{\partial\rho}{\partial t} + \frac{\partial}{\partial x}(\rho v) \equiv \frac{\partial\rho}{\partial t} + v \frac{\partial\rho}{\partial x} + \rho \frac{\partial v}{\partial x} = 0.</math>
+</div>
+<div data-bbox="125 438 876 472" data-label="Text">
+<p>We transform this equation to one in terms of the variables <math>v</math>, <math>w</math>. Writing the partial derivatives as Jacobians, we have</p>
+</div>
+<div data-bbox="356 479 639 515" data-label="Equation-Block">
+<math display="block">\frac{\partial(\rho, x)}{\partial(t, x)} + v \frac{\partial(t, \rho)}{\partial(t, x)} + \rho \frac{\partial(t, v)}{\partial(t, x)} = 0,</math>
+</div>
+<div data-bbox="125 523 408 541" data-label="Text">
+<p>or, multiplying by <math>\partial(t, x)/\partial(w, v)</math>,</p>
+</div>
+<div data-bbox="354 548 642 583" data-label="Equation-Block">
+<math display="block">\frac{\partial(\rho, x)}{\partial(w, v)} + v \frac{\partial(t, \rho)}{\partial(w, v)} + \rho \frac{\partial(t, v)}{\partial(w, v)} = 0.</math>
+</div>
+<div data-bbox="125 592 877 658" data-label="Text">
+<p>To expand these Jacobians we must use the following result. According to the equation of state of the gas, <math>\rho</math> is a function of any two other independent thermodynamic quantities; for example, we may regard <math>\rho</math> as a function of <math>w</math> and <math>s</math>. If <math>s = \text{constant}</math>, we have simply <math>\rho = \rho(w)</math>, and the density is independent of <math>v</math>. Expanding the Jacobians, we therefore have</p>
+</div>
+<div data-bbox="375 665 620 699" data-label="Equation-Block">
+<math display="block">\frac{d\rho}{dw} \frac{\partial x}{\partial v} - v \frac{d\rho}{dw} \frac{\partial t}{\partial v} + \rho \frac{\partial t}{\partial w} = 0.</math>
+</div>
+<div data-bbox="125 708 672 726" data-label="Text">
+<p>Substituting here the expressions (105.1) for <math>t</math> and <math>x</math>, we obtain</p>
+</div>
+<div data-bbox="371 731 624 768" data-label="Equation-Block">
+<math display="block">\frac{1}{\rho} \frac{d\rho}{dw} \left( \frac{\partial\chi}{\partial w} - \frac{\partial^2\chi}{\partial v^2} \right) + \frac{\partial^2\chi}{\partial w^2} = 0.</math>
+</div>
+<div data-bbox="125 775 876 810" data-label="Text">
+<p>If <math>s = \text{constant}</math>, we have <math>dw = dp/\rho</math>, whence <math>d\rho/dw = (d\rho/dp) (dp/dw) = \rho/c^2</math>. We finally have for <math>\chi</math> the equation</p>
+</div>
+<div data-bbox="395 816 876 850" data-label="Equation-Block">
+<math display="block">c^2 \frac{\partial^2\chi}{\partial w^2} - \frac{\partial^2\chi}{\partial v^2} + \frac{\partial\chi}{\partial w} = 0; \quad (105.2)</math>
+</div>
+<div data-bbox="125 859 876 877" data-label="Text">
+<p>here the velocity of sound <math>c</math> is to be regarded as a function of <math>w</math>. The problem of integrating</p>
+</div>

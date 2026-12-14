@@ -1,0 +1,54 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§58</div>
+<div data-bbox="263 66 731 84" data-label="Page-Header">The equations of fluid dynamics for a mixture of fluids</div>
+<div data-bbox="835 66 875 82" data-label="Page-Header">229</div>
+<div data-bbox="118 92 874 125" data-label="Text">
+<p>additional term <math>\rho\mu\partial c/\partial t</math> appears in the derivative <math>\rho\partial\varepsilon/\partial t</math>. Writing the second thermodynamic relation in the form</p>
+</div>
+<div data-bbox="378 133 613 149" data-label="Equation-Block">
+<math display="block">dp = \rho \, dw - \rho T \, ds - \rho\mu \, dc,</math>
+</div>
+<div data-bbox="118 158 784 175" data-label="Text">
+<p>we see that the term <math>-\mathbf{v}\cdot\mathbf{grad} p</math> will contain an additional term <math>\rho\mu\mathbf{v}\cdot\mathbf{grad} c</math>.</p>
+</div>
+<div data-bbox="118 175 875 206" data-label="Text">
+<p>Thus we must add <math>\rho\mu(\partial c/\partial t + \mathbf{v}\cdot\mathbf{grad} c) = -\mu \, \text{div} \mathbf{i}</math> to the expression (49.3). The result is</p>
+</div>
+<div data-bbox="176 211 873 289" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 + \rho\varepsilon \right) &amp;= - \text{div} [ \rho \mathbf{v} (\frac{1}{2} v^2 + w) - \mathbf{v} \cdot \boldsymbol{\sigma}' + \mathbf{q}] + \\ &amp;+ \rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \mathbf{grad} s \right) - \boldsymbol{\sigma}'_{ik} \frac{\partial v_i}{\partial x_k} + \text{div} \mathbf{q} - \mu \, \text{div} \mathbf{i}. \end{aligned} \quad (58.4)</math>
+</div>
+<div data-bbox="118 297 874 347" data-label="Text">
+<p>We have replaced <math>-\kappa \mathbf{grad} T</math> by a heat flux <math>\mathbf{q}</math>, which may depend not only on the temperature gradient but also on the concentration gradient (see the next section). The sum of the last two terms on the right can be written</p>
+</div>
+<div data-bbox="326 354 662 371" data-label="Equation-Block">
+<math display="block">\text{div} \mathbf{q} - \mu \, \text{div} \mathbf{i} = \text{div} (\mathbf{q} - \mu \mathbf{i}) + \mathbf{i} \cdot \mathbf{grad} \mu.</math>
+</div>
+<div data-bbox="118 378 874 462" data-label="Text">
+<p>The expression <math>\rho \mathbf{v} (\frac{1}{2} v^2 + w) - \mathbf{v} \cdot \boldsymbol{\sigma}' + \mathbf{q}</math> which is the operand of the divergence operator in (58.4) is, by the definition of <math>\mathbf{q}</math>, the total energy flux in the fluid. The first term is the reversible energy flux, due simply to the movement of the fluid as a whole, while the sum <math>-\mathbf{v} \cdot \boldsymbol{\sigma}' + \mathbf{q}</math> is the irreversible flux. When there is no macroscopic motion, the viscosity flux <math>\mathbf{v} \cdot \boldsymbol{\sigma}'</math> is zero, and the heat flux is simply <math>\mathbf{q}</math>.</p>
+</div>
+<div data-bbox="139 461 507 478" data-label="Text">
+<p>The equation of conservation of energy is</p>
+</div>
+<div data-bbox="288 486 873 519" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 + \rho\varepsilon \right) = - \text{div} [ \rho \mathbf{v} (\frac{1}{2} v^2 + w) - \mathbf{v} \cdot \boldsymbol{\sigma}' + \mathbf{q}]. \quad (58.5)</math>
+</div>
+<div data-bbox="118 529 614 546" data-label="Text">
+<p>Subtracting from (58.4), we obtain the required equation</p>
+</div>
+<div data-bbox="253 553 873 589" data-label="Equation-Block">
+<math display="block">\rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \mathbf{grad} s \right) = \boldsymbol{\sigma}'_{ik} \frac{\partial v_i}{\partial x_k} - \text{div} (\mathbf{q} - \mu \mathbf{i}) - \mathbf{i} \cdot \mathbf{grad} \mu, \quad (58.6)</math>
+</div>
+<div data-bbox="118 598 419 614" data-label="Text">
+<p>which is a generalization of (49.4).</p>
+</div>
+<div data-bbox="118 613 874 778" data-label="Text">
+<p>We have thus obtained a complete system of equations of fluid dynamics for a mixture of fluids. The number of equations in this system is one more than for a single fluid, since there is one more unknown function, namely the concentration. The equations are the equation of continuity (58.1), the Navier–Stokes equations, the equation of continuity (58.2) for one component, and equation (58.6), which determines the change in entropy. It must be noticed that equations (58.2) and (58.6) as they stand determine only the form of the corresponding equations of fluid dynamics, since they involve the undetermined fluxes <math>\mathbf{i}</math> and <math>\mathbf{q}</math>. These equations become determinate only when <math>\mathbf{i}</math> and <math>\mathbf{q}</math> are replaced by expressions in terms of the gradients of concentration and temperature. The corresponding expressions will be obtained in §59.</p>
+</div>
+<div data-bbox="118 776 873 811" data-label="Text">
+<p>For the rate of change of the total entropy of the fluid, a calculation entirely similar to that of §49, but using (58.6) in place of (49.4), gives the result</p>
+</div>
+<div data-bbox="231 815 873 853" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \rho s \, dV = - \int \frac{(\mathbf{q} - \mu \mathbf{i}) \cdot \mathbf{grad} T}{T^2} \, dV - \int \frac{\mathbf{i} \cdot \mathbf{grad} \mu}{T} \, dV + \dots, \quad (58.7)</math>
+</div>
+<div data-bbox="118 860 601 878" data-label="Text">
+<p>where we have omitted, for brevity, the viscosity terms.</p>
+</div>

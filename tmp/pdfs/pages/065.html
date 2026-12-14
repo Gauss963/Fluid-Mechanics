@@ -1,0 +1,48 @@
+<div data-bbox="125 69 150 84" data-label="Page-Header">56</div>
+<div data-bbox="433 69 559 84" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="834 69 873 85" data-label="Page-Header">§19</div>
+<div data-bbox="125 94 877 126" data-label="Text">
+<p>corresponding cylinder: <math>v = R_1 \Omega_1</math> for <math>r = R_1</math>, <math>v = R_2 \Omega_2</math> for <math>r = R_2</math>. As a result we find the velocity distribution to be</p>
+</div>
+<div data-bbox="306 133 878 169" data-label="Equation-Block">
+<math display="block">v = \frac{\Omega_2 R_2^2 - \Omega_1 R_1^2}{R_2^2 - R_1^2} r + \frac{(\Omega_1 - \Omega_2) R_1^2 R_2^2}{R_2^2 - R_1^2} \frac{1}{r}. \quad (18.3)</math>
+</div>
+<div data-bbox="125 179 840 195" data-label="Text">
+<p>The pressure distribution is then found from (18.1) by straightforward integration.</p>
+</div>
+<div data-bbox="125 195 877 228" data-label="Text">
+<p>For <math>\Omega_1 = \Omega_2 = \Omega</math> we have simply <math>v = \Omega r</math>, i.e. the fluid rotates rigidly with the cylinders. When the outer cylinder is absent (<math>\Omega_2 = 0</math>, <math>R_2 = \infty</math>) we have <math>v = \Omega_1 R_1^2/r</math>.</p>
+</div>
+<div data-bbox="125 227 878 292" data-label="Text">
+<p>Let us also determine the moment of the frictional forces acting on the cylinders. The frictional force acting on unit area of the inner cylinder is along the tangent to the surface and, from (15.14), is equal to the component <math>\sigma'_{r\phi}</math> of the stress tensor. Using formulae (15.17), we find</p>
+</div>
+<div data-bbox="360 292 652 372" data-label="Equation-Block">
+<math display="block">\begin{aligned} [\sigma'_{r\phi}]_r &amp;= r_1 = \eta \left[ \left( \frac{\partial v}{\partial r} - \frac{v}{r} \right) \right]_{r=r_1} \\ &amp;= -2\eta \frac{(\Omega_1 - \Omega_2) R_2^2}{R_2^2 - R_1^2}. \end{aligned}</math>
+</div>
+<div data-bbox="125 380 879 413" data-label="Text">
+<p>The moment of this force is found by multiplying by <math>R_1</math>, and the total moment <math>M_1</math> acting on unit length of the cylinder by multiplying the result by <math>2\pi R_1</math>. We thus have</p>
+</div>
+<div data-bbox="349 420 878 456" data-label="Equation-Block">
+<math display="block">M_1 = -\frac{4\pi\eta(\Omega_1 - \Omega_2) R_1^2 R_2^2}{R_2^2 - R_1^2}. \quad (18.4)</math>
+</div>
+<div data-bbox="125 465 877 500" data-label="Text">
+<p>The moment of the forces acting on the outer cylinder is <math>M_2 = -M_1</math>. When <math>\Omega_2 = 0</math> and the gap between the cylinders is small (<math>\delta \equiv R_2 - R_1 \ll R_2</math>), (18.4) becomes</p>
+</div>
+<div data-bbox="431 505 878 522" data-label="Equation-Block">
+<math display="block">M_2 = \eta R S u / \delta, \quad (18.5)</math>
+</div>
+<div data-bbox="125 529 877 563" data-label="Text">
+<p>where <math>S \cong 2\pi R</math> is the surface area of the cylinder per unit length, and <math>u = \Omega_1 R</math> is its peripheral velocity.†</p>
+</div>
+<div data-bbox="125 562 879 726" data-label="Text">
+<p>The following general remark may be made concerning the solutions of the equations of motion of a viscous fluid which we have obtained in §§17 and 18. In all these cases the non-linear term (<math>\mathbf{v} \cdot \mathbf{grad} \mathbf{v}</math>) in the equations which determine the velocity distribution is identically zero, so that we are actually solving linear equations, a fact which very much simplifies the problem. For this reason all the solutions also satisfy the equations of motion for an incompressible ideal fluid, say in the form (10.2) and (10.3). This is why formulae (17.1) and (18.3) do not contain the viscosity coefficient at all. This coefficient appears only in formulae, such as (17.9), which relate the velocity to the pressure gradient in the fluid, since the presence of a pressure gradient is due to the viscosity; an ideal fluid could flow in a pipe even if there were no pressure gradient.</p>
+</div>
+<div data-bbox="125 750 358 766" data-label="Section-Header">
+<h3>§19. The law of similarity</h3>
+</div>
+<div data-bbox="125 773 877 806" data-label="Text">
+<p>In studying the motion of viscous fluids we can obtain a number of important results from simple arguments concerning the dimensions of various physical quantities. Let us</p>
+</div>
+<div data-bbox="125 826 880 877" data-label="Footnote">
+<p>† The solution of the more complex problem of the motion of a viscous fluid in a narrow space between cylinders whose axes are parallel but not coincident may be found in: N. E. Kochin, I. A. Kibel' and N. V. Roze. <i>Theoretical Hydromechanics (Teoreticheskaya gidromekhanika)</i>, Part 2, p. 534, Moscow 1963; A. Sommerfeld, <i>Mechanics of Deformable Bodies</i>, §36, New York 1950.</p>
+</div>

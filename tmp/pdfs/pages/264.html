@@ -1,0 +1,72 @@
+<div data-bbox="121 68 156 85" data-label="Page-Header">
+<p>§65</p>
+</div>
+<div data-bbox="311 68 677 85" data-label="Page-Header">
+<p><i>The energy and momentum of sound waves</i></p>
+</div>
+<div data-bbox="834 68 875 84" data-label="Page-Header">
+<p>255</p>
+</div>
+<div data-bbox="120 96 876 123" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the velocity of sound in a gas heated to such a high temperature that the pressure of equilibrium black-body radiation becomes comparable with the gas pressure.</p>
+</div>
+<div data-bbox="136 132 564 147" data-label="Text">
+<p><b>SOLUTION.</b> The pressure is <math>p = nT + \frac{1}{4}aT^4</math>, and the entropy is</p>
+</div>
+<div data-bbox="394 149 593 166" data-label="Equation-Block">
+<math display="block">s = (1/m)\log(T^{\frac{1}{2}}/n) + aT^3/n.</math>
+</div>
+<div data-bbox="120 170 875 222" data-label="Text">
+<p>In these expressions the first terms relate to the particles, and the second terms to the radiation; <math>n</math> is the number density of particles, <math>m</math> their mass, and <math>a = 4\pi^2/45\hbar^3 c^3</math> (see SP1, §63). † The density of matter is not affected by the black-body radiation, so that <math>\rho = mn</math>. The velocity of sound, denoted here by <math>u</math> to distinguish it from that of light, is given by</p>
+</div>
+<div data-bbox="383 219 606 249" data-label="Equation-Block">
+<math display="block">u^2 = \frac{\partial(p, s)}{\partial(\rho, s)} = \frac{\partial(p, s)}{\partial(n, T)} \left/ \frac{\partial(\rho, s)}{\partial(n, T)} \right.,</math>
+</div>
+<div data-bbox="120 254 767 269" data-label="Text">
+<p>where the derivatives have been written in Jacobian form. Evaluating the Jacobians, we have</p>
+</div>
+<div data-bbox="389 271 600 302" data-label="Equation-Block">
+<math display="block">u^2 = \frac{5T}{3m} \left[ 1 + \frac{2a^2T^6}{5n(n + 2aT^3)} \right].</math>
+</div>
+<div data-bbox="120 311 547 328" data-label="Section-Header">
+<p><b>§65. The energy and momentum of sound waves</b></p>
+</div>
+<div data-bbox="118 335 874 418" data-label="Text">
+<p>Let us derive an expression for the energy of a sound wave. According to the general formula, the energy in unit volume of the fluid is <math>\rho\epsilon + \frac{1}{2}\rho v^2</math>. We now substitute <math>\rho = \rho_0 + \rho'</math>, <math>\epsilon = \epsilon_0 + \epsilon'</math>, where the primed letters denote the deviations of the respective quantities from their values when the fluid is at rest. The term <math>\frac{1}{2}\rho'v^2</math> is a quantity of the third order. Hence, if we take only terms up to the second order, we have</p>
+</div>
+<div data-bbox="339 426 645 461" data-label="Equation-Block">
+<math display="block">\rho_0\epsilon_0 + \rho' \frac{\partial(\rho\epsilon)}{\partial\rho_0} + \frac{1}{2}\rho'^2 \frac{\partial^2(\rho\epsilon)}{\partial\rho_0^2} + \frac{1}{2}\rho_0v^2.</math>
+</div>
+<div data-bbox="118 470 874 519" data-label="Text">
+<p>The derivatives are taken at constant entropy, since the sound wave is adiabatic. From the thermodynamic relation <math>d\epsilon = Tds - pdV = Tds + (p/\rho^2)d\rho</math> we have <math>[\partial(\rho\epsilon)/\partial\rho]_s = \epsilon + p/\rho = w</math>, and the second derivative is</p>
+</div>
+<div data-bbox="273 526 711 544" data-label="Equation-Block">
+<math display="block">[\partial^2(\rho\epsilon)/\partial\rho]_s = (\partial w/\partial\rho)_s = (\partial w/\partial p)_s (\partial p/\partial\rho)_s = c^2/\rho.</math>
+</div>
+<div data-bbox="118 552 518 568" data-label="Text">
+<p>Thus the energy in unit volume of the fluid is</p>
+</div>
+<div data-bbox="360 575 641 593" data-label="Equation-Block">
+<math display="block">\rho_0\epsilon_0 + w_0\rho' + \frac{1}{2}c^2\rho'^2/\rho_0 + \frac{1}{2}\rho_0v^2.</math>
+</div>
+<div data-bbox="118 600 874 682" data-label="Text">
+<p>The first term (<math>\rho_0\epsilon_0</math>) in this expression is the energy in unit volume when the fluid is at rest, and does not relate to the sound wave. The second term (<math>w_0\rho'</math>) is the change in energy due to the change in the mass of fluid in unit volume. This term disappears in the total energy, which is obtained by integrating the energy over the whole volume of the fluid: since the total mass of fluid is unchanged, we have</p>
+</div>
+<div data-bbox="440 689 544 726" data-label="Equation-Block">
+<math display="block">\int \rho' dV = 0.</math>
+</div>
+<div data-bbox="118 733 874 766" data-label="Text">
+<p>Thus the total change in the energy of the fluid caused by the sound wave is given by the integral</p>
+</div>
+<div data-bbox="387 770 600 806" data-label="Equation-Block">
+<math display="block">\int (\frac{1}{2}\rho_0v^2 + \frac{1}{2}c^2\rho'^2/\rho_0) dV.</math>
+</div>
+<div data-bbox="118 813 691 830" data-label="Text">
+<p>The integrand may be regarded as the density <math>E</math> of sound energy:</p>
+</div>
+<div data-bbox="394 836 872 854" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2}\rho_0v^2 + \frac{1}{2}c^2\rho'^2/\rho_0. \tag{65.1}</math>
+</div>
+<div data-bbox="144 863 587 878" data-label="Footnote">
+<p>† The temperature is in energy units, as elsewhere in this book.</p>
+</div>

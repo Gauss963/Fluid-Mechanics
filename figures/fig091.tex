@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)node[below left]{$O$}--(6.84,0)node[right]{$x$};
+\draw[axisline] (0,0)--(0,7.23)node[left]{$t$};
+\fill[pattern=north east lines,pattern color=Guide] (6,0)rectangle(6.25,5.85);
+\draw (6,0)node[below]{$l$}--(6,5.85);
+\foreach \x/\y/\h/\u/\v in {6/2.1/2.1/1.13/5.2,5.44/2.34/2.65/1.64/5.74,4.9/2.59/3.16/2.14/6.36,4.37/2.92/3.61/2.63/6.83,3.92/3.26/4.09/3.25/7.13}{
+\draw[track] (0,0)--(\x,\y) to[bend left=8] (6,\h);
+\draw[FieldTeal,thick] (6,\h) to[bend left=8] ({3.92+.68*(6-\x)},{3.26+.75*(6-\x)})--(\u,\v);}
+\node at (4.64,.75){1};\node at (5.3,6.13){$1'$};
+\node[fill=white,inner sep=1pt] at (3.18,1.82){2};
+\node at (1.41,3.19){3};\node[fill=white,inner sep=1pt] at (5.23,3.11){4};
+\node[fill=white,inner sep=1pt] at (3.13,5.52){5};
+\node[right=6pt] at (6,2.1){$a$};\node[right=6pt] at (6,4.09){$b$};
+\node[left=4pt] at (3.92,3.26){$c$};
+\end{tikzpicture}

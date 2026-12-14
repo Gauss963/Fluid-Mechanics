@@ -1,0 +1,53 @@
+<div data-bbox="126 67 150 82" data-label="Page-Header">14</div>
+<div data-bbox="445 67 550 82" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="848 67 876 83" data-label="Page-Header">§9</div>
+<div data-bbox="126 94 877 121" data-label="Text">
+<p>SOLUTION. When the flow is not isentropic, the right-hand side of Euler's equation (2.3) cannot be replaced by <math>-\text{grad } w</math>, and (2.11) becomes</p>
+</div>
+<div data-bbox="350 120 648 135" data-label="Equation-Block">
+<math display="block">\partial \omega / \partial t = \text{curl}(v \times \omega) + (1/\rho^2) \text{grad } \rho \times \text{grad } p,</math>
+</div>
+<div data-bbox="123 140 877 178" data-label="Text">
+<p>where for brevity <math>\omega = \text{curl } v</math>. We multiply scalarly by <math>\text{grad } s</math>; since <math>s = s(p, \rho)</math>, <math>\text{grad } s</math> is a linear function of <math>\text{grad } p</math> and <math>\text{grad } \rho</math>, and <math>\text{grad } s \cdot (\text{grad } \rho \times \text{grad } p) = 0</math>. The expression on the right-hand side can then be transformed as follows:</p>
+</div>
+<div data-bbox="220 178 746 251" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{grad } s \cdot \partial \omega / \partial t &amp;= \text{grad } s \cdot \text{curl}(v \times \omega) \\ &amp;= -\text{div} [\text{grad } s \times (v \times \omega)] \\ &amp;= -\text{div} [v(\omega \cdot \text{grad } s)] + \text{div} [\omega(v \cdot \text{grad } s)] \\ &amp;= -(\omega \cdot \text{grad } s) \text{div } v - v \cdot \text{grad}(\omega \cdot \text{grad } s) + \omega \cdot \text{grad}(v \cdot \text{grad } s). \end{aligned}</math>
+</div>
+<div data-bbox="125 256 442 270" data-label="Text">
+<p>From (2.6), <math>v \cdot \text{grad } s = -\partial s / \partial t</math>, and therefore</p>
+</div>
+<div data-bbox="303 275 697 303" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t}(\omega \cdot \text{grad } s) + v \cdot \text{grad}(\omega \cdot \text{grad } s) + (\omega \cdot \text{grad } s) \text{div } v = 0.</math>
+</div>
+<div data-bbox="125 310 877 337" data-label="Text">
+<p>The first two terms can be combined as <math>\text{d}(\omega \cdot \text{grad } s)/\text{d}t</math>, where <math>\text{d}/\text{d}t = \partial / \partial t + v \cdot \text{grad}</math>; in the last term, we put from (1.3) <math>\rho \text{div } v = -\text{d}\rho/\text{d}t</math>. The result is</p>
+</div>
+<div data-bbox="428 329 572 360" data-label="Equation-Block">
+<math display="block">\frac{\text{d}}{\text{d}t} \left( \frac{\omega \cdot \text{grad } s}{\rho} \right) = 0,</math>
+</div>
+<div data-bbox="125 366 422 380" data-label="Text">
+<p>which gives the required conservation law.</p>
+</div>
+<div data-bbox="126 405 289 421" data-label="Section-Header">
+<h3>§9. Potential flow</h3>
+</div>
+<div data-bbox="125 430 879 528" data-label="Text">
+<p>From the law of conservation of circulation we can derive an important result. Let us at first suppose that the flow is steady, and consider a streamline of which we know that <math>\text{curl } v</math> is zero at some point. We draw an arbitrary infinitely small closed contour to encircle the streamline at that point. In the course of time, this contour moves with the fluid, but always encircles the same streamline. Since the product (8.2) must remain constant, it follows that <math>\text{curl } v</math> must be zero at every point on the streamline.</p>
+</div>
+<div data-bbox="125 528 879 610" data-label="Text">
+<p>Thus we reach the conclusion that, if at any point on a streamline the vorticity is zero, the same is true at all other points on that streamline. If the flow is not steady, the same result holds, except that instead of a streamline we must consider the path described in the course of time by some particular fluid particle; † we recall that in non-steady flow these paths do not in general coincide with the streamlines.</p>
+</div>
+<div data-bbox="125 610 879 676" data-label="Text">
+<p>At first sight it might seem possible to base on this result the following argument. Let us consider steady flow past some body. Let the incident flow be uniform at infinity; its velocity <math>v</math> is a constant, so that <math>\text{curl } v \equiv 0</math> on all streamlines. Hence we conclude that <math>\text{curl } v</math> is zero along the whole of every streamline, i.e. in all space.</p>
+</div>
+<div data-bbox="125 676 879 740" data-label="Text">
+<p>A flow for which <math>\text{curl } v = 0</math> in all space is called a <i>potential flow</i> or <i>irrotational flow</i>, as opposed to <i>rotational flow</i>, in which the curl of the velocity is not everywhere zero. Thus we should conclude that steady flow past any body, with a uniform incident flow at infinity, must be potential flow.</p>
+</div>
+<div data-bbox="125 740 879 789" data-label="Text">
+<p>Similarly, from the law of conservation of circulation, we might argue as follows. Let us suppose that at some instant we have potential flow throughout the volume of the fluid. Then the velocity circulation round any closed contour in the fluid is zero. ‡ By Kelvin's</p>
+</div>
+<div data-bbox="126 804 879 842" data-label="Footnote">
+<p>† To avoid misunderstanding, we may mention here that this result has no meaning in turbulent flow. We may also remark that a non-zero vorticity may occur on a streamline after the passage of a shock wave. We shall see that this is because the flow is no longer isentropic (§114).</p>
+</div>
+<div data-bbox="126 841 879 878" data-label="Footnote">
+<p>‡ Here we suppose for simplicity that the fluid occupies a simply-connected region of space. The same final result would be obtained for a multiply-connected region, but restrictions on th

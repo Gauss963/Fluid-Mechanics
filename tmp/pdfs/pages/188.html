@@ -1,0 +1,67 @@
+<div data-bbox="118 67 154 84" data-label="Page-Header">§44</div>
+<div data-bbox="367 67 623 84" data-label="Page-Header">The turbulent boundary layer</div>
+<div data-bbox="835 67 876 83" data-label="Page-Header">179</div>
+<div data-bbox="118 92 876 142" data-label="Text">
+<p>Here <math>U</math> is a constant parameter for a given flow; the thickness <math>\delta</math>, however, varies along the plate, and <math>v_*</math> is therefore also a slowly varying function of <math>x</math>. Formula (44.1) is inadequate to determine these functions; we need some other equation, relating <math>v_*</math> and <math>\delta</math> to <math>x</math>.</p>
+</div>
+<div data-bbox="118 142 876 225" data-label="Text">
+<p>To obtain this, we use the same arguments as in deriving formula (37.3) for the width of the turbulent wake. As there, the derivative <math>d\delta/dx</math> must be of the order of the ratio of the velocity along the <math>y</math>-axis to that along the <math>x</math>-axis at the boundary of the layer. The latter velocity is of the order of <math>U</math>, while the former is due to the fluctuating velocity, and is therefore of the order of <math>v_*</math>. Thus <math>d\delta/dx \sim v_*/U</math>, whence</p>
+</div>
+<div data-bbox="444 231 876 248" data-label="Equation-Block">
+<math display="block">\delta \sim v_* x/U. \quad (44.2)</math>
+</div>
+<div data-bbox="118 256 876 339" data-label="Text">
+<p>Formulae (44.1) and (44.2) together determine <math>v_*</math> and <math>\delta</math> as functions of the distance <math>x</math>.† These functions, however, cannot be written explicitly. We shall express <math>\delta</math> in terms of an auxiliary quantity. Since <math>v_*</math> is a slowly varying function of <math>x</math>, it is seen from (44.2) that the thickness of the layer varies essentially as <math>x</math>. We may recall that the thickness of the laminar boundary layer increases as <math>\sqrt{x}</math>, i.e. more slowly than that of the turbulent boundary layer.</p>
+</div>
+<div data-bbox="118 337 876 371" data-label="Text">
+<p>Let us determine the dependence on <math>x</math> of the frictional force <math>\sigma</math> acting on unit area of the plate. This dependence is given by two formulae:</p>
+</div>
+<div data-bbox="323 377 667 396" data-label="Equation-Block">
+<math display="block">\sigma = \rho v_*^2, \quad U = (v_*/\kappa) \log(v_*^2 x/Uv).</math>
+</div>
+<div data-bbox="118 402 876 452" data-label="Text">
+<p>The latter is obtained by substituting (44.2) in (44.1), and is valid to logarithmic accuracy. We introduce a drag coefficient <math>c</math> (referred to unit area of the plate), defined as the dimensionless ratio</p>
+</div>
+<div data-bbox="388 460 876 478" data-label="Equation-Block">
+<math display="block">c = 2\sigma/\rho U^2 = 2(v_*/U)^2. \quad (44.3)</math>
+</div>
+<div data-bbox="118 485 876 519" data-label="Text">
+<p>Then, eliminating <math>v_*</math> from the two equations given, we obtain the following equation, which gives (to logarithmic accuracy) <math>c</math> as an implicit function of <math>x</math>:</p>
+</div>
+<div data-bbox="332 523 876 543" data-label="Equation-Block">
+<math display="block">\sqrt{(2\kappa^2/c)} = \log(cR_x), \quad R_x = Ux/v. \quad (44.4)</math>
+</div>
+<div data-bbox="118 551 876 583" data-label="Text">
+<p>The drag coefficient <math>c</math> given by this formula is a slowly decreasing function of the distance <math>x</math>.</p>
+</div>
+<div data-bbox="118 583 876 618" data-label="Text">
+<p>Let us express the thickness of the boundary layer in terms of the function <math>c(x)</math>. We have <math>v_* = \sqrt{(\sigma/\rho)} = U\sqrt{(\frac{1}{2}c)}</math>. Substituting in (44.2), we find</p>
+</div>
+<div data-bbox="403 622 876 642" data-label="Equation-Block">
+<math display="block">\delta = \text{constant} \times x\sqrt{c}. \quad (44.5)</math>
+</div>
+<div data-bbox="118 648 543 665" data-label="Text">
+<p>The empirical value of the constant is about 0.3.</p>
+</div>
+<div data-bbox="118 665 876 699" data-label="Text">
+<p>Similarly, we can derive expressions for the turbulent boundary layer on a rough surface. According to (42.13), (44.1) is then replaced by</p>
+</div>
+<div data-bbox="408 706 584 724" data-label="Equation-Block">
+<math display="block">U = (v_*/\kappa) \log(\delta/d),</math>
+</div>
+<div data-bbox="118 730 876 748" data-label="Text">
+<p>where <math>d</math> is the size of the projections on the surface. Substituting <math>\delta</math> from (44.2), we get</p>
+</div>
+<div data-bbox="389 754 603 772" data-label="Equation-Block">
+<math display="block">U = (v_*/\kappa) \log(xv_*/Ud),</math>
+</div>
+<div data-bbox="118 778 420 796" data-label="Text">
+<p>or, with the drag coefficient (44.3),</p>
+</div>
+<div data-bbox="385 800 876 821" data-label="Equation-Block">
+<math display="block">\sqrt{(2\kappa^2/c)} = \log(x\sqrt{c/d}). \quad (44.6)</math>
+</div>
+<div data-bbox="118 851 879 878" data-label="Footnote">
+<hr/>
+<p>† Here <math>x</math> must, strictly speaking, be reckoned as approximately the distance from the point where the laminar layer becomes turbulent.</p>
+</div>

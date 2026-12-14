@@ -1,0 +1,63 @@
+<div data-bbox="125 69 151 85" data-label="Page-Header">72</div>
+<div data-bbox="435 68 560 84" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 68 875 85" data-label="Page-Header">§21</div>
+<div data-bbox="125 94 327 109" data-label="Text">
+<p>as a sum of two terms:</p>
+</div>
+<div data-bbox="416 119 879 151" data-label="Equation-Block">
+<math display="block">\Phi = \frac{a}{r} + \frac{\cos \phi}{r} f(\theta), \quad (21.14)</math>
+</div>
+<div data-bbox="125 162 879 197" data-label="Text">
+<p>of which the first is spherically symmetrical and belongs to the force <math>F_x</math>, while the second is symmetrical about the <math>xy</math>-plane and belongs to the force <math>F_y</math>.</p>
+</div>
+<div data-bbox="147 195 536 212" data-label="Text">
+<p>We obtain for the function <math>f(\theta)</math> the equation</p>
+</div>
+<div data-bbox="387 224 610 260" data-label="Equation-Block">
+<math display="block">\frac{d}{d\theta} \left( \sin \theta \frac{df}{d\theta} \right) - \frac{f}{\sin \theta} = 0.</math>
+</div>
+<div data-bbox="125 273 529 291" data-label="Text">
+<p>The solution of this equation finite as <math>\theta \rightarrow \pi</math> is</p>
+</div>
+<div data-bbox="441 297 879 315" data-label="Equation-Block">
+<math display="block">f = b \cot \frac{1}{2} \theta. \quad (21.15)</math>
+</div>
+<div data-bbox="123 322 879 374" data-label="Text">
+<p>The coefficient <math>b</math> must be determined from the condition for joining the solution to that inside the wake. The reason is that (21.13) relates to the angle range <math>\theta \ll 1</math>, and (21.14) to <math>\theta \gg \sqrt{(v/Ur)}</math>. These ranges overlap when <math>\sqrt{(v/Ur)} \ll \theta \ll 1</math>, and (21.13) then becomes</p>
+</div>
+<div data-bbox="420 387 580 420" data-label="Equation-Block">
+<math display="block">\Phi = \frac{F_y}{2\pi\rho U} \frac{\cos \phi}{r\theta},</math>
+</div>
+<div data-bbox="125 429 879 463" data-label="Text">
+<p>and the second term in (21.14) is <math>(2b/r\theta)\cos \phi</math>. Comparison of these expressions shows that we must take <math>b = F_y/4\pi\rho U</math>.</p>
+</div>
+<div data-bbox="125 462 879 512" data-label="Text">
+<p>To determine the coefficient <math>a</math> in (21.14), we notice that the total mass flux through a sphere <math>S</math> with large radius <math>r</math> equals zero, as for any closed surface. The rate of inflow through the part <math>S_0</math> of <math>S</math> intercepted by the wake is</p>
+</div>
+<div data-bbox="400 519 603 568" data-label="Equation-Block">
+<math display="block">- \iint_{S_0} v_x dy dz = F_x/\rho U.</math>
+</div>
+<div data-bbox="125 574 879 606" data-label="Text">
+<p>Hence the same quantity must flow out through the rest of the surface of the sphere, i.e. we must have</p>
+</div>
+<div data-bbox="413 614 588 664" data-label="Equation-Block">
+<math display="block">\oint_{S-S_0} \mathbf{v} \cdot d\mathbf{f} = F_x/\rho U.</math>
+</div>
+<div data-bbox="125 669 531 687" data-label="Text">
+<p>Since <math>S_0</math> is small compared with <math>S</math>, we can put</p>
+</div>
+<div data-bbox="318 692 879 740" data-label="Equation-Block">
+<math display="block">\oint_S \mathbf{v} \cdot d\mathbf{f} = \int_S \mathbf{grad} \Phi \cdot d\mathbf{f} = -4\pi a = F_x/\rho U, \quad (21.16)</math>
+</div>
+<div data-bbox="125 747 337 764" data-label="Text">
+<p>whence <math>a = -F_x/4\pi\rho U</math>.</p>
+</div>
+<div data-bbox="147 764 646 780" data-label="Text">
+<p>The complete expression for the velocity potential is thus</p>
+</div>
+<div data-bbox="344 788 879 821" data-label="Equation-Block">
+<math display="block">\Phi = \frac{1}{4\pi\rho Ur} (-F_x + F_y \cos \phi \cot \frac{1}{2}\theta), \quad (21.17)</math>
+</div>
+<div data-bbox="125 830 881 880" data-label="Text">
+<p>which gives the flow everywhere outside the wake far from the body. The potential diminishes with increasing distance as <math>1/r</math>; the velocity accordingly decreases as <math>1/r^2</math>. If there is no lift, the flow outside the wake is axially symmetrical.</p>
+</div>

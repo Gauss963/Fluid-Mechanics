@@ -1,0 +1,51 @@
+<div data-bbox="121 69 157 86" data-label="Page-Header">§29</div>
+<div data-bbox="330 69 661 86" data-label="Page-Header">Instability of tangential discontinuities</div>
+<div data-bbox="837 69 877 84" data-label="Page-Header">107</div>
+<div data-bbox="119 95 877 160" data-label="Text">
+<p>these two fluid layers would be a <i>surface of tangential discontinuity</i>, on which the fluid velocity tangential to the surface is discontinuous (H. Helmholtz 1868, W. Kelvin 1871). We shall see below (§35) what is the actual nature of the flow resulting from this instability; here we shall prove the above statement.</p>
+</div>
+<div data-bbox="119 160 877 258" data-label="Text">
+<p>If we consider a small portion of the surface of discontinuity and the flow near it, we may regard this portion as plane, and the fluid velocities <math>\mathbf{v}_1</math> and <math>\mathbf{v}_2</math> on each side of it as constants. Without loss of generality we can suppose that one of these velocities is zero; this can always be achieved by a suitable choice of the coordinate system. Let <math>\mathbf{v}_2 = 0</math>, and <math>\mathbf{v}_1</math> be denoted by <math>\mathbf{v}</math> simply; we take the direction of <math>\mathbf{v}</math> as the <math>x</math>-axis, and the <math>z</math>-axis along the normal to the surface.</p>
+</div>
+<div data-bbox="119 259 877 357" data-label="Text">
+<p>Let the surface of discontinuity receive a slight perturbation, in which all quantities—the coordinates of points on the surface, the pressure, and the fluid velocity—are periodic functions, proportional to <math>e^{i(kx - \omega t)}</math>. We consider the fluid on the side where its velocity is <math>\mathbf{v}</math>, and denote by <math>\mathbf{v}'</math> the small change in the velocity due to the perturbation. According to the equations (26.4) (with constant <math>\mathbf{v}_0 = \mathbf{v}</math> and <math>v = 0</math>), we have the following system of equations for the perturbation <math>\mathbf{v}'</math>:</p>
+</div>
+<div data-bbox="302 365 688 400" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{v}' = 0, \quad \frac{\partial \mathbf{v}'}{\partial t} + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v}' = - \frac{\mathbf{grad} p'}{\rho}.</math>
+</div>
+<div data-bbox="119 408 704 425" data-label="Text">
+<p>Since <math>\mathbf{v}</math> is along the <math>x</math>-axis, the second equation can be rewritten as</p>
+</div>
+<div data-bbox="389 433 877 468" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{v}'}{\partial t} + v \frac{\partial \mathbf{v}'}{\partial x} = - \frac{\mathbf{grad} p'}{\rho}. \quad (29.1)</math>
+</div>
+<div data-bbox="119 477 877 510" data-label="Text">
+<p>If we take the divergence of both sides, then the left-hand side gives zero by virtue of <math>\text{div } \mathbf{v}' = 0</math>, so that <math>p'</math> must satisfy Laplace's equation:</p>
+</div>
+<div data-bbox="454 518 877 534" data-label="Equation-Block">
+<math display="block">\triangle p' = 0. \quad (29.2)</math>
+</div>
+<div data-bbox="119 542 877 623" data-label="Text">
+<p>Let <math>\zeta = \zeta(x, t)</math> be the displacement in the <math>z</math>-direction of points on the surface of discontinuity, due to the perturbation. The derivative <math>\partial \zeta / \partial t</math> is the rate of change of the surface coordinate <math>\zeta</math> for a given value of <math>x</math>. Since the fluid velocity component normal to the surface of discontinuity is equal to the rate of displacement of the surface itself, we have to the necessary approximation</p>
+</div>
+<div data-bbox="402 631 877 648" data-label="Equation-Block">
+<math display="block">\partial \zeta / \partial t = v'_z - v \partial \zeta / \partial x, \quad (29.3)</math>
+</div>
+<div data-bbox="119 656 667 673" data-label="Text">
+<p>where, of course, the value of <math>v'_z</math> on the surface must be taken.</p>
+</div>
+<div data-bbox="117 672 877 737" data-label="Text">
+<p>We seek <math>p'</math> in the form <math>p' = f(z) e^{i(kx - \omega t)}</math>. Substituting in (29.2), we have for <math>f(z)</math> the equation <math>d^2 f / dz^2 - k^2 f = 0</math>, whence <math>f = \text{constant} \times e^{\pm kz}</math>. Suppose that the space on the side under consideration (side 1) corresponds to positive values of <math>z</math>. Then we must take <math>f = \text{constant} \times e^{-kz}</math>, so that</p>
+</div>
+<div data-bbox="363 745 877 762" data-label="Equation-Block">
+<math display="block">p'_1 = \text{constant} \times e^{i(kx - \omega t)} e^{-kz}. \quad (29.4)</math>
+</div>
+<div data-bbox="119 769 779 786" data-label="Text">
+<p>Substituting this expression in the <math>z</math>-component of equation (29.1), we find †</p>
+</div>
+<div data-bbox="395 794 877 811" data-label="Equation-Block">
+<math display="block">v'_z = kp'_1 / i\rho_1 (kv - \omega). \quad (29.5)</math>
+</div>
+<div data-bbox="119 851 877 878" data-label="Footnote">
+<p>† The case <math>kv = \omega</math>, though possible in principle, is not of interest here, since instability can arise only from complex frequencies <math>\omega</math>, not from real <math>\omega</math>.</p>
+</div>

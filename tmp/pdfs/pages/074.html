@@ -1,0 +1,73 @@
+<div data-bbox="124 67 160 83" data-label="Page-Header">§20</div>
+<div data-bbox="348 67 647 83" data-label="Page-Header">Flow with small Reynolds numbers</div>
+<div data-bbox="848 67 876 82" data-label="Page-Header">65</div>
+<div data-bbox="448 95 546 107" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="119 119 875 158" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the motion of a fluid occupying the space between two concentric spheres with radii <math>R_1</math>, <math>R_2</math> (<math>R_2 &gt; R_1</math>), rotating uniformly about different diameters with angular velocities <math>\Omega_1</math>, <math>\Omega_2</math>; the Reynolds numbers <math>\Omega_1 R_1^2/v</math>, <math>\Omega_2 R_2^2/v</math> are small compared with unity.</p>
+</div>
+<div data-bbox="119 181 875 267" data-label="Text">
+<p><b>SOLUTION.</b> On account of the linearity of the equations, the motion between two rotating spheres may be regarded as a superposition of the two motions obtained when one sphere is at rest and the other rotates. We first put <math>\Omega_2 = 0</math>, i.e. only the inner sphere is rotating. It is reasonable to suppose that the fluid velocity at every point is along the tangent to a circle in a plane perpendicular to the axis of rotation with its centre on the axis. On account of the axial symmetry, the pressure gradient in this direction is zero. Hence the equation of motion (20.1) becomes <math>\Delta v = 0</math>. The angular velocity vector <math>\Omega_1</math> is an axial vector. Arguments similar to those given previously show that the velocity can be written as</p>
+</div>
+<div data-bbox="386 272 606 287" data-label="Equation-Block">
+<math display="block">v = \text{curl}[f(r)\Omega_1] = \text{grad}f \times \Omega_1.</math>
+</div>
+<div data-bbox="119 291 873 319" data-label="Text">
+<p>The equation of motion then gives <math>\text{grad} \Delta f \times \Omega_1 = 0</math>. Since the vector <math>\text{grad} \Delta f</math> is parallel to the position vector, and the vector product <math>r \times \Omega_1</math> cannot be zero for given <math>\Omega_1</math> and arbitrary <math>r</math>, we must have <math>\text{grad} \Delta f = 0</math>, so that</p>
+</div>
+<div data-bbox="441 322 550 336" data-label="Equation-Block">
+<math display="block">\Delta f = \text{constant}.</math>
+</div>
+<div data-bbox="119 342 260 356" data-label="Text">
+<p>Integrating, we find</p>
+</div>
+<div data-bbox="365 360 624 390" data-label="Equation-Block">
+<math display="block">f = ar^2 + \frac{b}{r}, \quad v = \left(\frac{b}{r^3} - 2a\right)\Omega_1 \times r.</math>
+</div>
+<div data-bbox="119 396 875 423" data-label="Text">
+<p>The constants <math>a</math> and <math>b</math> are found from the conditions that <math>v = 0</math> for <math>r = R_2</math> and <math>v = u</math> for <math>r = R_1</math>, where <math>u = \Omega_1 \times r</math> is the velocity of points on the rotating sphere. The result is</p>
+</div>
+<div data-bbox="375 427 615 458" data-label="Equation-Block">
+<math display="block">v = \frac{R_1^3 R_2^3}{R_2^3 - R_1^3} \left(\frac{1}{r^3} - \frac{1}{R_2^3}\right) \Omega_1 \times r.</math>
+</div>
+<div data-bbox="119 463 873 490" data-label="Text">
+<p>The fluid pressure is constant (<math>p = p_0</math>). Similarly, we have for the case where the outer sphere rotates and the inner one is at rest (<math>\Omega_1 = 0</math>)</p>
+</div>
+<div data-bbox="375 494 615 525" data-label="Equation-Block">
+<math display="block">v = \frac{R_1^3 R_2^3}{R_2^3 - R_1^3} \left(\frac{1}{R_1^3} - \frac{1}{r^3}\right) \Omega_2 \times r.</math>
+</div>
+<div data-bbox="119 536 503 550" data-label="Text">
+<p>In the general case where both spheres rotate, we have</p>
+</div>
+<div data-bbox="297 555 693 585" data-label="Equation-Block">
+<math display="block">v = \frac{R_1^3 R_2^3}{R_2^3 - R_1^3} \left\{ \left(\frac{1}{r^3} - \frac{1}{R_2^3}\right) \Omega_1 \times r + \left(\frac{1}{R_1^3} - \frac{1}{r^3}\right) \Omega_2 \times r \right\}.</math>
+</div>
+<div data-bbox="119 590 873 616" data-label="Text">
+<p>If the outer sphere is absent (<math>R_2 = \infty</math>, <math>\Omega_2 = 0</math>), i.e. we have simply a sphere with radius <math>R</math> rotating in an infinite fluid, then</p>
+</div>
+<div data-bbox="435 620 557 635" data-label="Equation-Block">
+<math display="block">v = (R^3/r^3) \Omega \times r.</math>
+</div>
+<div data-bbox="119 641 873 679" data-label="Text">
+<p>Let us calculate the moment of the frictional forces acting on the sphere in this case. If we take spherical polar coordinates with the polar axis parallel to <math>\Omega</math>, we have <math>v_r = v_\theta = 0</math>, <math>v_\phi = v = (R^2 \Omega / r^2) \sin \theta</math>. The frictional force on unit area of the sphere is</p>
+</div>
+<div data-bbox="367 685 621 716" data-label="Equation-Block">
+<math display="block">\sigma'_{r\phi} = \eta \left( \frac{\partial v}{\partial r} - \frac{v}{r} \right)_{r=R} = -3\eta \Omega \sin \theta.</math>
+</div>
+<div data-bbox="119 720 364 733" data-label="Text">
+<p>The total moment on the sphere is</p>
+</div>
+<div data-bbox="383 739 607 785" data-label="Equation-Block">
+<math display="block">M = \int_0^\pi \sigma'_{r\phi} R \sin \theta \cdot 2\pi R^2 \sin \theta \, d\theta,</math>
+</div>
+<div data-bbox="119 790 230 803" data-label="Text">
+<p>whence we find</p>
+</div>
+<div data-bbox="435 808 556 822" data-label="Equation-Block">
+<math display="block">M = -8\pi\eta R^3 \Omega.</math>
+</div>
+<div data-bbox="135 827 873 842" data-label="Text">
+<p>If the inner sphere is absent, <math>v = \Omega_2 \times r</math>, i.e. the fluid simply rotates rigidly with the sphere surrounding it.</p>
+</div>
+<div data-bbox="119 852 873 878" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the velocity of a spherical drop of fluid (with viscosity <math>\eta</math>) moving under gravity in a fluid with viscosity <math>\eta</math> (W. Rybczyński 1911).</p>
+</div>

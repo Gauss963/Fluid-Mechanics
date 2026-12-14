@@ -1,0 +1,60 @@
+<div data-bbox="118 67 153 84" data-label="Page-Header">§32</div>
+<div data-bbox="308 67 680 84" data-label="Page-Header">Transition to turbulence by period doubling</div>
+<div data-bbox="832 67 870 83" data-label="Page-Header">121</div>
+<div data-bbox="118 92 874 125" data-label="Text">
+<p>variation of <math>x</math>; when <math>\lambda</math> is between 0 and 2, all iterations of the mapping (32.5) leave <math>x</math> in that range.</p>
+</div>
+<div data-bbox="118 125 874 255" data-label="Text">
+<p>The transformation (32.5) has a fixed point at the root of <math>x_* = 1 - \lambda x_*^2</math>. This becomes unstable when <math>\lambda &gt; \Lambda_1</math>, where <math>\Lambda_1</math> is the value of <math>\lambda</math> for which the multiplier <math>\mu = -2\lambda x_* = -1</math>; from the two equations, we find <math>\Lambda_1 = 3/4</math>. This is the first critical value of <math>\lambda</math>, which determines the position of the first period-doubling bifurcation and the appearance of the 2-cycle. Let us now trace the appearance of subsequent bifurcations by means of an approximate technique of determining some qualitative features of the process, though this does not give exact values of the characteristic constants; exact statements will then be formulated.</p>
+</div>
+<div data-bbox="141 256 528 272" data-label="Text">
+<p>Repetition of the transformation (32.5) gives</p>
+</div>
+<div data-bbox="364 279 873 298" data-label="Equation-Block">
+<math display="block">x_{j+2} = 1 - \lambda + 2\lambda^2 x_j^2 - \lambda^3 x_j^4. \quad (32.6)</math>
+</div>
+<div data-bbox="118 304 874 337" data-label="Text">
+<p>Here we will neglect the term in <math>x_j^4</math>. The remaining equation is converted by the scale transformation†</p>
+</div>
+<div data-bbox="365 346 627 363" data-label="Equation-Block">
+<math display="block">x_j \rightarrow x_j/\alpha_0, \quad \alpha_0 = 1/(1 - \lambda)</math>
+</div>
+<div data-bbox="118 371 225 386" data-label="Text">
+<p>to the form</p>
+</div>
+<div data-bbox="420 395 572 412" data-label="Equation-Block">
+<math display="block">x_{j+2} = 1 - \lambda_1 x_j^2,</math>
+</div>
+<div data-bbox="118 419 588 436" data-label="Text">
+<p>which differs from (32.5) only in that <math>\lambda</math> is replaced by</p>
+</div>
+<div data-bbox="393 443 874 460" data-label="Equation-Block">
+<math display="block">\lambda_1 = \phi(\lambda) \equiv 2\lambda^2(\lambda - 1). \quad (32.7)</math>
+</div>
+<div data-bbox="118 468 874 501" data-label="Text">
+<p>Repeating this operation with the scale factors <math>\alpha_1 = 1/(1 - \lambda_1)</math>, etc., gives a sequence of mappings having the same form:</p>
+</div>
+<div data-bbox="335 509 874 528" data-label="Equation-Block">
+<math display="block">x_{j+2^m} = 1 - \lambda_m x_j^2, \quad \lambda_m = \phi(\lambda_{m-1}). \quad (32.8)</math>
+</div>
+<div data-bbox="118 533 874 600" data-label="Text">
+<p>The fixed points of the mappings (32.8) correspond to <math>2^m</math>-cycles.‡ Since they all have the same form as (32.5), we can deduce at once that the <math>2^m</math>-cycles (<math>m = 1, 2, 3, \dots</math>) become unstable when <math>\lambda_m = \Lambda_1 = 3/4</math>. The corresponding critical values <math>\Lambda_m</math> of the initial parameter <math>\lambda</math> are found by solving the coupled equations</p>
+</div>
+<div data-bbox="276 606 718 625" data-label="Equation-Block">
+<math display="block">\Lambda_1 = \phi(\Lambda_2), \quad \Lambda_2 = \phi(\Lambda_3), \quad \dots, \quad \Lambda_{m-1} = \phi(\Lambda_m);</math>
+</div>
+<div data-bbox="118 632 874 698" data-label="Text">
+<p>they are obtained graphically by the construction shown in Fig. 21. Evidently, as <math>m \rightarrow \infty</math> the sequence of numbers converges to a finite limit <math>\Lambda_\infty</math>, the root of <math>\Lambda_\infty = \phi(\Lambda_\infty)</math>; this is <math>\Lambda_\infty = (1 + \sqrt{3})/2 = 1.37</math>. The scale factors also tend to a finite limit: <math>\alpha_m \rightarrow \alpha</math>, where <math>\alpha = 1/(1 - \Lambda_\infty) = -2.8</math>.</p>
+</div>
+<div data-bbox="118 697 870 731" data-label="Text">
+<p>It is easy to find how <math>\Lambda_m</math> approaches <math>\Lambda_\infty</math> when <math>m</math> is large. From the equation <math>\Lambda_m = \phi(\Lambda_{m+1})</math> when <math>\Lambda_\infty - \Lambda_m</math> is small, we find</p>
+</div>
+<div data-bbox="375 737 874 755" data-label="Equation-Block">
+<math display="block">\Lambda_\infty - \Lambda_{m+1} = (\Lambda_\infty - \Lambda_m)/\Delta, \quad (32.9)</math>
+</div>
+<div data-bbox="118 802 874 830" data-label="Footnote">
+<p>† This is not possible when <math>\lambda = 1</math> (and the fixed point of the mapping (32.6) coincides with the central extremum: <math>x_* = 0</math>). The value <math>\lambda = 1</math> is, however, certainly not the next critical value <math>\lambda_2</math> that is needed here.</p>
+</div>
+<div data-bbox="118 826 874 878" data-label="Footnote">
+<p>‡ To avoid misunderstanding, it should be emphasized that after the scale transformations the mappings (32.8) must be defined over extended ranges <math>|x| \leq |\alpha_0 \alpha_1 \dots \alpha_{m-1}|</math>, not <math>|x| \leq 1</math> as in (32.5) and (32.6). However, in view of the terms neglected, the expressions (32.8) can in practice give a description only of the range near the central extrema of the mapping functions.</p>
+</div>

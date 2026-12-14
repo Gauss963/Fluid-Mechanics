@@ -1,0 +1,347 @@
+% Source PDF 476
+\chapter{Flow Past Finite Bodies}
+\origpage{467}%
+\section{The formation of shock waves in supersonic flow past bodies}
+
+Simple arguments show that, in supersonic flow past an arbitrary body, a shock wave must be formed in front of the body. For the disturbances in the supersonic flow caused by the presence of the body are propagated only downstream. Hence a uniform supersonic stream incident on the body would be unperturbed as far as the leading end of the body. The normal component of the gas velocity would then be non-zero at the surface there, in contradiction to the necessary boundary condition. The resolution of this difficulty can only be the occurrence of a shock wave, as a result of which the gas flow between it and the leading end of the body becomes subsonic.
+
+Thus a shock wave is formed in front of the body when the incident flow is supersonic; it is called the \emph{bow wave}. When the leading end of the body is blunt, the bow wave does not touch the body. In front of the shock wave, the flow is uniform; behind it, the flow is modified and bends round the body (Fig.~127a). The surface of the shock wave extends to infinity, and at great distances from the body, where the shock is weak, it intersects the incident streamlines at an angle approaching the Mach angle. A characteristic feature of flow past a blunt-ended body is the existence of a subsonic flow region behind the shock wave at the most forward part of its surface; this region extends to the body itself, and thus lies between the discontinuity surface, the body, and a lateral sonic surface (the broken curves in Fig.~127a).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig127}
+  \caption{}\label{fig:127}
+\end{figure}
+
+The shock wave can touch the body only when the leading end of the latter is pointed. The surface of discontinuity then has a point at the same place (Fig.~127b); in asymmetric flow, part of this surface may be a weak discontinuity.
+
+% Source PDF 477
+\origpage{468}%
+For a body with a given shape, however, this type of flow pattern is possible only for velocities exceeding a certain limit; at lower velocities, the shock wave is detached from the leading end of the body (see \S{}\S{}113), even if the latter is pointed.
+
+Let us consider axially symmetrical supersonic flow past a solid of revolution and determine the gas pressure at the rounded leading end of the body (the stagnation point $O$ in Fig.~127a). It is evident from symmetry that the streamline which terminates at $O$ intersects the shock wave at right angles, so that the velocity component at $A$ normal to the surface of discontinuity is the same as the total velocity. The values of quantities in the incident stream will be denoted, as usual, by the suffix 1, and the values behind the shock wave at the point $A$ by the suffix 2. The latter are determined from formulae (89.6) and (89.7):
+\[p_2 = p_1 [2\gamma M_1^2 - (\gamma - 1)]/(\gamma + 1),\]
+\[v_2 = c_1 \frac{2 + (\gamma - 1)M_1^2}{(\gamma + 1)M_1}, \quad \rho_2 = \rho_1 \frac{(\gamma + 1)M_1^2}{2 + (\gamma - 1)M_1^2}.\]
+The pressure $p_0$ at the point $O$ (where the gas velocity $v = 0$) can now be obtained by means of the formulae which give the variation of quantities along a streamline. We have (see \S{}83, Problem)
+\[p_0 = p_2 \left[ 1 + \frac{\gamma - 1}{2} \frac{v_2^2}{c_2^2} \right]^{\gamma/(\gamma - 1)},\]
+and a simple calculation gives
+\[p_0 = p_1 \left( \frac{\gamma + 1}{2} \right)^{(\gamma + 1)/(\gamma - 1)} \frac{M_1^2}{[\gamma - (\gamma - 1)/2M_1^2]^{1/(\gamma - 1)}}.\tag{122.1}\]
+This determines the pressure at the leading end for a supersonic incident flow ($M_1 > 1$).
+
+For comparison, we give the formula for the pressure at the stagnation point obtained for a continuous adiabatic retardation of the gas, with no shock wave (as would be true for a subsonic incident flow):
+\[p_0 = p_1 [1 + \frac{1}{2}(\gamma - 1)M_1^2]^{\gamma/(\gamma - 1)}.\tag{122.2}\]
+For $M_1 = 1$, the two formulae give the same value of $p_0$, but for $M_1 > 1$ the pressure given by formula (122.2) is always greater than the true pressure $p_0$ given by formula (122.1).\fn{This statement is true generally, and does not depend on the assumption of a polytropic or even a perfect gas in (122.1), (122.2). For, when a shock wave is present, the entropy $s_0$ of the gas at $O$ is greater than $s_1$, whereas if the shock wave were absent $s_0$ would be equal to $s_1$. The heat function is in either case $w_0 = w_1 + \frac{1}{2}v_1^2$, since the quantity $w + \frac{1}{2}v^2$ is unchanged when a streamline intersects a normal compression discontinuity. From the thermodynamic identity $\dd w = T\,\dd s + \dd p/\rho$, it follows that the derivative $(\partial p/\partial s)_w = -\rho T < 0$, i.e.~an increase in entropy when $w$ remains constant involves a decrease in pressure, whence the result follows.}
+
+In the limit of very large velocities ($M_1 \gg 1$), formula (122.1) gives
+\[p_0 = p_1 \left( \frac{\gamma + 1}{2} \right)^{(\gamma + 1)/(\gamma - 1)} \gamma^{-1/(\gamma - 1)} M_1^2,\tag{122.3}\]
+i.e.~the pressure $p_0$ is proportional to the square of the incident velocity. From this result we can conclude that the total drag force on the body at velocities large compared with that of sound is proportional to the square of the velocity. It should be noticed that this is the
+% Source PDF 478
+\origpage{469}%
+same as the law governing the drag force at velocities small compared with that of sound but yet so large that the Reynolds number is large (see \S{}45).
+
+Besides the fact that shock waves must be formed, we can also say that in supersonic flow past a finite body there must be two successive shock waves at large distances from the body (L. Landau 1945). For the disturbances caused by the body at large distances are small, and can therefore be regarded as a cylindrical sound wave outgoing from the $x$-axis (which passes through the body parallel to the direction of flow); considering the flow, as usual, in a coordinate system where the body is at rest, we have a wave in which the time is represented by $x/v_1$, and the rate of propagation by $v_1/\sqrt{(M_1^2 - 1)}$ (see \S{}123). We can therefore apply immediately the results obtained in \S{}102 for a cylindrical wave at large distances from the source. We thus arrive at the following pattern of shock waves far from the body: in the first shock, the pressure increases discontinuously, so that behind it there is a condensation; then follows a region where the pressure gradually decreases into a rarefaction, after which the pressure again increases discontinuously in the second shock. The intensity of the leading shock decreases as $r^{-3/4}$ with increasing distance from the $x$-axis, and the distance between the two shocks increases as $r^{1/4}$.\fn{For shock waves formed in axially symmetrical flow past narrow pointed bodies, the quantitative coefficients in these relationships can be determined; see the second footnote to \S{}123.}
+
+Let us now examine the appearance and development of the shock waves as the number $M_1$ gradually increases. A supersonic region first appears for some value of $M_1$ less than unity, as a region adjoining the surface of the body. At least one shock wave occurs in this region, usually at the edge of the supersonic region.
+
+As $M_1$ increases, the supersonic region expands, and the length of the shock wave increases. This is the shock wave whose existence for $M_1 = 1$ has been demonstrated (for the two-dimensional case) in \S{}120; it follows also that the shock wave must first appear for $M_1 < 1$.
+
+As soon as $M_1$ exceeds unity, another shock wave appears, the bow wave, which intersects the whole of the infinitely wide incident stream of gas. For $M_1$ exactly unity, the flow in front of the body is entirely subsonic. For $M_1 > 1$ but arbitrarily close to unity, therefore, the supersonic part of the incident stream, and consequently the bow wave, are arbitrarily far in front of the body. As $M_1$ increases further, the bow wave gradually approaches the body.
+
+The shock wave in the local supersonic region must intersect the sonic line in some way. We shall discuss the two-dimensional case. The nature of this intersection is not yet fully understood. If the shock terminates at the intersection, its strength falls to zero there, and the flow is transonic everywhere in the plane near the intersection point. The flow pattern in such a case must be given by the appropriate solution of the Euler--Tricomi equation. In addition to the usual conditions that the solution be single-valued in the physical plane and the boundary conditions at the shock wave, the following conditions must also be satisfied: (1) if the flow is supersonic on both sides of the shock (as when only the shock terminates at the intersection, being ``supported'' by the sonic line), then the shock wave must be one that reaches the intersection; (2) characteristics in the supersonic region which reach the intersection cannot have any flow singularities, since these could arise only from the intersection itself and would therefore have to be carried away from the intersection
+% Source PDF 479
+\origpage{470}%
+point. The existence of a solution of the Euler-Tricomi equation satisfying these requirements seems to be not yet proved.\fn{Germain has found several types of solution of the Euler-Tricomi equation which might represent the intersection of a shock wave with the sonic line, but they have not been at all fully investigated. Some of them do not satisfy condition (1) above. Figure 128a shows a case which might correspond to the termination of a shock wave forming the boundary of the local supersonic region: at the point of intersection, the shock wave and the sonic line both terminate and have a common tangent, and lie on opposite sides of it (the gas moves from left to right). The fulfilment of condition (2) has not been tested, however. Only the possible range of $k$ has been determined ($\frac{k}{2} < k < \frac{1}{2}$), but it is not known whether one can satisfy the condition for the coordinates to be continuous at the shock wave in the physical plane. See P. Germain, \emph{Progress in Aeronautical Sciences} 5, 143, 1964.}
+
+Another possible configuration of the shock wave and the sonic line in the local supersonic region is for only the sonic line to terminate at the intersection (Fig.~128b); the shock wave strength need not be zero there, and so the flow near it is transonic only on one side of the shock. The shock wave itself may have one end ``supported'' by a solid surface, and the other end (or both ends) starting within the supersonic stream (cf.~the end of \S{}115).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig128}
+  \caption{}\label{fig:128}
+\end{figure}
+
+\section{Supersonic flow past a pointed body}
+
+The shape which a body must have in order to be streamlined in supersonic flow, i.e.~to be subject to as small a drag force as possible, is quite different from the corresponding shape for subsonic flow. We may recall that, in the subsonic case, streamlined bodies are those which are elongated, rounded in front, and pointed behind. In supersonic flow past such a body, however, a strong shock wave would be formed in front of it, leading to a considerable increase in the drag. In the supersonic case, therefore, a long streamlined body must be pointed at both ends, and the angle of the point must be small; if the body is inclined to the direction of flow, the angle between them (angle of attack) must also be small.
+
+In steady supersonic flow past a body of this shape, the gas velocity is nowhere very different in magnitude or direction from the incident velocity, even near the body, and the shock waves formed are weak; the intensity of the bow wave decreases with the angle at the front of the body. Far from the body, the gas flow consists of outgoing sound waves. The main part of the drag can be regarded as due to the conversion of kinetic energy of the
+% Source PDF 480
+\origpage{471}%
+moving body into the energy of the sound waves which it emits. This drag, which occurs only in supersonic flow, is called \emph{wave drag};\fn{The total drag is obtained by adding to the wave drag the forces due to friction and to separation at the trailing end of the body.} it can be calculated in a general form valid for any cross-section of the body (T. von Kármán and N. B. Moore 1932).
+
+The nature of the flow just described makes it possible to use the linearized equation (114.4) for the potential:
+\[\frac{\partial^2 \phi}{\partial y^2} + \frac{\partial^2 \phi}{\partial z^2} - \beta^2 \frac{\partial^2 \phi}{\partial x^2} = 0,\tag{123.1}\]
+where we have introduced for brevity the positive constant
+\[\beta^2 = (v_1^2 - c_1^2)/c_1^2;\tag{123.2}\]
+the $x$-axis is in the direction of the flow, the suffix 1 denotes quantities pertaining to the incident stream, and $1/\beta$ is just the tangent of the Mach angle.
+
+Equation (123.1) is formally identical with the two-dimensional wave equation with $x/v_1$ representing the time and $v_1/\beta$ the velocity of the waves. This is no accident; the physical significance is that the gas flow far from the body consists, as already mentioned, of outgoing sound waves emitted by the body. If the gas at infinity is regarded as being at rest, and the body as being in motion, the cross-section of the body at a given point in space will vary with time, and the distance to which a disturbance is propagated at time $t$ (i.e.~the distance to the Mach cone) will increase as $v_1 t/\beta$. Thus we shall have a two-dimensional emission of sound (propagated with velocity $v_1/\beta$) by the variable profile.
+
+Using this ``sonic analogy'' as a guide, we can immediately write down the required expression for the velocity potential of the gas, using formula (74.15) for the potential of cylindrical sound waves emitted from a source (at distances large compared with the dimension of the source) and replacing $ct$ by $x/\beta$.
+
+Let $S(x)$ be the area of the cross-section of the body in a plane perpendicular to the direction of flow (the $x$-axis), and $l$ the length of the body in that direction; we take the origin at the leading end of the body. Then
+\[\phi(x, r) = -\frac{v_1}{2\pi} \int_0^{x-\beta r} \frac{S'(\xi) \dd \xi}{\sqrt{[(x-\xi)^2 - \beta^2 r^2]}};\tag{123.3}\]
+the lower limit is taken as zero, since $S(x) \equiv 0$ for $x < 0$ (and for $x > l$).
+
+Thus we have completely determined the gas flow at distances $r$ from the axis which are large compared with the thickness of the body.\fn{For axially symmetrical flow past a solid of revolution, (123.3) is valid for all $r$ up to the surface of the body. In particular, it again gives (113.6) for flow past a narrow cone.
+On the other hand, if this linear-approximation solution is considered at a great distance from the body, a correction can be applied to it for the non-linear distortion of the profile, as was done in \S{}102 for a cylindrical sound wave. This gives the strength of the shock wave at large distances from a narrow pointed solid of revolution, including the dependence on $M_1$, i.e.~the coefficient in the law of damping ($\propto r^{-\frac{1}{2}}$) described in \S{}122. See G. B. Whitham, \emph{Linear and Nonlinear Waves}, New York 1974, \S{}9.3.} Disturbances leaving the body in a supersonic flow are, of course, propagated only into the region behind the cone $x - \beta r = 0$, whose vertex is at the leading end of the body; in front of this cone we have simply $\phi = 0$ (uniform flow). Between the cones $x - \beta r = 0$ and $x - \beta r = l$, the potential is determined by formula (123.3); behind the latter cone (whose vertex is at the trailing end of the body)
+% Source PDF 481
+\origpage{472}%
+the upper limit of the integral in (123.3) is the constant $l$. Both these cones are weak discontinuities, in the approximation considered; in reality, they are weak shock waves.
+
+The drag force acting on the body is just the $x$-component of the momentum carried away by the sound waves per unit time. We take a cylindrical surface with large radius $r$ and axis along the $x$-axis. The $x$-component of the momentum flux density through this surface is $\Pi_{xr} = \rho v_r(v_x + v_1) \cong \rho_1(\partial\phi/\partial r)(v_1 + \partial\phi/\partial x)$. On integration over the whole surface, the first term gives zero, since the integral of $\rho v_r$ is the total mass flux through the surface, which is zero. Thus
+\[F_x = -2\pi r \int_{-\infty}^{\infty} \Pi_{xr} \dd x = -2\pi r \rho_1 \int_{-\infty}^{\infty} \frac{\partial\phi}{\partial r} \frac{\partial\phi}{\partial x} \dd x.\tag{123.4}\]
+At large distances (in the wave region), the derivatives of the potential can be calculated as in \S{}74 (see formula (74.17)), and we have
+\[\frac{\partial\phi}{\partial r} = -\beta \frac{\partial\phi}{\partial x} = \frac{v_1}{2\pi} \sqrt{\frac{\beta}{2r}} \int_0^{x-\beta r} \frac{S''(\xi) \dd \xi}{\sqrt{(x-\xi-\beta r)}}.\]
+This expression is substituted in (123.4), and the squared integral is written as a double integral; putting for brevity $x - \beta r = X$, we obtain
+\[F_x = \frac{\rho_1 v_1^2}{4\pi} \int_{-\infty}^{\infty} \int_0^X \int_0^X \frac{S''(\xi_1) S''(\xi_2) \dd \xi_1 \dd \xi_2 \dd X}{\sqrt{[(X-\xi_1)(X-\xi_2)]}}.\]
+The integration over $X$ can be effected; after changing the order of integration, the integral is from the greater of $\xi_1$ and $\xi_2$ to infinity. We first take as the upper limit a large but finite quantity $L$, which later tends to infinity. Thus
+\[F_x = -\frac{\rho_1 v_1^2}{2\pi} \int_0^l \int_0^{\xi_2} S''(\xi_1) S''(\xi_2) [\log(\xi_2 - \xi_1) - \log 4L] \dd \xi_1 \dd \xi_2.\]
+The integral of the term containing the constant factor $\log 4L$ is zero, since not only the area $S(x)$ but also its derivative $S'(x)$ vanishes at the pointed ends of the body. We therefore have
+\[F_x = -\frac{\rho_1 v_1^2}{2\pi} \int_0^l \int_0^{\xi_2} S''(\xi_1) S''(\xi_2) \log(\xi_2 - \xi_1) \dd \xi_1 \dd \xi_2,\]
+or
+\[F_x = -\frac{\rho_1 v_1^2}{4\pi} \int_0^l \int_0^l S''(\xi_1) S''(\xi_2) \log|\xi_2 - \xi_1| \dd \xi_1 \dd \xi_2.\tag{123.5}\]
+This is the required formula for the wave drag on a narrow pointed body.\fn{The lift (for a body not axially symmetrical or a non-zero angle of attack) is zero in the approximation here considered.} The order of magnitude of the integral is $(S/l^2)^2 l^2$, where $S$ is some mean cross-sectional area of the
+% Source PDF 482
+\origpage{473}%
+body. Hence $F_x \sim \rho_1 v_1^2 S^2 / l^2$. The drag coefficient for an elongated body may be conventionally defined, in terms of the square of the length, as
+\[C_x = F_x / \frac{1}{2} \rho_1 v_1^2 l^2.\tag{123.6}\]
+Then, in this case,
+\[C_x \sim S^2 / l^4;\tag{123.7}\]
+it is proportional to the square of the cross-sectional area.
+
+We may point out the formal analogy between formula (123.5) and formula (47.4) for the induced drag on a thin wing; the function $\Gamma(z)$ in (47.4) is here replaced by $v_1 S'(x)$. On account of this analogy we can use, to calculate the integral in (123.5), the method described at the end of \S{}47.
+
+It should also be noticed that the wave drag given by formula (123.5) is unchanged if the direction of flow is reversed: the integral is independent of the direction in which the body extends. This property of the drag force is characteristic of the linearized theory.\fn{It also holds in the theory of the wave drag on thin wings given in \S{}125.}
+
+Finally, let us briefly discuss the range of applicability of this formula. This subject may be approached as follows. The amplitude of oscillation of the gas particles in the sound waves emitted by the body is of the order of magnitude of the thickness of the body, which we denote by $\delta$. The velocity of the oscillations is accordingly of the order of the ratio $\delta$: $(l/v_1)$ of the amplitude $\delta$ to the period $l/v_1$ of the wave. The linear approximation for the propagation of sound waves (i.e.~the linearized equation for the potential), however, always requires that the gas velocity be small compared with the velocity of sound, i.e.~we must have $v_1/\beta \gg v_1 \delta/l$, or, what is in practice the same,
+\[M_1 \ll l/\delta.\tag{123.8}\]
+Thus the theory given above becomes inapplicable for values of $M_1$ comparable with the ratio of length to thickness of the body.
+
+It is also inapplicable, of course, in the opposite limiting case where $M_1$ is close to unity and the linearization of the equations is invalid.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the form of the elongated solid of revolution which experiences the smallest drag for a given volume $V$ and length $l$.
+
+\solution On account of the analogy mentioned in the text, we introduce a variable $\theta$ such that $x = \frac{1}{2}l(1 - \cos \theta)$ ($0 \leq \theta \leq \pi$; the origin of $x$ is at the leading end of the body); and write the function $f(x) = S'(x)$ as
+\[f = -l \sum_{n=2}^{\infty} A_n \sin n\theta;\]
+the condition $S = 0$ for $x = 0$ and $l$ means that only terms with $n \geq 2$ can appear in the sum. The drag coefficient is then
+\[C_x = \frac{1}{4} \pi \sum_{n=2}^{\infty} n A_n^2.\]
+The area $S(x)$ and the total volume $V$ of the body are calculated from the function $f(x)$ as
+\[S = \int_0^x f(x) \dd x, \quad V = \int_0^l S(x) \dd x.\]
+
+% Source PDF 483
+\origpage{474}%
+A simple calculation gives $V = \pi l^3 A_2 / 16$, i.e.~the volume is determined by the coefficient $A_2$ alone. The minimum $F_x$ is therefore reached if $A_n = 0$ for $n \geq 3$. The result is
+\[C_{x, \min} = (128/\pi)(V/l^3)^2 = (9\pi/2)(S_{\max}/l^2)^2.\]
+The cross-sectional area of the body is $S = \frac{1}{4}l^2 A_2 \sin^3 \theta$, and the radius as a function of $x$ is therefore $R(x) = \sqrt{2(8/\pi)(V/3l^4)^{1/2}[x(l-x)]^{3/4}}$. The body is symmetrical about the plane $x = \frac{1}{2}l$.\fn{Although $R(x)$ vanishes at the ends of the body, $R'(x)$ becomes infinite, i.e.~the body is not pointed; the approximation underlying the method is therefore not strictly applicable near the ends.}
+
+\section{Subsonic flow past a thin wing}
+
+Let us consider subsonic flow of a gas past a thin streamlined wing. As for an incompressible fluid, a wing which is streamlined for subsonic flow must be thin, pointed at the trailing edge, and rounded at the leading edge, and the angle of attack must be small. We take the direction of flow as the $x$-axis and the direction of the span as the $z$-axis.
+
+The gas velocity nowhere\fn{Except in a small region near the leading edge of the wing, where there is a stagnation line.} differs greatly from the velocity $v_1$ of the incident stream, so that we can use the linearized equation (114.4) for the potential:
+\[(1 - M_1^2) \frac{\partial^2 \phi}{\partial x^2} + \frac{\partial^2 \phi}{\partial y^2} + \frac{\partial^2 \phi}{\partial z^2} = 0.\tag{124.1}\]
+At the surface of the wing (which we call $C$), the velocity must be tangential; introducing a unit vector $\mathbf{n}$ along the normal to the surface, we can write this condition as
+\[\left( v_1 + \frac{\partial \phi}{\partial x} \right) n_x + \frac{\partial \phi}{\partial y} n_y + \frac{\partial \phi}{\partial z} n_z = 0.\]
+Since the wing is flattened and the angle of attack is small, the normal $\mathbf{n}$ is almost parallel to the $y$-axis, so that $|n_y|$ is almost unity, while $n_x$ and $n_z$ are small. We can therefore neglect the second-order terms $n_x \partial \phi / \partial x$ and $n_z \partial \phi / \partial z$, and replace $n_y$ by $\pm 1$ ($+1$ on the upper surface of the wing and $-1$ on the lower surface). Thus the boundary condition on equation (124.1) is
+\[v_1 n_x \pm \partial \phi / \partial y = 0.\tag{124.2}\]
+Since the wing is assumed thin, $\partial \phi / \partial y$ on its surface can be taken as the limiting value for $y \rightarrow 0$.
+
+The solution of equation (124.1) with the condition (124.2) can easily be reduced to the solution of a problem of incompressible flow. To do so, we use instead of the coordinates $x, y, z$ the variables
+\[x' = x, \quad y' = y \sqrt{(1 - M_1^2)}, \quad z' = z \sqrt{(1 - M_1^2)}.\tag{124.3}\]
+In these variables, equation (124.1) becomes
+\[\frac{\partial^2 \phi}{\partial x'^2} + \frac{\partial^2 \phi}{\partial y'^2} + \frac{\partial^2 \phi}{\partial z'^2} = 0,\tag{124.4}\]
+i.e.~Laplace's equation. The surface of the body is replaced by another, $C'$, obtained by leaving unchanged the profiles of cross-sections by planes parallel to the $xy$-plane, but reducing in the ratio $\sqrt{(1 - M_1^2)}$ all dimensions in the direction of the span (the $z$-direction).
+
+% Source PDF 484
+\origpage{475}%
+The boundary condition (124.2) then becomes
+\[v_1 n_x \pm \frac{\partial \phi}{\partial y'} \sqrt{(1 - M_1^2)} = 0,\]
+and it can be reduced to the previous form by introducing in place of $\phi$ a new potential $\phi'$:
+\[\phi' = \phi \sqrt{(1 - M_1^2)}.\tag{124.5}\]
+We then have for $\phi'$ Laplace's equation with the boundary condition
+\[v_1 n_x \pm \partial \phi' / \partial y' = 0,\tag{124.6}\]
+which must be satisfied for $y' = 0$.
+
+Equation (124.4) with the boundary condition (124.6), is, however, the equation which must be satisfied by the velocity potential of an incompressible fluid flowing past the surface $C'$. Thus the problem of determining the velocity distribution in compressible flow past a wing with surface $C$ is equivalent to that of finding the velocity distribution in incompressible flow past a wing with surface $C'$.
+
+Next, let us consider the lift force $F_y$ acting on the wing. First of all, we note that the derivation of Zhukovskii's formula (38.4) given in \S{}38 is entirely valid for a compressible fluid, since the variable density $\rho$ of the fluid can be replaced in that approximation by a constant $\rho_1$. Thus
+\[F_y = -\rho_1 v_1 \int \Gamma \dd z,\tag{124.7}\]
+where the integration is taken along the span $l_z$ of the wing. From the relation (124.5) and the equality of the transverse profiles of the wings $C$ and $C'$ it follows that the velocity circulation $\Gamma$ in compressible flow past the wing $C$ is related to the circulation $\Gamma'$ in incompressible flow past the wing $C'$ by
+\[\Gamma' = \Gamma \sqrt{(1 - M_1^2)}.\tag{124.8}\]
+Substituting this in (124.7) and changing to an integration over $z'$, we obtain
+\[F_y = -\rho_1 v_1 \int \Gamma' \dd z' / (1 - M_1^2).\]
+The numerator is the lift force on the wing $C'$ in an incompressible fluid. Denoting it by $F'_y$, we have
+\[F_y = F'_y / (1 - M_1^2).\tag{124.9}\]
+Introducing the lift coefficients
+\[C_y = F_y / \frac{1}{2} \rho_1 v_1^2 l_x l_z, \quad C'_y = F'_y / \frac{1}{2} \rho_1 v_1^2 l_x l'_z\]
+(where $l_x$, $l_z$ and $l_x'$, $l'_z = l_z \sqrt{(1 - M_1^2)}$ are the lengths of the wings $C$ and $C'$ in the $x$ and $z$ directions), we can rewrite this equation as
+\[C_y = C'_y / \sqrt{(1 - M_1^2)}.\tag{124.10}\]
+For wings with large span (and constant profile), the lift coefficient in an incompressible fluid is proportional to the angle of attack, and does not depend on the length or width of the wing:
+\[C'_y = \text{constant} \times \alpha,\tag{124.11}\]
+% Source PDF 485
+\origpage{476}%
+where the constant depends only on the shape of the profile (see \S{}46). In this case, therefore, (124.10) can be replaced by
+\[C_y = C_y^{(0)}/\sqrt{(1 - M_1^2)},\tag{124.12}\]
+where $C_y$ and $C_y^{(0)}$ are the lift coefficients for the same wing in compressible and incompressible fluids respectively. Thus we have the rule that the lift force acting on a long wing in a compressible fluid is $1/\sqrt{(1 - M_1^2)}$ times that on the same wing (at the same angle of attack) in an incompressible fluid (L. Prandtl 1922, H. Glauert 1928).
+
+Similar relations can be obtained for the drag force. Together with Zhukovskii's formula for the lift force, formula (47.4) for the induced drag on a wing is also entirely applicable to compressible flow. Effecting the same transformations (124.3) and (124.8), we obtain
+\[F_x = F'_x/(1 - M_1^2),\tag{124.13}\]
+where $F'_x$ is the drag on the wing $C'$ in an incompressible fluid. When the span increases, the induced drag tends to a constant limit (\S{}47). For sufficiently long wings we can therefore replace $F'_x$ by $F_x^{(0)}$ (the drag in an incompressible fluid for the wing $C$). Then the drag coefficient is
+\[C_x = C_x^{(0)}/(1 - M_1^2).\tag{124.14}\]
+Comparing this with (124.12), we see that the ratio $C_y^2/C_x$ is the same for compressible and incompressible fluids.
+
+All the results given here are, of course, invalid for values of $M_1$ close to unity, since the linearized theory then becomes inapplicable.
+
+\section{Supersonic flow past a wing}
+
+If a wing is streamlined in a supersonic stream, it must be pointed at both ends, like the thin bodies discussed in \S{}123.
+
+Here we shall consider only the flow past a thin wing with very large span, the profile being constant along the span. Regarding the span as infinite, we have a two-dimensional gas flow (in the $xy$-plane). Instead of equation (123.1), we now have for the potential the equation
+\[\frac{\partial^2 \phi}{\partial y^2} - \beta^2 \frac{\partial^2 \phi}{\partial x^2} = 0,\tag{125.1}\]
+with the boundary condition
+\[[\partial \phi / \partial y]_{y \rightarrow \pm 0} = \mp v_1 n_x,\tag{125.2}\]
+where the signs $+$ on the right relate to the upper and lower surfaces of the wing respectively. Equation (125.1) is a one-dimensional wave equation, and its general solution has the form $\phi = f_1(x - \beta y) + f_2(x + \beta y)$. The fact that disturbances which affect the flow start from the body means that above the wing ($y > 0$) we must have $f_2 \equiv 0$, so that $\phi = f_1(x - \beta y)$, and below the wing ($y < 0$) $\phi = f_2(x + \beta y)$. For definiteness, we shall consider the region above the wing, where $\phi = f(x - \beta y)$. The function $f$ is determined from the condition (125.2) by putting $n_x \cong -\zeta_2'(x)$, where $y = \zeta_2(x)$ is the equation of the upper part of the wing profile (Fig.~129a). We have $[\partial \phi / \partial y]_{y \rightarrow +0} = -\beta f'(x) = v_1 \zeta_2'(x)$,
+% Source PDF 486
+\origpage{477}%
+whence $f = -v_1 \zeta_2(x)/\beta$. Thus the velocity distribution for $y > 0$ is given by the potential
+\[\phi(x, y) = -(v_1/\beta)\zeta_2(x - \beta y).\tag{125.3}\]
+Similarly we obtain, for $y < 0$, $\phi = (v_1/\beta)\zeta_1(x + \beta y)$, where $y = \zeta_1(x)$ is the equation of the lower part of the profile. It should be noticed that the potential, and therefore the other quantities, are constant along the straight lines $x \pm \beta y = \text{constant}$ (the characteristics), in accordance with the results of \S{}115, of which the solution just obtained is a particular case.
+
+The flow pattern is qualitatively as follows. Weak discontinuities ($aAa'$ and $bBb'$ in Fig.~129b) leave the pointed leading and trailing edges.\fn{This statement is valid only in the approximation used here. In reality we have not weak discontinuities but weak shock waves or narrow centred rarefaction waves, depending on the direction in which the velocity is turned by them. For the profile shown in Fig.~129b, for example, $Aa$ and $Bb'$ are rarefaction waves, while $Aa'$ and $Bb'$ are shock waves.
+The streamline leaving the trailing edge ($B$ in Fig.~129b) is actually a tangential discontinuity of the velocity (which in practice becomes a narrow turbulent wake).} In the regions in front of the discontinuity $aAa'$ and behind $bBb'$ the flow is uniform, but between them it is turned so as to go round the surface of the wing; the flow here is a simple wave, and in the present linearized approximation the characteristics are all parallel and inclined at the Mach angle of the incident stream.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig129}
+  \caption{}\label{fig:129}
+\end{figure}
+
+The pressure distribution is given by the formula $p - p_1 = -\rho_1 v_1 \partial \phi / \partial x$; the term in $v_y^2$ in the general formula (114.5) can here be omitted, since $v_x$ and $v_y$ are of the same order of magnitude. Substituting (125.3) and introducing the \emph{pressure coefficient} $C_p$, we obtain in the upper half-plane $C_p = (p - p_1)/\frac{1}{2}\rho_1 v_1^2 = 2\zeta_2'(x - \beta y)/\beta$. In particular, the pressure coefficient on the upper surface of the wing is
+\[C_{p2} = 2\zeta_2'(x)/\beta.\tag{125.4}\]
+Similarly, we find for the lower surface
+\[C_{p1} = -2\zeta_1'(x)/\beta.\tag{125.5}\]
+% Source PDF 487
+\origpage{478}%
+It should be noted that the pressure at any point on the wing profile depends only on the slope of the profile contour at that point.
+
+Since the angle between the profile contour and the x-axis is always small, the vertical component of the pressure force can be taken, with sufficient accuracy, as the pressure itself. The resultant lift force on the wing is equal to the difference of the pressures on the lower and upper surfaces. The lift coefficient is therefore
+\[C_y = \frac{1}{l_x} \int_0^{l_x} (C_{p1} - C_{p2}) \dd x = \frac{4l_y}{\beta l_x};\]
+see Fig.~129a for the definition of $l_x, l_y$. We define the angle of attack $\alpha$ as the angle between the chord $AB$ through the ends of the profile (Fig.~129a) and the x-axis: $\alpha \cong l_y/l_x$, and obtain the following simple formula:
+\[C_y = 4\alpha/\sqrt{(M_1^2 - 1)}\tag{125.6}\]
+(J. Ackeret 1925). We see that the lift force is determined by the angle of attack, and does not depend on the form of the wing cross-section, unlike what happens for subsonic flow (see formula (48.7)).
+
+Let us next determine the drag force on the wing (i.e.~the wave drag, which is of the same nature as that on thin bodies; see \S{}123). To do so, we must take the x-component of the pressure force and integrate over the profile contour. The drag coefficient is then found to be
+\[C_x = \frac{2}{\beta l_x} \int_0^{l_x} (\zeta_1'^2 + \zeta_2'^2) \dd x.\tag{125.7}\]
+We put $\zeta_1' = \theta_1 - \alpha$, $\zeta_2' = \theta_2 - \alpha$, where $\theta_1(x)$ and $\theta_2(x)$ are the angles between the upper and lower parts of the contour and the chord $AB$. The integrals of $\theta_1$ and $\theta_2$ are evidently zero, and the result is therefore
+\[C_x = [4\alpha^2 + 2(\overline{\theta_1^2} + \overline{\theta_2^2})]/\sqrt{(M_1^2 - 1)};\tag{125.8}\]
+the bar denotes an average with respect to $x$. For a given angle of attack, the drag coefficient is seen to be least for a wing in the form of a flat plate (for which $\theta_1 = \theta_2 = 0$). In this case $C_x = \alpha C_y$. If we apply formula (125.8) to a rough surface, we find that the roughness may result in a considerable increase in the drag, even if the height of the irregularities is small.\fn{But nevertheless greater than the thickness of the boundary layer.} For the drag is independent of the height of the irregularities if the mean slope of the surface, i.e.~the mean ratio of the height of the irregularities to the distance between them, remains constant.
+
+Finally, we may make the following remark. Here, as everywhere, when we speak of a wing we imply that its edges are perpendicular to the flow. The generalization to the case of any angle $\gamma$ between the direction of flow and the edge (the \emph{angle of yaw}) is quite obvious. It is clear that the forces on an infinite wing with constant cross-section depend only on the component of the incident velocity normal to its edges; in an ideal fluid, the velocity component parallel to the edges does not result in a force. The forces acting on a wing at an
+% Source PDF 488
+\origpage{479}%
+angle of yaw other than $\frac{1}{2}\pi$ in a stream with Mach number $M_1$ are therefore the same as those on the same wing for $\gamma = \frac{1}{2}\pi$ in a stream with Mach number $M_1 \sin \gamma$. In particular, if $M_1 > 1$ but $M_1 \sin \gamma < 1$, the wave drag, which is peculiar to supersonic flow, will not occur.
+
+\section{The law of transonic similarity}
+
+The theory of supersonic and subsonic flow past thin bodies developed in \S{}\S{}123--125 is not applicable to transonic flow, when the linearized equation for the potential becomes invalid. In this case the flow pattern in all space is given by the non-linear equation (114.10):
+\[2\alpha_* \frac{\partial \phi}{\partial x} \frac{\partial^2 \phi}{\partial x^2} = \frac{\partial^2 \phi}{\partial y^2} + \frac{\partial^2 \phi}{\partial z^2}\tag{126.1}\]
+(or, for two-dimensional flow, by the equivalent Euler--Tricomi equation). The solution of these equations for particular cases is very difficult, however. The similarity rules which can be established for such flows, without finding any particular solution, are therefore of great interest.
+
+Let us first consider two-dimensional flow, and let
+\[Y = \delta f(x/l)\tag{126.2}\]
+be the equation which gives the shape of the thin contour past which the flow takes place, $l$ being its length (in the direction of flow) and $\delta$ some characteristic thickness ($\delta \ll l$). By varying the two parameters $l$ and $\delta$, we obtain a family of similar contours.
+
+The equation of motion is
+\[2\alpha_* \frac{\partial \phi}{\partial x} \frac{\partial^2 \phi}{\partial x^2} = \frac{\partial^2 \phi}{\partial y^2},\tag{126.3}\]
+with the following boundary conditions. At infinity, the velocity equals the velocity $v_1$ of the undisturbed stream, i.e.
+\[\frac{\partial \phi}{\partial y} = 0, \quad \frac{\partial \phi}{\partial x} = M_{1*} - 1 = (M_1 - 1)/\alpha_*;\tag{126.4}\]
+see the definition of the potential $\phi$, (114.9). On the profile, the velocity must be tangential:
+\[v_y/v_x \cong \partial \phi / \partial y = \dd Y/\dd X = (\delta/l)f'(x/l);\tag{126.5}\]
+since the profile is thin, this condition can be imposed at $y = 0$.
+
+We introduce dimensionless variables thus:
+\[x = l\bar{x}, \quad y = l\bar{y}/(\theta\alpha_*)^{1/3}, \quad \phi = (l\theta^{2/3}/\alpha_*^{1/3})\bar{\phi}(\bar{x}, \bar{y});\tag{126.6}\]
+here $\theta = \delta/l$ gives the angular thickness of the wing or angle of attack. Then
+\[2 \frac{\partial \bar{\phi}}{\partial \bar{x}} \frac{\partial^2 \bar{\phi}}{\partial \bar{x}^2} = \frac{\partial^2 \bar{\phi}}{\partial \bar{y}^2},\]
+with the following boundary conditions:
+\[\begin{aligned} \partial \bar{\phi} / \partial \bar{x} &= K, & \partial \bar{\phi} / \partial \bar{y} &= 0 \text{ at infinity,} \\ \partial \bar{\phi} / \partial \bar{y} &= f'(\bar{x}) \text{ at } \bar{y} = 0, \end{aligned}\]
+% Source PDF 489
+\origpage{480}%
+where
+\[K = (M_1 - 1)/(\alpha_* \theta)^{2/3}.\tag{126.7}\]
+These conditions contain only one parameter, $K$. Thus we have obtained the required similarity law: two-dimensional transonic flows with the same value of $K$ are similar, as is shown by formulae (126.6) (S. V. Fal'kovich 1947).
+
+It should be noticed that the expression (126.7) involves only a single parameter $\alpha_*$ which characterizes the properties of the gas itself. The similarity law therefore determines also the similarity with respect to a change in the gas.
+
+In the approximation here considered, the pressure is given by the formula $p - p_1 \cong -\rho_1 v_1 (v_x - v_1)$. A calculation using the expressions (126.6) shows that the pressure coefficient on the profile has the form
+\[C_p = \frac{p - p_1}{\frac{1}{2} \rho_1 v_1^2} = \frac{\theta^{2/3}}{\alpha_*^{1/3}} P \left( K, \frac{x}{l} \right).\]
+The drag and lift coefficients are given by integrals along the contour of the profile:
+\[\begin{aligned} C_x &= \frac{1}{l} \oint C_p \frac{\dd Y}{\dd x} \dd x, \\ C_y &= \frac{1}{l} \oint C_p \dd x, \end{aligned}\]
+and therefore have the form\fn{The range of validity of these formulae is given by the condition $|M_1 - 1| \ll 1$. The linearized theory, however, corresponds to large $K$, i.e.~$|M_1 - 1| \gg \theta^{2/3}$. In the range $1 \gg M_1 - 1 \gg \theta^{2/3}$, formulae (126.8) must therefore become the formulae (125.6)--(125.8) given by the linearized theory. This means that, for large $K$, the functions $f_x$ and $f_y$ must be proportional to $K^{-1/2}$.}
+\[C_x = \frac{\theta^{5/3}}{\alpha_*^{1/3}} f_x(K), \quad C_y = \frac{\theta^{2/3}}{\alpha_*^{1/3}} f_y(K).\tag{126.8}\]
+In an entirely similar manner, we can obtain the similarity law for a three-dimensional thin body whose shape is given by equations having the form
+\[Y = \delta f_1(x/l), \quad Z = \delta f_2(x/l),\tag{126.9}\]
+with the two parameters $\delta$ and $l$ ($\delta \ll l$). There is an important difference from the two-dimensional case, because the potential has a logarithmic singularity for $y \rightarrow 0$, $z \rightarrow 0$ (see, for instance, the formulae for flow past a narrow cone in \S{}113). Hence the boundary condition at the $x$-axis must determine, not the derivatives $\partial\phi/\partial y$, $\partial\phi/\partial z$ themselves, but the products $y \partial\phi/\partial y = Y \dd Y/\dd x$, $z \partial\phi/\partial z = Z \dd Z/\dd x$, which remain finite. It is easy to see that in this case the similarity transformation is (again with $\theta = \delta/l$)
+\[x = l\bar{x}, \quad y = (l/\theta \alpha_*^{\frac{1}{2}})\bar{y}, \quad z = (l/\theta \alpha_*^{\frac{1}{2}})\bar{z}, \quad \phi = l\theta^2\bar{\phi},\tag{126.10}\]
+the similarity parameter being
+\[K = (M_1 - 1)/\theta^2 \alpha_*^{-1/2}\tag{126.11}\]
+% Source PDF 490
+\origpage{481}%
+(T. von Kármán 1947). The pressure coefficient at the surface of the body is found to have the form $C_p = \theta^2 P(K, x/l)$, and the drag coefficient is accordingly\fn{In the range $1 \gg M_1 - 1 \gg \theta^2$, we must obtain the formula (123.7) given by the linearized theory, according to which $C_x \propto \theta^4$; this means that the function $f(K)$ tends to a constant as $K$ increases.}
+\[C_x = \theta^4 f(K).\tag{126.12}\]
+All these formulae hold, of course, for both small positive and small negative values of $M_1 - 1$. If $M_1 = 1$ exactly, the similarity parameter $K = 0$, and the functions in formulae (126.8) and (126.12) reduce to constants, so that these formulae completely determine $C_x$ and $C_y$ as functions of $\theta$ and $\alpha_*$, which represents the properties of the gas.
+
+\section{The law of hypersonic similarity}
+
+The linearized theory is invalid for supersonic flow past thin pointed bodies for very large values of the Mach number $M_1$ (\emph{hypersonic flow}), as has already been mentioned at the end of \S{}114. A simple similarity rule which can be established for this case is therefore of interest.
+
+The shock waves formed in such flow are at a small angle to the direction of flow, of the order of the ratio $\theta = \delta/l$ of thickness to length of the body. These shocks are in general curved and also strong; the velocity discontinuity in them is relatively small, but the pressure discontinuity (and therefore the entropy discontinuity) is large. The gas flow is therefore not in general potential flow.
+
+We shall assume that the Mach number $M_1$ is of the order of $1/\theta$ or greater. A shock wave reduces the local value of $\mathrm{M}$, but the latter always remains of the order of $1/\theta$ (see \S{}112, Problem 2), so that $\mathrm{M}$ is large everywhere.
+
+We use the ``sonic analogy'' mentioned in \S{}123: a three-dimensional problem of steady flow past a thin body with variable cross-section $S(x)$ is equivalent to a two-dimensional problem of non-steady emission of sound waves by a contour whose area varies with time according to the law $S(v_1 t)$; the velocity of sound is represented by $v_1/\sqrt{(M_1^2 - 1)}$, or, for large $M_1$, by $c_1$ simply. It should be emphasized that the only condition necessary for the two problems to be equivalent is that the ratio $\delta/l$ be small; this enables us to regard small annular regions of the surface of the body as cylindrical. For large $M_1$, however, the rate of propagation of the emitted waves is comparable with the velocity of the gas particles in the waves (cf.~the end of \S{}123), and the problem therefore has to be solved on the basis of the exact (non-linearized) equations.
+
+The velocity perturbation is small (in comparison with the velocity $v_1$ of the incident stream) in any supersonic flow past a narrow pointed body. In hypersonic flow, the perturbation of the longitudinal velocity is also small in comparison with the transverse velocities which occur:
+\[v_y \sim v_x \sim v_1 \theta, \quad v_x - v_1 \sim v_1 \theta^2.\tag{127.1}\]
+The pressure and density changes, however, are not small:
+\[(p - p_1)/p_1 \sim M_1^2 \theta^2, \quad (\rho_2 - \rho_1)/\rho_1 \sim 1,\tag{127.2}\]
+and the pressure change can even be indefinitely large when $M_1 \theta \gg 1$; cf.~\S{}112, Problem 2.
+
+The sonic analogy applies, however, only to the two-dimensional problem of flow in the $yz$-plane, which is perpendicular to the incident stream. In this two-dimensional problem,
+% Source PDF 491
+\origpage{482}%
+the linear velocity of the source is of the order of $v_1\theta$; the only other independent parameters of the problem are the velocity of sound $c_1$, the dimension $\delta$ of the source, and the density $\rho_1$.\fn{We are considering, of course, not only the equations of motion of the gas, but also the boundary conditions on them at the surface of the body and the conditions which must be satisfied at the shock waves which are formed. We take the case of a polytropic gas, so that the gas-dynamic properties depend only on the dimensionless parameter $\gamma$; the similarity rule obtained below, however, does not determine the dependence of the flow on this parameter.
+In flow with $M_1 \gg 1$, there is considerable heating of the gas, and there may be a considerable consequent change in its thermodynamics properties. The quantitative significance of the formulae for a polytropic gas (the specific heat being assumed constant) is therefore in practice limited, at hypersonic velocities.} From these we can form only one dimensionless combination,
+\[K = M_1\theta,\tag{127.3}\]
+which is the similarity parameter.\fn{If $M_1$ is not supposed large, we obtain a similarity rule with parameter $K = \theta\sqrt{(M_1^2 - 1)}$. This is of no interest, however, since for small $M_1$ the linearized theory determines all quantities as functions of this parameter.} The scales of length for the coordinates $y$, $z$ and of time must be taken to have the appropriate dimensions, and be formed from the same parameters, e.g.~$\delta$ and $\delta/v_1\theta = l/v_1$. The natural parameter for the coordinate $x$ is the length $l$ of the body. We can then say that
+\[v_y = v_1\theta v_y', \quad v_z = v_1\theta v_z', \quad p = \rho_1 v_1^2 \theta^2 p', \quad \rho = \rho_1 \rho',\tag{127.4}\]
+where $v_y'$, $v_z'$, $p'$ and $\rho'$ are functions of the dimensionless variables $x/l$, $y/\delta$, $z/\delta$ and the parameter $K$; from (127.1) and (127.2), these functions are of the order of unity.\fn{The similarity law for hypersonic flow was formulated by H. S. Tsien (1946). Its relationship to the sonic analogy extended to the non-linear problem was noted by W. D. Hayes (1947). In the specialist literature, this is called the ``piston analogy''.}
+
+The drag force $F_x$ is calculated as the integral
+\[F_x = \oint p \, \dd y \, \dd z,\]
+taken over the whole surface of the body; according to the boundary condition $v_n = 0$, the term $v_x(v \cdot \mathbf{n})$ in the momentum flux density is zero at the surface of the body, $\mathbf{n}$ being the normal to the surface. Changing to dimensionless variables in accordance with (127.4), we get the drag coefficient $C_x$, defined by (123.6), as
+\[C_x = 2\theta^4 \oint p' \, \dd y' \, \dd z'.\]
+The remaining integral is a function of the dimensionless parameter $K$. Thus
+\[C_x = \theta^4 f(K).\tag{127.5}\]
+The same similarity law obviously occurs in the two-dimensional case of flow past a thin wing with infinite span. The drag and lift coefficients then have the form
+\[C_x = \theta^3 f_x(K), \quad C_y = \theta^2 f_y(K).\tag{127.6}\]
+In applying the relations (127.5) and (127.6), it must be remembered that the similarity of the flows implies that the shape, size and orientation of the bodies relative to the incident stream are obtained from one another by merely changing the scale $\delta$ along the $y$ and $z$ axes and $l$ along the $x$-axis. This means, in particular, that if the angle of attack $\alpha$ is not zero the ratio $\alpha/\theta$ must be the same for similar configurations.
+
+% Source PDF 492
+\origpage{483}%
+As $K \rightarrow \infty$, the functions of this parameter in (127.5) and (127.6) tend to constant limits. This is a consequence of the existence of a limiting flow regime as $M_1 \rightarrow \infty$, whose properties are independent of $M_1$ over a considerable region (S. V. Vallander 1947; K. Oswatitsch 1951). By this we mean a region between the forward strongest part of the bow wave and the surface of the body in the flow not too far from its forward part; it is this region, where the pressure is greatest, which determines the forces acting on the body. If the flow is described by the ``reduced'' velocity $v/v_1$, pressure $p/\rho_1 v_1^2$ and density $\rho/\rho_1$ as functions of the dimensionless coordinates, the pattern of flow past a body having a given shape is in this region independent of $M_1$ in the limit. The reason is that, when expressed in terms of these variables, not only the equations of fluid dynamics and the boundary conditions on the surface of the body but also all conditions at the shock wave surface are independent of $M_1$. The term ``considerable region'' is used because the quantities neglected in the latter conditions are of relative order $1/M_1^2 \sin^2 \phi$, where $\phi$ is the angle between $v_1$ and the surface of discontinuity; at large distances, where the shock wave is weak, this angle tends to the Mach angle $\sin^{-1}(1/M_1) \cong 1/M_1$, and so the expansion parameter is no longer small: $1/M_1^2 \sin^2 \phi \sim 1$.\fn{The detailed proof is given by G. G. Chernyi, \emph{Introduction to Hypersonic Flow}, New York 1961, chapter I, \S{}4.}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the lift force on a flat wing with infinite span inclined at a small angle of attack $\alpha$ to the direction of flow, for $M_1 \gtrsim 1/\alpha$ (R. D. Linnell 1949).
+
+\solution The flow pattern is as shown in Fig.~130: a shock wave and a rarefaction wave leave each of the two edges of the plate, and the stream is turned in them through an angle $\alpha$ in opposite directions.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig130}
+  \caption{}\label{fig:130}
+\end{figure}
+
+According to the sonic analogy, the problem of steady flow past such a plate is equivalent to that of non-steady one-dimensional gas flow on each side of a piston moving with uniform velocity $\alpha v_1$. In front of the piston a shock wave is formed, and behind it a rarefaction wave (see \S{}99, Problems 1 and 2). Using the results there obtained, we find the required lift force as the difference of the pressures on the two sides of the plate. The lift coefficient is
+\[C_y = \alpha^2 \left\{ \frac{2}{\gamma K^2} + \frac{\gamma + 1}{2} + \sqrt{\left[ \frac{4}{K^2} + \left( \frac{\gamma + 1}{2} \right)^2 \right]} \right\} - \frac{2\alpha^2}{\gamma K^2} \left[ 1 - \frac{\gamma - 1}{2} K \right]^{2\gamma/(\gamma - 1)},\]
+where $K = \alpha M_1$. For $K \geq 2/(\gamma - 1)$, a vacuum is formed under the plate, and the second term must be omitted. In the range $1 \ll M_1 \ll 1/\alpha$, this formula becomes $C_y = 4\alpha/M_1$, as given by the linearized theory, in accordance with the fact that both procedures are applicable in that range.

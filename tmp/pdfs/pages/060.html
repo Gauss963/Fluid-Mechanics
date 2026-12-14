@@ -1,0 +1,66 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§17</div>
+<div data-bbox="432 67 560 84" data-label="Page-Header">Flow in a pipe</div>
+<div data-bbox="848 67 875 84" data-label="Page-Header">51</div>
+<div data-bbox="118 93 876 127" data-label="Text">
+<p>since the tensor <math>\sigma'_{ik}</math> is symmetrical. In incompressible fluids, the tensor <math>\sigma'_{ik}</math> is given by (15.8), so that we have finally for the energy dissipation in an incompressible fluid</p>
+</div>
+<div data-bbox="358 133 876 171" data-label="Equation-Block">
+<math display="block">\dot{E}_{kin} = -\frac{1}{2}\eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2 dV. \quad (16.3)</math>
+</div>
+<div data-bbox="118 177 876 228" data-label="Text">
+<p>The dissipation leads to a decrease in the mechanical energy, i.e. we must have <math>\dot{E}_{kin} &lt; 0</math>. The integral in (16.3), however, is always positive. We therefore conclude that the viscosity coefficient <math>\eta</math> is always positive.</p>
+</div>
+<div data-bbox="450 254 540 267" data-label="Section-Header">
+<h4>PROBLEM</h4>
+</div>
+<div data-bbox="135 277 875 293" data-label="Text">
+<p>Transform the integral (16.3) for potential flow into an integral over the surface bounding the region of flow.</p>
+</div>
+<div data-bbox="135 298 667 313" data-label="Text">
+<p><b>SOLUTION.</b> Putting <math>\partial v_i / \partial x_k = \partial v_k / \partial x_i</math> and integrating once by parts, we find</p>
+</div>
+<div data-bbox="335 316 654 349" data-label="Equation-Block">
+<math display="block">\dot{E}_{kin} = -2\eta \int \left( \frac{\partial v_i}{\partial x_k} \right)^2 dV = -2\eta \int v_i \frac{\partial v_i}{\partial x_k} df_k,</math>
+</div>
+<div data-bbox="118 356 140 369" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="406 375 582 405" data-label="Equation-Block">
+<math display="block">\dot{E}_{kin} = -\eta \int \mathbf{grad} v^2 \cdot d\mathbf{f}.</math>
+</div>
+<div data-bbox="119 450 296 467" data-label="Section-Header">
+<h4>§17. Flow in a pipe</h4>
+</div>
+<div data-bbox="118 475 876 506" data-label="Text">
+<p>We shall now consider some simple problems of motion of an incompressible viscous fluid.</p>
+</div>
+<div data-bbox="118 508 876 573" data-label="Text">
+<p>Let the fluid be enclosed between two parallel planes moving with a constant relative velocity <math>\mathbf{u}</math>. We take one of these planes as the <math>xz</math>-plane, with the <math>x</math>-axis in the direction of <math>\mathbf{u}</math>. It is clear that all quantities depend only on <math>y</math>, and that the fluid velocity is everywhere in the <math>x</math>-direction. We have from (15.7) for steady flow</p>
+</div>
+<div data-bbox="379 580 608 597" data-label="Equation-Block">
+<math display="block">dp/dy = 0, \quad d^2v/dy^2 = 0.</math>
+</div>
+<div data-bbox="118 604 876 653" data-label="Text">
+<p>(The equation of continuity is satisfied identically.) Hence <math>p = \text{constant}</math>, <math>v = ay + b</math>. For <math>y = 0</math> and <math>y = h</math> (<math>h</math> being the distance between the planes) we must have respectively <math>v = 0</math> and <math>v = u</math>. Thus</p>
+</div>
+<div data-bbox="449 655 875 671" data-label="Equation-Block">
+<math display="block">v = yu/h. \quad (17.1)</math>
+</div>
+<div data-bbox="118 679 774 696" data-label="Text">
+<p>The fluid velocity distribution is therefore linear. The mean fluid velocity is</p>
+</div>
+<div data-bbox="410 702 875 757" data-label="Equation-Block">
+<math display="block">\bar{v} = \frac{1}{h} \int_0^h v dy = \frac{1}{2}u. \quad (17.2)</math>
+</div>
+<div data-bbox="116 765 875 798" data-label="Text">
+<p>From (15.14) we find that the normal component of the force on either plane is just <math>p</math>, as it should be, while the tangential friction force on the plane <math>y = 0</math> is</p>
+</div>
+<div data-bbox="394 806 875 823" data-label="Equation-Block">
+<math display="block">\sigma_{xy} = \eta dv/dy = \eta u/h; \quad (17.3)</math>
+</div>
+<div data-bbox="116 829 459 846" data-label="Text">
+<p>the force on the plane <math>y = h</math> is <math>-\eta u/h</math>.</p>
+</div>
+<div data-bbox="116 846 875 879" data-label="Text">
+<p>Next, let us consider steady flow between two fixed parallel planes in the presence of a pressure gradient. We choose the coordinates as before; the <math>x</math>-axis is in the direction of</p>
+</div>

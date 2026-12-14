@@ -1,0 +1,57 @@
+<div data-bbox="122 67 157 83" data-label="Page-Header">§54</div>
+<div data-bbox="351 67 643 83" data-label="Page-Header">Heat transfer in a boundary layer</div>
+<div data-bbox="835 67 875 82" data-label="Page-Header">213</div>
+<div data-bbox="119 93 875 175" data-label="Text">
+<p><i>convective range:</i> the equalization of temperatures within it takes place by mechanical mixing of “fluid particles” at different temperatures without involving true thermal conduction, and the properties of the temperature fluctuations in this range are independent of the large-scale flow also. Let us determine how the temperature differences <math>T_\lambda</math> depend on the distance <math>\lambda</math> in the inertial range (A. M. Obukhov 1949).</p>
+</div>
+<div data-bbox="119 174 875 288" data-label="Text">
+<p>The energy dissipation by thermal conduction, per unit volume, is <math>\kappa(\text{grad } T)^2/T</math>; compare (49.6), or (79.1) below. Dividing this by <math>\rho c_p</math>, we have <math>\chi(\text{grad } T)^2/T \equiv \phi/T</math>, which determines the rate at which the temperature is lowered by dissipation; assuming the turbulent temperature fluctuations to be relatively small, we can replace <math>T</math> in the denominator by a constant mean temperature. The quantity <math>\phi</math> thus defined is another parameter (besides <math>\varepsilon</math>) which determines the local properties of turbulence in a non-uniformly heated fluid.</p>
+</div>
+<div data-bbox="119 288 875 320" data-label="Text">
+<p>With the method described in §33 (see after (33.1)), we express <math>\phi</math> in terms of quantities which relate to fluctuations with scale <math>\lambda</math>:</p>
+</div>
+<div data-bbox="416 327 574 346" data-label="Equation-Block">
+<math display="block">\phi \sim \chi_{\text{turb},\lambda}(T_\lambda/\lambda)^2.</math>
+</div>
+<div data-bbox="119 353 423 370" data-label="Text">
+<p>Substituting from (33.2) and (33.6)</p>
+</div>
+<div data-bbox="347 377 644 396" data-label="Equation-Block">
+<math display="block">\chi_{\text{turb},\lambda} \sim v_{\text{turb},\lambda} \sim \lambda v_\lambda, \quad v_\lambda \propto (\varepsilon \lambda)^{1/3},</math>
+</div>
+<div data-bbox="119 403 346 420" data-label="Text">
+<p>we get the required result</p>
+</div>
+<div data-bbox="415 418 875 436" data-label="Equation-Block">
+<math display="block">T_\lambda^2 \propto \phi \varepsilon^{-1/3} \lambda^{2/3}. \quad (54.5)</math>
+</div>
+<div data-bbox="119 443 875 477" data-label="Text">
+<p>Thus, when <math>\lambda \gg \lambda_0</math>, the temperature fluctuations, like the velocity fluctuations, are proportional to <math>\lambda^{1/3}</math>.</p>
+</div>
+<div data-bbox="119 477 875 526" data-label="Text">
+<p>At distances <math>\lambda \lesssim \lambda_0</math>, however, the temperature is equalized by true thermal conduction. At scales <math>\lambda \ll \lambda_0</math>, the temperature varies smoothly. By the same reasoning as for the velocity (cf. (33.19)), the differences <math>T_\lambda</math> are then proportional to <math>\lambda</math>.</p>
+</div>
+<div data-bbox="447 545 545 558" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="119 569 873 596" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the limiting form of the dependence of the Nusselt number on the Prandtl number in a laminar boundary layer when P and R are large.</p>
+</div>
+<div data-bbox="119 605 875 694" data-label="Text">
+<p><b>SOLUTION.</b> For large P, the distance <math>\delta'</math> over which the temperature changes is small compared with the thickness <math>\delta</math> of the layer in which the velocity <math>v_\lambda</math> diminishes. <math>\delta'</math> may be called the thickness of the temperature boundary layer. The order of magnitude of <math>\delta'</math> may be obtained from an estimate of the terms in equation (54.1). Over the distance from <math>y = 0</math> to <math>y \sim \delta'</math>, the temperature varies by an amount of the order of the total temperature difference <math>T_1 - T_0</math> between the fluid and the solid body, while the velocity <math>v_\lambda</math> varies over this distance by an amount of the order of <math>U\delta'/\delta</math> (since the total change, of the order of <math>U</math>, occurs over a distance <math>\delta</math>). Hence, for <math>y \sim \delta'</math>, the terms in equation (54.1) are, in order of magnitude,</p>
+</div>
+<div data-bbox="280 697 710 713" data-label="Equation-Block">
+<math display="block">\chi \partial^2 T / \partial y^2 \sim \chi (T_1 - T_0) / \delta'^2 \text{ and } v_\lambda \partial T / \partial x \sim U \delta' (T_1 - T_0) / \delta.</math>
+</div>
+<div data-bbox="119 715 873 756" data-label="Text">
+<p>If the two expressions are comparable, we have <math>\delta'^3 \sim \chi \delta / U</math>. Substituting <math>\delta \sim 1/\sqrt{R}</math>, we obtain <math>\delta' \sim 1/R^{\frac{1}{2}} P^{\frac{1}{3}} \sim \delta / P^{\frac{1}{3}}</math>. Thus, for large P, the thickness of the temperature boundary layer decreases, relative to that of the velocity boundary layer, inversely as the cube root of P.</p>
+</div>
+<div data-bbox="137 753 873 768" data-label="Text">
+<p>The heat flux <math>q = -\kappa \partial T / \partial y \sim \kappa (T_1 - T_0) / \delta'</math>, and the required limiting law of heat transfer is found to be <math>\frac{\partial T}{\partial y} = -\frac{1}{\kappa} \frac{\partial T}{\partial y}</math>.</p>
+</div>
+<div data-bbox="417 771 574 786" data-label="Equation-Block">
+<math display="block">N = \text{constant} \times R^{\frac{1}{2}} P^{\frac{1}{3}}.</math>
+</div>
+<div data-bbox="119 800 875 875" data-label="Footnote">
+<p>† For the values of the thermal conductivity actually found, the Prandtl number does not reach the values for which this limiting law holds. Such laws can, however, be applied to convective diffusion; this obeys the same equations as convective heat transfer, but with the temperature replaced by the concentration of the solute, and the heat flux by the flux of solute, the “diffusion Prandtl number” being defined as <math>P_D = v/D</math>, where <math>D</math> is the diffusion coefficient. For example, for solutions in water and similar liquids, <math>P_D</math> reaches values of the order of <math>10^3</math>, while for very viscous solvents it is <math>10^6</math> or more.</p>
+</div>

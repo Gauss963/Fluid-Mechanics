@@ -1,0 +1,26 @@
+\begin{tikzpicture}[mechanics,font=\footnotesize,flow/.style={FieldTeal,motion=.5},weak/.style={Guide,densely dotted,thick},contact/.style={ForceRed,dashed}]
+\foreach \x/\l in {0/a,5/b,10/c}{
+\begin{scope}[xshift=\x cm]
+\draw[track,motion=.52] (-1.42,-1.91)--(0,0);
+\draw[contact] (-2.03,0)--(0,0)--(2.12,.95);
+\draw[flow](-2.06,-1.08)--(-.803,-1.08);
+\node at (0,-2.52){(\l)};
+\end{scope}}
+\foreach \x in {0,10}{
+\begin{scope}[xshift=\x cm]
+\draw[weak,motion=.74] (0,0)--(.72,-2.01);
+\draw[weak,motion=.74] (0,0)--(1.67,-1.65);
+\draw[flow](-.803,-1.08)..controls(.6,-1.08)and(1.17,-.52)..(2.14,-.04);
+\end{scope}}
+\foreach \x/\u/\v in {5/.54/1.79,10/1.48/1.89}{
+\begin{scope}[xshift=\x cm]
+\draw[track,motion=.62](0,0)--(\u,\v);
+\draw[flow](-1.94,.85)--(.85*\u/\v,.85);
+\draw[flow](.85*\u/\v,.85)--(2.11,1.6);
+\end{scope}}
+\draw[track,motion=.64] (5,0)--(6.71,-1.94);
+\draw[flow](4.197,-1.08)--(5.47,-.53);\draw[flow](5.47,-.53)--(7.16,-.03);
+\foreach \x/\y/\l in {-1.65/-1.59/1,-.23/-1.57/2,.98/-1.46/3,1.91/-.75/4,-.22/.38/5}\node at (\x,\y){\l};
+\foreach \y/\sty/\lab in {-3.28/track/{Shock wave},-3.78/contact/{Tangential discontinuity},-4.28/weak/{Weak discontinuity},-4.78/flow/Streamline}{
+\draw[\sty] (2.16,\y)--++(1.79,0)node[right,black]{\lab};}
+\end{tikzpicture}

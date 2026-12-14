@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics]
+\foreach \a/\b/\l/\r/\num in {0/0/>/</3,4/0/</</4,0/-3/>/>/4,4/-3/</>/5}{
+\begin{scope}[shift={(\a,\b)}]
+\draw[track] (0,.4)--(0,-1.77);
+\node[above left] at (0,.1) {$v_1\l c_1$};
+\node[above right] at (0,.1) {$v_2\r c_2$};
+\node[draw,circle,inner sep=1.5pt] at (-1.22,-1.7) {\num};
+\ifnum\num=4 \draw[vec] (-.44,-.51)--(-1.17,-.51);
+\else\ifnum\num=5 \draw[vec] (-.44,-.66)--(-1.17,-.66);\fi\fi
+\ifnum\num=3 \draw[alt] (.44,-.66)--(1.17,-.66);
+\else\ifnum\num=4 \ifdim\b pt=0pt \draw[alt] (.44,-.51)--(1.17,-.51);
+\else \draw[alt] (-1.17,-1.04)--(-.44,-1.04);\fi
+\else\draw[alt] (.44,-.4)--(1.17,-.4);
+\draw[vec] (1.17,-.94)--(.44,-.94);\fi\fi
+\end{scope}}
+\end{tikzpicture}

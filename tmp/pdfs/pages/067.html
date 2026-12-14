@@ -1,0 +1,63 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">58</div>
+<div data-bbox="435 67 561 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 67 876 84" data-label="Page-Header">§20</div>
+<div data-bbox="125 93 879 176" data-label="Text">
+<p>Finally, similar considerations can also be applied to quantities which characterize the flow but are not functions of the coordinates. Such a quantity is, for instance, the drag force <math>F</math> acting on the body. We can say that the dimensionless ratio of <math>F</math> to some quantity formed from <math>v</math>, <math>u</math>, <math>l</math>, <math>\rho</math> and having the dimensions of force must be a function of the Reynolds number alone. Such a combination of <math>v</math>, <math>u</math>, <math>l</math>, <math>\rho</math> can be <math>\rho u^2 l^2</math>, for example. Then</p>
+</div>
+<div data-bbox="430 182 879 200" data-label="Equation-Block">
+<math display="block">F = \rho u^2 l^2 f(\mathbf{R}). \quad (19.4)</math>
+</div>
+<div data-bbox="125 207 879 273" data-label="Text">
+<p>If the force of gravity has an important effect on the flow, then the latter is determined not by three but by four parameters, <math>l</math>, <math>u</math>, <math>v</math> and the acceleration <math>g</math> due to gravity. From these parameters we can construct not one but two independent dimensionless quantities. These can be, for instance, the Reynolds number and the <i>Froude number</i>, which is</p>
+</div>
+<div data-bbox="451 279 879 297" data-label="Equation-Block">
+<math display="block">F = u^2 / lg. \quad (19.5)</math>
+</div>
+<div data-bbox="125 304 879 338" data-label="Text">
+<p>In formulae (19.2)–(19.4) the function <math>f</math> will now depend on not one but two parameters (<math>\mathbf{R}</math> and <math>F</math>), and two flows will be similar only if both these numbers have the same values.</p>
+</div>
+<div data-bbox="125 337 879 452" data-label="Text">
+<p>Finally, we may say a little regarding non-steady flows. A non-steady flow of a given type is characterized not only by the quantities <math>v</math>, <math>u</math>, <math>l</math> but also by some time interval <math>\tau</math> characteristic of the flow, which determines the rate of change of the flow. For instance, in oscillations, according to a given law, of a solid body, of a given shape, immersed in a fluid, <math>\tau</math> may be the period of oscillation. From the four quantities <math>v</math>, <math>u</math>, <math>l</math>, <math>\tau</math> we can again construct two independent dimensionless quantities, which may be the Reynolds number and the number</p>
+</div>
+<div data-bbox="457 444 879 461" data-label="Equation-Block">
+<math display="block">S = u\tau / l, \quad (19.6)</math>
+</div>
+<div data-bbox="125 469 879 502" data-label="Text">
+<p>sometimes called the <i>Strouhal number</i>. Similar motion takes place in these cases only if both these numbers have the same values.</p>
+</div>
+<div data-bbox="125 501 879 535" data-label="Text">
+<p>If the oscillations of the fluid occur spontaneously (and not under the action of a given external exciting force), then for motion of a given type <math>S</math> will be a definite function of <math>\mathbf{R}</math>:</p>
+</div>
+<div data-bbox="455 542 543 559" data-label="Equation-Block">
+<math display="block">S = f(\mathbf{R}).</math>
+</div>
+<div data-bbox="125 583 481 600" data-label="Section-Header">
+<h2>§20. Flow with small Reynolds numbers</h2>
+</div>
+<div data-bbox="125 606 879 641" data-label="Text">
+<p>The Navier–Stokes equation is considerably simplified in the case of flow with small Reynolds numbers. For steady flow of an incompressible fluid, this equation is</p>
+</div>
+<div data-bbox="334 647 666 665" data-label="Equation-Block">
+<math display="block">(\mathbf{v} \cdot \mathbf{grad})\mathbf{v} = -(1/\rho)\mathbf{grad}p + (\eta/\rho)\Delta \mathbf{v}.</math>
+</div>
+<div data-bbox="125 671 879 738" data-label="Text">
+<p>The term <math>(\mathbf{v} \cdot \mathbf{grad})\mathbf{v}</math> is of the order of magnitude of <math>u^2/l</math>, <math>u</math> and <math>l</math> having the same meaning as in §19. The quantity <math>(\eta/\rho)\Delta \mathbf{v}</math> is of the order of magnitude of <math>\eta u / \rho l^2</math>. The ratio of the two is just the Reynolds number. Hence the term <math>(\mathbf{v} \cdot \mathbf{grad})\mathbf{v}</math> may be neglected if the Reynolds number is small, and the equation of motion reduces to a linear equation</p>
+</div>
+<div data-bbox="418 745 879 762" data-label="Equation-Block">
+<math display="block">\eta \Delta \mathbf{v} - \mathbf{grad}p = 0. \quad (20.1)</math>
+</div>
+<div data-bbox="125 769 484 786" data-label="Text">
+<p>Together with the equation of continuity</p>
+</div>
+<div data-bbox="459 786 879 803" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{v} = 0 \quad (20.2)</math>
+</div>
+<div data-bbox="125 810 768 828" data-label="Text">
+<p>it completely determines the motion. It is useful to note also the equation</p>
+</div>
+<div data-bbox="443 834 879 852" data-label="Equation-Block">
+<math display="block">\Delta \mathbf{curl} \mathbf{v} = 0, \quad (20.3)</math>
+</div>
+<div data-bbox="125 858 607 876" data-label="Text">
+<p>which is obtained by taking the curl of equation (20.1).</p>
+</div>

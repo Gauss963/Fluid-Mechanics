@@ -1,0 +1,84 @@
+<div data-bbox="125 67 160 82" data-label="Page-Header">354</div>
+<div data-bbox="438 66 558 82" data-label="Page-Header">Shock Waves</div>
+<div data-bbox="838 66 875 83" data-label="Page-Header">§93</div>
+<div data-bbox="125 93 877 133" data-label="Text">
+<p>The second-order terms can be simplified by bringing all of them to a form containing the product <math>p' \partial p' / \partial x</math>. To do so, we note that, for a wave propagated in the negative <math>x</math>-direction with velocity <math>c</math>, differentiations with respect to <math>t</math> and <math>x/c</math> are equivalent, and <math>v = -p'/c\rho_0</math>. Then equations (1) and (2) become</p>
+</div>
+<div data-bbox="444 138 877 167" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} + \frac{1}{\rho} \frac{\partial p'}{\partial x} = 0, \quad (3)</math>
+</div>
+<div data-bbox="386 171 877 204" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial x} + \frac{1}{\rho c^2} \frac{\partial p'}{\partial t} = c\rho \left( \frac{\partial^2 V}{\partial p^2} \right)_s p' \frac{\partial p'}{\partial x}; \quad (4)</math>
+</div>
+<div data-bbox="125 208 810 223" data-label="Text">
+<p>the suffix zero in the constant equilibrium values has been omitted. We have used also the relation</p>
+</div>
+<div data-bbox="400 227 877 258" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial^2 \rho}{\partial p^2} \right)_s = \frac{2}{\rho c^4} - \rho^2 \left( \frac{\partial^2 V}{\partial p^2} \right)_s, \quad (5)</math>
+</div>
+<div data-bbox="125 263 877 289" data-label="Text">
+<p>where <math>V = 1/\rho</math> is the specific volume. Differentiation of (3) with respect to <math>x</math> and (5) with respect to <math>t</math>, followed by subtraction, gives</p>
+</div>
+<div data-bbox="311 293 688 324" data-label="Equation-Block">
+<math display="block">\left( \frac{1}{c} \frac{\partial}{\partial t} - \frac{\partial}{\partial x} \right) \left( \frac{1}{c} \frac{\partial}{\partial t} + \frac{\partial}{\partial x} \right) p' = c^2 \rho^2 \left( \frac{\partial^2 V}{\partial p^2} \right)_s \frac{\partial}{\partial x} \left( p' \frac{\partial p'}{\partial x} \right).</math>
+</div>
+<div data-bbox="125 328 877 357" data-label="Text">
+<p>To the same accuracy, we replace <math>\partial/\partial x + (1/c) \partial/\partial t</math> on the left by <math>2\partial/\partial x</math>. Lastly, cancelling <math>\partial/\partial x</math> on each side and comparing the result with (93.7), we get <math>\alpha_v</math> in accordance with (93.8).</p>
+</div>
+<div data-bbox="125 354 877 406" data-label="Text">
+<p>An equation for <math>v</math> can be obtained directly from (93.7) without repeating calculations similar to the above. The sum of the first-order terms on the left of (93.7) contains the operator <math>\partial/\partial t - c\partial/\partial x</math>, which is to be regarded as a first-order term; it gives zero when applied to <math>p'(x, t)</math> in the linear approximation. We thus obtain an equation for <math>v(x, t)</math> in the required approximation on simply replacing <math>p'</math> in (93.7) according to the linear relation <math>p' = -\rho cv</math>:</p>
+</div>
+<div data-bbox="395 410 877 438" data-label="Equation-Block">
+<math display="block">\frac{\partial v}{\partial t} - c \frac{\partial v}{\partial x} + \alpha_v v \frac{\partial v}{\partial x} = a c^3 \frac{\partial^2 v}{\partial x^2}, \quad (6)</math>
+</div>
+<div data-bbox="125 439 170 453" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="407 447 590 463" data-label="Equation-Block">
+<math display="block">\alpha_v = \frac{1}{2} (c^4 / V^3) (\partial^2 V / \partial p^2)_s.</math>
+</div>
+<div data-bbox="125 467 535 483" data-label="Text">
+<p>This <math>\alpha_v</math> is dimensionless; for a polytropic gas, <math>\alpha_v = \frac{1}{2}(\gamma + 1)</math>.</p>
+</div>
+<div data-bbox="125 492 877 519" data-label="Text">
+<p><b>PROBLEM 2.</b> Use a non-linear substitution to convert Burgers' equation (93.7a) to a linear thermal-conduction equation (E. Hopf 1950).</p>
+</div>
+<div data-bbox="141 528 358 543" data-label="Text">
+<p><b>SOLUTION.</b> By the substitution</p>
+</div>
+<div data-bbox="403 549 877 577" data-label="Equation-Block">
+<math display="block">u(\zeta, t) = -2\mu \frac{\partial}{\partial \zeta} \log \phi(\zeta, t), \quad (1)</math>
+</div>
+<div data-bbox="125 583 399 598" data-label="Text">
+<p>equation (93.7a) is brought to the form</p>
+</div>
+<div data-bbox="385 595 612 626" data-label="Equation-Block">
+<math display="block">2\mu \frac{\partial}{\partial \zeta} \left[ \frac{1}{\phi} \left( -\frac{\partial \phi}{\partial t} + \mu \frac{\partial^2 \phi}{\partial \zeta^2} \right) \right] = 0,</math>
+</div>
+<div data-bbox="125 628 180 642" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="417 638 877 667" data-label="Equation-Block">
+<math display="block">\frac{\partial \phi}{\partial t} - \mu \frac{\partial^2 \phi}{\partial \zeta^2} = \phi \frac{df(t)}{dt}, \quad (2)</math>
+</div>
+<div data-bbox="125 672 877 700" data-label="Text">
+<p>where <math>df/dt</math> is an arbitrary function of <math>t</math>. By making the change <math>\phi \rightarrow \phi e^f</math> (which does not affect the function <math>u(\zeta, t)</math> sought), we convert this equation to the required form</p>
+</div>
+<div data-bbox="432 703 877 719" data-label="Equation-Block">
+<math display="block">\partial \phi / \partial t = \mu \partial^2 \phi / \partial \zeta^2. \quad (3)</math>
+</div>
+<div data-bbox="141 723 640 738" data-label="Text">
+<p>The solution with the initial condition <math>\phi(\zeta, 0) = \phi_0(\zeta)</math> is given by (51.3):</p>
+</div>
+<div data-bbox="308 743 877 788" data-label="Equation-Block">
+<math display="block">\phi(\zeta, t) = \frac{1}{2} \frac{1}{\sqrt{(\pi \mu t)}} \int_{-\infty}^{\infty} \phi_0(\zeta') \exp[-(\zeta' - \zeta)^2/4\mu t] d\zeta'. \quad (4)</math>
+</div>
+<div data-bbox="125 793 588 808" data-label="Text">
+<p>The initial function <math>\phi_0(\zeta)</math> is related to the initial value of <math>u(\zeta, t)</math> by</p>
+</div>
+<div data-bbox="398 810 877 856" data-label="Equation-Block">
+<math display="block">\log \phi_0(\zeta) = -\frac{1}{2\mu} \int_0^\zeta u_0(\zeta') d\zeta', \quad (5)</math>
+</div>
+<div data-bbox="125 860 504 875" data-label="Text">
+<p>the lower limit of the integral being chosen arbitrarily.</p>
+</div>

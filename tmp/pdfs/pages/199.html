@@ -1,0 +1,52 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">
+<p>190</p>
+</div>
+<div data-bbox="422 67 574 83" data-label="Page-Header">
+<p>Boundary Layers</p>
+</div>
+<div data-bbox="838 67 876 84" data-label="Page-Header">
+<p>§48</p>
+</div>
+<div data-bbox="325 91 876 133" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \operatorname{im}(dw/dz) &amp;= -U\zeta_2'(x) &amp; \text{for } y \rightarrow 0+, \\ \operatorname{im}(dw/dz) &amp;= -U\zeta_1'(x) &amp; \text{for } y \rightarrow 0-, \end{aligned} \right\} \quad (48.2)</math>
+</div>
+<div data-bbox="125 142 517 158" data-label="Text">
+<p>on the segment (0, a) of the axis of abscissae.</p>
+</div>
+<div data-bbox="125 158 876 191" data-label="Text">
+<p>To solve the above problem, we first represent the required velocity distribution <math>\mathbf{v}(x, y)</math> as a sum <math>\mathbf{v} = \mathbf{v}^+ + \mathbf{v}^-</math> of two distributions having the following symmetry properties:</p>
+</div>
+<div data-bbox="270 198 876 240" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v^-_x(x, -y) &amp;= v^-_x(x, y), &amp; v^-_y(x, -y) &amp;= -v^-_y(x, y), \\ v^+_x(x, -y) &amp;= -v^+_x(x, y), &amp; v^+_y(x, -y) &amp;= v^+_y(x, y). \end{aligned} \right\} \quad (48.3)</math>
+</div>
+<div data-bbox="125 247 876 297" data-label="Text">
+<p>These properties of the separate distributions <math>\mathbf{v}^-</math> and <math>\mathbf{v}^+</math> do not violate the equation of continuity or that of potential flow, and, since the problem is linear, the two distributions may be sought separately.</p>
+</div>
+<div data-bbox="145 297 683 313" data-label="Text">
+<p>The complex velocity is correspondingly represented as a sum</p>
+</div>
+<div data-bbox="429 321 568 337" data-label="Equation-Block">
+<math display="block">w' = w'_+ + w'_-,</math>
+</div>
+<div data-bbox="125 346 857 362" data-label="Text">
+<p>and the boundary conditions on the segment (0, a) for the two terms of the sum are</p>
+</div>
+<div data-bbox="285 369 876 412" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} [\operatorname{im}w'_+]_{y \rightarrow 0+} &amp;= [\operatorname{im}w'_+]_{y \rightarrow 0-} = -\frac{1}{2}U(\zeta_1' + \zeta_2'), \\ [\operatorname{im}w'_-]_{y \rightarrow 0+} &amp;= -[\operatorname{im}w'_-]_{y \rightarrow 0-} = \frac{1}{2}U(\zeta_1' - \zeta_2'). \end{aligned} \right\} \quad (48.4)</math>
+</div>
+<div data-bbox="125 420 702 436" data-label="Text">
+<p>The function <math>w'_-</math> can be determined at once by Cauchy's formula:</p>
+</div>
+<div data-bbox="391 452 606 500" data-label="Equation-Block">
+<math display="block">w'_-(z) = \frac{1}{2\pi i} \oint_L \frac{w'_-(\xi)}{\xi - z} d\xi,</math>
+</div>
+<div data-bbox="125 507 876 589" data-label="Text">
+<p>where the integration in the plane of the complex variable <math>\xi</math> is along a circle <math>L</math> with small radius centred at the point <math>\xi = z</math> (Fig. 38). The contour <math>L</math> can be replaced by a circle <math>C'</math> with infinite radius and a contour <math>C</math> traversed clockwise; the latter can be deformed into the segment (0, a) twice over. The integral along <math>C'</math> is zero, since <math>w'(z)</math> vanishes at infinity. The integral along <math>C</math> gives</p>
+</div>
+<div data-bbox="363 598 876 651" data-label="Equation-Block">
+<math display="block">w'_- = -\frac{U}{2\pi} \int_0^a \frac{\zeta_2'(\xi) - \zeta_1'(\xi)}{\xi - z} d\xi. \quad (48.5)</math>
+</div>
+<div data-bbox="404 724 591 851" data-label="Image"><img/></div>
+<div data-bbox="471 862 528 876" data-label="Caption">
+<p>FIG. 38</p>
+</div>

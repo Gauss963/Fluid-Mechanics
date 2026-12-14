@@ -1,0 +1,44 @@
+EVGENII MIKHAILOVICH LIFSHITZ (1915-1985)t 
+Soviet physics suffered a heavy loss on 29 October 1985 with the death of the outstanding 
+theoretical physicist Academician Evgeniî Mikhaïlovich Lifshitz. 
+Lifshitz was born on 21 February 1915 in Khar'kov. In 1933 he graduated from the 
+Khar'kov Polytechnic Institute. He worked at the Khar'kov Physicotechnical Institute 
+from 1933 to 1938 and at the Institute of Physical Problems of the USSR Academy of 
+Sciences in Moscow from 1939 until his death. He was elected an associate member of the 
+USSR Academy of Sciences in 1966 and a full member in 1979. 
+Lifshitz's scientific activity began very early. He was among L. D. Landau's first 
+students and at 19 he co-authored with him a paper on the theory of pair production in 
+collisions. This paper, which has not lost its significance to this day, outlined many 
+methodological features of modern relativistically invariant techniques of quantum field 
+theory. It includes, in particular, a consistent allowance for retardation. 
+Modern ferromagnetism theory is based on the "Landau-Lifshitz" equation, which 
+describes the dynamics of the magnetic moment in a ferromagnet. A 1935 article on this 
+subject is one of the best known papers on the physics of magnetic phenomena. The 
+derivation of the equation is accompanied by development of a theory of ferromagnetic 
+resonance and of the domain structure of ferromagnets. 
+In a 1937 paper on the Boltzmann kinetic equation for electrons in a magnetic field, E. 
+M. Lifshitz developed a drift approximation extensively used much later, in the 50s, in 
+plasma theory. 
+A paper published in 1939 on deuteron dissociation in collisions remains a brilliant 
+example of the use of quasi-classical methods in quantum mechanics. 
+A most important step towards the development of a theory of second-order phase 
+transitions, following the work by L. D. Landau, was a paper by Lifshitz dealing with the 
+change of the symmetry of a crystal, of its space group, in transitions of this type (1941). 
+Many years later the results of this paper came into extensive use, and the terms "Lifshitz 
+criterion" and "Lifshitz point," coined on its basis have become indispensable com-
+ponents of modern statistical physics. 
+A decisive role in the detection of an important physical phenomenon, second sound in 
+superfluid helium, was played by a 1944 paper by E. M. Lifshitz. It is shown in it that 
+second sound is effectively excited by a heater having an alternating temperature. This was 
+precisely the method used to observe second sound in experiment two years later. 
+A new approach to the theory of molecular-interaction forces between condensed 
+bodies was developed by Lifshitz in 1954-1959. It is based on the profound physical idea 
+that these forces are manifestations of stresses due to quantum and thermal fluctuations of 
+an electromagnetic field in a medium. This idea was pursued to develop a very elegant and 
+general theory in which the interaction forces are expressed in terms of electrodynamic 
+material properties such as the complex dielectric permittivity. This theory of E. M. 
+f By A. F. Andreev, A. S. Borovik-Romanov, V. L. Ginzburg, L. P. Gor'kov, I. E. Dzyaloshinskir, Ya. B. 
+Zel'dovich, M. I. Kaganov, L. P. Pitaevskif, E. L. Feïnberg, and I. M. Khalatnikov; published in Russian in 
+Uspekhi fizicheskikh nauk 148, 549-550, 1986. This translation is by J. G. Adashko (first published in Soviet 
+Physics Uspekhi 29, 294-295, 1986), and is reprinted by kind permission of the American Institute of Physics. 
+XI 

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(4.96,0) node[below] {$V$};
+\draw[axisline] (0,0)--(0,4.21) node[left] {$T$};
+\draw[track] plot[samples=61,domain=.48:4.28] (\x,{3.76-.454*(\x-1.98)*(\x-1.98)});
+\foreach \x/\v in {.48/2,3.48/{},4.28/1}{
+ \draw[guide] (\x,0) node[below] {\ifdim\x pt=3.48pt $V'$\else $V_{\v}$\fi}--(\x,{3.76-.454*(\x-1.98)*(\x-1.98)}) node[pt] {};}
+\draw[ForceRed,dashed] (.48,2.7385) node[left] {$2$}--(3.48,2.7385);
+\node[right] at (4.28,1.35834) {$1$};
+\end{tikzpicture}

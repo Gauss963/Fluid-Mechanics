@@ -1,0 +1,21 @@
+\begin{tikzpicture}[mechanics,x=1cm,y=1cm,font=\footnotesize]
+\foreach \x/\l/\u/\v in {0/a/1/2,4.53/b/1/1,9.06/c/2/2}{
+\begin{scope}[shift={(\x,0)}]
+\draw[track] (-1.1,3) ..controls(-.9,1.89)and(-.51,.64)..(0,0)..controls(.51,.64)and(.9,1.89)..(1.1,3);
+\node[above] at (-1.1,3){\u\ \ifnum\u=1 quantity\else quantities\fi};
+\node[above] at (1.1,3){\v\ \ifnum\v=1 quantity\else quantities\fi};
+\node at (-1.46,1.08){(\l)};
+\foreach \s/\m in {-1/\u,1/\v}{
+\begin{scope}[xscale=\s]
+\draw[alt] (.76,1.68)--++(-.19,.55);
+\draw[vec] (.76,1.68)--++(\ifnum\m=1 .57\else -.52\fi,.49);
+\end{scope}}
+\end{scope}}
+\draw[guide] (-1.08,2.76) to[bend left=12] (.76,1.68);
+\node[right] at (-1.06,2.95){$B$};
+\node[left] at (1.05,2.95){$A$};
+\node[below] at (0,0){$O$};
+\foreach \x in {0,4.53,9.06}{
+\draw[vec] (\x,0)--++(\ifdim\x pt>8pt -.2,.78\else -.61,.23\fi);
+\draw[alt] (\x,0)--++(\ifdim\x pt<1pt -.12,.78\else\ifdim\x pt<8pt .61,.23\else .2,.78\fi\fi);}
+\end{tikzpicture}

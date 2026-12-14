@@ -1,0 +1,57 @@
+<div data-bbox="118 67 153 84" data-label="Page-Header">§38</div>
+<div data-bbox="400 66 588 83" data-label="Page-Header">Zhukovskii's theorem</div>
+<div data-bbox="833 66 872 82" data-label="Page-Header">155</div>
+<div data-bbox="118 92 874 142" data-label="Text">
+<p>This formula can be put in a somewhat different form. To do so, we notice that, using well-known properties of an integral of the gradient of a scalar, we can write the difference <math>\phi_2 - \phi_1</math> as a contour integral</p>
+</div>
+<div data-bbox="347 148 625 186" data-label="Equation-Block">
+<math display="block">\oint \mathbf{grad} \phi \cdot d\mathbf{l} = \oint (u_y dy + u_x dx),</math>
+</div>
+<div data-bbox="118 193 874 276" data-label="Text">
+<p>taken along a contour which starts from the point <math>y_1</math>, encircles the body, and ends at the point <math>y_2</math>, thus passing at every point through the region of potential flow. Since the wake is thin we can, without changing the integral except by quantities of higher order, close this contour by means of the short segment from <math>y_2</math> to <math>y_1</math>. Denoting by <math>\Gamma</math> the velocity circulation round the closed contour <math>C</math> enclosing the body (Fig. 26), we have</p>
+</div>
+<div data-bbox="383 282 874 319" data-label="Equation-Block">
+<math display="block">\Gamma = \oint \mathbf{u} \cdot d\mathbf{l} = \phi_2 - \phi_1, \quad (38.3)</math>
+</div>
+<div data-bbox="118 326 409 343" data-label="Text">
+<p>and for the lift force the formula</p>
+</div>
+<div data-bbox="413 350 874 387" data-label="Equation-Block">
+<math display="block">F_y = -\rho U \int \Gamma dz. \quad (38.4)</math>
+</div>
+<div data-bbox="118 395 874 445" data-label="Text">
+<p>The sign of the velocity circulation is always chosen to be that obtained for a counter-clockwise path. The sign in formula (38.3) also depends on the chosen direction of flow. We always suppose that the flow is in the positive direction of the <math>x</math>-axis (from left to right).</p>
+</div>
+<div data-bbox="118 444 872 493" data-label="Text">
+<p>The relation between the lift and the circulation given by formula (38.4) constitutes Zhukovskii's theorem, first derived by N. E. Zhukovskii in 1906. Cf. §46 for the application of this theorem to streamlined wings.</p>
+</div>
+<div data-bbox="445 520 543 533" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="116 545 872 571" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the manner of widening of the turbulent wake formed in transverse flow past a cylinder with infinite length.</p>
+</div>
+<div data-bbox="116 583 870 609" data-label="Text">
+<p><b>SOLUTION.</b> The drag <math>f_x</math> per unit length of the cylinder is of the order of <math>\rho U u Y</math>. Combining this with the relation (37.1), we find the width <math>Y</math> of the wake to be</p>
+</div>
+<div data-bbox="428 612 872 629" data-label="Equation-Block">
+<math display="block">Y = A\sqrt{(xf_x/\rho U^2)}, \quad (1)</math>
+</div>
+<div data-bbox="116 632 872 660" data-label="Text">
+<p>where <math>A</math> is a constant. The mean velocity <math>u</math> in the wake falls off in accordance with <math>u \sim \sqrt{(f_x/\rho x)}</math>. The Reynolds number <math>R \sim Yu/v \sim f_x/\rho Uv</math> is independent of <math>x</math>, and there is therefore no laminar wake.</p>
+</div>
+<div data-bbox="116 657 872 696" data-label="Text">
+<p>We may mention that, according to experimental results, the constant coefficient in (1) is <math>A = 0.9</math> (<math>Y</math> being the half-width of the wake; if <math>Y</math> is taken as the distance at which the velocity <math>u_x</math> falls to half its maximum value (at the centre of the wake), then <math>A = 0.4</math>).</p>
+</div>
+<div data-bbox="134 713 872 728" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the flow outside the wake formed in transverse flow past a body of infinite length.</p>
+</div>
+<div data-bbox="116 739 872 779" data-label="Text">
+<p><b>SOLUTION.</b> Outside the wake we have potential flow; we shall denote the potential by <math>\Phi</math> to distinguish it from the angle <math>\phi</math> in the system of cylindrical polar coordinates which we take, with the <math>z</math>-axis along the length of the body. As in (21.16), we conclude that we must have</p>
+</div>
+<div data-bbox="371 782 604 812" data-label="Equation-Block">
+<math display="block">\oint \mathbf{u} \cdot d\mathbf{f} = \oint \mathbf{grad} \Phi \cdot d\mathbf{f} = f_x/\rho U,</math>
+</div>
+<div data-bbox="116 817 872 870" data-label="Text">
+<p>where now the integration is over the surface of a cylinder with large radius and unit length with its axis in the <math>x</math>-direction, and <math>f_x</math> is the drag per unit length of the body. The solution of the two-dimensional Laplace's equation <math>\Delta\Phi = 0</math> that satisfies this condition is <math>\Phi = (f_x/2\pi\rho U) \log r</math>. Next, we have for the lift, by formula (38.2), <math>f_y = \rho U (\Phi_1 - \Phi_2)</math>. The solution of Laplace's equation that diminishes least rapidly with increasing distance and has</p>
+</div>

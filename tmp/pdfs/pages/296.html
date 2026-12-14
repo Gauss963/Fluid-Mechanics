@@ -1,0 +1,75 @@
+<div data-bbox="120 68 154 84" data-label="Page-Header">
+<p>§74</p>
+</div>
+<div data-bbox="398 68 590 84" data-label="Page-Header">
+<p>The emission of sound</p>
+</div>
+<div data-bbox="834 68 873 84" data-label="Page-Header">
+<p>287</p>
+</div>
+<div data-bbox="120 95 875 122" data-label="Text">
+<p>The intensity is <math>I = 2\pi\rho c|u_0|^2 k^2 R^4 / (1 + k^2 R^2)</math>. For <math>kR \ll 1</math>, <math>I = 2\pi\rho\omega^2 R^4 |u_0|^2 / c</math>, in accordance with (74.10), while for <math>kR \gg 1</math>, <math>I = 2\pi\rho c R^2 |u_0|^2</math>, in accordance with (74.4).</p>
+</div>
+<div data-bbox="120 133 875 159" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the nature of the wave emitted by a sphere (with radius <math>R</math>) executing small pulsations, when the radial velocity of points on the surface is any function <math>u(t)</math> of the time.</p>
+</div>
+<div data-bbox="120 170 875 208" data-label="Text">
+<p><b>SOLUTION.</b> We seek a solution in the form <math>\phi = f(t')/r</math>, where <math>t' = t - (r - R)/c</math>, and determine <math>f</math> from the boundary condition <math>\partial\phi/\partial r = u(t)</math> for <math>r = R</math>. This gives the equation <math>df/dt + cf(t)/R = -Rcu(t)</math>. Solving this linear equation and replacing <math>t</math> by <math>t'</math> in the solution for <math>f</math>, we obtain</p>
+</div>
+<div data-bbox="362 213 875 260" data-label="Equation-Block">
+<math display="block">\phi(r, t) = -\frac{cR}{r} e^{-ct'/R} \int_{-\infty}^{t'} u(\tau) e^{c\tau/R} d\tau. \quad (1)</math>
+</div>
+<div data-bbox="120 265 875 303" data-label="Text">
+<p>If the oscillations of the sphere cease at some instant, say <math>t = 0</math> (i.e. <math>u(\tau) = 0</math> for <math>\tau &gt; 0</math>), then the potential at a distance <math>r</math> from the centre will have the form <math>\phi = \text{constant} \times e^{-ct'/R}</math> after the instant <math>t = (r - R)/c</math>, i.e. it will diminish exponentially.</p>
+</div>
+<div data-bbox="120 302 875 353" data-label="Text">
+<p>Let <math>T</math> be the time during which the velocity <math>u(t)</math> changes appreciably. If <math>T \gg R/c</math>, i.e. if the wavelength of the emitted waves <math>\lambda \sim cT \gg R</math>, then we can take the slowly varying factor <math>u(\tau)</math> outside the integral in (1), replacing it by <math>u(t')</math>. For distances <math>r \gg R</math>, we then obtain <math>\phi = -(R^2/r)u(t - r/c)</math>, in accordance with formula (74.8). If, on the other hand, <math>T \ll R/c</math>, we obtain in a similar manner</p>
+</div>
+<div data-bbox="330 357 659 404" data-label="Equation-Block">
+<math display="block">\phi = -\frac{cR}{r} \int_{-\infty}^{t'} u(\tau) d\tau, \quad v = \partial\phi/\partial r = (R/r)u(t'),</math>
+</div>
+<div data-bbox="120 410 359 423" data-label="Text">
+<p>in accordance with formula (74.4).</p>
+</div>
+<div data-bbox="120 434 873 460" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the motion of an ideal compressible fluid when a sphere with radius <math>R</math> executes in it an arbitrary translatory motion, with velocity small compared with that of sound.</p>
+</div>
+<div data-bbox="136 472 436 484" data-label="Text">
+<p><b>SOLUTION.</b> We seek a solution in the form</p>
+</div>
+<div data-bbox="436 489 873 504" data-label="Equation-Block">
+<math display="block">\phi = \text{div} [\mathbf{f}(t')/r], \quad (1)</math>
+</div>
+<div data-bbox="120 509 873 548" data-label="Text">
+<p>where <math>r</math> is the distance from the origin, taken at the position of the centre of the sphere at the time <math>t' = t - (r - R)/c</math>; since the velocity <math>\mathbf{u}</math> of the sphere is small compared with the velocity of sound, the movement of the origin may be neglected. The fluid velocity is</p>
+</div>
+<div data-bbox="313 553 873 580" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \text{grad } \phi = \frac{3(\mathbf{f} \cdot \mathbf{n})\mathbf{n} - \mathbf{f}}{r^3} + \frac{3(\mathbf{f}' \cdot \mathbf{n})\mathbf{n} - \mathbf{f}'}{c^2} + \frac{(\mathbf{f}'' \cdot \mathbf{n})\mathbf{n}}{c^2 r}, \quad (2)</math>
+</div>
+<div data-bbox="120 587 873 626" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{r}</math>, and the prime denotes differentiation with respect to the argument of <math>\mathbf{f}</math>. The boundary condition is <math>v_r = \mathbf{u} \cdot \mathbf{n}</math> for <math>r = R</math>, whence <math>\mathbf{f}''(t) + (2c^2/R^2)\mathbf{f}'(t) + (2c^2/R^2)\mathbf{f}(t) = Rc^2\mathbf{u}(t)</math>. Solving this equation by variation of the parameters, we obtain for the function <math>\mathbf{f}(t)</math> the general expression</p>
+</div>
+<div data-bbox="340 632 873 678" data-label="Equation-Block">
+<math display="block">\mathbf{f}(t) = cR^2 e^{-ct/R} \int_{-\infty}^t \mathbf{u}(\tau) \sin \frac{c(t - \tau)}{R} e^{c\tau/R} d\tau. \quad (3)</math>
+</div>
+<div data-bbox="120 687 873 701" data-label="Text">
+<p>In substituting in (1), we must replace <math>t</math> by <math>t'</math>. The lower limit is taken as <math>-\infty</math> so that <math>\mathbf{f}</math> shall be zero for <math>t = -\infty</math>.</p>
+</div>
+<div data-bbox="120 712 873 738" data-label="Text">
+<p><b>PROBLEM 6.</b> A sphere with radius <math>R</math> begins at time <math>t = 0</math> to move with constant velocity <math>\mathbf{u}_0</math>. Determine the sound intensity emitted at the instant when the motion begins.</p>
+</div>
+<div data-bbox="120 748 873 786" data-label="Text">
+<p><b>SOLUTION.</b> Putting in formula (3) of Problem 5 <math>\mathbf{u}(\tau) = 0</math> for <math>\tau &lt; 0</math> and <math>\mathbf{u}(\tau) = \mathbf{u}_0</math> for <math>\tau &gt; 0</math>, and substituting in formula (2) (retaining only the last term, which decreases least rapidly with increasing <math>r</math>), we find the fluid velocity far from the sphere:</p>
+</div>
+<div data-bbox="342 790 647 819" data-label="Equation-Block">
+<math display="block">\mathbf{v} = -\mathbf{n}(\mathbf{n} \cdot \mathbf{u}_0) \frac{\sqrt{2R}}{r} e^{-ct'/R} \sin \left( \frac{ct'}{R} - \frac{1}{4}\pi \right),</math>
+</div>
+<div data-bbox="120 826 583 840" data-label="Text">
+<p>where <math>t' &gt; 0</math>. The total intensity diminishes with time according to</p>
+</div>
+<div data-bbox="345 844 646 858" data-label="Equation-Block">
+<math display="block">I = (8\pi/3) c\rho R^2 u_0^2 e^{-2ct'/R} \sin^2 (ct'/R - \frac{1}{4}\pi).</math>
+</div>
+<div data-bbox="120 863 464 878" data-label="Text">
+<p>The total amount of energy emitted is <math>\frac{1}{2}\pi\rho R^3 u_0^2</math>.</p>
+</div>

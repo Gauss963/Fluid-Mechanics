@@ -1,0 +1,78 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§52</div>
+<div data-bbox="331 67 661 84" data-label="Page-Header">Thermal conduction in a finite medium</div>
+<div data-bbox="835 67 876 84" data-label="Page-Header">203</div>
+<div data-bbox="134 95 521 110" data-label="Text">
+<p>SOLUTION. In the one-dimensional case, equation (1) is</p>
+</div>
+<div data-bbox="412 113 875 144" data-label="Equation-Block">
+<math display="block">\frac{\partial W}{\partial t} = a \frac{\partial}{\partial x} \left( W^n \frac{\partial W}{\partial x} \right). \quad (4)</math>
+</div>
+<div data-bbox="117 149 873 176" data-label="Text">
+<p>From the parameters <math>Q</math> and <math>a</math> and variables <math>x</math> and <math>t</math> at our disposal, we can form only one dimensionless combination,</p>
+</div>
+<div data-bbox="426 180 873 195" data-label="Equation-Block">
+<math display="block">\zeta = x/(Q^n at)^{1/(2+n)}, \quad (5)</math>
+</div>
+<div data-bbox="117 199 873 227" data-label="Text">
+<p><math>Q</math> and <math>a</math> have the dimensions <math>\text{erg/cm}^2</math> and <math>(\text{cm}^2/\text{sec})(\text{cm}^3/\text{erg})^n</math>. Hence the required function <math>W(x, t)</math> must have the form</p>
+</div>
+<div data-bbox="414 230 873 246" data-label="Equation-Block">
+<math display="block">W = (Q^2/at)^{1/(2+n)} f(\xi), \quad (6)</math>
+</div>
+<div data-bbox="117 250 873 278" data-label="Text">
+<p>where the dimensionless function <math>f(\xi)</math> is multiplied by a quantity having the dimensions <math>\text{erg/cm}^3</math>. With this substitution, equation (4) gives</p>
+</div>
+<div data-bbox="376 281 610 311" data-label="Equation-Block">
+<math display="block">(2+n) \frac{d}{d\xi} \left( f^n \frac{df}{d\xi} \right) + \xi \frac{df}{d\xi} + f = 0.</math>
+</div>
+<div data-bbox="117 316 873 332" data-label="Text">
+<p>This ordinary differential equation has a simple solution which satisfies the conditions of the problem, namely</p>
+</div>
+<div data-bbox="383 335 873 351" data-label="Equation-Block">
+<math display="block">f(\xi) = [\frac{1}{2}n(\xi_0^2 - \xi^2)/(2+n)]^{1/n}, \quad (7)</math>
+</div>
+<div data-bbox="117 355 378 370" data-label="Text">
+<p>where <math>\xi_0</math> is a constant of integration.</p>
+</div>
+<div data-bbox="117 368 873 419" data-label="Text">
+<p>For <math>n &gt; 0</math>, this formula gives the temperature distribution in the region between the planes <math>x = \pm x_0</math> corresponding to the equation <math>\xi = \pm \xi_0</math>; outside this region, <math>W = 0</math>. Hence it follows that the heated region expands with time in a manner given by <math>x_0 = \text{constant} \times t^{1/(2+n)}</math>. The constant <math>\xi_0</math> is determined by the condition that the total amount of heat be constant:</p>
+</div>
+<div data-bbox="383 423 873 473" data-label="Equation-Block">
+<math display="block">Q = \int_{-x_0}^{x_0} W dx = Q \int_{-\xi_0}^{\xi_0} f(\xi) d\xi, \quad (8)</math>
+</div>
+<div data-bbox="117 477 233 490" data-label="Text">
+<p>whence we have</p>
+</div>
+<div data-bbox="367 494 873 524" data-label="Equation-Block">
+<math display="block">\xi_0^{2+n} = \frac{(2+n)^{1+n} 2^{1-n}}{n\pi^{n/2}} \frac{\Gamma^n(\frac{1}{2}+1/n)}{\Gamma^n(1/n)}. \quad (9)</math>
+</div>
+<div data-bbox="133 530 490 545" data-label="Text">
+<p>For <math>n = -v &lt; 0</math>, we write the solution in the form</p>
+</div>
+<div data-bbox="377 549 873 579" data-label="Equation-Block">
+<math display="block">f(\xi) = \left[ \frac{v}{2(2-v)} (\xi_0^2 + \xi^2) \right]^{-1/v}. \quad (10)</math>
+</div>
+<div data-bbox="117 584 873 624" data-label="Text">
+<p>Here the heat is distributed through all space, and at large distances <math>W</math> decreases as <math>x^{-2/v}</math>. This solution is valid only for <math>v &lt; 2</math>; for <math>v \geq 2</math>, the normalization integral (8) (which now extends to <math>\pm\infty</math>) diverges, which means physically that the heat is conducted instantaneously to infinity. For <math>v &lt; 2</math>, the constant <math>\xi_0</math> in (10) is given by</p>
+</div>
+<div data-bbox="379 627 873 657" data-label="Equation-Block">
+<math display="block">\xi_0^{2-v} = \frac{2(2-v)\pi^{v/2}}{v} \frac{\Gamma^v(1/v - \frac{1}{2})}{\Gamma^v(1/v)}. \quad (11)</math>
+</div>
+<div data-bbox="133 662 717 679" data-label="Text">
+<p>Finally, for <math>n \rightarrow 0</math> we have <math>\xi_0 \rightarrow 2/\sqrt{n}</math>, and the solution given by formulae (5)–(7) is</p>
+</div>
+<div data-bbox="277 681 714 713" data-label="Equation-Block">
+<math display="block">W = \lim_{n \rightarrow 0} \left\{ \frac{Q}{2\sqrt{(\pi at)}} \left( 1 - n \frac{x^2}{4at} \right)^{1/n} \right\} = \frac{Q}{2\sqrt{(\pi at)}} \exp(-x^2/4at),</math>
+</div>
+<div data-bbox="117 718 354 732" data-label="Text">
+<p>in agreement with formula (51.7).</p>
+</div>
+<div data-bbox="120 756 513 772" data-label="Section-Header">
+<h2>§52. Thermal conduction in a finite medium</h2>
+</div>
+<div data-bbox="117 780 876 829" data-label="Text">
+<p>In problems of thermal conduction in a finite medium, the initial temperature distribution does not suffice to determine a unique solution, and the boundary conditions at the surface of the medium must also be given.</p>
+</div>
+<div data-bbox="117 828 876 878" data-label="Text">
+<p>Let us consider thermal conduction in a half-space (<math>x &gt; 0</math>), beginning with the case where a given constant temperature is maintained on the bounding plane <math>x = 0</math>. We may arbitrarily take this temperature as zero, i.e. measure the temperature at other points</p>
+</div>

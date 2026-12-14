@@ -1,0 +1,63 @@
+<div data-bbox="125 68 160 84" data-label="Page-Header">336</div>
+<div data-bbox="438 67 557 83" data-label="Page-Header">Shock Waves</div>
+<div data-bbox="838 67 876 84" data-label="Page-Header">§90</div>
+<div data-bbox="125 94 879 121" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the value of the ratio <math>p_2/p_1</math>, for given temperatures <math>T_1, T_2</math> at a shock wave in a perfect gas with a variable specific heat.</p>
+</div>
+<div data-bbox="125 131 880 159" data-label="Text">
+<p><b>SOLUTION.</b> For such a gas, we can say only that <math>w</math> (like <math>\varepsilon</math>) is a function of temperature alone, and that <math>p, V</math> and <math>T</math> are related by the equation of state <math>pV = RT/\mu</math>. Solving equation (85.9) for <math>p_2/p_1</math>, we obtain</p>
+</div>
+<div data-bbox="258 161 740 194" data-label="Equation-Block">
+<math display="block">\frac{p_2}{p_1} = \frac{\mu}{RT_1} (w_2 - w_1) - \frac{T_2 - T_1}{2T_1} + \sqrt{\left[ \frac{\mu(w_2 - w_1)}{RT_1} - \frac{T_2 - T_1}{2T_1} \right]^2 + \frac{T_2}{T_1}},</math>
+</div>
+<div data-bbox="125 198 350 213" data-label="Text">
+<p>where <math>w_1 = w(T_1), w_2 = w(T_2)</math>.</p>
+</div>
+<div data-bbox="128 231 513 248" data-label="Section-Header">
+<h3>§90. Corrugation instability of shock waves</h3>
+</div>
+<div data-bbox="125 256 879 354" data-label="Text">
+<p>The conditions for a shock wave to be evolutionary are necessary, but not sufficient, to ensure that it is stable. It may be unstable with respect to perturbations having periodicity on the surface of discontinuity and thus forming “ripples” or “corrugations” on that surface; such perturbations have already been discussed in §29 for the case of tangential discontinuities. † We shall show how this topic may be investigated for shock waves in any medium (S. P. D’yakov 1954).</p>
+</div>
+<div data-bbox="125 353 879 404" data-label="Text">
+<p>Let a shock wave be at rest on the plane <math>x = 0</math>, with the fluid passing through it from left to right, in the positive <math>x</math>-direction. Let the surface of discontinuity undergo a perturbation in which the points on the surface are displaced in the <math>x</math>-direction by a small amount</p>
+</div>
+<div data-bbox="403 411 879 429" data-label="Equation-Block">
+<math display="block">\zeta = \zeta_0 \exp(ik_y y - i\omega t), \quad (90.1)</math>
+</div>
+<div data-bbox="125 436 880 485" data-label="Text">
+<p>where <math>k_y</math> is the wave number of the ripple. This surface ripple perturbs the flow behind the shock wave in the region <math>x &gt; 0</math>; that in front of the discontinuity, in <math>x &lt; 0</math>, is not perturbed, because of its supersonic velocity.</p>
+</div>
+<div data-bbox="125 485 880 568" data-label="Text">
+<p>Any perturbation of the flow is composed of an entropy-vortex wave and a sound wave (see §82, Problem). In each, the dependence of quantities on time and coordinates is given by a factor having the form <math>\exp(i\mathbf{k} \cdot \mathbf{r} - i\omega t)</math> with the same frequency <math>\omega</math> as in (90.1). It is evident from symmetry that the wave vector <math>\mathbf{k}</math> is in the <math>xy</math>-plane; its <math>y</math>-component is the same as <math>k_y</math> in (90.1), but the <math>x</math>-component is different for the two types of perturbation.</p>
+</div>
+<div data-bbox="125 567 880 632" data-label="Text">
+<p>In the entropy-vortex wave, <math>\mathbf{k} \cdot \mathbf{v}_2 = \omega</math>, so that <math>k_x = \omega/v_2</math>, where <math>v_2</math> is the unperturbed gas velocity beyond the discontinuity. In this wave there is no pressure perturbation; the specific volume perturbation arises from the entropy perturbation, <math>\delta V^{(\text{ent})} = (\partial V / \partial s)_p \delta s</math>, and the velocity perturbation satisfies the condition</p>
+</div>
+<div data-bbox="331 639 880 658" data-label="Equation-Block">
+<math display="block">\mathbf{k} \cdot \delta \mathbf{v}^{(\text{ent})} = (\omega/v_2) \delta v_x^{(\text{ent})} + k_y \delta v_y^{(\text{ent})} = 0. \quad (90.2)</math>
+</div>
+<div data-bbox="125 665 880 698" data-label="Text">
+<p>In the sound wave in the moving gas, the relation between the frequency and the wave vector is <math>(\omega - \mathbf{k} \cdot \mathbf{v})^2 = c^2 k^2</math> (see (68.1)); <math>k_x</math> in this wave is therefore given by</p>
+</div>
+<div data-bbox="378 704 879 723" data-label="Equation-Block">
+<math display="block">(\omega - k_x v_2)^2 = c_2^2 (k_x^2 + k_y^2). \quad (90.3)</math>
+</div>
+<div data-bbox="125 729 868 746" data-label="Text">
+<p>The perturbations of the pressure, the specific volume, and the velocity are related by</p>
+</div>
+<div data-bbox="397 752 879 770" data-label="Equation-Block">
+<math display="block">\delta p^{(s)} = -(c_2/V_2)^2 \delta V^{(s)}, \quad (90.4)</math>
+</div>
+<div data-bbox="389 776 879 795" data-label="Equation-Block">
+<math display="block">(\omega - v_2 k_x) \delta \mathbf{v}^{(s)} = V_2 \mathbf{k} \delta p^{(s)}. \quad (90.5)</math>
+</div>
+<div data-bbox="146 802 811 819" data-label="Text">
+<p>The total perturbation is a linear combination of perturbations of each type:</p>
+</div>
+<div data-bbox="273 825 879 843" data-label="Equation-Block">
+<math display="block">\delta v = \delta v^{(\text{ent})} + \delta v^{(s)}, \quad \delta V = \delta V^{(\text{ent})} + \delta V^{(s)}, \quad \delta p = \delta p^{(s)}. \quad (90.6)</math>
+</div>
+<div data-bbox="144 862 693 877" data-label="Footnote">
+<p>† Instability with respect to such perturbations is called <i>corrugation instability</i>.</p>
+</div>

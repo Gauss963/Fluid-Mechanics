@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-3.7,0)node[left]{$x$}--(-2.39,0);
+\foreach \s/\p in {1/{},-1/'}{
+\begin{scope}[yscale=\s]
+\draw[track] (-.65,.16)..controls(-.4,1.45)and(-.48,2.22)..(-.31,4.29)node[left]{$B\p$};
+\draw[FieldTeal,dashed,motion=.59](0,.11)--++({.64+.57*\s},4.29)node[right]{$D\p$};
+\draw[ForceRed,thick,motion=.61](.56,.02)..controls(.77,1.54)and(1.03+.44*\s,2.65)..(1.51+.58*\s,3.95)node[right]{$F\p$};
+\end{scope}}
+\filldraw[draw=Guide,pattern=north east lines,pattern color=Guide!75,rotate=-14] (0,0)ellipse(1.53 and .52);
+\draw[guide](-.49,1.52)--(.68,.26) (-.46,1.09)--(.27,.4);
+\foreach \x/\y/\l in {-.8/.9/A,-.8/-.71/A',0/1.12/C,-.31/-.99/C',.93/.53/E,.79/-.83/E'}\node[fill=white,inner sep=.8pt] at(\x,\y){$\l$};
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+<div data-bbox="118 67 153 84" data-label="Page-Header">§74</div>
+<div data-bbox="397 67 590 84" data-label="Page-Header">The emission of sound</div>
+<div data-bbox="832 67 873 83" data-label="Page-Header">283</div>
+<div data-bbox="116 92 873 159" data-label="Text">
+<p>derivative <math>dV/dt</math> (the volume <math>V</math> being a given function of the time): <math>4\pi a = \dot{V}</math>. Thus, at distances <math>r</math> such that <math>l \ll r \ll \lambda</math>, the motion of the fluid is given by the function <math>\phi = -\dot{V}(t)/4\pi r</math>. At distances <math>r \gg \lambda</math>, however (i.e. in the <i>wave region</i>), <math>\phi</math> must represent an outgoing spherical wave, i.e. must have the form</p>
+</div>
+<div data-bbox="415 168 873 200" data-label="Equation-Block">
+<math display="block">\phi = -\frac{f(t-r/c)}{r}. \quad (74.7)</math>
+</div>
+<div data-bbox="116 211 873 243" data-label="Text">
+<p>Hence we conclude at once that the emitted wave has, at all distances large compared with <math>l</math>, the form</p>
+</div>
+<div data-bbox="414 241 873 275" data-label="Equation-Block">
+<math display="block">\phi = -\frac{\dot{V}(t-r/c)}{4\pi r}, \quad (74.8)</math>
+</div>
+<div data-bbox="116 285 680 303" data-label="Text">
+<p>which is obtained by replacing the argument <math>t</math> of <math>\dot{V}(t)</math> by <math>t-r/c</math>.</p>
+</div>
+<div data-bbox="116 302 875 368" data-label="Text">
+<p>The velocity <math>\mathbf{v} = \mathbf{grad} \phi</math> is directed at every point along the position vector, and its magnitude is <math>v = \partial\phi/\partial r</math>. In differentiating (74.8) for distances <math>r \gg \lambda</math>, only the derivative of the numerator need be taken, since differentiation of the denominator would give a term of higher order in <math>1/r</math>, which we neglect. Since <math>\partial\dot{V}(t-r/c)/\partial r = -(1/c)\dot{V}(t-r/c)</math>, we obtain</p>
+</div>
+<div data-bbox="401 375 873 392" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \dot{V}(t-r/c)\mathbf{n}/4\pi cr, \quad (74.9)</math>
+</div>
+<div data-bbox="116 400 510 417" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{r}</math>.</p>
+</div>
+<div data-bbox="116 417 873 467" data-label="Text">
+<p>The intensity of the sound is given by the square of the velocity, and is here independent of the direction of emission, i.e. the emission is isotropic. The mean value of the total energy emitted per unit time is</p>
+</div>
+<div data-bbox="320 468 667 505" data-label="Equation-Block">
+<math display="block">I = \rho c \oint \overline{v^2} df = (\rho/16\pi c^2) \oint (\overline{V^2}/r^2) df,</math>
+</div>
+<div data-bbox="116 512 873 562" data-label="Text">
+<p>where the integration is taken over a closed surface surrounding the origin. Taking this surface to be a sphere with radius <math>r</math>, and noticing that the integrand depends only on the distance from the origin, we have finally</p>
+</div>
+<div data-bbox="431 571 873 590" data-label="Equation-Block">
+<math display="block">I = \rho \overline{V^2}/4\pi c. \quad (74.10)</math>
+</div>
+<div data-bbox="116 597 873 630" data-label="Text">
+<p>This is the total intensity of the emitted sound. We see that it is given by the squared second time derivative of the volume of the body.</p>
+</div>
+<div data-bbox="116 630 873 746" data-label="Text">
+<p>If the body executes harmonic pulsations with frequency <math>\omega</math>, the second time derivative of the volume is proportional to the frequency and velocity amplitude of the oscillations, and its mean square is proportional to the square of the frequency. Thus the intensity of emission is proportional to the square of the frequency for a given velocity amplitude of points on the surface of the body. For a given amplitude of the oscillations, however, the velocity amplitude is itself proportional to the frequency, so that the intensity of emission is proportional to <math>\omega^4</math>.</p>
+</div>
+<div data-bbox="116 745 875 859" data-label="Text">
+<p>Let us now consider the emission of sound by a body oscillating without change of volume. Only the second term then remains in (74.6); we write it <math>\phi = \text{div}[\mathbf{A}(t)/r]</math>. As in the preceding case, we conclude that the general form of the solution at all distances <math>r \gg l</math> is <math>\phi = \text{div}[\mathbf{A}(t-r/c)/r]</math>. That this expression is in fact a solution of the wave equation is seen immediately, since the function <math>\mathbf{A}(t-r/c)/r</math> is a solution, and therefore so are its derivatives with respect to the coordinates. Again differentiating only the numerator, we obtain (for distances <math>r \gg \lambda</math>)</p>
+</div>
+<div data-bbox="394 860 873 878" data-label="Equation-Block">
+<math display="block">\phi = -\dot{\mathbf{A}}(t-r/c) \cdot \mathbf{n}/cr. \quad (74.11)</math>
+</div>

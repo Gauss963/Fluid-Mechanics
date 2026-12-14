@@ -1,0 +1,54 @@
+<div data-bbox="121 68 156 85" data-label="Page-Header">
+<p>§60</p>
+</div>
+<div data-bbox="317 68 673 86" data-label="Page-Header">
+<p>Diffusion of particles suspended in a fluid</p>
+</div>
+<div data-bbox="834 68 876 84" data-label="Page-Header">
+<p>235</p>
+</div>
+<div data-bbox="121 94 537 111" data-label="Section-Header">
+<p><b>§60. Diffusion of particles suspended in a fluid</b></p>
+</div>
+<div data-bbox="119 119 877 267" data-label="Text">
+<p>Under the influence of the molecular motion in a fluid, particles suspended in the fluid move in an irregular manner (called the <i>Brownian motion</i>). Let one such particle be at the origin at the initial instant. Its subsequent motion may be regarded as a diffusion, in which the concentration is represented by the probability of finding the particle in any particular volume element. To determine this probability, therefore, we can use the solution (59.17) of the diffusion equation. The possibility of this procedure is due to the fact that, for diffusion in weak solutions (i.e. when <math>c \ll 1</math>, which is when the diffusion equation can be used in the form (59.16)), the particles of the solute hardly affect one another, and so the motion of each particle can be considered independently.</p>
+</div>
+<div data-bbox="119 267 876 315" data-label="Text">
+<p>Let <math>w(r, t) dr</math> be the probability of finding the particle at a distance between <math>r</math> and <math>r + dr</math> from the origin at time <math>t</math>. Putting in (59.17) <math>M/\rho = 1</math> and multiplying by the volume <math>4\pi r^2 dr</math> of the spherical shell, we find</p>
+</div>
+<div data-bbox="304 324 876 359" data-label="Equation-Block">
+<math display="block">w(r, t) dr = \frac{1}{2\sqrt{(\pi D^3 t^3)}} \exp(-r^2/4Dt) r^2 dr. \quad (60.1)</math>
+</div>
+<div data-bbox="140 366 821 384" data-label="Text">
+<p>Let us determine the mean square distance from the origin at time <math>t</math>. We have</p>
+</div>
+<div data-bbox="404 393 876 446" data-label="Equation-Block">
+<math display="block">\bar{r}^2 = \int_0^\infty r^2 w(r, t) dr. \quad (60.2)</math>
+</div>
+<div data-bbox="119 455 345 472" data-label="Text">
+<p>The result, using (60.1), is</p>
+</div>
+<div data-bbox="448 479 876 497" data-label="Equation-Block">
+<math display="block">\bar{r}^2 = 6Dt. \quad (60.3)</math>
+</div>
+<div data-bbox="119 506 876 539" data-label="Text">
+<p>Thus the mean distance travelled by the particle during any time is proportional to the square root of the time.</p>
+</div>
+<div data-bbox="119 538 876 637" data-label="Text">
+<p>The diffusion coefficient for particles suspended in a fluid can be calculated from what is called their <i>mobility</i>. Let us suppose that some constant external force <math>\mathbf{f}</math> (the force of gravity, for example) acts on the particles. In a steady state, the force acting on each particle must be balanced by the drag force exerted by the fluid on a moving particle. When the velocity is small, the drag force is proportional to it and is <math>v/b</math>, say, where <math>b</math> is a constant. Equating this to the external force <math>\mathbf{f}</math>, we have</p>
+</div>
+<div data-bbox="461 645 876 661" data-label="Equation-Block">
+<math display="block">\mathbf{v} = b\mathbf{f}, \quad (60.4)</math>
+</div>
+<div data-bbox="119 669 876 735" data-label="Text">
+<p>i.e. the velocity acquired by the particle under the action of the external force is proportional to that force. The constant <math>b</math> is called the <i>mobility</i>, and can in principle be calculated from the equations of fluid dynamics. For example, for spherical particles with radius <math>R</math>, the drag force is <math>6\pi\eta Rv</math> (see (20.14)), and therefore the mobility is</p>
+</div>
+<div data-bbox="437 742 876 759" data-label="Equation-Block">
+<math display="block">b = 1/6\pi\eta R. \quad (60.5)</math>
+</div>
+<div data-bbox="119 767 876 832" data-label="Text">
+<p>For non-spherical particles, the drag depends on the direction of motion; it can be written in the form <math>a_{ik}v_k</math>, where <math>a_{ik}</math> is a symmetrical tensor (see (20.15)). To calculate the mobility we have to average over all orientations of the particle; if <math>a_1, a_2, a_3</math> are the principal values of the symmetrical tensor <math>a_{ik}</math>, then</p>
+</div>
+<div data-bbox="391 839 876 875" data-label="Equation-Block">
+<math display="block">b = \frac{1}{3} \left( \frac{1}{a_1} + \frac{1}{a_2} + \frac{1}{a_3} \right). \quad (60.6)</math>
+</div>

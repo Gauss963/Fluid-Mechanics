@@ -1,0 +1,48 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">472</div>
+<div data-bbox="394 67 602 83" data-label="Page-Header">Flow Past Finite Bodies</div>
+<div data-bbox="826 67 876 84" data-label="Page-Header">§123</div>
+<div data-bbox="123 92 875 126" data-label="Text">
+<p>the upper limit of the integral in (123.3) is the constant <math>l</math>. Both these cones are weak discontinuities, in the approximation considered; in reality, they are weak shock waves.</p>
+</div>
+<div data-bbox="123 125 876 223" data-label="Text">
+<p>The drag force acting on the body is just the <math>x</math>-component of the momentum carried away by the sound waves per unit time. We take a cylindrical surface with large radius <math>r</math> and axis along the <math>x</math>-axis. The <math>x</math>-component of the momentum flux density through this surface is <math>\Pi_{xr} = \rho v_r(v_x + v_1) \cong \rho_1(\partial\phi/\partial r)(v_1 + \partial\phi/\partial x)</math>. On integration over the whole surface, the first term gives zero, since the integral of <math>\rho v_r</math> is the total mass flux through the surface, which is zero. Thus</p>
+</div>
+<div data-bbox="285 219 876 273" data-label="Equation-Block">
+<math display="block">F_x = -2\pi r \int_{-\infty}^{\infty} \Pi_{xr} dx = -2\pi r \rho_1 \int_{-\infty}^{\infty} \frac{\partial\phi}{\partial r} \frac{\partial\phi}{\partial x} dx. \quad (123.4)</math>
+</div>
+<div data-bbox="123 280 875 314" data-label="Text">
+<p>At large distances (in the wave region), the derivatives of the potential can be calculated as in §74 (see formula (74.17)), and we have</p>
+</div>
+<div data-bbox="302 320 692 376" data-label="Equation-Block">
+<math display="block">\frac{\partial\phi}{\partial r} = -\beta \frac{\partial\phi}{\partial x} = \frac{v_1}{2\pi} \sqrt{\frac{\beta}{2r}} \int_0^{x-\beta r} \frac{S''(\xi) d\xi}{\sqrt{(x-\xi-\beta r)}}.</math>
+</div>
+<div data-bbox="123 384 875 418" data-label="Text">
+<p>This expression is substituted in (123.4), and the squared integral is written as a double integral; putting for brevity <math>x - \beta r = X</math>, we obtain</p>
+</div>
+<div data-bbox="299 425 696 480" data-label="Equation-Block">
+<math display="block">F_x = \frac{\rho_1 v_1^2}{4\pi} \int_{-\infty}^{\infty} \int_0^X \int_0^X \frac{S''(\xi_1) S''(\xi_2) d\xi_1 d\xi_2 dX}{\sqrt{[(X-\xi_1)(X-\xi_2)]}}.</math>
+</div>
+<div data-bbox="123 487 876 538" data-label="Text">
+<p>The integration over <math>X</math> can be effected; after changing the order of integration, the integral is from the greater of <math>\xi_1</math> and <math>\xi_2</math> to infinity. We first take as the upper limit a large but finite quantity <math>L</math>, which later tends to infinity. Thus</p>
+</div>
+<div data-bbox="223 544 771 600" data-label="Equation-Block">
+<math display="block">F_x = -\frac{\rho_1 v_1^2}{2\pi} \int_0^l \int_0^{\xi_2} S''(\xi_1) S''(\xi_2) [\log(\xi_2 - \xi_1) - \log 4L] d\xi_1 d\xi_2.</math>
+</div>
+<div data-bbox="123 606 876 656" data-label="Text">
+<p>The integral of the term containing the constant factor <math>\log 4L</math> is zero, since not only the area <math>S(x)</math> but also its derivative <math>S'(x)</math> vanishes at the pointed ends of the body. We therefore have</p>
+</div>
+<div data-bbox="269 664 725 719" data-label="Equation-Block">
+<math display="block">F_x = -\frac{\rho_1 v_1^2}{2\pi} \int_0^l \int_0^{\xi_2} S''(\xi_1) S''(\xi_2) \log(\xi_2 - \xi_1) d\xi_1 d\xi_2,</math>
+</div>
+<div data-bbox="125 728 150 742" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="273 735 876 790" data-label="Equation-Block">
+<math display="block">F_x = -\frac{\rho_1 v_1^2}{4\pi} \int_0^l \int_0^l S''(\xi_1) S''(\xi_2) \log|\xi_2 - \xi_1| d\xi_1 d\xi_2. \quad (123.5)</math>
+</div>
+<div data-bbox="125 798 876 831" data-label="Text">
+<p>This is the required formula for the wave drag on a narrow pointed body. † The order of magnitude of the integral is <math>(S/l^2)^2 l^2</math>, where <math>S</math> is some mean cross-sectional area of the</p>
+</div>
+<div data-bbox="125 849 879 875" data-label="Footnote">
+<p>† The lift (for a body not axially symmetrical or a non-zero angle of attack) is zero in the approximation here considered.</p>
+</div>

@@ -1,0 +1,57 @@
+<div data-bbox="128 69 164 84" data-label="Page-Header">510</div>
+<div data-bbox="383 68 620 84" data-label="Page-Header">Relativistic Fluid Dynamics</div>
+<div data-bbox="829 67 879 83" data-label="Page-Header">§135</div>
+<div data-bbox="126 92 879 142" data-label="Text">
+<p>This is the required equation of equilibrium. In the non-relativistic limit <math>w = \rho c^2</math>, <math>g_{00} = 1 + 2\phi/c^2</math> (<math>\phi</math> being the Newtonian gravitational potential), and equation (134.16) becomes <math>\text{grad } p = -\rho \text{ grad } \phi</math>, i.e. the usual equation of hydrostatics.</p>
+</div>
+<div data-bbox="452 189 550 202" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="126 214 879 240" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the solution of the equations of relativistic fluid dynamics which describes a one-dimensional non-steady simple wave.</p>
+</div>
+<div data-bbox="126 251 879 276" data-label="Text">
+<p><b>SOLUTION.</b> In a simple wave, all quantities can be expressed as functions of any one of them (see §101). Writing the equations of motion in the form</p>
+</div>
+<div data-bbox="366 281 878 310" data-label="Equation-Block">
+<math display="block">\frac{\partial T_{00}}{c \partial t} - \frac{\partial T_{01}}{\partial x} = 0, \quad \frac{\partial T_{01}}{c \partial t} - \frac{\partial T_{11}}{\partial x} = 0, \quad (1)</math>
+</div>
+<div data-bbox="126 312 879 356" data-label="Text">
+<p>and supposing <math>T_{00}</math>, <math>T_{01}</math>, <math>T_{11}</math> to be functions of one another, we obtain <math>dT_{00}dT_{11} = (dT_{01})^2</math>. Here we must substitute <math>T_{00} = eu_0^2 + pu_1^2</math>, <math>T_{01} = wu_0u_1</math>, <math>T_{11} = eu_1^2 + pu_0^2</math>, using the fact that <math>u_1^2 - u_0^2 = -1</math>; it is convenient to introduce a parameter <math>\eta</math> such that <math>u_0 = \cosh \eta</math>, <math>u_1 = \sinh \eta</math>. The result is</p>
+</div>
+<div data-bbox="383 359 879 389" data-label="Equation-Block">
+<math display="block">\tanh^{-1}(v/c) = \pm (1/c) \int (u/w) de, \quad (2)</math>
+</div>
+<div data-bbox="126 395 879 422" data-label="Text">
+<p>where <math>u</math> is the velocity of sound. Next, from (1) we find <math>\partial x/\partial t = cdT_{01}/dT_{00}</math>, and a calculation of the derivative gives</p>
+</div>
+<div data-bbox="424 429 879 457" data-label="Equation-Block">
+<math display="block">x = \frac{t(v \pm u)}{1 \pm uv/c^2} + f(v). \quad (3)</math>
+</div>
+<div data-bbox="126 463 458 478" data-label="Text">
+<p>Formulae (2) and (3) give the required solution.</p>
+</div>
+<div data-bbox="126 488 879 515" data-label="Text">
+<p><b>PROBLEM 2.</b> Derive the equations of fluid dynamics for an ultra-relativistic medium with an indeterminate number of particles that is itself determined by the conditions of thermodynamic equilibrium.</p>
+</div>
+<div data-bbox="126 525 879 589" data-label="Text">
+<p><b>SOLUTION.</b> The condition of thermodynamic equilibrium which determines the number of particles in such a medium is that all the chemical potentials be zero. Then <math>e - T\sigma + p = 0</math>, i.e. <math>w = T\sigma</math>, and the thermodynamic expression for the differential of the heat function with a fixed (unit) volume and zero chemical potentials is <math>dw = Td\sigma + dp</math>; these two formulae give <math>dp = \sigma dT</math>. Equation (134.5) (in which we have not yet used the continuity equation) gives the adiabatic equation in the form (134.8). Equation (134.9) becomes</p>
+</div>
+<div data-bbox="415 593 583 607" data-label="Equation-Block">
+<math display="block">u^k \partial(Tu_i)/\partial x^k = \partial T/\partial x^i.</math>
+</div>
+<div data-bbox="128 650 551 666" data-label="Section-Header">
+<h3>§135. Shock waves in relativistic fluid dynamics</h3>
+</div>
+<div data-bbox="126 674 879 706" data-label="Text">
+<p>The theory of shock waves in relativistic fluid dynamics is constructed analogously to the non-relativistic theory (A. H. Taub 1948).</p>
+</div>
+<div data-bbox="126 706 879 756" data-label="Text">
+<p>As in §85, we consider the surface of discontinuity in coordinates where it is at rest and the gas moves at right angles to it in the <math>x^1 \equiv x</math>-direction from side 1 to side 2. The conditions of continuity for the particle number, momentum and energy flux densities are</p>
+</div>
+<div data-bbox="291 763 709 804" data-label="Equation-Block">
+<math display="block">\begin{aligned} [n^x] &amp;= [nu^x] = 0, &amp; [T^{xx}] &amp;= [w(u^x)^2 + p] = 0, \\ c[T^{0x}] &amp;= c[wu^0u^x] = 0, \end{aligned}</math>
+</div>
+<div data-bbox="126 850 879 877" data-label="Footnote">
+<p>† With the ultra-relativistic equation of state <math>p = \frac{1}{2}e</math>, the above expressions readily lead to <math>e \propto T^4</math>, <math>\sigma \propto T^3</math>, the same as for black-body radiation (SP 1, §63), as we should expect.</p>
+</div>

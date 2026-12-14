@@ -1,0 +1,63 @@
+<div data-bbox="125 68 151 84" data-label="Page-Header">60</div>
+<div data-bbox="434 68 560 84" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 68 876 85" data-label="Page-Header">§20</div>
+<div data-bbox="144 94 630 110" data-label="Text">
+<p>Substituting in (20.4), we have after a simple calculation</p>
+</div>
+<div data-bbox="339 118 879 150" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \mathbf{u} - a \frac{\mathbf{u} + \mathbf{n}(\mathbf{u} \cdot \mathbf{n})}{r} + b \frac{3\mathbf{n}(\mathbf{u} \cdot \mathbf{n}) - \mathbf{u}}{r^3}. \quad (20.7)</math>
+</div>
+<div data-bbox="124 162 879 195" data-label="Text">
+<p>The constants <math>a</math> and <math>b</math> have to be determined from the boundary conditions: at the surface of the sphere (<math>r = R</math>), <math>\mathbf{v} = 0</math>, i.e.</p>
+</div>
+<div data-bbox="321 201 706 237" data-label="Equation-Block">
+<math display="block">-\mathbf{u} \left( \frac{a}{R} + \frac{b}{R^3} - 1 \right) + \mathbf{n}(\mathbf{u} \cdot \mathbf{n}) \left( -\frac{a}{R} + \frac{3b}{R^3} \right) = 0.</math>
+</div>
+<div data-bbox="124 245 876 280" data-label="Text">
+<p>Since this equation must hold for all <math>\mathbf{n}</math>, the coefficients of <math>\mathbf{u}</math> and <math>\mathbf{n}(\mathbf{u} \cdot \mathbf{n})</math> must each vanish. Hence <math>a = \frac{3}{4}R</math>, <math>b = \frac{1}{4}R^3</math>. Thus we have finally</p>
+</div>
+<div data-bbox="421 285 879 303" data-label="Equation-Block">
+<math display="block">f = \frac{3}{4}Rr + \frac{1}{4}R^3/r, \quad (20.8)</math>
+</div>
+<div data-bbox="313 311 879 344" data-label="Equation-Block">
+<math display="block">\mathbf{v} = -\frac{3}{4}R \frac{\mathbf{u} + \mathbf{n}(\mathbf{u} \cdot \mathbf{n})}{r} - \frac{1}{4}R^3 \frac{\mathbf{u} - 3\mathbf{n}(\mathbf{u} \cdot \mathbf{n})}{r^3} + \mathbf{u}, \quad (20.9)</math>
+</div>
+<div data-bbox="124 354 650 372" data-label="Text">
+<p>or, in spherical polar components with the axis parallel to <math>\mathbf{u}</math>,</p>
+</div>
+<div data-bbox="372 378 879 459" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v_r &amp;= u \cos \theta \left[ 1 - \frac{3R}{2r} + \frac{R^3}{2r^3} \right], \\ v_\theta &amp;= -u \sin \theta \left[ 1 - \frac{3R}{4r} - \frac{R^3}{4r^3} \right]. \end{aligned} \right\} \quad (20.10)</math>
+</div>
+<div data-bbox="124 467 879 500" data-label="Text">
+<p>This gives the velocity distribution about the moving sphere. To determine the pressure, we substitute (20.4) in (20.1):</p>
+</div>
+<div data-bbox="321 507 696 549" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{grad } p &amp;= \eta \Delta \mathbf{v} = \eta \Delta \text{curl curl } (f\mathbf{u}) \\ &amp;= \eta \Delta (\text{grad div } (f\mathbf{u}) - \mathbf{u} \Delta f). \end{aligned}</math>
+</div>
+<div data-bbox="124 556 307 573" data-label="Text">
+<p>But <math>\Delta^2 f = 0</math>, and so</p>
+</div>
+<div data-bbox="285 574 711 592" data-label="Equation-Block">
+<math display="block">\text{grad } p = \text{grad}[\eta \Delta \text{div}(f\mathbf{u})] = \text{grad}(\eta \mathbf{u} \cdot \text{grad } \Delta f).</math>
+</div>
+<div data-bbox="124 592 185 607" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="404 606 879 624" data-label="Equation-Block">
+<math display="block">p = \eta \mathbf{u} \cdot \text{grad } \Delta f + p_0, \quad (20.11)</math>
+</div>
+<div data-bbox="124 631 879 649" data-label="Text">
+<p>where <math>p_0</math> is the fluid pressure at infinity. Substitution for <math>f</math> leads to the final expression</p>
+</div>
+<div data-bbox="421 655 879 684" data-label="Equation-Block">
+<math display="block">p = p_0 - \frac{3}{2} \eta \frac{\mathbf{u} \cdot \mathbf{n}}{r^2} R. \quad (20.12)</math>
+</div>
+<div data-bbox="124 689 881 819" data-label="Text">
+<p>Using the above formulae, we can calculate the force <math>\mathbf{F}</math> exerted on the sphere by the moving fluid (or, what is the same thing, the drag on the sphere as it moves through the fluid). To do so, we take spherical polar coordinates with the axis parallel to <math>\mathbf{u}</math>; symmetry, all quantities are functions only of <math>r</math> and of the polar angle <math>\theta</math>. The force <math>\mathbf{F}</math> is evidently parallel to the velocity <math>\mathbf{u}</math>. The magnitude of this force can be determined from (15.14). Taking from this formula the components, normal and tangential to the surface, of the force on an element of the surface of the sphere, and projecting these components on the direction of <math>\mathbf{u}</math>, we find</p>
+</div>
+<div data-bbox="321 815 879 853" data-label="Equation-Block">
+<math display="block">F = \oint (-p \cos \theta + \sigma'_{rr} \cos \theta - \sigma'_{r\theta} \sin \theta) df, \quad (20.13)</math>
+</div>
+<div data-bbox="126 860 714 878" data-label="Text">
+<p>where the integration is taken over the whole surface of the sphere.</p>
+</div>

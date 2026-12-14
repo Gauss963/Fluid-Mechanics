@@ -1,0 +1,45 @@
+<div data-bbox="122 67 156 84" data-label="Page-Header">§11</div>
+<div data-bbox="306 67 687 85" data-label="Page-Header">The drag force in potential flow past a body</div>
+<div data-bbox="846 67 876 83" data-label="Page-Header">27</div>
+<div data-bbox="118 93 876 207" data-label="Text">
+<p>fluid is at rest there. We take the origin somewhere inside the moving body; the coordinate system moves with the body, but we shall consider the fluid velocity distribution at a particular instant. As we know, Laplace's equation has a solution <math>1/r</math>, where <math>r</math> is the distance from the origin. The gradient and higher space derivatives of <math>1/r</math> are also solutions. All these solutions, and any linear combination of them, vanish at infinity. Hence the general form of the required solution of Laplace's equation at great distances from the body is</p>
+</div>
+<div data-bbox="369 208 620 240" data-label="Equation-Block">
+<math display="block">\phi = -\frac{a}{r} + \mathbf{A} \cdot \mathbf{grad} \frac{1}{r} + \dots,</math>
+</div>
+<div data-bbox="118 250 876 299" data-label="Text">
+<p>where <math>a</math> and <math>\mathbf{A}</math> are independent of the coordinates; the omitted terms contain higher-order derivatives of <math>1/r</math>. It is easy to see that the constant <math>a</math> must be zero. For the potential <math>\phi = -a/r</math> gives a velocity</p>
+</div>
+<div data-bbox="385 306 604 323" data-label="Equation-Block">
+<math display="block">\mathbf{v} = -\mathbf{grad}(a/r) = a\mathbf{r}/r^3.</math>
+</div>
+<div data-bbox="118 339 876 406" data-label="Text">
+<p>Let us calculate the corresponding mass flux through some closed surface, say a sphere with radius <math>R</math>. On this surface the velocity is constant and equal to <math>a/R^2</math>; the total flux through it is therefore <math>\rho(a/R^2)4\pi R^2 = 4\pi\rho a</math>. But the flux of an incompressible fluid through any closed surface must, of course, be zero. Hence we conclude that <math>a = 0</math>.</p>
+</div>
+<div data-bbox="118 404 876 439" data-label="Text">
+<p>Thus <math>\phi</math> contains terms of order <math>1/r^2</math> and higher. Since we are seeking the velocity at large distances, the terms of higher order may be neglected, and we have</p>
+</div>
+<div data-bbox="360 445 876 463" data-label="Equation-Block">
+<math display="block">\phi = \mathbf{A} \cdot \mathbf{grad}(1/r) = -\mathbf{A} \cdot \mathbf{n}/r^2, \quad (11.1)</math>
+</div>
+<div data-bbox="118 471 380 487" data-label="Text">
+<p>and the velocity <math>\mathbf{v} = \mathbf{grad} \phi</math> is</p>
+</div>
+<div data-bbox="332 496 876 528" data-label="Equation-Block">
+<math display="block">\mathbf{v} = (\mathbf{A} \cdot \mathbf{grad}) \mathbf{grad} \frac{1}{r} = \frac{3(\mathbf{A} \cdot \mathbf{n})\mathbf{n} - \mathbf{A}}{r^3}, \quad (11.2)</math>
+</div>
+<div data-bbox="118 539 876 604" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{r}</math>. We see that at large distances the velocity diminishes as <math>1/r^3</math>. The vector <math>\mathbf{A}</math> depends on the actual shape and velocity of the body, and can be determined only by solving completely the equation <math>\triangle \phi = 0</math> at all distances, taking into account the appropriate boundary conditions at the surface of the moving body.</p>
+</div>
+<div data-bbox="118 603 876 703" data-label="Text">
+<p>The vector <math>\mathbf{A}</math> which appears in (11.2) is related in a definite manner to the total momentum and energy of the fluid in its motion past the body. The total kinetic energy of the fluid (the internal energy of an incompressible fluid is constant) is <math>E = \frac{1}{2} \int \rho v^2 dV</math>, where the integration is taken over all space outside the body. We take a region of space <math>V</math> bounded by a sphere with large radius <math>R</math>, whose centre is at the origin, and first integrate only over <math>V</math>, later letting <math>R</math> tend to infinity. We have identically</p>
+</div>
+<div data-bbox="319 716 670 754" data-label="Equation-Block">
+<math display="block">\int v^2 dV = \int u^2 dV + \int (\mathbf{v} + \mathbf{u}) \cdot (\mathbf{v} - \mathbf{u}) dV,</math>
+</div>
+<div data-bbox="118 766 876 832" data-label="Text">
+<p>where <math>\mathbf{u}</math> is the velocity of the body. Since <math>\mathbf{u}</math> is independent of the coordinates, the first integral on the right is simply <math>u^2(V - V_0)</math>, where <math>V_0</math> is the volume of the body. In the second integral, we write the sum <math>\mathbf{v} + \mathbf{u}</math> as <math>\mathbf{grad}(\phi + \mathbf{u} \cdot \mathbf{r})</math>; using the facts that <math>\text{div} \mathbf{v} = 0</math> (equation of continuity) and <math>\text{div} \mathbf{u} \equiv 0</math>, we have</p>
+</div>
+<div data-bbox="271 837 720 875" data-label="Equation-Block">
+<math display="block">\int v^2 dV = u^2(V - V_0) + \int \text{div} [(\phi + \mathbf{u} \cdot \mathbf{r})(\mathbf{v} - \mathbf{u})] dV.</math>
+</div>

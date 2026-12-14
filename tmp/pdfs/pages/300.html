@@ -1,0 +1,54 @@
+<div data-bbox="125 71 160 87" data-label="Page-Header">
+<p>§75</p>
+</div>
+<div data-bbox="362 71 631 87" data-label="Page-Header">
+<p>Sound excitation by turbulence</p>
+</div>
+<div data-bbox="838 71 879 86" data-label="Page-Header">
+<p>291</p>
+</div>
+<div data-bbox="121 98 877 130" data-label="Text">
+<p>where <math>Q_{ik}</math> is an “irreducible” tensor with zero trace, and <math>Q</math> is a scalar. Then the spherical wave (75.5) separates as a sum of two terms:</p>
+</div>
+<div data-bbox="255 134 877 171" data-label="Equation-Block">
+<math display="block">p'(\mathbf{r}, t) = \frac{\rho}{4\pi c^2 r} \left\{ \int Q(\mathbf{r}_1, \tau) dV_1 + n_i n_k \int Q_{ik}(\mathbf{r}_1, \tau) dV_1 \right\}, \quad (75.7)</math>
+</div>
+<div data-bbox="121 179 839 195" data-label="Text">
+<p>which respectively represent the emission from monopole and quadrupole sources.</p>
+</div>
+<div data-bbox="121 195 879 310" data-label="Text">
+<p>Let us next calculate the total emitted intensity. The sound energy flux density in the wave region is along <math>\mathbf{n}</math> at every point, and its magnitude is <math>q = p'^2/c\rho</math>. The total intensity is found by multiplying <math>q</math> by <math>r^2</math> do and integrating over all directions of <math>\mathbf{n}</math>.<sup>†</sup> In practice, however, we are interested not in the instantaneous fluctuating value of the intensity but in the time-averaged value (the turbulence being here assumed “steady”). The latter operation is carried out by writing the squares of the integrals as double integrals and averaging (denoted by angle brackets) under the integral signs. The result is</p>
+</div>
+<div data-bbox="274 316 877 398" data-label="Equation-Block">
+<math display="block">I = \frac{\rho_0}{60\pi c^5} \int \int \langle Q(\mathbf{r}_1, \tau) Q(\mathbf{r}_2, \tau) \rangle dV_1 dV_2 + \\ + \frac{\rho_0}{30\pi c^5} \int \int \langle Q_{ik}(\mathbf{r}_1, \tau) Q_{ik}(\mathbf{r}_2, \tau) \rangle dV_1 dV_2. \quad (75.8)</math>
+</div>
+<div data-bbox="121 405 877 455" data-label="Text">
+<p>The cross product of the two terms in (75.7) disappears on integration over directions, and so the total intensity is the sum of the monopole and quadrupole emissions. In the present case, these two parts have in general the same order of magnitude.</p>
+</div>
+<div data-bbox="121 455 877 569" data-label="Text">
+<p>Let us estimate this order of magnitude (or rather, determine the dependence of <math>I</math> on the turbulent flow parameters). The tensor components <math>T_{ik} \sim u^2</math>, where <math>u</math> is the characteristic velocity of the turbulent flow. Each differentiation with respect to time multiplies this order of magnitude by the characteristic frequency <math>u/l</math>. Hence <math>Q \sim u^4/l^2</math>. The correlation between the turbulent fluctuation velocities at different points extends to distances <math>\sim l</math>. The quantity of energy emitted as sound by unit mass of the turbulent medium per unit time is therefore</p>
+</div>
+<div data-bbox="407 576 877 609" data-label="Equation-Block">
+<math display="block">\varepsilon_s \sim \frac{1}{c^5} \frac{u^8}{l^4} l^3 = \frac{u^8}{c^5 l}. \quad (75.9)</math>
+</div>
+<div data-bbox="121 619 877 652" data-label="Text">
+<p>This emission intensity is thus proportional to the eighth power of the turbulent flow velocity.</p>
+</div>
+<div data-bbox="121 652 877 718" data-label="Text">
+<p>The turbulent flow is maintained by power supplied from some external source. In the “steady” case, this is equal to the energy dissipated per unit time. The latter is, per unit mass, <math>\varepsilon_d \sim u^3/l</math>.<sup>‡</sup> The acoustic efficiency may be defined as the ratio of the emitted power and the dissipated power:</p>
+</div>
+<div data-bbox="431 726 877 743" data-label="Equation-Block">
+<math display="block">\varepsilon_s/\varepsilon_d \sim (u/c)^5. \quad (75.10)</math>
+</div>
+<div data-bbox="121 750 877 782" data-label="Text">
+<p>The high power of <math>u/c</math> has the result that when <math>u/c \ll 1</math> the effectiveness of turbulence as a sound source is low.</p>
+</div>
+<div data-bbox="121 798 877 826" data-label="Footnote">
+<p><sup>†</sup> This integration is achieved by using the following expressions for the mean products of two and four components of <math>\mathbf{n}</math>:</p>
+</div>
+<div data-bbox="316 830 673 848" data-label="Equation-Block">
+<math display="block">n_i n_k = \frac{1}{3} \delta_{ik}, \quad n_i n_k n_i n_m = \frac{1}{15} (\delta_{ik} \delta_{lm} + \delta_{il} \delta_{km} + \delta_{im} \delta_{kl}).</math>
+</div>
+<div data-bbox="121 854 877 882" data-label="Footnote">
+<p><sup>‡</sup> See (33.1). We here do not distinguish between <math>u</math> and <math>\Delta u</math>; the choice of the frame of reference in which the flow is considered is determined by the fact that the fluid is assumed to be at rest outside the turbulent region.</p>
+</div>

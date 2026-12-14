@@ -1,0 +1,66 @@
+<div data-bbox="125 69 149 86" data-label="Page-Header">§3</div>
+<div data-bbox="440 69 554 86" data-label="Page-Header">Hydrostatics</div>
+<div data-bbox="859 69 880 84" data-label="Page-Header">5</div>
+<div data-bbox="119 94 878 160" data-label="Text">
+<p>At a boundary between two immiscible fluids, the condition is that the pressure and the velocity component normal to the surface of separation must be the same for the two fluids, and each of these velocity components must be equal to the corresponding component of the velocity of the surface.</p>
+</div>
+<div data-bbox="119 160 878 241" data-label="Text">
+<p>As has been said at the beginning of §1, the state of a moving fluid is determined by five quantities: the three components of the velocity <math>\mathbf{v}</math> and, for example, the pressure <math>p</math> and the density <math>\rho</math>. Accordingly, a complete system of equations of fluid dynamics should be five in number. For an ideal fluid these are Euler's equations, the equation of continuity, and the adiabatic equation.</p>
+</div>
+<div data-bbox="450 260 540 273" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="119 284 878 311" data-label="Text">
+<p>Write down the equations for one-dimensional motion of an ideal fluid in terms of the variables <math>a</math>, <math>t</math>, where <math>a</math> (called a <i>Lagrangian variable</i>†) is the <math>x</math> coordinate of a fluid particle at some instant <math>t = t_0</math>.</p>
+</div>
+<div data-bbox="119 319 878 360" data-label="Text">
+<p><b>SOLUTION.</b> In these variables the coordinate <math>x</math> of any fluid particle at any instant is regarded as a function of <math>t</math> and its coordinate <math>a</math> at the initial instant: <math>x = x(a, t)</math>. The condition of conservation of mass during the motion of a fluid element (the equation of continuity) is accordingly written <math>\rho \, dx = \rho_0 \, da</math>, or</p>
+</div>
+<div data-bbox="440 362 547 394" data-label="Equation-Block">
+<math display="block">\rho \left( \frac{\partial x}{\partial a} \right)_t = \rho_0,</math>
+</div>
+<div data-bbox="119 399 876 438" data-label="Text">
+<p>where <math>\rho_0(a)</math> is a given initial density distribution. The velocity of a fluid particle is, by definition, <math>v = (\partial x / \partial t)_a</math>, and the derivative <math>(\partial v / \partial t)_a</math> gives the rate of change of the velocity of the particle during its motion. Euler's equation becomes</p>
+</div>
+<div data-bbox="417 442 570 474" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial v}{\partial t} \right)_a = -\frac{1}{\rho_0} \left( \frac{\partial p}{\partial a} \right)_t,</math>
+</div>
+<div data-bbox="119 478 323 493" data-label="Text">
+<p>and the adiabatic equation is</p>
+</div>
+<div data-bbox="450 496 538 511" data-label="Equation-Block">
+<math display="block">(\partial s / \partial t)_a = 0.</math>
+</div>
+<div data-bbox="121 528 271 545" data-label="Section-Header">
+<h3>§3. Hydrostatics</h3>
+</div>
+<div data-bbox="139 553 876 570" data-label="Text">
+<p>For a fluid at rest in a uniform gravitational field, Euler's equation (2.4) takes the form</p>
+</div>
+<div data-bbox="438 577 876 594" data-label="Equation-Block">
+<math display="block">\mathbf{grad} p = \rho \mathbf{g}. \quad (3.1)</math>
+</div>
+<div data-bbox="119 601 876 651" data-label="Text">
+<p>This equation describes the mechanical equilibrium of the fluid. (If there is no external force, the equation of equilibrium is simply <math>\mathbf{grad} p = 0</math>, i.e. <math>p = \text{constant}</math>; the pressure is the same at every point in the fluid.)</p>
+</div>
+<div data-bbox="119 650 876 700" data-label="Text">
+<p>Equation (3.1) can be integrated immediately if the density of the fluid may be supposed constant throughout its volume, i.e. if there is no significant compression of the fluid under the action of the external force. Taking the <math>z</math>-axis vertically upward, we have</p>
+</div>
+<div data-bbox="327 707 660 725" data-label="Equation-Block">
+<math display="block">\partial p / \partial x = \partial p / \partial y = 0, \quad \partial p / \partial z = -\rho g.</math>
+</div>
+<div data-bbox="119 725 179 740" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="397 741 590 757" data-label="Equation-Block">
+<math display="block">p = -\rho gz + \text{constant}.</math>
+</div>
+<div data-bbox="119 764 876 814" data-label="Text">
+<p>If the fluid at rest has a free surface at height <math>h</math>, to which an external pressure <math>p_0</math>, the same at every point, is applied, this surface must be the horizontal plane <math>z = h</math>. From the condition <math>p = p_0</math> for <math>z = h</math>, we find that the constant is <math>p_0 + \rho gh</math>, so that</p>
+</div>
+<div data-bbox="411 820 876 837" data-label="Equation-Block">
+<math display="block">p = p_0 + \rho g(h - z). \quad (3.2)</math>
+</div>
+<div data-bbox="119 851 878 878" data-label="Footnote">
+<p>† Although such variables are usually called Lagrangian, the equations of motion in these coordinates were first obtained by Euler, at the same time as equations (2.3).</p>
+</div>

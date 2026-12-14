@@ -1,0 +1,63 @@
+<div data-bbox="127 68 163 84" data-label="Page-Header">272</div>
+<div data-bbox="471 68 530 84" data-label="Page-Header">Sound</div>
+<div data-bbox="842 68 880 85" data-label="Page-Header">§71</div>
+<div data-bbox="127 93 880 126" data-label="Text">
+<p>where <math>f_1</math> and <math>f_2</math> are arbitrary functions. The first term is an outgoing cylindrical wave, and the second an ingoing one.</p>
+</div>
+<div data-bbox="147 126 783 143" data-label="Text">
+<p>Substituting in these integrals <math>ct \pm r = \xi</math>, we can rewrite formula (71.1) as</p>
+</div>
+<div data-bbox="269 149 880 207" data-label="Equation-Block">
+<math display="block">\phi = \int_{-\infty}^{ct-R} \frac{f_1(\xi) d\xi}{\sqrt{[(ct-\xi)^2 - R^2]}} + \int_{ct+R}^{\infty} \frac{f_2(\xi) d\xi}{\sqrt{[(\xi-ct)^2 - R^2]}}. \quad (71.2)</math>
+</div>
+<div data-bbox="125 214 883 263" data-label="Text">
+<p>We see that the value of the potential at time <math>t</math> at the point <math>R</math> in the outgoing cylindrical wave is determined by the values of <math>f_1</math> at times from <math>-\infty</math> to <math>t - R/c</math>; similarly, the values of <math>f_2</math> which affect the ingoing wave are those at times from <math>t + R/c</math> to infinity.</p>
+</div>
+<div data-bbox="127 262 881 295" data-label="Text">
+<p>As in the spherical case, stationary waves are obtained when <math>f_1(\xi) = -f_2(\xi)</math>. It can be shown that a stationary cylindrical wave can also be represented in the form</p>
+</div>
+<div data-bbox="372 302 880 359" data-label="Equation-Block">
+<math display="block">\phi = \int_{ct-R}^{ct+R} \frac{F(\xi) d\xi}{\sqrt{[R^2 - (\xi-ct)^2]}}, \quad (71.3)</math>
+</div>
+<div data-bbox="127 365 480 382" data-label="Text">
+<p>where <math>F(\xi)</math> is another arbitrary function.</p>
+</div>
+<div data-bbox="127 382 881 415" data-label="Text">
+<p>Let us derive an expression for the potential in a monochromatic cylindrical wave. The wave equation for the potential <math>\phi(R, t)</math> in cylindrical polar coordinates is</p>
+</div>
+<div data-bbox="379 422 621 458" data-label="Equation-Block">
+<math display="block">\frac{1}{R} \frac{\partial}{\partial R} \left( R \frac{\partial \phi}{\partial R} \right) - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = 0.</math>
+</div>
+<div data-bbox="125 466 881 533" data-label="Text">
+<p>In a monochromatic wave <math>\phi = e^{-i\omega t} f(R)</math>, and we have for the function <math>f(R)</math> the equation <math>f'' + f'/R + k^2 f = 0</math>. This is Bessel's equation of order zero. In a stationary cylindrical wave, <math>\phi</math> must remain finite for <math>R = 0</math>; the appropriate solution is <math>J_0(kR)</math>, where <math>J_0</math> is a Bessel function of the first kind. Thus, in a stationary cylindrical wave,</p>
+</div>
+<div data-bbox="417 539 881 557" data-label="Equation-Block">
+<math display="block">\phi = A e^{-i\omega t} J_0(kR). \quad (71.4)</math>
+</div>
+<div data-bbox="125 564 881 613" data-label="Text">
+<p>For <math>R = 0</math> the function <math>J_0</math> tends to unity, so that the amplitude tends to the finite limit <math>A</math>. At large distances <math>R</math>, <math>J_0</math> may be replaced by its asymptotic expression, and <math>\phi</math> then takes the form</p>
+</div>
+<div data-bbox="368 620 881 659" data-label="Equation-Block">
+<math display="block">\phi = A \sqrt{\frac{2}{\pi} \frac{\cos(kR - \frac{1}{4}\pi)}{\sqrt{(kR)}}} e^{-i\omega t}. \quad (71.5)</math>
+</div>
+<div data-bbox="147 660 810 677" data-label="Text">
+<p>The solution corresponding to a monochromatic outgoing travelling wave is</p>
+</div>
+<div data-bbox="405 683 881 701" data-label="Equation-Block">
+<math display="block">\phi = A e^{-i\omega t} H_0^{(1)}(kR), \quad (71.6)</math>
+</div>
+<div data-bbox="125 707 881 742" data-label="Text">
+<p>where <math>H_0^{(1)}</math> is the Hankel function of the first kind, of order zero. For <math>R \rightarrow 0</math> this function has a logarithmic singularity:</p>
+</div>
+<div data-bbox="389 748 881 766" data-label="Equation-Block">
+<math display="block">\phi \cong (2iA/\pi) \log(kR) e^{-i\omega t}. \quad (71.7)</math>
+</div>
+<div data-bbox="125 773 565 791" data-label="Text">
+<p>At large distances we have the asymptotic formula</p>
+</div>
+<div data-bbox="355 796 881 836" data-label="Equation-Block">
+<math display="block">\phi = A \sqrt{\frac{2}{\pi} \frac{\exp[i(kR - \omega t - \frac{1}{4}\pi)]}{\sqrt{(kR)}}}. \quad (71.8)</math>
+</div>
+<div data-bbox="125 843 881 876" data-label="Text">
+<p>We see that the amplitude of a cylindrical wave diminishes (at large distances) inversely as the square root of the distance from the axis, and the intensity therefore decreases as <math>1/R</math>.</p>
+</div>

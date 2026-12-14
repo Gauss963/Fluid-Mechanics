@@ -1,0 +1,45 @@
+<div data-bbox="125 68 160 84" data-label="Page-Header">144</div>
+<div data-bbox="447 68 546 84" data-label="Page-Header">Turbulence</div>
+<div data-bbox="837 68 877 84" data-label="Page-Header">§34</div>
+<div data-bbox="125 92 875 126" data-label="Text">
+<p>positive, as is evident from its relation (34.34) to the positive quantity <math>\langle \mathbf{v}_k \mathbf{v}_k \rangle = \langle |\mathbf{v}_k|^2 \rangle</math>, the mean square modulus of the fluctuating velocity Fourier component.</p>
+</div>
+<div data-bbox="125 125 877 158" data-label="Text">
+<p>The value of the correlation function <math>b_{ii}(\mathbf{r})</math> for <math>\mathbf{r} = 0</math> determines the mean square velocity of the fluid at any point in space. It is expressed in terms of the spectral function by</p>
+</div>
+<div data-bbox="334 173 666 210" data-label="Equation-Block">
+<math display="block">\langle \mathbf{v}^2 \rangle = b_{ii}(\mathbf{r} = 0) = \int b_{ii}(\mathbf{k}) d^3 k / (2\pi)^3</math>
+</div>
+<div data-bbox="125 224 425 241" data-label="Text">
+<p>or, substituting <math>b_{ii}(\mathbf{k})</math> from (34.29),</p>
+</div>
+<div data-bbox="365 252 877 352" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{1}{2} \langle \mathbf{v}^2 \rangle &amp;= \int F^{(2)}(k) d^3 k / (2\pi)^3 \\ &amp;= \int_0^\infty F^{(2)}(k) \cdot 4\pi k^2 dk / (2\pi)^3. \end{aligned} \quad (34.35)</math>
+</div>
+<div data-bbox="125 366 877 431" data-label="Text">
+<p>The meaning of this expression is clear from the foregoing: the positive quantity <math>F^{(2)}(k)/(2\pi)^3</math> is the spectral density of the kinetic energy per unit mass of the fluid in <math>\mathbf{k}</math>-space. The energy in the fluctuations whose wave number is in the range <math>dk</math> is <math>E(k)dk</math>, where</p>
+</div>
+<div data-bbox="397 438 877 456" data-label="Equation-Block">
+<math display="block">E(k) = k^2 F^{(2)}(k)/2\pi^2. \quad (34.36)</math>
+</div>
+<div data-bbox="125 474 877 507" data-label="Text">
+<p>The first term on the right of (34.32) arises as the Fourier component of the first term on the right of (34.19). When <math>r \rightarrow 0</math>, the latter reduces to the derivative</p>
+</div>
+<div data-bbox="267 522 729 558" data-label="Equation-Block">
+<math display="block">\langle v_{1k} \frac{\partial}{\partial x_{1l}} v_{1l} v_{1l} \rangle + \langle v_{1l} \frac{\partial}{\partial x_{1l}} v_{1k} v_{1l} \rangle = \frac{\partial}{\partial x_{1l}} \langle v_{1l} v_{1k} v_{1l} \rangle</math>
+</div>
+<div data-bbox="125 574 875 592" data-label="Text">
+<p>and is zero on account of the homogeneity. In the spectral representation, this means that</p>
+</div>
+<div data-bbox="411 603 877 642" data-label="Equation-Block">
+<math display="block">\int k F^{(3)}(k) d^3 k = 0, \quad (34.37)</math>
+</div>
+<div data-bbox="125 649 406 667" data-label="Text">
+<p>so that <math>F^{(3)}(k)</math> has variable sign.</p>
+</div>
+<div data-bbox="125 666 877 828" data-label="Text">
+<p>Equation (34.32) has a simple meaning: it represents the energy balance of the various spectral components in the turbulent flow. The second term on the right is negative; it gives the energy loss due to dissipation. The first term (due to the non-linear term in the Navier–Stokes equation) describes the energy redistribution in the spectrum, i.e. the energy transfer from the components with smaller <math>k</math> to those with larger <math>k</math>. The energy density <math>E(k)</math> has a maximum at <math>k \sim 1/l</math>; the majority of the total energy of the turbulent flow is concentrated near the maximum (in the energy range, §33). The energy dissipation density <math>2vk^2 E(k)</math> is greatest for <math>k \sim 1/\lambda_0</math>; the majority of the total dissipation is concentrated in the dissipation range. At very high Reynolds numbers, these two regions are far apart and the inertial range lies between them.</p>
+</div>
+<div data-bbox="125 827 877 877" data-label="Text">
+<p>Integrating (34.32) over <math>d^3 k / (2\pi)^3</math> gives on the left the time derivative of the total kinetic energy of the fluid; this is equal to the total energy dissipation <math>-\varepsilon</math>. We thus find the following “normalization condition” for <math>E(k)</math>:</p>
+</div>

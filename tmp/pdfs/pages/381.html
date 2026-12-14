@@ -1,0 +1,75 @@
+<div data-bbox="125 67 160 82" data-label="Page-Header">372</div>
+<div data-bbox="383 67 614 82" data-label="Page-Header">One-dimensional Gas Flow</div>
+<div data-bbox="838 67 875 82" data-label="Page-Header">899</div>
+<div data-bbox="125 94 876 120" data-label="Text">
+<p><b>PROBLEM 4.</b> An infinite pipe is divided by a piston, on one side of which (<math>x &lt; 0</math>) there is, at the initial instant, gas at pressure <math>p_0</math>, and on the other side a vacuum. Determine the motion of the piston as the gas expands.</p>
+</div>
+<div data-bbox="125 131 876 157" data-label="Text">
+<p><b>SOLUTION.</b> A rarefaction wave is formed in the gas; one of its boundaries moves to the right with the piston, and the other moves to the left. The equation of motion of the piston is</p>
+</div>
+<div data-bbox="359 164 637 180" data-label="Equation-Block">
+<math display="block">m dU/dt = p_0 [1 - \frac{1}{2}(\gamma - 1)U/c_0]^{2\gamma/(\gamma - 1)},</math>
+</div>
+<div data-bbox="125 183 743 197" data-label="Text">
+<p>where <math>U</math> is the velocity of the piston and <math>m</math> its mass per unit area. Integrating, we obtain</p>
+</div>
+<div data-bbox="332 201 674 231" data-label="Equation-Block">
+<math display="block">U(t) = \frac{2c_0}{\gamma - 1} \left\{ 1 - \left[ 1 + \frac{(\gamma + 1)p_0 t}{2mc_0} \right]^{-(\gamma - 1)/(\gamma + 1)} \right\}.</math>
+</div>
+<div data-bbox="142 254 678 268" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the flow in an isothermal similarity rarefaction wave.</p>
+</div>
+<div data-bbox="125 287 878 317" data-label="Text">
+<p><b>SOLUTION.</b> The isothermal velocity of sound is <math>c_T = \sqrt{(\partial p/\partial \rho)_T} = \sqrt{(RT/\mu)}</math>, and for constant temperature <math>c_T</math> = constant = <math>c_{T_0}</math>. According to (99.5) and (99.6), we therefore have</p>
+</div>
+<div data-bbox="339 320 659 335" data-label="Equation-Block">
+<math display="block">v = c_{T_0} \log(\rho/\rho_0) = c_{T_0} \log(p/p_0) = (x/t) - c_{T_0}</math>
+</div>
+<div data-bbox="125 352 878 378" data-label="Text">
+<p><b>PROBLEM 6.</b> Using Burgers' equation (§93), determine the structure due to dissipation in a weak discontinuity between a rarefaction wave and a gas at rest.</p>
+</div>
+<div data-bbox="125 398 878 448" data-label="Text">
+<p><b>SOLUTION.</b> Let the gas at rest be to the left of the discontinuity, and the rarefaction wave to the right, so that the discontinuity moves to the left. Neglecting dissipation, we have in the first region <math>v = 0</math>. In the second, the flow is described by (99.5) and (99.6) with the sign of <math>c</math> reversed, and <math>v</math> is small near the discontinuity; as far as terms of the first order in <math>v</math>, we have</p>
+</div>
+<div data-bbox="329 460 671 490" data-label="Equation-Block">
+<math display="block">x/t = v - c \cong -c_0 + \left( 1 + \frac{\rho_0 dc_0}{c_0 d\rho_0} \right) = -c_0 + \alpha_0 v,</math>
+</div>
+<div data-bbox="125 497 876 512" data-label="Text">
+<p>where <math>\alpha</math> is defined by (102.2), and the suffix 0, which denotes values for <math>v = 0</math>, will be omitted henceforward.</p>
+</div>
+<div data-bbox="125 510 878 535" data-label="Text">
+<p>As far as second-order small terms the velocity in the wave propagated to the left obeys equation (6) in §93, Problem 1, or Burgers' equation</p>
+</div>
+<div data-bbox="431 540 568 568" data-label="Equation-Block">
+<math display="block">\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial \zeta} = \mu \frac{\partial^2 u}{\partial \zeta^2},</math>
+</div>
+<div data-bbox="125 574 878 640" data-label="Text">
+<p>where <math>\mu = ac^3</math> and the unknown <math>u = \alpha v</math> is expressed as a function of <math>t</math> and <math>\zeta = x + ct</math>; <math>\zeta</math> measures the distance from the weak discontinuity at any instant. We have to find a continuous solution of this equation with the boundary conditions <math>u = \zeta/t</math> for <math>\zeta \rightarrow \infty</math>, <math>u = 0</math> for <math>\zeta \rightarrow -\infty</math>, corresponding to flow without dissipation. According to the expression (96.1) for the expansion of a weak discontinuity, <math>t</math> should appear in the solution combined with <math>\zeta</math> as <math>z = \zeta/\sqrt{t}</math>. Such a solution can satisfy the specified boundary conditions if</p>
+</div>
+<div data-bbox="417 644 583 659" data-label="Equation-Block">
+<math display="block">u(t, \zeta) = (1/\zeta) \psi(\zeta/\sqrt{t}).</math>
+</div>
+<div data-bbox="125 663 492 678" data-label="Text">
+<p>The function <math>\psi</math> is related to <math>\phi</math> in §93, Problem 2, by</p>
+</div>
+<div data-bbox="367 682 627 712" data-label="Equation-Block">
+<math display="block">-2\mu \log \phi = \int \psi(z) d\zeta/\zeta = \int \psi(z) dz/z</math>
+</div>
+<div data-bbox="125 718 363 731" data-label="Text">
+<p>so that <math>\psi</math> depends only on <math>z</math>, with</p>
+</div>
+<div data-bbox="404 736 594 750" data-label="Equation-Block">
+<math display="block">\psi(z) = -2\mu z d \log \phi(z)/dz.</math>
+</div>
+<div data-bbox="125 755 554 770" data-label="Text">
+<p>Equation (3) in that Problem becomes <math>2\mu\phi'' = -z\phi'</math>, whence</p>
+</div>
+<div data-bbox="430 774 568 804" data-label="Equation-Block">
+<math display="block">\phi(z) = \int e^{-z^2/4\mu} dz.</math>
+</div>
+<div data-bbox="142 810 525 824" data-label="Text">
+<p>The solution which satisfies the boundary conditions is</p>
+</div>
+<div data-bbox="366 831 632 874" data-label="Equation-Block">
+<math display="block">u(z, \zeta) = \frac{2\mu z}{\zeta} \left[ e^{z^2/4\mu} \int_z^{\infty} e^{-z^2/4\mu} dz \right]^{-1},</math>
+</div>

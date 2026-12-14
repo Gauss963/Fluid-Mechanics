@@ -1,0 +1,60 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">194</div>
+<div data-bbox="369 67 626 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="837 67 875 84" data-label="Page-Header">§49</div>
+<div data-bbox="125 92 879 141" data-label="Text">
+<p>This equation is called the <i>general equation of heat transfer</i>. If there is no viscosity or thermal conduction, the right-hand side is zero, and the equation of conservation of entropy (2.6) for an ideal fluid is obtained.</p>
+</div>
+<div data-bbox="125 141 879 239" data-label="Text">
+<p>The following interpretation of equation (49.4) should be noticed. The expression on the left is just the total time derivative <math>ds/dt</math> of the entropy, multiplied by <math>\rho T</math>. The quantity <math>ds/dt</math> gives the rate of change of the entropy of a unit mass of fluid as it moves about in space, and <math>T ds/dt</math> is therefore the quantity of heat gained by this unit mass in unit time, so that <math>\rho T ds/dt</math> is the quantity of heat gained per unit volume. We see from (49.4) that the amount of heat gained by unit volume of the fluid is therefore</p>
+</div>
+<div data-bbox="382 247 617 264" data-label="Equation-Block">
+<math display="block">\sigma'_{ik} \partial v_i / \partial x_k + \operatorname{div} (\kappa \mathbf{grad} T).</math>
+</div>
+<div data-bbox="125 271 877 304" data-label="Text">
+<p>The first term here is the energy dissipated into heat by viscosity, and the second is the heat conducted into the volume concerned.</p>
+</div>
+<div data-bbox="125 304 877 336" data-label="Text">
+<p>We expand the term <math>\sigma'_{ik} \partial v_i / \partial x_k</math> in (49.4) by substituting the expression (15.3) for <math>\sigma'_{ik}</math>. We have</p>
+</div>
+<div data-bbox="271 331 725 368" data-label="Equation-Block">
+<math display="block">\sigma'_{ik} \frac{\partial v_i}{\partial x_k} = \eta \frac{\partial v_i}{\partial x_k} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right) + \zeta \frac{\partial v_i}{\partial x_k} \delta_{ik} \frac{\partial v_l}{\partial x_l}.</math>
+</div>
+<div data-bbox="125 376 604 394" data-label="Text">
+<p>It is easy to verify that the first term may be written as</p>
+</div>
+<div data-bbox="379 399 616 436" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right)^2,</math>
+</div>
+<div data-bbox="125 444 278 461" data-label="Text">
+<p>and the second is</p>
+</div>
+<div data-bbox="347 457 650 492" data-label="Equation-Block">
+<math display="block">\zeta \frac{\partial v_i}{\partial x_k} \delta_{ik} \frac{\partial v_l}{\partial x_l} = \zeta \frac{\partial v_i}{\partial x_i} \frac{\partial v_l}{\partial x_l} \equiv \zeta (\operatorname{div} \mathbf{v})^2.</math>
+</div>
+<div data-bbox="125 497 386 514" data-label="Text">
+<p>Thus equation (49.4) becomes</p>
+</div>
+<div data-bbox="210 519 877 581" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \mathbf{grad} s \right) &amp;= \operatorname{div} (\kappa \mathbf{grad} T) + \frac{1}{2} \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right)^2 + \\ &amp;\quad + \zeta (\operatorname{div} \mathbf{v})^2. \end{aligned} \quad (49.5)</math>
+</div>
+<div data-bbox="125 588 877 639" data-label="Text">
+<p>The entropy of the fluid increases as a result of the irreversible processes of thermal conduction and internal friction. Here, of course, we mean not the entropy of each volume element of fluid separately, but the total entropy of the whole fluid, equal to the integral</p>
+</div>
+<div data-bbox="464 642 536 679" data-label="Equation-Block">
+<math display="block">\int \rho s dV.</math>
+</div>
+<div data-bbox="125 685 664 702" data-label="Text">
+<p>The change in entropy per unit time is given by the derivative</p>
+</div>
+<div data-bbox="361 704 642 741" data-label="Equation-Block">
+<math display="block">d[\int \rho s dV]/dt = \int [\partial(\rho s)/\partial t] dV.</math>
+</div>
+<div data-bbox="125 748 661 766" data-label="Text">
+<p>Using the equation of continuity and equation (49.5) we have</p>
+</div>
+<div data-bbox="216 772 779 851" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial(\rho s)}{\partial t} &amp;= \rho \frac{\partial s}{\partial t} + s \frac{\partial \rho}{\partial t} = -s \operatorname{div} (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \mathbf{grad} s + \frac{1}{T} \operatorname{div} (\kappa \mathbf{grad} T) + \\ &amp;\quad + \frac{\eta}{2T} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right)^2 + \frac{\zeta}{T} (\operatorname{div} \mathbf{v})^2. \end{aligned}</math>
+</div>
+<div data-bbox="125 857 876 876" data-label="Text">
+<p>The first two terms on the right together give <math>-\operatorname{div} (\rho s \mathbf{v})</math>. The volume integral of this is</p>
+</div>

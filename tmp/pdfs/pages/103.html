@@ -1,0 +1,30 @@
+<div data-bbox="125 67 151 82" data-label="Page-Header">94</div>
+<div data-bbox="436 67 561 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 67 875 84" data-label="Page-Header">§25</div>
+<div data-bbox="125 94 876 133" data-label="Text">
+<p>SOLUTION. The calculation of the damping coefficient as shown above is valid only when this coefficient is small (<math>\gamma \ll \omega</math>), so that the motion may be regarded as that of an ideal fluid to a first approximation. For arbitrary viscosity we seek a solution of the equations of motion</p>
+</div>
+<div data-bbox="389 136 626 236" data-label="Equation-Block">
+<math display="block">\begin{aligned}\frac{\partial v_x}{\partial t} &amp;= v \left( \frac{\partial^2 v_x}{\partial x^2} + \frac{\partial^2 v_x}{\partial z^2} \right) - \frac{1}{\rho} \frac{\partial p}{\partial x}, \\ \frac{\partial v_z}{\partial t} &amp;= v \left( \frac{\partial^2 v_z}{\partial x^2} + \frac{\partial^2 v_z}{\partial z^2} \right) - \frac{1}{\rho} \frac{\partial p}{\partial z} - g, \\ \frac{\partial v_x}{\partial x} + \frac{\partial v_z}{\partial z} &amp;= 0\end{aligned}</math>
+</div>
+<div data-bbox="125 242 803 259" data-label="Text">
+<p>which depends on <math>t</math> and <math>x</math> as <math>e^{-i\omega t + ikx}</math>, and diminishes in the interior of the fluid (<math>z &gt; 0</math>). We find</p>
+</div>
+<div data-bbox="272 264 726 313" data-label="Equation-Block">
+<math display="block">\begin{aligned}v_x &amp;= e^{-i\omega t + ikx} (Ae^{kz} + Be^{mz}), &amp; v_z &amp;= e^{-i\omega t + ikx} \left( -iAe^{kz} - \frac{ik}{m} Be^{mz} \right), \\ p/\rho &amp;= e^{-i\omega t + ikx} \omega Ae^{kz}/k - gz, &amp; \text{where } m &amp;= \sqrt{(k^2 - i\omega/v)}.\end{aligned}</math>
+</div>
+<div data-bbox="125 316 464 331" data-label="Text">
+<p>The boundary conditions at the fluid surface are</p>
+</div>
+<div data-bbox="271 335 726 364" data-label="Equation-Block">
+<math display="block">\sigma_{zz} = -p + 2\eta \partial v_z / \partial z = 0, \quad \sigma_{xz} = \eta \left( \frac{\partial v_x}{\partial z} + \frac{\partial v_z}{\partial x} \right) = 0 \text{ for } z = \zeta.</math>
+</div>
+<div data-bbox="125 371 876 410" data-label="Text">
+<p>In the second condition we can immediately put <math>z = 0</math> instead of <math>z = \zeta</math>. The first condition, however, should be differentiated with respect to <math>t</math>, after which we replace <math>g\partial\zeta/\partial t</math> by <math>gv_z</math> and then put <math>z = 0</math>. The condition that the resulting two homogeneous equations for <math>A</math> and <math>B</math> be compatible gives</p>
+</div>
+<div data-bbox="369 413 876 444" data-label="Equation-Block">
+<math display="block">\left( 2 - \frac{i\omega}{vk^2} \right)^2 + \frac{g}{v^2 k^3} = 4 \sqrt{\left( 1 - \frac{i\omega}{vk^2} \right)}. \quad (1)</math>
+</div>
+<div data-bbox="125 450 876 550" data-label="Text">
+<p>This equation gives <math>\omega</math> as a function of the wave number <math>k</math>; <math>\omega</math> is complex, its real part giving the frequency of the oscillations and its imaginary part the damping coefficient. The solutions of equation (1) that have a physical meaning are those whose imaginary parts are negative (corresponding to damping of the wave); only two roots of (1) meet this requirement. If <math>vk^2 \ll \sqrt{(gk)}</math> (the condition (25.1)), then the damping coefficient is small, and (1) gives approximately <math>\omega = \pm \sqrt{(gk) - i.2vk^2}</math>, a result which we already know. In the opposite limiting case <math>vk^2 \gg \sqrt{(gk)}</math>, equation (1) has two purely imaginary roots, corresponding to damped aperiodic flow. One root is <math>\omega = -ig/2vk</math>, while the other is much larger (of order <math>vk^2</math>), and therefore of no interest, since the corresponding motion is strongly damped.</p>
+</div>

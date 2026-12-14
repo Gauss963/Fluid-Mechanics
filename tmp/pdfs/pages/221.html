@@ -1,0 +1,36 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">212</div>
+<div data-bbox="370 67 628 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="838 67 877 83" data-label="Page-Header">§54</div>
+<div data-bbox="125 92 879 207" data-label="Text">
+<p><math>du/dy</math>. We denote by <math>q</math> the heat flux density along the <math>y</math>-axis caused by the temperature gradient. This flux is a constant (independent of <math>y</math>), like the momentum flux <math>\sigma</math>, and can likewise be regarded as a given parameter which determines the properties of the flow. Furthermore, we have as parameters also the density <math>\rho</math> and the specific heat <math>c_p</math> per unit mass. Instead of <math>\sigma</math> we use as parameter <math>v_*</math>; <math>q</math> and <math>c_p</math> have the dimensions <math>\text{erg/cm}^2\text{sec} = \text{g/sec}^3</math> and <math>\text{erg/g deg} = \text{cm}^2/\text{sec}^2\text{ deg}</math>. The viscosity and thermal conductivity cannot appear explicitly in <math>dT/dy</math> when <math>R</math> is sufficiently large.</p>
+</div>
+<div data-bbox="125 206 879 321" data-label="Text">
+<p>Because of the homogeneity of the equations as regards the temperature, already mentioned in §53, the temperature can be changed by any factor without violating the equations. When the temperature is changed in this way, however, the heat flux must change by the same factor. Hence <math>q</math> and <math>T</math> must be proportional. From <math>q, v_*, \rho, c_p</math> and <math>y</math> we can form only one quantity proportional to <math>q</math> and having the dimension <math>\text{deg/cm}</math>, namely <math>q/\rho c_p v_* y</math>. Thus we must have <math>dT/dy = \beta q / \kappa \rho c_p v_* y</math>, where <math>\beta</math> is a numerical constant which must be determined by experiment.<sup>†</sup> Hence</p>
+</div>
+<div data-bbox="380 328 877 346" data-label="Equation-Block">
+<math display="block">T = (\beta q / \kappa \rho c_p v_*)(\log y + c). \quad (54.3)</math>
+</div>
+<div data-bbox="125 353 879 567" data-label="Text">
+<p>Thus the temperature, like the velocity, varies logarithmically. The constant of integration <math>c</math> which appears here must be determined from the conditions in the viscous sublayer, as in the derivation of (42.7). The temperature difference between the fluid at a given point and the wall (which we arbitrarily take to be at zero temperature) is composed of the temperature change across the turbulent layer and that across the viscous sublayer. The logarithmic law (54.3) determines only the first of these. Hence, if we write (54.3) in the form <math>T = (\beta q / \kappa \rho c_p v_*)[\log(y v_* / v) + \text{constant}]</math>, including in the argument of the logarithm a factor equal to the thickness <math>y_0</math>, then the constant (multiplied by the coefficient of the bracket) must be the change in temperature across the viscous sublayer. This change, of course, depends on the coefficients <math>v</math> and <math>\chi</math> also. Since the constant is dimensionless, it must be some function of <math>P</math>, which is the only dimensionless combination of the quantities <math>v</math>, <math>\chi</math>, <math>\rho</math>, <math>v_*</math> and <math>c_p</math> (<math>q</math> cannot appear, since <math>T</math> must be proportional to <math>q</math>, which already occurs in the coefficient). Thus we find the temperature distribution to be</p>
+</div>
+<div data-bbox="335 574 877 592" data-label="Equation-Block">
+<math display="block">T = (\beta q / \kappa \rho c_p v_*)[\log(y v_* / v) + f(P)] \quad (54.4)</math>
+</div>
+<div data-bbox="125 599 875 631" data-label="Text">
+<p>(L. D. Landau 1944). The empirical value of <math>\beta</math> here is about 0.9. The value of <math>f</math> for air is <math>f(0.7) \cong 1.5</math>.</p>
+</div>
+<div data-bbox="125 634 877 667" data-label="Text">
+<p>Using formula (54.4), we can calculate the heat transfer for turbulent flow in a pipe, along a flat plate, etc. We shall not pause to do this here.</p>
+</div>
+<div data-bbox="125 676 462 690" data-label="Section-Header">
+<h4>TURBULENT TEMPERATURE FLUCTUATIONS</h4>
+</div>
+<div data-bbox="125 691 877 740" data-label="Text">
+<p>In referring to the temperature of a turbulent fluid, we have of course meant the time average. The actual temperature at any point in space undergoes very irregular variations with time, similar to those of the velocity.</p>
+</div>
+<div data-bbox="125 740 879 838" data-label="Text">
+<p>We shall suppose that a significant change in the mean temperature occurs over the same distances <math>l</math> (the fundamental scale of the turbulence) as for the mean flow velocity. The same concepts and arguments involving similarity as were used in §33 in discussing the local properties of turbulence can be applied to the small-scale (<math>\lambda \ll l</math>) temperature fluctuations. Here it will be assumed that <math>P \sim 1</math>; otherwise, it may be necessary to use two internal scales, determined by <math>v</math> and by <math>\chi</math>. The inertial range of scales is then also the</p>
+</div>
+<div data-bbox="125 849 877 877" data-label="Footnote">
+<p><sup>†</sup> Here <math>\kappa</math> is the von Kármán constant appearing in the logarithmic velocity profile (42.4). With this definition, <math>\beta</math> is the ratio <math>v_{\text{turb}}/\chi_{\text{turb}}</math> where <math>v_{\text{turb}}</math> and <math>\chi_{\text{turb}}</math> are the coefficients in <math>q = \rho c_p \chi_{\text{turb}} dT/dy</math>, <math>\sigma = \rho v_{\text{turb}} du/dy</math>.</p>
+</div>

@@ -1,0 +1,87 @@
+<div data-bbox="125 69 151 85" data-label="Page-Header">22</div>
+<div data-bbox="445 68 550 84" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="839 68 879 85" data-label="Page-Header">§10</div>
+<div data-bbox="125 96 880 123" data-label="Text">
+<p>components of the velocities <math>\mathbf{v}</math> and <math>\mathbf{u}</math> must be equal at the surface at the sphere, i.e. <math>\mathbf{v} \cdot \mathbf{n} = \mathbf{u} \cdot \mathbf{n}</math> for <math>r = R</math>. This condition gives <math>\mathbf{A} = \frac{1}{2}\mathbf{u}R^3</math>, so that</p>
+</div>
+<div data-bbox="343 126 639 157" data-label="Equation-Block">
+<math display="block">\phi = -\frac{R^3}{2r^2}\mathbf{u} \cdot \mathbf{n}, \quad \mathbf{v} = \frac{R^3}{2r^3}[3\mathbf{n}(\mathbf{u} \cdot \mathbf{n}) - \mathbf{u}].</math>
+</div>
+<div data-bbox="125 164 493 179" data-label="Text">
+<p>The pressure distribution is given by equation (10.7):</p>
+</div>
+<div data-bbox="414 183 584 198" data-label="Equation-Block">
+<math display="block">p = p_0 - \frac{1}{2}\rho v^2 - \rho \partial \phi / \partial t,</math>
+</div>
+<div data-bbox="125 202 880 229" data-label="Text">
+<p>where <math>p_0</math> is the pressure at infinity. To calculate the derivative <math>\partial \phi / \partial t</math>, we must bear in mind that the origin (which we have taken at the centre of the sphere) moves with velocity <math>\mathbf{u}</math>. Hence</p>
+</div>
+<div data-bbox="389 234 610 250" data-label="Equation-Block">
+<math display="block">\partial \phi / \partial t = (\partial \phi / \partial \mathbf{u}) \cdot \dot{\mathbf{u}} - \mathbf{u} \cdot \mathbf{grad} \phi.</math>
+</div>
+<div data-bbox="125 254 679 269" data-label="Text">
+<p>The pressure distribution over the surface of the sphere is given by the formula</p>
+</div>
+<div data-bbox="352 271 646 287" data-label="Equation-Block">
+<math display="block">p = p_0 + \frac{1}{8}\rho u^2 (9 \cos^2 \theta - 5) + \frac{1}{2}\rho R \mathbf{n} \cdot \mathbf{d}\mathbf{u} / dt,</math>
+</div>
+<div data-bbox="125 292 389 306" data-label="Text">
+<p>where <math>\theta</math> is the angle between <math>\mathbf{n}</math> and <math>\mathbf{u}</math>.</p>
+</div>
+<div data-bbox="142 315 830 331" data-label="Text">
+<p><b>PROBLEM 3.</b> The same as Problem 2, but for an infinite cylinder moving perpendicular to its axis.†</p>
+</div>
+<div data-bbox="125 335 880 375" data-label="Text">
+<p><b>SOLUTION.</b> The flow is independent of the axial coordinate, so that we have to solve Laplace's equation in two dimensions. The solutions which vanish at infinity are the first and higher derivatives of <math>\log r</math> with respect to the coordinates, where <math>\mathbf{r}</math> is the radius vector perpendicular to the axis of the cylinder. We seek a solution in the form</p>
+</div>
+<div data-bbox="402 379 595 394" data-label="Equation-Block">
+<math display="block">\phi = \mathbf{A} \cdot \mathbf{grad} \log r = \mathbf{A} \cdot \mathbf{n} / r,</math>
+</div>
+<div data-bbox="125 397 580 413" data-label="Text">
+<p>and from the boundary conditions we obtain <math>\mathbf{A} = -R^2 \mathbf{u}</math>, so that</p>
+</div>
+<div data-bbox="352 416 646 445" data-label="Equation-Block">
+<math display="block">\phi = -\frac{R^2}{r}\mathbf{u} \cdot \mathbf{n}, \quad \mathbf{v} = \frac{R^2}{r^2}[2\mathbf{n}(\mathbf{u} \cdot \mathbf{n}) - \mathbf{u}].</math>
+</div>
+<div data-bbox="125 453 500 468" data-label="Text">
+<p>The pressure at the surface of the cylinder is given by</p>
+</div>
+<div data-bbox="356 471 641 487" data-label="Equation-Block">
+<math display="block">p = p_0 + \frac{1}{2}\rho u^2 (4 \cos^2 \theta - 3) + \rho R \mathbf{n} \cdot \mathbf{d}\mathbf{u} / dt.</math>
+</div>
+<div data-bbox="125 496 880 523" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the potential flow of an incompressible ideal fluid in an ellipsoidal vessel rotating about a principal axis with angular velocity <math>\Omega</math>, and determine the total angular momentum of the fluid.</p>
+</div>
+<div data-bbox="125 527 880 555" data-label="Text">
+<p><b>SOLUTION.</b> We take Cartesian coordinates <math>x, y, z</math> along the axes of the ellipsoid at a given instant, the <math>z</math>-axis being the axis of rotation. The velocity of points in the vessel wall is</p>
+</div>
+<div data-bbox="463 560 534 573" data-label="Equation-Block">
+<math display="block">\mathbf{u} = \Omega \times \mathbf{r},</math>
+</div>
+<div data-bbox="125 578 475 593" data-label="Text">
+<p>so that the boundary condition <math>v_n = \partial \phi / \partial n = u_n</math> is</p>
+</div>
+<div data-bbox="420 597 577 612" data-label="Equation-Block">
+<math display="block">\partial \phi / \partial n = \Omega(xn_y - yn_x),</math>
+</div>
+<div data-bbox="125 615 570 631" data-label="Text">
+<p>or, using the equation of the ellipsoid <math>x^2/a^2 + y^2/b^2 + z^2/c^2 = 1</math>,</p>
+</div>
+<div data-bbox="352 635 644 665" data-label="Equation-Block">
+<math display="block">\frac{x}{a^2} \frac{\partial \phi}{\partial x} + \frac{y}{b^2} \frac{\partial \phi}{\partial y} + \frac{z}{c^2} \frac{\partial \phi}{\partial z} = xy\Omega \left( \frac{1}{b^2} - \frac{1}{a^2} \right).</math>
+</div>
+<div data-bbox="125 670 659 685" data-label="Text">
+<p>The solution of Laplace's equation which satisfies this boundary condition is</p>
+</div>
+<div data-bbox="435 688 880 718" data-label="Equation-Block">
+<math display="block">\phi = \Omega \frac{a^2 - b^2}{a^2 + b^2} xy. \quad (1)</math>
+</div>
+<div data-bbox="125 725 482 739" data-label="Text">
+<p>The angular momentum of the fluid in the vessel is</p>
+</div>
+<div data-bbox="414 742 580 772" data-label="Equation-Block">
+<math display="block">M = \rho \int (xv_y - yv_x) dV.</math>
+</div>
+<div data-bbox="125 826 883 877" data-label="Footnote">
+<p>† The solution of the more general problems of potential flow past an ellipsoid and an elliptical cylinder may be found in: N. E. Kochin, I. A. Kibel' and N. V. Roze, <i>Theoretical Hydromechanics (Teoreticheskaya gidromekhanika)</i>, Part 1, chapter VII, Moscow 1963; H. Lamb, <i>Hydrodynamics</i>, 6th ed., §§103–116, Cambridge 1932.</p>
+</div>

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\begin{axis}[width=8.8cm,height=7.4cm,xmin=0,xmax=5.5,ymin=0,ymax=.52,
+ axis lines=left,axis line style={-},xtick={1,2,3,4,5},ytick={.1,.2,.3,.4,.5},
+ xticklabels={$10^5$,$2{\cdot}10^5$,$3{\cdot}10^5$,$4{\cdot}10^5$,$5{\cdot}10^5$},
+ tick style={Guide},tick label style={font=\footnotesize},xlabel={$\mathrm R$},
+ xlabel style={at={(axis description cs:.5,-.14)},anchor=north},ylabel={$C$},
+ ylabel style={rotate=-90,at={(axis description cs:-.12,.5)},anchor=east}]
+\addplot[BodyBlue,very thick,smooth,tension=.61] coordinates {
+(.01,.47) (.055,.403) (.105,.387) (.195,.42) (.37,.452) (.65,.469) (1,.473) (1.39,.469)
+(1.68,.451) (1.9,.419) (2.08,.355) (2.24,.25) (2.43,.132) (2.49,.127)
+(2.71,.136) (3.1,.156) (3.69,.18) (4.38,.196) (5.13,.204) (5.45,.203)};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,44 @@
+<div data-bbox="125 67 151 83" data-label="Page-Header">28</div>
+<div data-bbox="445 67 551 83" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="838 67 876 84" data-label="Page-Header">§11</div>
+<div data-bbox="124 93 878 126" data-label="Text">
+<p>The second integral is now transformed into an integral over the surface <math>S</math> of the sphere and the surface <math>S_0</math> of the body:</p>
+</div>
+<div data-bbox="287 141 712 191" data-label="Equation-Block">
+<math display="block">\int_{S+S_0} v^2 \, dV = u^2 (V - V_0) + \oint_{S+S_0} (\phi + \mathbf{u} \cdot \mathbf{r}) (\mathbf{v} - \mathbf{u}) \cdot d\mathbf{f}.</math>
+</div>
+<div data-bbox="124 196 878 295" data-label="Text">
+<p>On the surface of the body, the normal components of <math>\mathbf{v}</math> and <math>\mathbf{u}</math> are equal by virtue of the boundary conditions; since the vector <math>d\mathbf{f}</math> is along the normal to the surface, it is clear that the integral over <math>S_0</math> vanishes identically. On the remote surface <math>S</math> we substitute the expressions (11.1), (11.2) for <math>\phi</math> and <math>\mathbf{v}</math>, and neglect terms which vanish as <math>R \rightarrow \infty</math>. Writing the surface element on the sphere <math>S</math> in the form <math>d\mathbf{f} = \mathbf{n} R^2 do</math>, where <math>do</math> is an element of solid angle, we obtain</p>
+</div>
+<div data-bbox="247 301 753 338" data-label="Equation-Block">
+<math display="block">\int v^2 \, dV = u^2 \left( \frac{4}{3} \pi R^3 - V_0 \right) + \int [3(\mathbf{A} \cdot \mathbf{n})(\mathbf{u} \cdot \mathbf{n}) - (\mathbf{u} \cdot \mathbf{n})^2 R^3] do.</math>
+</div>
+<div data-bbox="124 341 878 376" data-label="Text">
+<p>Finally, effecting the integration† and multiplying by <math>\frac{1}{2}\rho</math>, we obtain the following expression for the total energy of the fluid:</p>
+</div>
+<div data-bbox="394 383 878 401" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2}\rho(4\pi\mathbf{A} \cdot \mathbf{u} - V_0 u^2). \quad (11.3)</math>
+</div>
+<div data-bbox="124 407 878 523" data-label="Text">
+<p>As has been mentioned already, the exact calculation of the vector <math>\mathbf{A}</math> requires a complete solution of the equation <math>\Delta\phi = 0</math>, taking into account the particular boundary conditions at the surface of the body. However, the general nature of the dependence of <math>\mathbf{A}</math> on the velocity <math>\mathbf{u}</math> of the body can be found directly from the facts that the equation is linear in <math>\phi</math>, and the boundary conditions are linear in both <math>\phi</math> and <math>\mathbf{u}</math>. It follows from this that <math>\mathbf{A}</math> must be a linear function of the components of <math>\mathbf{u}</math>. The energy <math>E</math> given by formula (11.3) is therefore a quadratic function of the components of <math>\mathbf{u}</math>, and can be written in the form</p>
+</div>
+<div data-bbox="438 529 878 548" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2}m_{ik}u_i u_k, \quad (11.4)</math>
+</div>
+<div data-bbox="124 556 878 588" data-label="Text">
+<p>where <math>m_{ik}</math> is some constant symmetrical tensor, whose components can be calculated from those of <math>\mathbf{A}</math>; it is called the <i>induced-mass tensor</i>.</p>
+</div>
+<div data-bbox="124 588 878 621" data-label="Text">
+<p>Knowing the energy <math>E</math>, we can obtain an expression for the total momentum <math>\mathbf{P}</math> of the fluid. To do so, we notice that infinitesimal changes in <math>E</math> and <math>\mathbf{P}</math> are related by‡ <math>dE = \mathbf{u} \cdot d\mathbf{P}</math>;</p>
+</div>
+<div data-bbox="124 659 881 698" data-label="Footnote">
+<p>† The integration over <math>o</math> is equivalent to averaging the integrand over all directions of the vector <math>\mathbf{n}</math> and multiplying by <math>4\pi</math>. To average expressions of the type <math>(\mathbf{A} \cdot \mathbf{n})(\mathbf{B} \cdot \mathbf{n}) \equiv A_i n_i B_k n_k</math>, where <math>\mathbf{A}</math>, <math>\mathbf{B}</math> are constant vectors, we notice that</p>
+</div>
+<div data-bbox="344 703 658 721" data-label="Equation-Block">
+<math display="block">\overline{(\mathbf{A} \cdot \mathbf{n})(\mathbf{B} \cdot \mathbf{n})} = A_i B_k n_i n_k = \frac{1}{3} \delta_{ik} A_i B_k = \frac{1}{3} \mathbf{A} \cdot \mathbf{B}.</math>
+</div>
+<div data-bbox="124 729 881 781" data-label="Footnote">
+<p>‡ For, let the body be accelerated by some external force <math>\mathbf{F}</math>. The momentum of the fluid will thereby be increased; let it increase by <math>d\mathbf{P}</math> during a time <math>dt</math>. This increase is related to the force by <math>d\mathbf{P} = \mathbf{F} dt</math>, and on scalar multiplication by the velocity <math>\mathbf{u}</math> we have <math>\mathbf{u} \cdot d\mathbf{P} = \mathbf{F} \cdot \mathbf{u} dt</math>, i.e. the work done by the force <math>\mathbf{F}</math> acting through the distance <math>\mathbf{u} dt</math>, which in turn must be equal to the increase <math>dE</math> in the energy of the fluid.</p>
+</div>
+<div data-bbox="124 778 881 877" data-label="Footnote">
+<p>It should be noticed that it would not be possible to calculate the momentum directly as the integral <math>\int \rho v \, dV</math> over the whole volume of the fluid. The reason is that this integral, with the velocity <math>\mathbf{v}</math> distributed in accordance with (11.2), diverges, in the sense that the result of the integration, though finite, depends on how the integral is taken: on effecting the integration over a large region, whose dimensions subsequently tend to infinity, we obtain a value depending on the shape of the region (sphere, cylinder, etc.). The method of calculating the momentum which we use here, starting from the relation <math>\mathbf{u} \cdot d\mathbf{P} = dE</math>, leads to a completely definite final result, given by formula (11.6), which cer

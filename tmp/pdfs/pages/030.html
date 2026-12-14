@@ -1,0 +1,57 @@
+<div data-bbox="124 69 160 86" data-label="Page-Header">§10</div>
+<div data-bbox="406 69 587 86" data-label="Page-Header">Incompressible fluids</div>
+<div data-bbox="849 69 879 84" data-label="Page-Header">21</div>
+<div data-bbox="119 95 879 210" data-label="Text">
+<p>Finally, let us consider the conditions under which the fluid may be regarded as incompressible. When the pressure changes adiabatically by <math>\Delta p</math>, the density changes by <math>\Delta\rho = (\partial\rho/\partial p)_s \Delta p</math>. According to Bernoulli's equation, however, <math>\Delta p</math> is of the order of <math>\rho v^2</math> in steady flow. We shall show in §64 that the derivative <math>(\partial p / \partial \rho)_s</math> is the square of the velocity <math>c</math> of sound in the fluid, so that <math>\Delta\rho \sim \rho v^2 / c^2</math>. The fluid may be regarded as incompressible if <math>\Delta\rho/\rho \ll 1</math>. We see that a necessary condition for this is that the fluid velocity be small compared with that of sound:</p>
+</div>
+<div data-bbox="467 219 879 234" data-label="Equation-Block">
+<math display="block">v \ll c. \quad (10.16)</math>
+</div>
+<div data-bbox="119 243 879 358" data-label="Text">
+<p>However, this condition is sufficient only in steady flow. In non-steady flow, a further condition must be fulfilled. Let <math>\tau</math> and <math>l</math> be a time and a length of the order of the times and distances over which the fluid velocity undergoes significant changes. If the terms <math>\partial \mathbf{v} / \partial t</math> and <math>(1/\rho) \mathbf{grad} p</math> in Euler's equation are comparable, we find, in order of magnitude, <math>v/\tau \sim \Delta p / l\rho</math> or <math>\Delta p \sim l\rho v / \tau</math>, and the corresponding change in <math>\rho</math> is <math>\Delta\rho \sim l\rho v / \tau c^2</math>. Now comparing the terms <math>\partial\rho/\partial t</math> and <math>\rho \operatorname{div} \mathbf{v}</math> in the equation of continuity, we find that the derivative <math>\partial\rho/\partial t</math> may be neglected (i.e. we may suppose <math>\rho</math> constant) if <math>\Delta\rho/\tau \ll \rho v / l</math>, or</p>
+</div>
+<div data-bbox="460 365 879 382" data-label="Equation-Block">
+<math display="block">\tau \gg l/c. \quad (10.17)</math>
+</div>
+<div data-bbox="119 390 879 472" data-label="Text">
+<p>If the conditions (10.16) and (10.17) are both fulfilled, the fluid may be regarded as incompressible. The condition (10.17) has an obvious meaning: the time <math>l/c</math> taken by a sound signal to traverse the distance <math>l</math> must be small compared with the time <math>\tau</math> during which the flow changes appreciably, so that the propagation of interactions in the fluid may be regarded as instantaneous.</p>
+</div>
+<div data-bbox="448 513 546 526" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="122 536 879 564" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the shape of the surface of an incompressible fluid subject to a gravitational field, contained in a cylindrical vessel which rotates about its (vertical) axis with a constant angular velocity <math>\Omega</math>.</p>
+</div>
+<div data-bbox="122 567 879 595" data-label="Text">
+<p><b>SOLUTION.</b> Let us take the axis of the cylinder as the <math>z</math>-axis. Then <math>v_x = -y\Omega</math>, <math>v_y = x\Omega</math>, <math>v_z = 0</math>. The equation of continuity is satisfied identically, and Euler's equation (10.1) gives</p>
+</div>
+<div data-bbox="333 598 661 629" data-label="Equation-Block">
+<math display="block">x\Omega^2 = \frac{1}{\rho} \frac{\partial p}{\partial x}, \quad y\Omega^2 = \frac{1}{\rho} \frac{\partial p}{\partial y}, \quad \frac{1}{\rho} \frac{\partial p}{\partial z} + g = 0.</math>
+</div>
+<div data-bbox="122 634 411 649" data-label="Text">
+<p>The general integral of these equations is</p>
+</div>
+<div data-bbox="371 652 622 668" data-label="Equation-Block">
+<math display="block">p/\rho = \frac{1}{2}\Omega^2(x^2 + y^2) - gz + \text{constant}.</math>
+</div>
+<div data-bbox="122 672 596 687" data-label="Text">
+<p>At the free surface <math>p = \text{constant}</math>, so that the surface is a paraboloid:</p>
+</div>
+<div data-bbox="427 691 570 707" data-label="Equation-Block">
+<math display="block">z = \frac{1}{2}\Omega^2(x^2 + y^2)/g,</math>
+</div>
+<div data-bbox="122 711 517 726" data-label="Text">
+<p>the origin being taken at the lowest point of the surface.</p>
+</div>
+<div data-bbox="122 735 883 762" data-label="Text">
+<p><b>PROBLEM 2.</b> A sphere, with radius <math>R</math>, moves with velocity <math>\mathbf{u}</math> in an incompressible ideal fluid. Determine the potential flow of the fluid past the sphere.</p>
+</div>
+<div data-bbox="122 767 881 843" data-label="Text">
+<p><b>SOLUTION.</b> The fluid velocity must vanish at infinity. The solutions of Laplace's equation <math>\Delta\phi = 0</math> which vanish at infinity are well known to be <math>1/r</math> and the derivatives, of various orders, of <math>1/r</math> with respect to the coordinates (the origin is taken at the centre of the sphere). On account of the complete symmetry of the sphere, only one constant vector, the velocity <math>\mathbf{u}</math>, can appear in the solution, and, on account of the linearity of both Laplace's equation and the boundary condition, <math>\phi</math> must involve <math>\mathbf{u}</math> linearly. The only scalar which can be formed from <math>\mathbf{u}</math> and the derivatives of <math>1/r</math> is the scalar product <math>\mathbf{u} \cdot \mathbf{grad}(1/r)</math>. We therefore seek <math>\phi</math> in the form</p>
+</div>
+<div data-bbox="383 846 612 861" data-label="Equation-Block">
+<math display="block">\phi = \mathbf{A} \cdot \mathbf{grad}(1/r) = -(\mathbf{A} \cdot \mathbf{n})/r^2,</math>
+</div>
+<div data-bbox="122 864 881 880" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{r}</math>. The constant <math>\mathbf{A}</math> is determined from the condition that the normal</p>
+</div>

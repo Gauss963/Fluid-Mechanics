@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,-2.85)--(0,2.91) node[right] {$y$};
+\draw[axisline] (-1.8,0)--(2.33,0) node[below] {$x$};
+\draw[track] plot[samples=100,domain=-2.65:2.65,variable=\t] ({.8*sin(71.62*\t)},\t);
+\draw[alt] (0,0)--(1.57,1.57) node[right] {$\mathbf t$};
+\draw[vec] (0,0)--(1.57,-1.57) node[below] {$\mathbf n$};
+\end{tikzpicture}

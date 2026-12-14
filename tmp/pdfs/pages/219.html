@@ -1,0 +1,54 @@
+<div data-bbox="125 67 161 83" data-label="Page-Header">210</div>
+<div data-bbox="371 67 629 83" data-label="Page-Header">Thermal Conduction in Fluids</div>
+<div data-bbox="838 67 879 83" data-label="Page-Header">§54</div>
+<div data-bbox="125 92 879 125" data-label="Text">
+<p>It follows from similarity arguments that, for any given type of convective flow, the Nusselt number is a definite function of the Reynolds and Prandtl numbers only:</p>
+</div>
+<div data-bbox="442 132 879 149" data-label="Equation-Block">
+<math display="block">N = f(R, P). \quad (53.8)</math>
+</div>
+<div data-bbox="125 157 879 256" data-label="Text">
+<p>This function is very simple for convection at sufficiently small Reynolds numbers. These correspond to small velocities. Hence, in the first approximation, we can neglect the velocity term in equation (53.2), so that the temperature distribution is determined by the equation <math>\Delta T = 0</math>, i.e. the ordinary equation of steady thermal conduction in a medium at rest. The heat transfer coefficient can then depend on neither the velocity nor the viscosity, and so we must have simply</p>
+</div>
+<div data-bbox="437 264 879 280" data-label="Equation-Block">
+<math display="block">N = \text{constant}, \quad (53.9)</math>
+</div>
+<div data-bbox="125 288 693 305" data-label="Text">
+<p>and in calculating the constant the fluid may be supposed at rest.</p>
+</div>
+<div data-bbox="455 330 544 344" data-label="Section-Header">
+<h4>PROBLEM</h4>
+</div>
+<div data-bbox="125 354 878 383" data-label="Text">
+<p>Determine the temperature distribution in a fluid moving in Poiseuille flow along a pipe with circular cross-section, when the temperature of the walls varies linearly along the pipe.</p>
+</div>
+<div data-bbox="125 392 879 444" data-label="Text">
+<p><b>SOLUTION.</b> The conditions of the flow are the same at every cross-section of the pipe, and we can look for the temperature distribution in the form <math>T = Az + f(r)</math>, where <math>Az</math> is the wall temperature; we use cylindrical polar coordinates, with the <math>z</math>-axis along the axis of the pipe. For the velocity we have, by (17.9), <math>v_z = v = 2\bar{v}(1 - r^2/R^2)</math>, where <math>\bar{v}</math> is the mean velocity. Substituting in (53.2), we find</p>
+</div>
+<div data-bbox="386 456 618 488" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{d}{dr} \left( r \frac{df}{dr} \right) = \frac{2\bar{v}A}{\chi} \left[ 1 - \left( \frac{r}{R} \right)^2 \right].</math>
+</div>
+<div data-bbox="125 500 650 514" data-label="Text">
+<p>The solution of this equation which is finite for <math>r = 0</math> and zero for <math>r = R</math> is</p>
+</div>
+<div data-bbox="269 533 533 565" data-label="Equation-Block">
+<math display="block">f(r) = -\frac{\bar{v}AR^2}{2\chi} \left[ \frac{3}{4} \left( \frac{r}{R} \right)^2 + \frac{1}{4} \left( \frac{r}{R} \right)^4 \right].</math>
+</div>
+<div data-bbox="125 570 291 585" data-label="Text">
+<p>The heat flux density is</p>
+</div>
+<div data-bbox="300 588 498 604" data-label="Equation-Block">
+<math display="block">q = \kappa [\partial T / \partial r]_R = \frac{1}{2} \rho c_p \bar{v} R A.</math>
+</div>
+<div data-bbox="125 607 442 623" data-label="Text">
+<p>It is independent of the thermal conductivity.</p>
+</div>
+<div data-bbox="125 656 472 673" data-label="Section-Header">
+<h4>§54. Heat transfer in a boundary layer</h4>
+</div>
+<div data-bbox="125 681 880 778" data-label="Text">
+<p>The temperature distribution in a fluid at very high Reynolds numbers exhibits properties similar to those of the velocity distribution. Very large values of <math>R</math> are equivalent to a very small viscosity. But since the number <math>P = v/\chi</math> is not small, the thermometric conductivity <math>\chi</math> must be supposed small, as well as <math>v</math>. This corresponds to the fact that, for sufficiently high velocities, the fluid may be approximately regarded as an ideal fluid, and in an ideal fluid both internal friction and thermal conduction are absent.</p>
+</div>
+<div data-bbox="125 777 880 875" data-label="Text">
+<p>This viewpoint, however, must again be abandoned in a boundary layer, since neither the boundary condition of no slip nor that of equal temperatures would be satisfied. In the boundary layer, therefore, there occurs both a rapid decrease of the velocity and a rapid change of the fluid temperature to a value equal to the temperature of the solid surface. The boundary layer is characterized by the presence of large gradients of both velocity and temperature.</p>
+</div>

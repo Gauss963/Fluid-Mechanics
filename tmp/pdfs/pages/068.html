@@ -1,0 +1,60 @@
+<div data-bbox="122 67 159 84" data-label="Page-Header">§20</div>
+<div data-bbox="347 67 647 84" data-label="Page-Header">Flow with small Reynolds numbers</div>
+<div data-bbox="846 67 875 83" data-label="Page-Header">59</div>
+<div data-bbox="119 93 875 224" data-label="Text">
+<p>As an example, let us consider rectilinear and uniform motion of a sphere in a viscous fluid (G. G. Stokes 1851). The problem of the motion of a sphere, it is clear, is exactly equivalent to that of flow past a fixed sphere, the fluid having a given velocity <math>\mathbf{u}</math> at infinity. The velocity distribution in the first problem is obtained from that in the second problem by simply subtracting the velocity <math>\mathbf{u}</math>; the fluid is then at rest at infinity, while the sphere moves with velocity <math>-\mathbf{u}</math>. If we regard the flow as steady, we must, of course, speak of the flow past a fixed sphere, since, when the sphere moves, the velocity of the fluid at any point in space varies with time.</p>
+</div>
+<div data-bbox="140 224 840 241" data-label="Text">
+<p>Since <math>\text{div}(\mathbf{v} - \mathbf{u}) = \text{div} \mathbf{v} = 0</math>, <math>\mathbf{v} - \mathbf{u}</math> can be expressed as the curl of some vector <math>\mathbf{A}</math>:</p>
+</div>
+<div data-bbox="428 249 562 264" data-label="Equation-Block">
+<math display="block">\mathbf{v} - \mathbf{u} = \text{curl } \mathbf{A},</math>
+</div>
+<div data-bbox="119 272 875 404" data-label="Text">
+<p>with <math>\text{curl } \mathbf{A}</math> equal to zero at infinity. The vector <math>\mathbf{A}</math> must be axial, in order for its curl to be polar, like the velocity. In flow past a sphere, a completely symmetrical body, there is no preferred direction other than that of <math>\mathbf{u}</math>. This parameter <math>\mathbf{u}</math> must appear linearly in <math>\mathbf{A}</math>, because the equation of motion and its boundary conditions are linear. The general form of a vector function <math>\mathbf{A}(\mathbf{r})</math> satisfying all these requirements is <math>\mathbf{A} = f'(r)\mathbf{n} \times \mathbf{u}</math>, where <math>\mathbf{n}</math> is a unit vector parallel to the position vector <math>\mathbf{r}</math> (the origin being taken at the centre of the sphere), and <math>f'(r)</math> is a scalar function of <math>r</math>. The product <math>f'(r)\mathbf{n}</math> can be represented as the gradient of another function <math>f(r)</math>. We shall thus look for the velocity in the form</p>
+</div>
+<div data-bbox="301 411 875 428" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \mathbf{u} + \text{curl}(\text{grad } f \times \mathbf{u}) = \mathbf{u} + \text{curl curl}(f \mathbf{u}); \quad (20.4)</math>
+</div>
+<div data-bbox="119 436 636 453" data-label="Text">
+<p>the last expression is obtained by noting that <math>\mathbf{u}</math> is constant.</p>
+</div>
+<div data-bbox="140 452 645 469" data-label="Text">
+<p>To determine the function <math>f</math>, we use equation (20.3). Since</p>
+</div>
+<div data-bbox="269 477 720 518" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{curl } \mathbf{v} &amp;= \text{curl curl curl}(f \mathbf{u}) = (\text{grad } \text{div} - \Delta) \text{curl}(f \mathbf{u}) \\ &amp;= -\Delta \text{curl}(f \mathbf{u}), \end{aligned}</math>
+</div>
+<div data-bbox="119 525 872 559" data-label="Text">
+<p>(20.3) takes the form <math>\Delta^2 \text{curl}(f \mathbf{u}) = \Delta^2 (\text{grad } f \times \mathbf{u}) = (\Delta^2 \text{grad } f) \times \mathbf{u} = 0</math>. It follows from this that</p>
+</div>
+<div data-bbox="430 574 873 592" data-label="Equation-Block">
+<math display="block">\Delta^2 \text{grad } f = 0. \quad (20.5)</math>
+</div>
+<div data-bbox="119 600 328 617" data-label="Text">
+<p>A first integration gives</p>
+</div>
+<div data-bbox="424 624 568 642" data-label="Equation-Block">
+<math display="block">\Delta^2 f = \text{constant}.</math>
+</div>
+<div data-bbox="119 649 875 714" data-label="Text">
+<p>It is easy to see that the constant must be zero, since the velocity difference <math>\mathbf{v} - \mathbf{u}</math> must vanish at infinity, and so must its derivatives. The expression <math>\Delta^2 f</math> contains fourth derivatives of <math>f</math>, whilst the velocity is given in terms of the second derivatives of <math>f</math>. Thus we have</p>
+</div>
+<div data-bbox="374 713 618 749" data-label="Equation-Block">
+<math display="block">\Delta^2 f \equiv \frac{1}{r^2} \frac{d}{dr} \left( r^2 \frac{d}{dr} \right) \Delta f = 0.</math>
+</div>
+<div data-bbox="119 749 181 764" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="432 764 561 781" data-label="Equation-Block">
+<math display="block">\Delta f = 2a/r + c.</math>
+</div>
+<div data-bbox="119 788 875 821" data-label="Text">
+<p>The constant <math>c</math> must be zero if the velocity <math>\mathbf{v} - \mathbf{u}</math> is to vanish at infinity. From <math>\Delta f = 2a/r</math> we obtain</p>
+</div>
+<div data-bbox="438 820 875 838" data-label="Equation-Block">
+<math display="block">f = ar + b/r. \quad (20.6)</math>
+</div>
+<div data-bbox="119 845 873 878" data-label="Text">
+<p>The additive constant is omitted, since it is immaterial (the velocity being given by derivatives of <math>f</math>).</p>
+</div>

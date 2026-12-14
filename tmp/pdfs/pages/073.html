@@ -1,0 +1,45 @@
+<div data-bbox="125 69 151 84" data-label="Page-Header">64</div>
+<div data-bbox="434 68 560 84" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="832 68 875 84" data-label="Page-Header">§20</div>
+<div data-bbox="124 93 877 208" data-label="Text">
+<p>Note that the variable for the far region is really the product <math>\rho = rR</math>, not the radial coordinate <math>r</math> itself. When this variable is used, <math>R</math> disappears from (20.20), in accordance with the fact that when <math>r \gtrsim 1/R</math> the viscous and inertia terms in the equation become comparable in order of magnitude. The number <math>R</math> occurs in the solution only through the boundary condition for joining to that in the near region. The expansion of <math>\mathbf{v}(\mathbf{r})</math> in the far region is therefore an expansion in powers of <math>R</math> for given values of <math>\rho = rR</math>, since the second terms in (20.24), when expressed in terms of <math>\rho</math>, contain <math>R</math> as a factor.</p>
+</div>
+<div data-bbox="124 207 877 257" data-label="Text">
+<p>To test the correctness of joining for the solutions (20.22) and (20.24), we observe that in the intermediate range (20.21) <math>rR \ll 1</math> and the expressions (20.24) can be expanded in powers of this variable. As far as the first two terms (apart from the uniform flow), we have</p>
+</div>
+<div data-bbox="293 259 876 342" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} v_r &amp;= \cos \theta \left( 1 - \frac{3}{2r} \right) + \frac{3R}{16} (1 - \cos \theta) (1 + 3 \cos \theta), \\ v_\theta &amp;= -\sin \theta \left( 1 - \frac{3}{4r} \right) - \frac{3R}{8} \sin \theta (1 - \cos \theta). \end{aligned} \right\} \quad (20.25)</math>
+</div>
+<div data-bbox="124 349 877 399" data-label="Text">
+<p>In the same range, on the other hand, <math>r \gg 1</math> and therefore we can omit the terms in <math>1/r^3</math> in (20.22); the remaining terms are the same as the first terms in (20.25), and the second terms there will be made use of later.</p>
+</div>
+<div data-bbox="124 397 877 433" data-label="Text">
+<p>On going to the next approximation in the near region, we write <math>\mathbf{v} = \mathbf{v}^{(1)} + \mathbf{v}^{(2)}</math> and obtain from (20.20) an equation for the correction in the second approximation:</p>
+</div>
+<div data-bbox="330 438 877 457" data-label="Equation-Block">
+<math display="block">\triangle \mathbf{curl} \mathbf{v}^{(2)} = -R \mathbf{curl} (\mathbf{v}^{(1)} \times \mathbf{curl} \mathbf{v}^{(1)}). \quad (20.26)</math>
+</div>
+<div data-bbox="124 465 877 531" data-label="Text">
+<p>The solution of this equation must satisfy the condition of vanishing on the surface of the sphere and that of joining to the solution in the far region; the latter means that the leading terms in the function <math>\mathbf{v}^{(2)}(\mathbf{r})</math> when <math>r \gg 1</math> must agree with the second terms in (20.25). The appropriate solution is</p>
+</div>
+<div data-bbox="256 528 877 633" data-label="Equation-Block">
+<math display="block">\begin{aligned} v_r^{(2)} &amp;= \frac{3R}{8} v_r^{(1)} + \frac{3R}{32} \left( 1 - \frac{1}{r} \right)^2 \left( 2 + \frac{1}{r} + \frac{1}{r^2} \right) (1 - 3 \cos^2 \theta), \\ v_\theta^{(2)} &amp;= \frac{3R}{8} v_\theta^{(1)} + \frac{3R}{32} \left( 1 - \frac{1}{r} \right) \left( 4 + \frac{1}{r} + \frac{1}{r^2} + \frac{2}{r^3} \right) \sin \theta \cos \theta, \\ r \ll 1/R. \end{aligned} \quad (20.27)</math>
+</div>
+<div data-bbox="124 636 877 670" data-label="Text">
+<p>In the intermediate region, only the terms without a factor <math>1/r</math> remain in these expressions, and they do in fact agree with the second terms in (20.25).</p>
+</div>
+<div data-bbox="124 669 877 750" data-label="Text">
+<p>From the velocity distribution (20.27), we can calculate the correction to Stokes' formula for the drag. The second terms in (20.27), because of their angular dependence, do not contribute to the drag; the first terms give the correction <math>3R/8</math> shown in (20.18). According to the above discussion, the exact velocity distribution near the sphere leads in this approximation to the same result for the drag as the solution of Oseen's equation.</p>
+</div>
+<div data-bbox="124 750 877 799" data-label="Text">
+<p>The next approximation can be obtained by continuing the procedure described. It involves logarithmic terms in the velocity distribution; in the expression (20.18) for the drag, the brackets are replaced by</p>
+</div>
+<div data-bbox="389 797 606 829" data-label="Equation-Block">
+<math display="block">1 + \frac{3}{8}R - \frac{9}{40}R^2 \log(1/R),</math>
+</div>
+<div data-bbox="124 833 440 851" data-label="Text">
+<p>the logarithm being assumed large. †</p>
+</div>
+<div data-bbox="142 861 714 877" data-label="Footnote">
+<p>† See I. Proudman and J. R. A. Pearson, <i>Journal of Fluid Mechanics</i> 2, 237, 1957.</p>
+</div>

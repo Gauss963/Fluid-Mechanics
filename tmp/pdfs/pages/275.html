@@ -1,0 +1,75 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">266</div>
+<div data-bbox="470 67 528 82" data-label="Page-Header">Sound</div>
+<div data-bbox="839 67 876 83" data-label="Page-Header">869</div>
+<div data-bbox="125 92 876 125" data-label="Text">
+<p>For constant <math>u</math> this equation represents two straight lines intersecting the <math>x</math>-axis at angles <math>\pm \alpha</math>, where <math>\sin \alpha = c/u</math>.</p>
+</div>
+<div data-bbox="125 125 876 157" data-label="Text">
+<p>We shall return to a detailed study of these rays in gas dynamics, where they are very important.</p>
+</div>
+<div data-bbox="451 167 549 180" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="125 191 876 230" data-label="Text">
+<p><b>PROBLEM 1.</b> Derive an equation giving the form of sound rays propagated in a steadily moving medium with a velocity distribution <math>\mathbf{u}(x, y, z)</math>, when <math>u \ll c</math> everywhere. It is assumed that the velocity <math>\mathbf{u}</math> varies appreciably only over distances large compared with the wavelength of the sound.</p>
+</div>
+<div data-bbox="142 240 860 255" data-label="Text">
+<p><b>SOLUTION.</b> Substituting (68.1) in (67.4), we obtain the equations of propagation of the rays in the form</p>
+</div>
+<div data-bbox="335 258 664 273" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{k}} = -(\mathbf{k} \cdot \mathbf{grad})\mathbf{u} - \mathbf{k} \times \mathbf{curl} \mathbf{u}, \quad \dot{\mathbf{r}} \equiv \mathbf{v} = c\mathbf{k}/k + \mathbf{u}.</math>
+</div>
+<div data-bbox="125 277 347 292" data-label="Text">
+<p>Using these equations, and also</p>
+</div>
+<div data-bbox="300 296 699 311" data-label="Equation-Block">
+<math display="block">d\mathbf{u}/dt \equiv \partial \mathbf{u}/\partial t + (\mathbf{v} \cdot \mathbf{grad})\mathbf{u} = (\mathbf{v} \cdot \mathbf{grad})\mathbf{u} \cong (c/k)(\mathbf{k} \cdot \mathbf{grad})\mathbf{u},</math>
+</div>
+<div data-bbox="125 315 876 368" data-label="Text">
+<p>we calculate the derivative <math>d(k\mathbf{v})/dt</math>, retaining only terms as far as the first order in <math>\mathbf{u}</math>. The result is <math>d(k\mathbf{v})/dt = -k\mathbf{v} \cdot \mathbf{n} \times \mathbf{curl} \mathbf{u}</math>, when <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{v}</math>. But <math>d(k\mathbf{v})/dt = \mathbf{n} \cdot (k\mathbf{v})/dt + k\mathbf{v} \cdot \mathbf{n}/dt</math>. Since <math>\mathbf{n}</math> and <math>\mathbf{d}\mathbf{n}/dt</math> are perpendicular (because <math>\mathbf{n}^2 = 1</math>, and therefore <math>\mathbf{n} \cdot \dot{\mathbf{n}} = 0</math>), it follows from the above equations that <math>\dot{\mathbf{n}} = -\mathbf{n} \times \mathbf{curl} \mathbf{u}</math>. Introducing the element of length along the ray <math>dl = c dt</math>, we can write finally</p>
+</div>
+<div data-bbox="422 372 876 387" data-label="Equation-Block">
+<math display="block">d\mathbf{n}/dl = -\mathbf{n} \times \mathbf{curl} \mathbf{u}/c. \quad (1)</math>
+</div>
+<div data-bbox="125 392 876 417" data-label="Text">
+<p>This equation determines the form of the rays; <math>\mathbf{n}</math> is a unit tangential vector (and is no longer in the same direction as <math>\mathbf{k}</math>).</p>
+</div>
+<div data-bbox="125 428 876 455" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the form of sound rays in a moving medium with a velocity distribution <math>u_x = u(z)</math>, <math>u_y = u_z = 0</math>.</p>
+</div>
+<div data-bbox="125 464 876 504" data-label="Text">
+<p><b>SOLUTION.</b> Expanding equation (1), Problem 1, we find <math>dn_x/dl = (n_x/c)du/dz</math>, <math>dn_y/dl = 0</math>; the equation for <math>n_z</math> need not be written down, since <math>\mathbf{n}^2 = 1</math>. The second equation gives <math>n_y = \text{constant} \equiv n_{y,0}</math>. In the first equation we write <math>n_z = dz/dl</math>, and then we have by integration <math>n_x = n_{x,0} + u(z)/c</math>. These formulae give the required solution.</p>
+</div>
+<div data-bbox="125 502 876 565" data-label="Text">
+<p>Let us assume that the velocity <math>u</math> is zero for <math>z = 0</math> and increases upwards (<math>du/dz &gt; 0</math>). If the sound is propagated "against the wind" (<math>n_x &lt; 0</math>), its path is curved upwards; if it is propagated "with the wind" (<math>n_x &gt; 0</math>), its path is curved downwards. In the latter case a ray leaving the point <math>z = 0</math> at a small angle to the <math>x</math>-axis (i.e. with <math>n_{x,0}</math> close to unity) rises only to a finite altitude <math>z = z_{\max}</math>, which can be calculated as follows. At the altitude <math>z_{\max}</math> the ray is horizontal, i.e. <math>n_z = 0</math>. Hence we have</p>
+</div>
+<div data-bbox="364 568 634 584" data-label="Equation-Block">
+<math display="block">n_x^2 + n_y^2 \cong n_{x,0}^2 + n_{y,0}^2 + 2n_{x,0}u/c = 1,</math>
+</div>
+<div data-bbox="125 587 876 615" data-label="Text">
+<p>so that <math>2n_{x,0}u(z_{\max})/c = n_{x,0}^2</math>, whence we can determine <math>z_{\max}</math> from the given function <math>u(z)</math> and the initial direction <math>\mathbf{n}_0</math> of the ray.</p>
+</div>
+<div data-bbox="142 625 850 640" data-label="Text">
+<p><b>PROBLEM 3.</b> Obtain the expression of Fermat's principle for sound rays in a steadily moving medium.</p>
+</div>
+<div data-bbox="142 649 484 664" data-label="Text">
+<p><b>SOLUTION.</b> Fermat's principle is that the integral</p>
+</div>
+<div data-bbox="468 668 529 698" data-label="Equation-Block">
+<math display="block">\oint \mathbf{k} \cdot dl,</math>
+</div>
+<div data-bbox="125 703 876 742" data-label="Text">
+<p>taken along a ray between two given points, is a minimum; <math>\mathbf{k}</math> is supposed expressed as a function of the frequency <math>\omega</math> and the direction <math>\mathbf{n}</math> of the ray (see <i>Fields</i>, §53). This function can be found by eliminating <math>v</math> and <math>k</math> from the relations <math>\omega = ck + \mathbf{u} \cdot \mathbf{k}</math> and <math>v\mathbf{n} = c\mathbf{k}/k + \mathbf{u}</math>. Fermat's principle then takes the form</p>
+</div>
+<div data-bbox="315 746 683 775" data-label="Equation-Block">
+<math display="block">\delta \oint \{ \sqrt{(c^2 - u^2)dl^2 + (\mathbf{u} \cdot dl)^2} - \mathbf{u} \cdot dl \} / (c^2 - u^2) = 0.</math>
+</div>
+<div data-bbox="125 781 583 797" data-label="Text">
+<p>In a medium at rest, this integral reduces to the usual one, <math>\oint dl/c</math>.</p>
+</div>
+<div data-bbox="125 819 391 835" data-label="Section-Header">
+<h3>§69. Characteristic vibrations</h3>
+</div>
+<div data-bbox="125 844 876 876" data-label="Text">
+<p>Hitherto we have discussed only oscillatory motion in infinite media, and we have seen, in particular, that in such media waves with any frequency can be propagated.</p>
+</div>

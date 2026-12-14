@@ -1,0 +1,60 @@
+<div data-bbox="125 67 162 83" data-label="Page-Header">
+<p>252</p>
+</div>
+<div data-bbox="471 67 529 83" data-label="Page-Header">
+<p>Sound</p>
+</div>
+<div data-bbox="840 67 879 83" data-label="Page-Header">
+<p>§64</p>
+</div>
+<div data-bbox="125 93 879 126" data-label="Text">
+<p>In order to express all the unknowns in terms of one of them, it is convenient to introduce the velocity potential by putting <math>\mathbf{v} = \mathbf{grad} \phi</math>. We have from equation (64.3)</p>
+</div>
+<div data-bbox="434 134 879 150" data-label="Equation-Block">
+<math display="block">p' = -\rho \partial \phi / \partial t, \quad (64.6)</math>
+</div>
+<div data-bbox="125 158 879 191" data-label="Text">
+<p>which relates <math>p'</math> and <math>\phi</math> (here, and henceforward, we omit for brevity the suffix in <math>p_0</math> and <math>\rho_0</math>). We then obtain from (64.5) the equation</p>
+</div>
+<div data-bbox="409 198 879 216" data-label="Equation-Block">
+<math display="block">\partial^2 \phi / \partial t^2 - c^2 \triangle \phi = 0, \quad (64.7)</math>
+</div>
+<div data-bbox="125 224 762 240" data-label="Text">
+<p>which the potential <math>\phi</math> must satisfy; here we have introduced the notation</p>
+</div>
+<div data-bbox="434 246 879 265" data-label="Equation-Block">
+<math display="block">c = \sqrt{(\partial p / \partial \rho)_s}. \quad (64.8)</math>
+</div>
+<div data-bbox="125 272 879 338" data-label="Text">
+<p>An equation having the form (64.7) is called a <i>wave equation</i>. Applying the gradient operator to (64.7), we find that each of the three components of the velocity <math>\mathbf{v}</math> satisfies an equation having the same form, and on differentiating (64.7) with respect to time we see that the pressure <math>p'</math> (and therefore <math>\rho'</math>) also satisfies the wave equation.</p>
+</div>
+<div data-bbox="125 338 879 388" data-label="Text">
+<p>Let us consider a sound wave in which all quantities depend on only one coordinate (<math>x</math>, say). That is, the flow is completely homogeneous in the <math>yz</math>-plane. Such a wave is called a <i>plane wave</i>. The wave equation (64.7) becomes</p>
+</div>
+<div data-bbox="375 394 879 412" data-label="Equation-Block">
+<math display="block">\partial^2 \phi / \partial x^2 - (1/c^2) \partial^2 \phi / \partial t^2 = 0. \quad (64.9)</math>
+</div>
+<div data-bbox="125 420 879 502" data-label="Text">
+<p>To solve this equation, we replace <math>x</math> and <math>t</math> by the new variables <math>\xi = x - ct</math>, <math>\eta = x + ct</math>. It is easy to see that in these variables (64.9) becomes <math>\partial^2 \phi / \partial \eta \partial \xi = 0</math>. Integrating this equation with respect to <math>\xi</math>, we find <math>\partial \phi / \partial \eta = F(\eta)</math>, where <math>F(\eta)</math> is an arbitrary function of <math>\eta</math>. Integrating again, we obtain <math>\phi = f_1(\xi) + f_2(\eta)</math>, where <math>f_1</math> and <math>f_2</math> are arbitrary functions of their arguments. Thus</p>
+</div>
+<div data-bbox="391 503 879 520" data-label="Equation-Block">
+<math display="block">\phi = f_1(x - ct) + f_2(x + ct). \quad (64.10)</math>
+</div>
+<div data-bbox="125 526 879 559" data-label="Text">
+<p>The distribution of the other quantities (<math>p'</math>, <math>\rho'</math>, <math>\mathbf{v}</math>) in a plane wave is given by functions having the same form.</p>
+</div>
+<div data-bbox="125 560 879 707" data-label="Text">
+<p>To be definite, we shall discuss the density, <math>\rho' = f_1(x - ct) + f_2(x + ct)</math>. For example, let <math>f_2 = 0</math>, so that <math>\rho' = f_1(x - ct)</math>. The meaning of this solution is evident: in any plane <math>x = \text{constant}</math> the density varies with time, and at any given time it is different for different <math>x</math>, but it is the same for coordinates <math>x</math> and times <math>t</math> such that <math>x - ct = \text{constant}</math>, or <math>x = \text{constant} + ct</math>. This means that, if at some instant <math>t = 0</math> and at some point the fluid density has a certain value, then after a time <math>t</math> the same value of the density is found at a distance <math>ct</math> along the <math>x</math>-axis from the original point. The same is true of all the other quantities in the wave. Thus the pattern of motion is propagated through the medium in the <math>x</math>-direction with a velocity <math>c</math>; <math>c</math> is called the <i>velocity of sound</i>.</p>
+</div>
+<div data-bbox="125 706 879 755" data-label="Text">
+<p>Thus <math>f_1(x - ct)</math> represents what is called a <i>travelling plane wave</i> propagated in the positive direction of the <math>x</math>-axis. It is evident that <math>f_2(x + ct)</math> represents a wave propagated in the opposite direction.</p>
+</div>
+<div data-bbox="125 755 879 804" data-label="Text">
+<p>Of the three components of the velocity <math>\mathbf{v} = \mathbf{grad} \phi</math> in a plane wave, only <math>v_x = \partial \phi / \partial x</math> is not zero. Thus the fluid velocity in a sound wave is in the direction of propagation. For this reason sound waves in a fluid are said to be <i>longitudinal</i>.</p>
+</div>
+<div data-bbox="125 804 879 853" data-label="Text">
+<p>In a travelling plane wave, the velocity <math>v_x = v</math> is related to the pressure <math>p'</math> and the density <math>\rho'</math> in a simple manner. Putting <math>\phi = f(x - ct)</math>, we find <math>v = \partial \phi / \partial x = f'(x - ct)</math> and <math>p' = -\rho \partial \phi / \partial t = \rho c' f'(x - ct)</math>. Comparing the two expressions, we find</p>
+</div>
+<div data-bbox="457 860 879 877" data-label="Equation-Block">
+<math display="block">v = p' / \rho c. \quad (64.11)</math>
+</div>

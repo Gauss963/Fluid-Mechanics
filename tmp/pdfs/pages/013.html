@@ -1,0 +1,75 @@
+<div data-bbox="127 69 144 84" data-label="Page-Header">4</div>
+<div data-bbox="447 68 552 84" data-label="Page-Header">Ideal Fluids</div>
+<div data-bbox="849 68 880 85" data-label="Page-Header">§2</div>
+<div data-bbox="126 94 881 126" data-label="Text">
+<p>where the total derivative with respect to time denotes, as in (2.1), the rate of change of entropy for a given fluid particle as it moves about. This condition can also be written</p>
+</div>
+<div data-bbox="408 134 880 150" data-label="Equation-Block">
+<math display="block">\partial s / \partial t + \mathbf{v} \cdot \mathbf{grad} s = 0. \quad (2.6)</math>
+</div>
+<div data-bbox="126 158 880 192" data-label="Text">
+<p>This is the general equation describing adiabatic motion of an ideal fluid. Using (1.2), we can write it as an “equation of continuity” for entropy:</p>
+</div>
+<div data-bbox="395 199 880 216" data-label="Equation-Block">
+<math display="block">\partial(\rho s) / \partial t + \operatorname{div}(\rho s \mathbf{v}) = 0. \quad (2.7)</math>
+</div>
+<div data-bbox="126 224 503 241" data-label="Text">
+<p>The product <math>\rho s \mathbf{v}</math> is the <i>entropy flux density</i>.</p>
+</div>
+<div data-bbox="126 241 880 306" data-label="Text">
+<p>The adiabatic equation usually takes a much simpler form. If, as usually happens, the entropy is constant throughout the volume of the fluid at some initial instant, it retains everywhere the same constant value at all times and for any subsequent motion of the fluid. In this case we can write the adiabatic equation simply as</p>
+</div>
+<div data-bbox="440 313 880 330" data-label="Equation-Block">
+<math display="block">s = \text{constant}, \quad (2.8)</math>
+</div>
+<div data-bbox="126 338 839 355" data-label="Text">
+<p>and we shall usually do so in what follows. Such a motion is said to be <i>isentropic</i>.</p>
+</div>
+<div data-bbox="126 354 880 388" data-label="Text">
+<p>We may use the fact that the motion is isentropic to put the equation of motion (2.3) in a somewhat different form. To do so, we employ the familiar thermodynamic relation</p>
+</div>
+<div data-bbox="420 395 578 412" data-label="Equation-Block">
+<math display="block">dw = T ds + V dp,</math>
+</div>
+<div data-bbox="126 419 880 453" data-label="Text">
+<p>where <math>w</math> is the heat function per unit mass of fluid (enthalpy), <math>V = 1/\rho</math> is the specific volume, and <math>T</math> is the temperature. Since <math>s = \text{constant}</math>, we have simply</p>
+</div>
+<div data-bbox="415 461 583 478" data-label="Equation-Block">
+<math display="block">dw = V dp = dp/\rho,</math>
+</div>
+<div data-bbox="126 487 813 505" data-label="Text">
+<p>and so <math>(\mathbf{grad} p)/\rho = \mathbf{grad} w</math>. Equation (2.3) can therefore be written in the form</p>
+</div>
+<div data-bbox="368 512 880 529" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = -\mathbf{grad} w. \quad (2.9)</math>
+</div>
+<div data-bbox="126 541 880 574" data-label="Text">
+<p>It is useful to notice one further form of Euler’s equation, in which it involves only the velocity. Using a formula well known in vector analysis,</p>
+</div>
+<div data-bbox="356 580 641 598" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \mathbf{grad} v^2 = \mathbf{v} \times \mathbf{curl} \mathbf{v} + (\mathbf{v} \cdot \mathbf{grad}) \mathbf{v},</math>
+</div>
+<div data-bbox="126 605 386 623" data-label="Text">
+<p>we can write (2.9) in the form</p>
+</div>
+<div data-bbox="343 629 880 647" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t - \mathbf{v} \times \mathbf{curl} \mathbf{v} = -\mathbf{grad} (w + \frac{1}{2} v^2). \quad (2.10)</math>
+</div>
+<div data-bbox="126 655 645 672" data-label="Text">
+<p>If we take the curl of both sides of this equation, we obtain</p>
+</div>
+<div data-bbox="379 680 880 712" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\mathbf{curl} \mathbf{v}) = \mathbf{curl} (\mathbf{v} \times \mathbf{curl} \mathbf{v}), \quad (2.11)</math>
+</div>
+<div data-bbox="126 722 408 739" data-label="Text">
+<p>which involves only the velocity.</p>
+</div>
+<div data-bbox="126 738 880 819" data-label="Text">
+<p>The equations of motion have to be supplemented by the boundary conditions that must be satisfied at the surfaces bounding the fluid. For an ideal fluid, the boundary condition is simply that the fluid cannot penetrate a solid surface. This means that the component of the fluid velocity normal to the bounding surface must vanish if that surface is at rest:</p>
+</div>
+<div data-bbox="466 818 880 836" data-label="Equation-Block">
+<math display="block">v_n = 0. \quad (2.12)</math>
+</div>
+<div data-bbox="126 843 880 876" data-label="Text">
+<p>In the general case of a moving surface, <math>v_n</math> must be equal to the corresponding component of the velocity of the surface.</p>
+</div>

@@ -1,0 +1,69 @@
+<div data-bbox="125 67 151 82" data-label="Page-Header">84</div>
+<div data-bbox="435 67 560 83" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="832 67 874 83" data-label="Page-Header">§24</div>
+<div data-bbox="125 92 879 142" data-label="Text">
+<p>solid surface as the <math>yz</math>-plane, and the fluid region as <math>x &gt; 0</math>; the <math>y</math>-axis is taken in the direction of the oscillation. The velocity <math>u</math> of the oscillating surface is a function of time, of the form <math>A \cos(\omega t + \alpha)</math>. It is convenient to write this as the real part of a complex quantity:</p>
+</div>
+<div data-bbox="430 149 569 166" data-label="Equation-Block">
+<math display="block">u = \text{re}(u_0 e^{-i\omega t}),</math>
+</div>
+<div data-bbox="125 173 879 207" data-label="Text">
+<p>where the constant <math>u_0 = Ae^{-i\alpha}</math> is in general complex, but can always be made real by a proper choice of the origin of time.</p>
+</div>
+<div data-bbox="125 207 879 255" data-label="Text">
+<p>So long as the calculations involve only linear operations on the velocity <math>u</math>, we may omit the sign <math>\text{re}</math> and proceed as if <math>u</math> were complex, taking the real part of the final result. Thus we write</p>
+</div>
+<div data-bbox="422 253 878 270" data-label="Equation-Block">
+<math display="block">u_y = u = u_0 e^{-i\omega t}. \quad (24.1)</math>
+</div>
+<div data-bbox="125 277 878 310" data-label="Text">
+<p>The fluid velocity must satisfy the boundary condition <math>\mathbf{v} = \mathbf{u}</math> for <math>x = 0</math>, i.e. <math>v_x = v_z = 0</math>, <math>v_y = u</math>.</p>
+</div>
+<div data-bbox="125 310 879 393" data-label="Text">
+<p>It is evident from symmetry that all quantities will depend only on the coordinate <math>x</math> and the time <math>t</math>. From the equation of continuity <math>\text{div } \mathbf{v} = 0</math> we therefore have <math>\partial v_x / \partial x = 0</math>, whence <math>v_x = \text{constant} = \text{zero}</math>, from the boundary condition. Since all quantities are independent of the coordinates <math>y</math> and <math>z</math>, and since <math>v_x</math> is zero, it follows that <math>(\mathbf{v} \cdot \mathbf{grad}) \mathbf{v} = 0</math> identically. The equation of motion (15.7) becomes</p>
+</div>
+<div data-bbox="366 399 880 417" data-label="Equation-Block">
+<math display="block">\partial \mathbf{v} / \partial t = -(1/\rho) \mathbf{grad} p + \mathbf{v} \Delta \mathbf{v}. \quad (24.2)</math>
+</div>
+<div data-bbox="125 424 761 442" data-label="Text">
+<p>This is a linear equation. Its <math>x</math>-component is <math>\partial p / \partial x = 0</math>, i.e. <math>p = \text{constant}</math>.</p>
+</div>
+<div data-bbox="125 441 877 475" data-label="Text">
+<p>It is further evident from symmetry that the velocity <math>\mathbf{v}</math> is everywhere in the <math>y</math>-direction. For <math>v_y = v</math> we have by (24.2)</p>
+</div>
+<div data-bbox="417 481 878 500" data-label="Equation-Block">
+<math display="block">\partial v / \partial t = v \partial^2 v / \partial x^2, \quad (24.3)</math>
+</div>
+<div data-bbox="125 506 878 540" data-label="Text">
+<p>that is, a (one-dimensional) heat conduction equation. We shall look for a solution of this equation which is periodic in <math>x</math> and <math>t</math>, of the form</p>
+</div>
+<div data-bbox="431 546 566 563" data-label="Equation-Block">
+<math display="block">v = u_0 e^{i(kx - \omega t)},</math>
+</div>
+<div data-bbox="125 572 593 589" data-label="Text">
+<p>so that <math>v = u</math> for <math>x = 0</math>. Substituting in (24.3), we find</p>
+</div>
+<div data-bbox="303 595 878 613" data-label="Equation-Block">
+<math display="block">i\omega = vk^2, \quad k = (1+i)/\delta, \quad \delta = \sqrt{(2v/\omega)}, \quad (24.4)</math>
+</div>
+<div data-bbox="125 620 314 637" data-label="Text">
+<p>so that the velocity is</p>
+</div>
+<div data-bbox="404 636 878 653" data-label="Equation-Block">
+<math display="block">v = u_0 e^{-x/\delta} e^{i(x/\delta - \omega t)}, \quad (24.5)</math>
+</div>
+<div data-bbox="125 660 878 693" data-label="Text">
+<p>the choice of the sign of <math>\sqrt{i}</math> in (24.4) is determined by the need for the velocity to decrease into the fluid.</p>
+</div>
+<div data-bbox="125 693 878 775" data-label="Text">
+<p>Thus transverse waves can occur in a viscous fluid, with the velocity <math>v_y = v</math> perpendicular to the direction of propagation. They are, however, rapidly damped as we move away from the solid surface whose motion generates the waves. The amplitude damping is exponential, the <i>depth of penetration</i> being <math>\delta</math>. † This depth decreases with increasing frequency of the wave, but increases with the kinematic viscosity of the fluid.</p>
+</div>
+<div data-bbox="125 774 878 806" data-label="Text">
+<p>The frictional force on the solid surface is evidently in the <math>y</math>-direction. The force per unit area is</p>
+</div>
+<div data-bbox="327 805 878 824" data-label="Equation-Block">
+<math display="block">\sigma_{xy} = \eta(\partial v_y / \partial x)_{x=0} = \sqrt{(\frac{1}{2}\omega\eta\rho)(i-1)}u. \quad (24.6)</math>
+</div>
+<div data-bbox="125 849 876 876" data-label="Footnote">
+<p>† Over a distance <math>\delta</math>, the wave amplitude decreases by a factor of <math>e</math>; over one wavelength, it decreases by a factor of <math>e^{2\pi} \approx 540</math>.</p>
+</div>

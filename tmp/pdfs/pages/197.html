@@ -1,0 +1,63 @@
+<div data-bbox="125 67 160 83" data-label="Page-Header">188</div>
+<div data-bbox="422 67 575 84" data-label="Page-Header">Boundary Layers</div>
+<div data-bbox="839 67 877 84" data-label="Page-Header">§47</div>
+<div data-bbox="125 93 877 110" data-label="Text">
+<p>increases almost linearly with the span of the wing, and the lift per unit length is constant.</p>
+</div>
+<div data-bbox="125 108 877 142" data-label="Text">
+<p>The following method is convenient for the practical calculation of the integrals (47.4) and (47.5). Instead of the coordinate <math>z</math>, we introduce a new variable <math>\theta</math>, defined by</p>
+</div>
+<div data-bbox="355 148 877 166" data-label="Equation-Block">
+<math display="block">z = \frac{1}{2}l(1 - \cos \theta) \quad (0 \leq \theta \leq \pi). \quad (47.6)</math>
+</div>
+<div data-bbox="125 175 750 191" data-label="Text">
+<p>The distribution of the velocity circulation is written as a Fourier series:</p>
+</div>
+<div data-bbox="387 199 877 234" data-label="Equation-Block">
+<math display="block">\Gamma = -2Ul \sum_{n=1}^{\infty} A_n \sin n\theta. \quad (47.7)</math>
+</div>
+<div data-bbox="125 242 874 274" data-label="Text">
+<p>The condition that <math>\Gamma = 0</math> at the ends of the wing (<math>z = 0</math> and <math>l</math>, or <math>\theta = 0</math> and <math>\pi</math>) is then fulfilled.</p>
+</div>
+<div data-bbox="125 274 877 340" data-label="Text">
+<p>Substituting the expression (47.7) in (47.5) and effecting the integration (using the orthogonality of the functions <math>\sin \theta</math> and <math>\sin n\theta</math> for <math>n \neq 1</math>), we obtain <math>F_y = \frac{1}{2}\rho U^2 \pi l^2 A_1</math>. Thus the lift force depends only on the first coefficient in the expansion (47.7). For the lift coefficient (46.2) we have</p>
+</div>
+<div data-bbox="445 348 877 365" data-label="Equation-Block">
+<math display="block">C_y = \pi \lambda A_1, \quad (47.8)</math>
+</div>
+<div data-bbox="125 373 609 391" data-label="Text">
+<p>where <math>\lambda = l/l_x</math> is the ratio of span to width of the wing.</p>
+</div>
+<div data-bbox="145 390 790 406" data-label="Text">
+<p>To calculate the drag, we rewrite formula (47.4), integrating once by parts:</p>
+</div>
+<div data-bbox="368 412 877 468" data-label="Equation-Block">
+<math display="block">F_x = \frac{\rho}{4\pi} \int_0^l \int_0^l \Gamma(z) \frac{d\Gamma(z') dz' dz}{dz' - z - z'}. \quad (47.9)</math>
+</div>
+<div data-bbox="125 477 876 526" data-label="Text">
+<p>It is easily seen that the integral over <math>z'</math> must be taken as a principal value. An elementary calculation, with the substitution (47.7), <math>\dagger</math> leads to the following formula for the induced drag coefficient:</p>
+</div>
+<div data-bbox="414 534 877 570" data-label="Equation-Block">
+<math display="block">C_x = \pi \lambda \sum_{n=1}^{\infty} n A_n^2. \quad (47.10)</math>
+</div>
+<div data-bbox="125 577 507 594" data-label="Text">
+<p>The drag coefficient for a wing is defined as</p>
+</div>
+<div data-bbox="416 600 877 619" data-label="Equation-Block">
+<math display="block">C_x = F_x / \frac{1}{2} \rho U^2 l_x l_z, \quad (47.11)</math>
+</div>
+<div data-bbox="125 626 699 643" data-label="Text">
+<p>being referred, like the lift coefficient, to unit area in the <math>xz</math>-plane.</p>
+</div>
+<div data-bbox="141 721 452 736" data-label="Footnote">
+<p><math>\dagger</math> In integrating over <math>z'</math> we need the integral</p>
+</div>
+<div data-bbox="389 740 610 786" data-label="Equation-Block">
+<math display="block">P \int_0^\pi \frac{\cos n\theta'}{\cos \theta' - \cos \theta} d\theta' = \frac{\pi \sin n\theta}{\sin \theta}.</math>
+</div>
+<div data-bbox="125 791 412 806" data-label="Text">
+<p>In integrating over <math>z</math> we use the fact that</p>
+</div>
+<div data-bbox="381 810 617 875" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_0^\pi \sin n\theta \sin m\theta d\theta &amp;= \frac{1}{2}\pi \quad (m = n), \\ &amp;= 0 \quad (m \neq n). \end{aligned}</math>
+</div>

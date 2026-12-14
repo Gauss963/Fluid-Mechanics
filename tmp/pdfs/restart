@@ -1,0 +1,7 @@
+while [[ ! -s tmp/pdfs/pages/039.html || ! -s tmp/pdfs/pages/040.html ]]; do sleep 2; done
+if ps -p 14250 -o command= | grep -q 'tmp/pdfs/scan.py' && [[ $(cat tmp/pdfs/pid) == 14227 ]]; then
+ kill -TERM 14250
+ for i in {1..25}; do if ! kill -0 14227 2>/dev/null; then break; fi; sleep 1; done
+ cp tmp/pdfs/server.log tmp/pdfs/first.log
+ zsh tmp/pdfs/ocr
+fi

@@ -1,0 +1,57 @@
+<div data-bbox="121 69 156 86" data-label="Page-Header">§21</div>
+<div data-bbox="417 69 575 85" data-label="Page-Header">The laminar wake</div>
+<div data-bbox="848 69 877 85" data-label="Page-Header">71</div>
+<div data-bbox="118 94 877 126" data-label="Text">
+<p>It is therefore clear that <math>v_{1y}</math> differs from (21.9) in that <math>F_x</math> is replaced by <math>F_y</math>, and <math>v_{1z} = 0</math>. Thus we find</p>
+</div>
+<div data-bbox="235 136 877 170" data-label="Equation-Block">
+<math display="block">v_y = -\frac{F_x}{4\pi\rho v_x} \exp \{-U(y^2 + z^2)/4v_x\} + \partial\Phi/\partial y, \quad v_z = \partial\Phi/\partial z. \quad (21.11)</math>
+</div>
+<div data-bbox="118 179 879 212" data-label="Text">
+<p>To determine the function <math>\Phi</math>, we proceed as follows. We write the equation of continuity, neglecting the longitudinal derivative:</p>
+</div>
+<div data-bbox="295 219 692 255" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{v} \cong \frac{\partial v_y}{\partial y} + \frac{\partial v_z}{\partial z} = \left(\frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right) \Phi + \frac{\partial v_{1y}}{\partial y} = 0.</math>
+</div>
+<div data-bbox="118 263 877 281" data-label="Text">
+<p>Differentiating this equation with respect to <math>x</math> and using equation (21.7) for <math>v_{1y}</math>, we obtain</p>
+</div>
+<div data-bbox="318 286 676 366" data-label="Equation-Block">
+<math display="block">\begin{aligned} \left(\frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right) \frac{\partial \Phi}{\partial x} &amp;= -\frac{\partial}{\partial y} \left(\frac{\partial v_{1y}}{\partial x}\right) \\ &amp;= -\frac{v}{U} \left(\frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right) \frac{\partial v_{1y}}{\partial y}. \end{aligned}</math>
+</div>
+<div data-bbox="118 375 179 391" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="386 399 602 417" data-label="Equation-Block">
+<math display="block">\partial\Phi/\partial x = -(v/U)\partial v_{1y}/\partial y.</math>
+</div>
+<div data-bbox="118 423 877 457" data-label="Text">
+<p>Finally, substituting the expression for <math>v_{1y}</math> (the first term in (21.11)) and integrating with respect to <math>x</math>, we have</p>
+</div>
+<div data-bbox="274 465 877 500" data-label="Equation-Block">
+<math display="block">\Phi = -\frac{F_y}{2\pi\rho U} \frac{y}{y^2 + z^2} \{\exp[-U(y^2 + z^2)/4v_x] - 1\}; \quad (21.12)</math>
+</div>
+<div data-bbox="118 508 877 542" data-label="Text">
+<p>the constant of integration is chosen so that <math>\Phi</math> remains finite when <math>y = z = 0</math>. In spherical polar coordinates (with the azimuthal angle <math>\phi</math> measured from the <math>xy</math>-plane)</p>
+</div>
+<div data-bbox="309 550 877 584" data-label="Equation-Block">
+<math display="block">\Phi = -\frac{F_y}{2\pi\rho U} \frac{\cos \phi}{r\theta} \{\exp[-Ur\theta^2/4v] - 1\}. \quad (21.13)</math>
+</div>
+<div data-bbox="118 592 877 642" data-label="Text">
+<p>It is seen from (21.11)–(21.13) that <math>v_y</math> and <math>v_z</math>, unlike <math>v_x</math>, contain terms which decrease only as <math>1/\theta^2</math> when we move away from the axis of the wake, as well as those which decrease exponentially with increasing <math>\theta</math> (for a given <math>r</math>).</p>
+</div>
+<div data-bbox="139 642 783 658" data-label="Text">
+<p>If there is no lift, the flow in the wake is axially symmetrical, and <math>\Phi \equiv 0</math>.‡</p>
+</div>
+<div data-bbox="118 667 327 682" data-label="Section-Header">
+<h4>FLOW OUTSIDE THE WAKE</h4>
+</div>
+<div data-bbox="118 682 879 732" data-label="Text">
+<p>Outside the wake, potential flow may be assumed. Since we are interested only in the terms in the potential <math>\Phi</math> which decrease least rapidly at large distances, we seek a solution of Laplace's equation</p>
+</div>
+<div data-bbox="225 738 767 774" data-label="Equation-Block">
+<math display="block">\triangle \Phi = \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial \Phi}{\partial r} \right) + \frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial \Phi}{\partial \theta} \right) + \frac{1}{r^2 \sin^2 \theta} \frac{\partial^2 \Phi}{\partial \phi^2} = 0</math>
+</div>
+<div data-bbox="118 827 881 879" data-label="Footnote">
+<p>‡ This is true, in particular, for the wake behind a sphere. In this connection it may be noted that the formulae obtained, like (21.16) below, are in agreement with the velocity distribution (20.24) for flow at very low Reynolds numbers. In this case, the whole of the flow pattern described is moved to very large distances <math>r \gg l/R</math>, where <math>l</math> is the size of the body.</p>
+</div>

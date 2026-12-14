@@ -1,0 +1,38 @@
+NOTATION 
+p 
+density 
+p 
+pressure 
+T 
+temperature 
+s 
+entropy per unit mass 
+ε 
+internal energy per unit mass 
+w = ε 4- ρ/ρ heat function (enthalpy) 
+γ = 
+cp/cv ratio of specific heats at constant pressure and constant volume 
+η 
+dynamic viscosity 
+v = 
+η/ρ kinematic viscosity 
+K 
+thermal conductivity 
+χ = K/pcp thermometric conductivity 
+R 
+Reynolds number 
+c 
+velocity of sound 
+M 
+ratio of fluid velocity to velocity of sound (Mach number) 
+Vector and tensor (three-dimensional) suffixes are denoted by Latin letters i, /c, /, . . . . 
+Summation over repeated ("dummy") suffixes is everywhere implied. The unit tensor is ôik: 
+References to other volumes in the Course of Theoretical Physics: 
+Fields = Vol. 2 (The Classical Theory of Fields, fourth English edition, 1975). 
+QM = Vol. 3 (Quantum Mechanics, third English edition, 1977). 
+SP 1 = Vol. 5 (Statistical Physics, Part 1, third English edition, 1980). 
+EC M = Vol. 8 (Electrodynamics of Continuous Media, second English edition, 1984). 
+SP 2 = Vol. 9 (Statistical Physics, Part 2, English edition, 1980). 
+PK = Vol. 10 (Physical Kinetics, English edition, 1981). 
+All are published by Pergamon Press. 
+Xlll 

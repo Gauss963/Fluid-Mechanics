@@ -1,0 +1,411 @@
+% Source PDF 423
+\chapter{The Intersection of Surfaces of Discontinuity}
+\origpage{414}%
+\section{Rarefaction waves}
+
+The line of intersection of two shock waves is, mathematically, a singular line of two functions describing the gas flow. The vertex of an acute angle on the surface of a body past which the gas flows is always such a singular line. It is found that the gas flow near the singular line can be investigated in a general manner (L. Prandtl and T. Meyer 1908).
+
+In considering the region near a small segment of the singular line, we may regard the latter as a straight line, which we take as the $z$-axis in a system of cylindrical polar coordinates $r$, $\phi$, $z$. Near the singular line, all quantities depend considerably on the angle $\phi$, but their dependence on the coordinate $r$ is only slight, and for sufficiently small $r$ it can be neglected. The dependence on the coordinate $z$ is also unimportant; the change in the flow pattern over a small segment of the singular line may be neglected.
+
+Thus we have to investigate a steady flow in which all quantities are functions of $\phi$ only. The equation of conservation of entropy, $\mathbf{v} \cdot \nabla  s = 0$, gives $v_\phi \dd s/\dd \phi = 0$, whence $s = \text{constant}$,\fn{If $v_\phi = 0$, we easily deduce from the equations of motion given below that $v_r = 0$, $v_z \neq 0$. Such a flow would correspond to the intersection of surfaces of tangential discontinuity (with a discontinuous velocity $v_z$), and is of no interest, since such discontinuities are unstable.} i.e.~the flow is isentropic. In Euler's equation we can therefore replace $\nabla  p/\rho$ by $\nabla  w$: $(\mathbf{v} \cdot \nabla )\mathbf{v} = -\nabla  w$. In cylindrical polar coordinates, we have three equations:
+\[\frac{v_\phi \dd v_r}{r \dd \phi} - \frac{v_\phi^2}{r} = 0, \quad \frac{v_\phi \dd v_\phi}{r \dd \phi} + \frac{v_r v_\phi}{r} = -\frac{1}{r} \frac{\dd w}{\dd \phi}, \quad v_\phi \frac{\dd v_z}{\dd \phi} = 0.\]
+From the last of these we have $v_z = \text{constant}$, and without loss of generality we can put $v_z = 0$, regarding the flow as two-dimensional; this is simply a matter of suitably defining the velocity of the coordinate system along the $z$-axis. The first two equations can be written
+\[v_\phi = \dd v_r/\dd \phi, \tag{109.1}\]
+\[v_\phi \left( \frac{\dd v_\phi}{\dd \phi} + v_r \right) = -\frac{1}{\rho} \frac{\dd p}{\dd \phi} = -\frac{\dd w}{\dd \phi}. \tag{109.2}\]
+Substituting (109.1) in (109.2), we have
+\[v_\phi \frac{\dd v_\phi}{\dd \phi} + v_r \frac{\dd v_r}{\dd \phi} = -\frac{\dd w}{\dd \phi},\]
+% Source PDF 424
+\origpage{415}%
+or, integrating,
+\[w + \frac{1}{2}(v_\phi^2 + v_r^2) = \text{constant.}\tag{109.3}\]
+We may notice that equation (109.1) implies that curl v = 0, i.e.~we have potential flow, as a result of which Bernoulli's equation (109.3) holds.
+
+Next, the equation of continuity, $\nabla\cdot (\rho \mathbf{v}) = 0$, gives
+\[\rho v_r + \frac{\dd }{\dd \phi}(\rho v_\phi) = \rho \left( v_r + \frac{\dd v_\phi}{\dd \phi} \right) + v_\phi \frac{\dd \rho}{\dd \phi} = 0.\tag{109.4}\]
+Using (109.2), we obtain
+\[\left( \frac{\dd v_\phi}{\dd \phi} + v_r \right) \left( 1 - v_\phi^2 \frac{\dd \rho}{\dd p} \right) = 0.\]
+The derivative $\dd p/\dd \rho$, or more correctly $(\partial p / \partial \rho)_s$, is just the square of the velocity of sound. Thus
+\[\left( \frac{\dd v_\phi}{\dd \phi} + v_r \right) \left( 1 - \frac{v_\phi^2}{c^2} \right) = 0.\tag{109.5}\]
+This equation can be satisfied in either of two ways. Firstly, we may have $\dd v_\phi/\dd \phi + v_r = 0$. Then, from (109.2), $p = \text{constant}$ and $\rho = \text{constant}$, and from (109.3) we find that $v^2 = v_r^2 + v_\phi^2 = \text{constant}$, i.e.~the velocity is constant in magnitude. It is easy to see that in this case the velocity is constant in direction also. The angle $\chi$ between the velocity and some given direction in the plane of the motion is (Fig.~96)
+\[\chi = \phi + \tan^{-1}(v_\phi/v_r).\tag{109.6}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig096}
+  \caption{}\label{fig:96}
+\end{figure}
+
+Differentiating this expression with respect to $\phi$ and using formulae (109.1) and (109.2), we easily obtain
+\[\dd \chi/\dd \phi = -(v_r/\rho v_\phi v^2) \dd p/\dd \phi.\tag{109.7}\]
+Since $p = \text{constant}$, it follows that $\chi = \text{constant}$. Thus, if the first factor in (109.5) is zero, we have the trivial solution of a uniform flow.
+
+Secondly, equation (109.5) can be satisfied by putting $1 - v_\phi^2/c^2 = 0$, i.e.~$v_\phi = \pm c$. The radial velocity is given by (109.3). Denoting the constant in that equation by $w_0$, we find that
+\[v_\phi = \pm c, \quad v_r = \pm \sqrt{[2(w_0 - w) - c^2]}.\]
+
+% Source PDF 425
+\origpage{416}%
+In this solution, the velocity component $v_\phi$ perpendicular to the radius vector is equal to the local velocity of sound at every point. The total velocity $v = \sqrt{(v_\phi^2 + v_r^2)}$ therefore exceeds that of sound. Both the magnitude and the direction of the velocity are different at different points. Since the velocity of sound cannot vanish, it is clear that the function $v_\phi(\phi)$, which is continuous, must everywhere be $+c$, or else everywhere $-c$. By measuring the angle $\phi$ in the appropriate direction, we can take $v_\phi = c$. We shall see below that the choice of the sign of $v_r$ follows from physical considerations, and that the plus sign must be taken. Thus
+\[v_\phi = c, \quad v_r = \sqrt{[2(w_0 - w) - c^2]}.\tag{109.8}\]
+From the equation of continuity (109.4) we have $\dd \phi = -\dd (\rho v_\phi)/\rho v_r$. Substituting (109.8) and integrating, we have
+\[\phi = - \int \frac{\dd (\rho c)}{\rho \sqrt{[2(w_0 - w) - c^2]}}.\tag{109.9}\]
+If the equation of state of the gas and the adiabatic equation are known (we recall that $s$ is constant), this formula can be used to determine all quantities as functions of the angle $\phi$. Thus formulae (109.8) and (109.9) completely determine the gas flow.
+
+Let us now study in more detail the solution which we have obtained. First of all, we notice that the straight lines $\phi = \text{constant}$ intersect the streamlines at every point at the Mach angle (whose sine is $v_\phi/v = c/v$), i.e.~they are characteristics. Thus one family of characteristics (in the $xy$-plane) is a pencil of straight lines through the singular point, and has an important property in this case: all quantities are constant along each characteristic. In this respect the solution concerned plays the same part in the theory of steady two-dimensional flow as does the similarity flow discussed in \S{}99 in the theory of non-steady one-dimensional flow. We shall return to this point in \S{}115.
+
+It is seen from (109.9) that $(\rho c)' < 0$, the prime denoting differentiation with respect to $\phi$. Putting $(\rho c)' = \rho' \dd (\rho c)/\dd \rho$ and noticing that the derivative $\dd (\rho c)/\dd \rho$ is positive (see (99.9)), we find that $\rho' < 0$, and therefore so are the derivatives $\rho' = c^2 \rho'$ and $w' = p'/\rho$. Next, from the fact that $w'$ is negative it follows that the velocity $v = \sqrt{[2(w_0 - w)]}$ increases with $\phi$. Finally, from (109.7), $\chi' > 0$. Thus we have
+\[\dd p/\dd \phi < 0, \quad \dd \rho/\dd \phi < 0, \quad \dd v/\dd \phi > 0, \quad \dd \chi/\dd \phi > 0.\tag{109.10}\]
+In other words, when we go round the singular point in the direction of flow, the density and pressure decrease, while the magnitude of the velocity increases and its direction rotates in the direction of flow.
+
+The flow just described is often called a \emph{rarefaction wave}, and we shall use this name in what follows.
+
+It is easy to see that a rarefaction wave cannot exist throughout the region surrounding the singular line. For, since $v$ increases monotonically with $\phi$, a complete circuit round the origin (i.e.~a change of $\phi$ by $2\pi$) would give a value for $v$ different from the initial one, which is impossible. For this reason, the actual pattern of flow round the singular line must be composed of a series of sectors separated by planes $\phi = \text{constant}$ which are surfaces of discontinuity. In each of these regions we have either a rarefaction wave or a flow with constant velocity. The number and nature of these regions for various particular cases will be established in the following sections. Here we shall simply mention that the boundary between a rarefaction wave and a uniform flow must be a weak discontinuity: it cannot be a tangential discontinuity (of $v_r$), since the normal velocity component $v_\phi = c$ does not
+% Source PDF 426
+\origpage{417}%
+vanish on it. Nor can it be a shock wave, since the normal velocity component $v_\phi$ must be greater than the velocity of sound on one side of such a discontinuity and smaller on the other side, whereas in our problem we always have $v_\phi = c$ on one side of the boundary.
+
+An important conclusion can be drawn from the foregoing. Disturbances which cause weak discontinuities leave the singular line (the $z$-axis) and are propagated away from it. This means that the weak discontinuities bounding the rarefaction wave must be ones which leave this line, i.e.~the velocity component $v_r$ tangential to the weak discontinuity must be positive. This justifies the choice of the sign of $v_r$ made in (109.8).
+
+Let us now apply these formulae to a polytropic gas. In such a gas $w = c^2/(\gamma - 1)$, while the equation of the Poisson adiabatic can be written
+\[\rho c^{-2/(\gamma-1)} = \text{constant}, \quad p c^{-2\gamma/(\gamma-1)} = \text{constant};\tag{109.11}\]
+cf.~(99.13). Using these formulae, we can put the integral (109.9) in the form
+\[\phi = - \sqrt{\frac{\gamma+1}{\gamma-1}} \int \frac{\dd c}{\sqrt{(c_*^2 - c^2)}},\]
+where $c_*$ is the critical velocity (see (83.14)). Hence
+\[\phi = \sqrt{\frac{\gamma+1}{\gamma-1}} \cos^{-1} \frac{c}{c_*} + \text{constant},\]
+or, if we measure $\phi$ in such a way that the constant is zero,
+\[v_\phi = c = c_* \cos \sqrt{[(\gamma-1)/(\gamma+1)]} \phi.\tag{109.12}\]
+According to formula (109.8) we therefore have
+\[v_r = \sqrt{\frac{\gamma+1}{\gamma-1}} c_* \sin \sqrt{\frac{\gamma-1}{\gamma+1}} \phi.\tag{109.13}\]
+Next, using the Poisson adiabatic equation in the form (109.11), we can find the pressure as a function of the angle $\phi$:
+\[p = p_* \cos^{2\gamma/(\gamma-1)} \sqrt{\frac{\gamma-1}{\gamma+1}} \phi.\tag{109.14}\]
+Finally, we have for the angle $\chi$ (109.6)
+\[\chi = \phi + \tan^{-1} \left( \sqrt{\frac{\gamma-1}{\gamma+1}} \cot \sqrt{\frac{\gamma-1}{\gamma+1}} \phi \right),\tag{109.15}\]
+the angles $\chi$ and $\phi$ being measured from the same initial line.
+
+Since we must have $v_r > 0$, $c > 0$, the angle $\phi$ in these formulae can vary only between 0 and $\phi_{\max}$, where
+\[\phi_{\max} = \frac{1}{2} \pi \sqrt{[(\gamma+1)/(\gamma-1)]}.\tag{109.16}\]
+This means that the rarefaction wave can occupy a sector whose angle does not exceed $\phi_{\max}$; for a diatomic gas (air, for example), this angle is $219.3^\circ$. When $\phi$ varies from 0 to $\phi_{\max}$, the angle $\chi$ varies from $\frac{1}{2} \pi$ to $\phi_{\max}$. Thus the direction of the velocity in the rarefaction wave can turn through an angle not exceeding $\phi_{\max} - \frac{1}{2} \pi$ ($= 129.3^\circ$ for air).
+
+For $\phi = \phi_{\max}$ the pressure is zero. In other words, if the rarefaction wave occupies the maximum angle, the weak discontinuity on one side is a boundary with a vacuum, and is, of
+% Source PDF 427
+\origpage{418}%
+course, a streamline; we have $v_\phi = c = 0$, $v_r = v = \sqrt{[(\gamma + 1)/(\gamma - 1)]}c_* = v_{\max}$, i.e.~the velocity is radial and attains its limiting value $v_{\max}$ (see \S{}83).
+
+Figure 97 shows graphs of $p/p_*$, $c_*/v$ and $\chi_1 = \chi - \frac{1}{2}\pi$ as functions of the angle $\phi$ for air ($\gamma = 1.4$).
+
+It is useful to note the form of the curve in the $v_x v_y$-plane defined by formulae (109.12) and (109.13) (called the \emph{velocity hodograph}). It is an arc of an epicycloid between circles with radii $v = c_*$ and $v = v_{\max}$ (Fig.~98).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig097}
+  \caption{}\label{fig:97}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig098}
+  \caption{}\label{fig:98}
+\end{figure}
+
+% Source PDF 428
+\origpage{419}%
+\problems
+
+\problem Determine the form of the streamlines in a rarefaction wave.
+
+\solution The equation of the streamlines for two-dimensional flow is, in polar coordinates, $\dd r/v_r = r \dd \phi/v_\phi$. Substituting (109.12) and (109.13) and integrating, we obtain
+\[r = r_0 \cos^{-(\gamma+1)/(\gamma-1)} \sqrt{[(\gamma-1)/(\gamma+1)]} \phi.\]
+These streamlines form a family of similar curves concave toward the origin, which is the centre of similarity.
+
+\problem Determine the maximum possible angle between the weak discontinuities bounding a rarefaction wave, for given values $v_1$, $c_1$ of the gas velocity and the velocity of sound at one discontinuity.
+
+\solution The angle $\phi$ corresponding to the first discontinuity is, by (109.12),
+\[\phi_1 = \sqrt{\frac{\gamma+1}{\gamma-1}} \cos^{-1} \frac{c_1}{c_*}.\]
+The value of $\phi_2$ is $\phi_{\max}$, so that the angle required is
+\[\phi_2 - \phi_1 = \sqrt{\frac{\gamma+1}{\gamma-1}} \sin^{-1} \frac{c_1}{c_*}.\]
+The critical velocity $c_*$ is given in terms of $v_1$ and $c_1$ by Bernoulli's equation:
+\[w_1 + \frac{1}{2} v_1^2 = \frac{c_1^2}{\gamma-1} + \frac{1}{2} v_1^2 = \frac{\gamma+1}{2(\gamma-1)} c_*^2.\]
+The maximum possible angle through which the gas velocity can turn in a rarefaction wave is accordingly, by (109.15), the difference $\chi_{\max} = \chi(\phi_1) - \chi(\phi_2)$:
+\[\chi_{\max} = \sqrt{\frac{\gamma+1}{\gamma-1}} \sin^{-1} \frac{c_1}{c_*} - \sin^{-1} \frac{c_1}{v_1}.\]
+As a function of $v_1/c_1$, $\chi_{\max}$ is greatest for $v_1/c_1 = 1$:
+\[\chi_{\max} = \frac{1}{2} \pi \left( \sqrt{\frac{\gamma+1}{\gamma-1}} - 1 \right).\]
+For $v_1/c_1 \rightarrow \infty$, $\chi_{\max}$ tends to zero:
+\[\chi_{\max} = \frac{2}{\gamma-1} \frac{c_1}{v_1}.\]
+\section{Classification of intersections of surfaces of discontinuity}
+
+Shock waves can intersect along a line. In considering the flow near a small segment of this line, we can assume that it is a straight line, and that the surfaces of discontinuity are planes. It is therefore sufficient to discuss the intersection of plane shock waves.
+
+The line of intersection of two discontinuities is, mathematically, a singular line, as has already been mentioned at the beginning of \S{}109. The flow pattern near this line consists of a number of sectors, in each of which we have either uniform flow or a rarefaction wave of the kind described in \S{}109. It is possible to give a general classification of the possible types of intersection of surfaces of discontinuity.\fn{This is due to L. D. Landau (1944), with supplementary points (relating to the interaction of shock waves with tangential and weak discontinuities) added by S. P. D'yakov (1954).}
+
+First of all, we must make the following remark. If the gas flow on both sides of a shock wave is supersonic, then (as mentioned at the beginning of \S{}92) we can speak of the ``direction'' of the shock wave, and accordingly distinguish shock waves leaving the line of
+% Source PDF 429
+\origpage{420}%
+intersection from those reaching it. In the former case, the tangential velocity component is directed away from the line of intersection, and we can say that the disturbances which cause the discontinuity leave this line. In the latter case, the disturbances leave a point not on the line of intersection.
+
+If the flow on one side of the shock wave is subsonic, then disturbances are propagated in both directions along its surface, and the ``direction'' of the shock has, strictly, no meaning. In the arguments given below, however, what is important is that disturbances leaving the point of intersection can be propagated along such a discontinuity. In this sense, such shock waves play the same part in the following discussion as the purely supersonic shocks which leave the intersection, and we shall include both kinds in the term ``shocks which leave the intersection''.
+
+Figures 99--104 show the flow patterns in a plane perpendicular to the line of intersection. We can assume, without loss of generality, that the flow occurs in this plane. The velocity component parallel to the line of intersection (which lies in all the planes of discontinuity) must be the same in all regions round the line of intersection, and can therefore be made to vanish by an appropriate choice of the coordinate system.
+
+Let us first mention some configurations that are certainly impossible. It is easy to see that there can be no intersection of shock waves in which no shock reaches the intersection. For instance, in the intersection of two shock waves leaving the intersection, shown in Fig.~99a, the streamlines of the flow incident from the left would deviate in opposite directions, whereas the velocity should be constant throughout region 2, and this difficulty cannot be overcome by adding any further discontinuities in region 2.\fn{In order not to encumber the discussion with repetitive arguments, we shall not give similar considerations for cases where there are regions of subsonic flow and the shock leaving the intersection is actually a shock wave bounded by a subsonic region.} Similarly, we can see that the intersection of a shock wave and a rarefaction wave both leaving the intersection, shown in Fig.~99b, is impossible; although the velocity in region 2 can be constant in direction, the pressure cannot be constant, since it increases in a shock wave but decreases in a rarefaction wave.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig099}
+  \caption{}\label{fig:99}
+\end{figure}
+
+Next, since the intersection cannot affect shock waves reaching it, the simultaneous intersection (along a common line) of more than two such waves, which are due to other causes, would be an improbable coincidence. Thus only one or two shock waves can reach the intersection.
+
+% Source PDF 430
+\origpage{421}%
+The following fact is very important. The gas flowing past a point of intersection can pass through only one shock or rarefaction wave leaving this point. For example, let the gas pass through two successive shock waves leaving the point $O$, as shown in Fig.~99c. Since the normal velocity component $v_{2n}$ behind the shock $Oa$ is $v_{2n} < c_2$, the velocity component in region 2 normal to the shock $Ob$ must also be less than $c_2$, in contradiction to a fundamental property of shock waves. Similarly, we can see that the gas cannot pass through two successive rarefaction waves, or a shock wave and a rarefaction wave, leaving the point $O$.
+
+These arguments evidently cannot be extended to shock waves reaching the point of intersection.
+
+We can now proceed to enumerate the possible types of intersection. Figure 100 shows an intersection involving one shock wave $Oa$ reaching it and two shock waves $Ob$, $Oc$ leaving it. This case may be regarded as the splitting of one shock wave into two.\fn{It should be noticed that a shock wave cannot divide into a shock and a rarefaction wave; it is easily seen that the changes in the pressure and the direction of the velocities in the two waves leaving cannot be reconciled.} It is easy to see that, besides the two shock waves leaving, there must be formed a tangential discontinuity $Od$ lying between them, which separates the gas flowing through $Ob$ from that flowing through $Oc$.\fn{As usual, the tangential discontinuity in reality becomes a turbulent region.} For the shock $Oa$ is due to other causes, and is therefore completely defined. This means that the thermodynamic quantities ($p$ and $\rho$, say) and the velocity $\mathbf{v}$ have given values in regions 1 and 2. There remain at our disposal, therefore, only two quantities (the angles giving the directions of the discontinuities $Ob$ and $Oc$) with which to satisfy, in general, four conditions (the constancy of $p$, $\rho$ and two velocity components) in the region 3--4, which would have to be satisfied in the absence of the tangential discontinuity $Od$. The addition of the latter, however, reduces the number of conditions to two (the constancy of the pressure and of the direction of the velocity).
+
+An arbitrary shock wave, however, cannot divide in this manner. A shock wave reaching the intersection is defined by two parameters (for a given thermodynamic state of gas 1), say the Mach number $M_1$ of the incident stream and the ratio of pressures $p_1/p_2$. It can divide in two only in a certain region in the plane of these two parameters.\fn{The determination of this region involves very laborious algebraic or numerical calculations. Again, the ``direction'' of the shock waves is important. Cases with two shocks reaching the intersection and one leaving it would constitute an intersection of two discontinuities due to other causes, and therefore reaching the point of intersection with given values of all parameters. Their fusion into one shock is possible only when these arbitrary parameters are related in a certain way, and this would be an improbable coincidence.}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig100}
+  \caption{}\label{fig:100}
+\end{figure}
+
+% Source PDF 431
+\origpage{422}%
+Intersections involving two shock waves reaching them can be regarded as ``collisions'' of two shocks due to other causes. Here two essentially different cases are possible, as shown in Fig.~101.
+
+In the first case, the collision of two shock waves results in two other shock waves leaving the point of intersection. If all the necessary conditions are to be fulfilled, a tangential discontinuity must again be formed, and it must lie between the two resulting shock waves.
+
+In the second case, instead of two shock waves, there are formed one shock wave and one rarefaction wave.
+
+Two colliding shock waves are defined by three parameters (for instance, $M_1$ and the ratios $p_1/p_2$, $p_1/p_3$). The types of intersection just described are possible only for certain ranges of values of these parameters. If the values of the parameters do not lie in these ranges, the collision of the shock waves must be preceded by their breaking up.
+
+Let us next consider the types of intersection that can occur when a shock wave meets a tangential discontinuity.
+
+Figure 102a shows the reflection of a shock wave from the boundary between gas in motion and gas at rest. Region 5 contains gas at rest, separated from the gas in motion by a tangential discontinuity. In the two regions 1 and 4 adjoining it, the pressure must be the same and equal to $p_s$. Since the pressure increases in a shock wave, it is clear that the shock must be reflected from the tangential discontinuity as a rarefaction wave 3, which reduces the pressure to its initial value. The tangential discontinuity has a kink at the point of intersection.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig101}
+  \caption{}\label{fig:101}
+\end{figure}
+
+% Source PDF 432
+\origpage{423}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig102}
+  \caption{}\label{fig:102}
+\end{figure}
+
+The intersection of a shock wave with a tangential discontinuity having a non-zero but subsonic flow velocity on the other side is impossible. Neither a shock wave nor a rarefaction wave can penetrate into a subsonic region, and in this region there can thus be only a trivial flow with constant velocity, so that the tangential discontinuity cannot have a kink. The shock wave cannot be reflected as a rarefaction wave, since this would necessarily give the tangential discontinuity a kink; reflection as a shock wave is also impossible, since it would then be impossible to satisfy the condition of equal pressures at the tangential discontinuity.
+
+If the flow on either side of a tangential discontinuity is supersonic, there are two possible configurations. In one (Fig.~102b), in addition to the incident shock wave, reflected and refracted shocks are formed; the tangential discontinuity has a kink. In the other (Fig.~102c), a reflected rarefaction wave is formed, and a refracted shock wave transmitted into the other gas. Both can occur only in certain ranges of the parameters of the incident shock wave and the tangential discontinuity.\fn{These two configurations are a kind of generalization of the cases shown in Figs.~100 and 101b.}
+
+The interaction of two tangential discontinuities may yield a configuration with no shock wave reaching it and two leaving it; in the absence of the tangential discontinuities, this is impossible, as shown above. In Fig.~103, the gas in region 1 is at rest; the configuration is, however, evidently possible only if there is supersonic flow in regions 2 and 5.
+
+We may briefly discuss the intersection of a shock wave with a weak discontinuity arriving from an external source. Here two cases can occur, according as the flow behind the shock wave is supersonic or subsonic. In the former case (Fig.~104a), the weak discontinuity is refracted at the shock wave into the space behind the latter; the shock itself is not refracted at the intersection, but has a singularity of a higher order, like that at a weak discontinuity. Moreover, the entropy change in the shock wave must cause behind it a weak tangential discontinuity, at which the derivatives of the entropy are discontinuous.
+
+If, however, the flow becomes subsonic behind the shock wave, the weak discontinuity
+% Source PDF 433
+\origpage{424}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig103}
+  \caption{}\label{fig:103}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig104}
+  \caption{}\label{fig:104}
+\end{figure}
+
+cannot penetrate into this region, and it ceases at the point of intersection (Fig.~104b). The latter is now a singular point; for example, if the incident discontinuity relates to the first derivatives of hydrodynamic quantities, and the one leaving is a weak tangential discontinuity, it can be shown that the shock wave and the pressure distribution near the intersection have logarithmic singularities. Furthermore, as in the previous case, a weak tangential discontinuity of the entropy must occur behind the shock wave.\fn{A detailed quantitative analysis of the intersection of shock waves with weak discontinuities is given by S. P. D'yakov, \emph{Soviet Physics JETP} 6, 729, 739, 1958.}
+
+The foregoing discussion of the interaction of shock waves with weak discontinuities applies also to that with weak tangential discontinuities. If the flow behind the shock wave is supersonic, a weak discontinuity and a weak tangential discontinuity are formed there; if it is subsonic, only a refracted weak tangential discontinuity occurs.
+
+% Source PDF 434
+\origpage{425}%
+Finally, let us refer also to the interaction between weak and tangential discontinuities. If the flow on either side of the tangential discontinuity is supersonic, then reflected and refracted weak discontinuities are formed, in addition to the incident one; if there is subsonic flow beyond the tangential discontinuity, the weak discontinuity does not penetrate there, and undergoes ``total internal reflection''.
+
+\section{The intersection of shock waves with a solid surface}
+
+An important part in the phenomenon of steady interaction of shock waves with the surface of a body is played by their intersection with the boundary layer. This interaction is very complex, and a detailed discussion is outside the scope of this book; we shall give here only some general results.\fn{The boundary layer necessarily contains a subsonic part adjoining the surface, into which the shock wave cannot penetrate. In speaking of the intersection, we ignore this fact, which does not affect the following discussion.}
+
+The pressure is discontinuous in a shock wave, and increases in the direction of motion of the gas. Hence, if the shock wave intersects the surface, there must be a finite increment of pressure over a very short distance near the place of intersection, i.e.~there must be a very large positive pressure gradient. We know, however, that such a rapid increase in pressure cannot occur near a solid wall (see the end of \S{}40); it would cause separation, and the pattern of flow round the body is changed in such a way that the shock wave moves away to a sufficient distance from the surface. An exception occurs only when the shock wave is weak. It is clear from the proof given at the end of \S{}40 that the impossibility of a positive pressure discontinuity at the boundary layer is a consequence of the assumption that this discontinuity is large: it must exceed a certain limit depending on the value of $R$, which diminishes when $R$ increases.
+
+Thus we reach the following important conclusions. The steady intersection of strong shock waves with a solid surface is impossible. A solid surface can intersect only weak shock waves, and the limiting intensity decreases with increasing $R$. The maximum permissible intensity of the shock wave also depends on whether the boundary layer is laminar or turbulent. If the boundary layer is turbulent, the onset of separation is retarded (\S{}45). In a turbulent boundary layer, therefore, stronger shock waves can leave the surface of the body than in a laminar boundary layer.
+
+It should be emphasized that these arguments rely on the fact that the boundary layer exists in front of the shock wave (i.e upstream of it). The results obtained therefore do not relate to shock waves which leave the leading edge of the body; the latter can occur, for instance in flow past an acute-angled wedge, a case which is discussed in detail in \S{}112. In the latter case the gas reaches the vertex of the angle from outside, i.e.~from a region in which there is no boundary layer. It is therefore clear that the present arguments do not deny that shock waves can occur which leave the vertex of such an angle.
+
+In subsonic flow, separation can occur only when the pressure in the main stream increases downstream along the surface. In supersonic flow, however, it is found that separation can occur even when the pressure decreases downstream. Such a phenomenon can occur by the combination of a weak shock wave with a separation, the pressure increase necessary for separation taking place in the shock wave; the pressure may either increase or decrease downstream in the region in front of the shock wave.
+
+All the above discussion relates only to a steady intersection, with the shock wave and the
+% Source PDF 435
+\origpage{426}%
+body at relative rest. Let us now consider non-steady intersections, when a moving shock wave is incident on a solid body, so that the line of intersection moves on the surface. Such an intersection is accompanied by reflection of the shock wave: besides the incident wave, a reflected wave leaving the body is formed.
+
+We shall examine the phenomenon in a system of coordinates which moves with the line of intersection; in this system the shock waves are steady. The simplest type of reflection occurs when the reflected wave leaves the line of intersection itself; this is called \emph{regular} reflection (Fig.~105). If the angle of incidence $\alpha_1$ and the intensity of the incident shock are given, the flow in region 2 is uniquely determined. The gas velocity in the reflected shock must be turned through an angle such that it is again parallel to the surface. When this angle is given, the position and intensity of the reflected shock are obtained from the equation of the shock polar. For a given angle, the shock polar determines two different shock waves, those of the weak and strong families (\S{}92). Experimental results show that in fact the reflected shock always belongs to the weak family, and we shall assume this in what follows. It should be pointed out that, when the intensity of the incident shock tends to zero, the intensity of the reflected shock then tends to zero also, and the angle of reflection $\alpha_2$ tends to the angle of incidence $\alpha_1$, as we should expect in accordance with the acoustic approximation. In the limit $\alpha_1 \rightarrow 0$, the reflected shock of the weak family passes continuously into the shock obtained when a shock wave is incident ``frontally'' (\S{}100, Problem 1).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig105}
+  \caption{}\label{fig:105}
+\end{figure}
+
+The mathematical calculations for regular reflection (in a perfect gas) offer no difficulty in principle, but the algebra is extremely laborious. Here we shall give only some of the results.\fn{A more detailed account of the reflection of shock waves is given by R. Courant and K. O. Friedrichs, \emph{Supersonic Flow and Shock Waves}, New York 1948, Chapter IV, by R. von Mises, \emph{Mathematical Theory of Compressible Fluid Flow}, New York 1958, \S{}23, and by W. Bleakney and A. H. Taub, \emph{Reviews of Modern Physics} 21, 584, 1949.}
+
+It is clear from the general properties of the shock polar that regular reflection is not possible for arbitrary values of the parameters of the incident shock (the angle of incidence $\alpha_1$ and the ratio $p_2/p_1$). For a given ratio $p_2/p_1$ there is a maximum possible angle $\alpha_{1k}$, and for $\alpha_1 > \alpha_{1k}$ regular reflection is impossible. As $p_2/p_1 \rightarrow \infty$, the maximum angle tends to a value which depends on $\gamma$ ($= 40^\circ$ for air). As $p_2/p_1 \rightarrow 1$, $\alpha_{1k}$ tends to $90^\circ$, i. e. regular reflection is possible for any angle of incidence. Figure 106 shows $\alpha_{1k}$ as a function of $p_1/p_2$ for $\gamma = 7/5$ and $5/3$.
+
+The angle of reflection $\alpha_2$ is not in general the same as the angle of incidence. There is a value $\alpha_*$ of the angle of incidence such that, if $\alpha_1 < \alpha_*$, the angle of reflection $\alpha_2 < \alpha_1$; if $\alpha_1 > \alpha_*$, on the other hand, $\alpha_2 > \alpha_1$. The value of $\alpha_*$ is $\frac{1}{2} \cos^{-1} \frac{1}{2}(\gamma - 1)$ ($= 39.2^\circ$ for air); it does not depend on the intensity of the incident shock.
+
+% Source PDF 436
+\origpage{427}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig106}
+  \caption{}\label{fig:106}
+\end{figure}
+
+For $\alpha_1 > \alpha_{1k}$ regular reflection is impossible, and the incident shock wave must break up at a distance from the surface, so that we have the pattern shown in Fig.~107, with three shock waves, and a tangential discontinuity leaving the point where the incident shock wave divides. This is called \emph{Mach reflection}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig107}
+  \caption{}\label{fig:107}
+\end{figure}
+
+\section{Supersonic flow round an angle}
+
+In investigating the flow near the vertex of an angle on the surface, it is again sufficient to consider small portions of the vertex and suppose it straight, the angle being formed by two intersecting planes. We shall speak of flow outside an angle if the angle is greater than $\pi$, and of flow inside an angle if it is less than $\pi$.
+
+Subsonic flow past an angle is not essentially different from the flow of an incompressible fluid. Supersonic flow, however, is entirely different; an important property of it is the occurrence of discontinuities leaving the vertex of the angle.
+
+Let us first consider the possible flow patterns when a supersonic gas stream reaches the vertex along one of the sides of the angle. In accordance with the general properties of supersonic flow, the stream remains uniform up to the vertex. The turning of the stream into the direction parallel to the other side of the angle occurs in a rarefaction wave leaving the vertex, and the flow pattern consists of three regions separated by weak discontinuities
+% Source PDF 437
+\origpage{428}%
+($Oa$ and $Ob$ in Fig.~108): the uniform gas stream 1 moving along the side $AO$ is turned in the rarefaction wave 2 and then moves, again with constant velocity, along the other side of the angle. It should be noticed that no turbulent region is formed; in a similar flow of an incompressible fluid, on the other hand, a turbulent region must be formed, with a line of separation at the vertex of the angle (Fig.~24, \S{}36).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig108}
+  \caption{}\label{fig:108}
+\end{figure}
+
+Let $v_1$ be the velocity of the incident stream (1 in Fig.~108), and $c_1$ the velocity of sound in it. The position of the weak discontinuity $Oa$ is determined immediately from the Mach number $M_1 = v_1/c_1$ by the condition that it intersect the streamlines at the Mach angle. The changes in velocity and pressure in the rarefaction wave are determined by formulae (109.12)--(109.15); all that is needed is the direction from which the angle $\phi$ in these formulae is to be measured. The straight line $\phi = 0$ corresponds to $v = c = c_*$; for $M_1 > 1$, there is in fact no such line, since $v/c > 1$ everywhere. However, if the rarefaction wave is imagined to be formally extended into the region to the left of $Oa$, we can use formula (109.12), and we find that the discontinuity $Oa$ must correspond to a value of $\phi$ given by
+\[\phi_1 = \sqrt{\frac{\gamma + 1}{\gamma - 1}} \cos^{-1} \frac{c_1}{c_*},\]
+and that $\phi$ must increase from $Oa$ to $Ob$. The position of the discontinuity $Ob$ is determined by the fact that the direction of the velocity becomes parallel to the side $OB$ of the angle.
+
+The angle through which the stream turns in the rarefaction wave cannot exceed the value $\chi_{\max}$ determined in \S{}109, Problem 2. If the angle $\beta$ round which the flow occurs is less
+% Source PDF 438
+\origpage{429}%
+than $\pi - \chi_{\max}$, the rarefaction wave cannot turn the stream through the necessary angle, and we have the flow pattern shown in Fig.~108b. The rarefaction in the wave 2 then proceeds to zero pressure (reached on the line $Ob$), so that the rarefaction wave is separated from the wall by a vacuum (region 3).
+
+The flow pattern described above is not the only possible one, however. Figures 109 and 110 show patterns in which a region of gas at rest adjoins the second side of the angle, this region being separated from the moving gas by a tangential discontinuity; as usual, the latter becomes a turbulent region, so that the case considered corresponds to the presence of separation.\fn{According to experimental results, the compressibility of the gas somewhat diminishes the angle of the turbulent region resulting from the tangential discontinuity.} The stream is turned through a certain angle in a rarefaction wave (Fig.~109) or in a shock wave (Fig.~110). The latter case, however, is possible only if the shock wave is not too strong (in accordance with the general considerations given in \S{}111).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig109}
+  \caption{}\label{fig:109}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig110}
+  \caption{}\label{fig:110}
+\end{figure}
+
+Which of these flow patterns will occur in any particular case depends in general on the conditions far from the angle. For instance, when gas flows out of a nozzle (the vertex of the angle being here the edge of the outlet), the relation between the pressure $p_1$ of the outgoing gas and the pressure $p_e$ of the external medium is of importance. If $p_e < p_1$, the flow is of the type shown in Fig.~109; the position and angle of the rarefaction wave are then determined by the condition that the pressure in regions 3 and 4 be equal to $p_e$. The smaller
+% Source PDF 439
+\origpage{430}%
+$p_e$, the greater the angle through which the stream must be turned. If, however, the angle $\beta$ (Fig.~109) is large, the gas pressure cannot reach the required value $p_e$; the direction of the velocity becomes parallel to the side $OB$ of the angle before the pressure falls to $p_e$. The flow near the edge of the outlet will then be as shown in Fig.~107. The pressure near the outer side $OB$ of the outlet is entirely determined by the angle $\beta$, and does not depend on the pressure $p_e$; the final decrease of the pressure to $p_e$ occurs only at a distance from the outlet.
+
+If $p_e > p_1$, on the other hand, the flow round the edge of the outlet is of the type shown in Fig.~110, with a shock wave which leaves the edge and raises the pressure from $p_1$ to $p_e$. This is possible, however, only if the difference between $p_e$ and $p_1$ is not too large, i.e.~the shock wave is not too strong; otherwise there is separation at the inner surface of the nozzle, and the shock wave moves into the nozzle, in the manner described in \S{}97.
+
+Next, let us consider flow inside an angle. In the subsonic case such a flow is accompanied by separation at a point ahead of the vertex (see the end of \S{}40). For a supersonic incident flow, however, the change in direction may be effected by a shock wave leaving the vertex (Fig.~111). Here it must again be mentioned that such a simple separationless flow pattern is possible only if the shock wave is not too strong. Its intensity increases with the angle $\chi$ through which the stream is turned, and we can therefore say that separationless flow is possible only when $\chi$ is not too large.
+
+Let us now consider the flow pattern which results when a free supersonic stream is incident on the vertex of an angle (Fig.~112). The stream is turned into directions parallel to the sides of the angle by shock waves leaving the vertex. As has been shown in \S{}111, this is the exceptional case where a shock wave of arbitrary intensity can leave a solid surface.
+
+If we know the velocities $v_1$ and $c_1$ in the incident stream 1, we can determine the positions of the shock waves and the gas flow in the regions behind them. The direction of the velocity $v_2$ must be parallel to the side $OA$ of the angle: $v_{2y}/v_{2x} = \tan \chi$. Thus $v_2$ and the
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig111}
+  \caption{}\label{fig:111}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig112}
+  \caption{}\label{fig:112}
+\end{figure}
+
+% Source PDF 440
+\origpage{431}%
+angle $\phi$ giving the position of the shock wave can be determined immediately from the shock polar, using a chord through the origin at the known angle $\chi$ to the axis of abscissae (Fig.~64), as explained in \S{}92. We have seen that, for a given $\chi$, the shock polar gives two different shock waves, with different values of $\phi$. One of these (corresponding to the point $B$ in Fig.~64) is the weaker, and in general leaves the flow supersonic; the other, stronger, shock renders the flow subsonic. In the present case of flow past an angle on a finite solid surface, we must always take the former, i.e.~the weak shock. It should be borne in mind that this choice is really decided by the conditions of the flow far from the angle. In flow past a very acute angle ($\chi$ small), the resulting shock wave must obviously be very weak. It is natural to suppose that, as the angle increases, the intensity of the shock increases monotonically; this corresponds to a movement along the arc $QC$ of the shock polar (Fig.~64), from $Q$ towards $C$.\fn{Cf., however, the first footnote to \S{}113. The purely formal problem of flow past a wedge formed by the intersection of two infinite planes is of no physical interest.}
+
+We have also seen in \S{}92 that the angle through which the velocity vector is turned in a shock wave cannot exceed a certain value $\chi_{\max}$, which depends on $M_1$. The flow pattern described above is therefore impossible if either of the sides of the angle makes an angle greater than $\chi_{\max}$ with the direction of the incident stream. In this case the gas flow near the angle must be subsonic; this is achieved by the appearance of a shock wave somewhere in front of the angle (see \S{}122). Since $\chi_{\max}$ increases monotonically with $M_1$, we can also say that, for a given value of the angle $\chi$, $M_1$ for the incident stream must be greater than a certain value $M_{1,\min}$.
+
+Finally, it may be mentioned that, if the sides of the angle are situated, relative to the incident stream, as shown in Fig.~113, then a shock wave is of course formed on only one side of the angle; the stream is turned on the other side by a rarefaction wave.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig113}
+  \caption{}\label{fig:113}
+\end{figure}
+
+\problems
+
+\problem Determine the position and intensity of the shock wave in flow past a very small angle ($\chi \ll 1$) for Mach numbers such that $M_1\chi \ll 1$.
+
+\solution When $\chi \ll 1$, the shock polar gives two values: close to $\frac{1}{2}\pi$ (near $P$ in Fig.~64) and close to the Mach angle $\alpha_1$ (near $Q$). The relevant shock wave in the weak family corresponds to the latter. From (92.11), when $\chi \ll 1$,
+\[\begin{aligned} M_1^2 \sin^2 \phi - 1 &\cong \chi \cdot \frac{1}{2} (\gamma + 1) M_1^2 \tan \alpha_1 \\ &= \chi \cdot \frac{1}{2} (\gamma + 1) M_1^2 / \sqrt{(M_1^2 - 1)}. \end{aligned}\]
+% Source PDF 441
+\origpage{432}%
+Substitution of this in (92.9) gives
+\[(p_2 - p_1)/p_1 = \gamma M_1^2 \chi / \sqrt{(M_1^2 - 1)}.\]
+The angle $\phi$ is sought in the form $\phi = \alpha_1 + \varepsilon$, where $\varepsilon \ll \alpha_1$; the same formula gives
+\[\phi - \alpha_1 = \frac{1}{2}(\gamma + 1)M_1^2 \chi / \sqrt{(M_1^2 - 1)}.\]
+When $M_1 \gg 1$, the angle $\alpha_1 \cong 1/M_1$, and for the above expressions to be valid we must have $M_1 \chi \ll 1$.
+
+\problem The same as Problem 1, but for a Mach number so great that $M_1 \chi \gg 1$.
+
+\solution In this case, $\phi$ and $\chi$ have the same order of magnitude. From (92.11), $\phi = \frac{1}{2}(\gamma + 1)\chi$. The pressure ratio is, from (92.9),
+\[p_2/p_1 = 2\gamma M_1^2 \phi^2 / (\gamma + 1) = \frac{1}{2}\gamma(\gamma + 1)M_1^2 \chi^2.\]
+The value of $M_2$ behind the shock is, from (92.12),
+\[M_2 = \frac{1}{\chi} \sqrt{\frac{2}{\gamma(\gamma - 1)}},\]
+and thus remains large in comparison with unity but not in comparison with $1/\chi$. In the same approximation,
+\[\rho_2/\rho_1 = (\gamma + 1)/(\gamma - 1), \quad v_2/v_1 = 1;\]
+the difference $v_1 - v_2 \sim v_1 \chi^2$. The decrease in the Mach number is therefore actually due only to the increase in the velocity of sound: $M_2/M_1 = c_1/c_2$.
+
+\section{Flow past a conical obstacle}
+
+The problem of steady supersonic flow near a pointed projection on the surface of a body is three-dimensional, and is very much more complicated than that of flow past an angle with a line vertex. A problem that has been completely solved is that of axially symmetrical flow past a projecting point, and we shall discuss this case.
+
+Near its vertex, an axially symmetrical projection can be regarded as a right cone with circular cross-section, and so the problem consists in investigating the flow of a uniform stream past a cone whose axis is in the direction of incidence. The flow pattern is qualitatively as follows.
+
+As in the analogous problem of flow past a two-dimensional angle, a shock wave must be formed (A. Busemann 1929), and it is evident from symmetry that this shock is a conical surface coaxial with the cone and having the same vertex (Fig.~114 shows the cross-section of the cone by a plane through its axis). Unlike what happens in the two-dimensional case, however, the shock wave does not turn the gas velocity through the whole angle $\chi$ necessary for the gas to flow along the surface of the cone ($2\chi$ being the vertical angle of the cone). After passing through the surface of discontinuity, the streamlines are curved, and asymptotically approach the generators of the cone. This curvature is accompanied by a continuous increase in density (besides the increase which occurs at the shock itself) and by a corresponding decrease in the velocity.
+
+The change in the magnitude and direction of the velocity at the shock wave itself is determined by the shock polar; here again, the solution which occurs corresponds to the ``weak'' branch of the polar.\fn{This may not be so, however, for certain ``exotic'' shapes of the obstacle. For example, it appears that the ``strong'' family shock may occur in flow past a cone at the forward end of a broad blunt body.} Accordingly, for each value of the incident stream Mach number $M_1 = v_1/c_1$, there is a definite limiting value of the half-angle $\chi_{\max}$ of the cone, beyond which such flow becomes impossible and the shock wave detaches itself from the
+% Source PDF 442
+\origpage{433}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig114}
+  \caption{}\label{fig:114}
+\end{figure}
+
+cone vertex. Since there is a further rotation of the flow beyond the shock, the values of $\chi_{\max}$ for flow past a cone exceed (for the same $M_1$) those in the two-dimensional case of flow past a wedge. Immediately behind the shock wave, the gas flow is usually supersonic, but may be subsonic when $\chi$ is close to $\chi_{\max}$. The supersonic flow may become subsonic as the cone surface is approached, in which case the velocity passes through that of sound on a certain conical surface.
+
+The conical shock wave intersects all streamlines in the incident flow at the same angle, and is therefore of constant intensity. Hence it follows (see \S{}114) that we have isentropic potential flow behind the shock wave also.
+
+From the symmetry of the problem and its similarity properties (there are no characteristic constant lengths in the conditions imposed), it is evident that the distribution of all quantities (velocity, pressure) in the flow behind the shock wave will depend only on the angle $\theta$ which the radius vector from the vertex of the cone to the point considered makes with the axis of the cone (the $x$-axis in Fig.~114). Accordingly, the equations of motion are ordinary differential equations; the boundary conditions on these equations at the shock wave are determined by the equation of the shock polar, while those at the surface of the cone are that the velocity should be parallel to the generators. These equations, however, cannot be integrated analytically, and have to be solved numerically. We refer the reader elsewhere\fn{See G. I. Taylor and J. W. Maccoll, \emph{Proceedings of the Royal Society A} 139, 278, 1933; J. W. Maccoll, \emph{ibid.} 159, 459, 1937; and N. E. Kochin, I. A. Kibel' and N. V. Roze, \emph{Theoretical Hydromechanics (Teoreticheskaya gidromekhanika)}, Part 2, \S{}27, Moscow 1963.} for the results of the calculations, and merely give the curve (Fig.~65, \S{}92) which shows the maximum possible angle $\chi_{\max}$ as a function of $M_1$. We may also mention that, as $M_1 \rightarrow 1$, the angle $\chi_{\max}$ tends to zero:
+\[\chi_{\max} = \text{constant} \times \sqrt{[(M_1 - 1)/(\gamma + 1)]},\tag{113.1}\]
+as may be deduced from the general law of transonic similarity (126.11); the constant is independent both of $M_1$ and of the gas involved.
+
+An analytical solution of the problem of flow past a cone is possible only in the limit of small vertical angles (T. von Kármán and N. B. Moore 1932). It is evident that in this case
+% Source PDF 443
+\origpage{434}%
+the gas velocity nowhere differs greatly from the velocity $v_1$ of the incident stream. Denoting by $v$ the small difference between the gas velocity at the point considered and $v_1$, and using its potential $\phi$, we can apply the linearized equation (114.4); if we take cylindrical polar coordinates $x, r, \omega$ with the polar axis along the axis of the cone ($\omega$ being the polar angle), this equation becomes
+\[\frac{1}{r} \frac{\partial}{\partial r} \left( r \frac{\partial \phi}{\partial r} \right) + \frac{1}{r^2} \frac{\partial^2 \phi}{\partial \omega^2} - \beta^2 \frac{\partial^2 \phi}{\partial x^2} = 0,\tag{113.2}\]
+or, for an axially symmetrical solution,
+\[\frac{1}{r} \frac{\partial}{\partial r} \left( r \frac{\partial \phi}{\partial r} \right) - \beta^2 \frac{\partial^2 \phi}{\partial x^2} = 0,\tag{113.3}\]
+where
+\[\beta = \sqrt{(M_1^2 - 1)}.\tag{113.4}\]
+In order that the velocity distribution should be a function of $\theta$ only, the potential must be of the form $\phi = xf(\xi)$, where $\xi = r/x = \tan \theta$. Substituting this, we obtain for the function $f(\xi)$ the equation
+\[\xi(1 - \beta^2 \xi^2)f'' + f' = 0,\]
+of which the solution is elementary. The trivial solution $f = \text{constant}$ corresponds to a uniform flow; the other solution is
+\[f = \text{constant} \times [\sqrt{(1 - \beta^2 \xi^2)} - \cosh^{-1}(1/\beta \xi)].\]
+The boundary condition on the surface of the cone (i.e.~for $\xi = \tan \chi \cong \chi$) is
+\[v_r/(v_1 + v_x) \cong (1/v_1) \partial \phi / \partial r = \chi\tag{113.5}\]
+or $f' = v_1 \chi$. Hence the constant is $v_1 \chi^2$, and we have the following expression for the potential in the region $x > \beta r$:\fn{In this approximation, the cone $x = \beta r$ is a surface of weak discontinuity. In the next approximation, a shock wave occurs whose strength (relative to the pressure discontinuity) is proportional to $\chi^4$; the vertical semi-angle exceeds the Mach angle by an amount that is likewise proportional to $\chi^4$.}
+\[\phi = v_1 \chi^2 [\sqrt{(x^2 - \beta^2 r^2)} - x \cosh^{-1}(x/\beta r)].\tag{113.6}\]
+It should be noticed that $\phi$ has a logarithmic singularity for $r \rightarrow 0$.
+
+We can now find the velocity components:
+\[\left. \begin{aligned} v_x &= -v_1 \chi^2 \cosh^{-1}(x/\beta r), \\ v_r &= (v_1 \chi^2 / r) \sqrt{(x^2 - \beta^2 r^2)}. \end{aligned} \right\}\tag{113.7}\]
+The pressure on the surface of the cone is calculated from formula (114.5); since $\phi$ has a logarithmic singularity for $r \rightarrow 0$, the velocity $v_r$ on the surface of the cone (i.e.~for small $r$) is large compared with $v_x$, and therefore we need retain only the term in $v_r^2$ in the formula for the pressure. The result is
+\[p - p_1 = \rho_1 v_1^2 \chi^2 [\log(2/\beta \chi) - \frac{1}{2}].\tag{113.8}\]
+All these formulae, which have been derived by means of a linearized theory, cease to be valid for large $M_1$, comparable with $1/\chi$ (see \S{}127).

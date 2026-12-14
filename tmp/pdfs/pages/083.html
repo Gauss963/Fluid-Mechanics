@@ -1,0 +1,51 @@
+<div data-bbox="125 67 150 82" data-label="Page-Header">74</div>
+<div data-bbox="436 67 561 82" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="834 67 873 83" data-label="Page-Header">§22</div>
+<div data-bbox="125 93 875 125" data-label="Text">
+<p>The integration here may be taken over the volume <math>V</math> of a sphere with large radius, which is then extended to infinity.</p>
+</div>
+<div data-bbox="144 125 425 141" data-label="Text">
+<p>First of all, we have the identity</p>
+</div>
+<div data-bbox="203 149 875 188" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{ik} = \eta_0 \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) - \bar{p} \delta_{ik} + \frac{1}{V} \int \left\{ \sigma_{ik} - \eta_0 \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) + p \delta_{ik} \right\} dV. \quad (22.5)</math>
+</div>
+<div data-bbox="123 196 877 327" data-label="Text">
+<p>The integrand on the right is zero except within the solid spheres; since the concentration of the suspension is supposed small, the integral may be calculated for a single sphere as if the others were absent, and then multiplied by the concentration <math>n</math> of the suspension (the number of spheres per unit volume). The direct calculation of this integral would require an investigation of internal stresses in the spheres. We can circumvent this difficulty, however, by transforming the volume integral into a surface integral over an infinitely distant sphere, which lies entirely in the fluid. To do so, we note that the equation of motion <math>\partial \sigma_{ii}/\partial x_i = 0</math> leads to the identity</p>
+</div>
+<div data-bbox="423 335 574 352" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = \partial(\sigma_{ii}x_k)/\partial x_i;</math>
+</div>
+<div data-bbox="123 359 786 376" data-label="Text">
+<p>hence the transformation of the volume integral into a surface integral gives</p>
+</div>
+<div data-bbox="258 384 738 422" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{ik} = \eta_0 \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) + n \oint \{ \sigma_{ii}x_k df_i - \eta_0(v_i df_k + v_k df_i) \}.</math>
+</div>
+<div data-bbox="123 430 875 480" data-label="Text">
+<p>We have omitted the term in <math>\bar{p}</math>, since the mean pressure is necessarily zero; <math>\bar{p}</math> is a scalar, which must be given by a linear combination of the components <math>\alpha_{ik}</math>, and the only such scalar is <math>\alpha_{ii} = 0</math>.</p>
+</div>
+<div data-bbox="123 479 875 528" data-label="Text">
+<p>In calculating the integral over a sphere with very large radius, only the terms of order <math>1/r^2</math> need be retained in the expression (22.3) for the velocity. A simple calculation gives the value of the integral as</p>
+</div>
+<div data-bbox="347 537 649 556" data-label="Equation-Block">
+<math display="block">n\eta_0 \cdot 20\pi R^3 \{ 5\alpha_{im}n_in_kn_ln_m - \alpha_{ii}n_kn_l \},</math>
+</div>
+<div data-bbox="123 563 875 597" data-label="Text">
+<p>where the bar denotes an average with respect to directions of the unit vector <math>\mathbf{n}</math>. Effecting the averaging,† we finally have</p>
+</div>
+<div data-bbox="333 604 875 643" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{ik} = \eta_0 \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) + 5\eta_0\alpha_{ik} \cdot \frac{4}{3}\pi R^3n. \quad (22.6)</math>
+</div>
+<div data-bbox="123 651 875 732" data-label="Text">
+<p>The first term in (22.6), on substitution of <math>v_0</math> from (22.1), gives <math>2\eta_0\alpha_{ik}</math>; the first-order small component is identically zero after averaging with respect to the directions of <math>\mathbf{n}</math>, as it should be, since the effect resides entirely in the integral separated in (22.5). Hence the required relative correction to the effective viscosity <math>\eta</math> of the suspension is determined by the ratio of the second and first terms in (22.6). We thus obtain</p>
+</div>
+<div data-bbox="362 739 875 757" data-label="Equation-Block">
+<math display="block">\eta = \eta_0(1 + \frac{5}{2}\phi), \quad \phi = 4\pi R^3n/3, \quad (22.7)</math>
+</div>
+<div data-bbox="123 806 875 833" data-label="Footnote">
+<p>† The required mean values of products of components of the unit vector are symmetrical tensors, which can be formed only from the unit tensor <math>\delta_{ik}</math>. We then easily find</p>
+</div>
+<div data-bbox="368 838 627 877" data-label="Equation-Block">
+<math display="block">\overline{n_in_k} = \frac{1}{3}\delta_{ik}, \\ \overline{n_in_kn_ln_m} = \frac{1}{15}(\delta_{ik}\delta_{lm} + \delta_{il}\delta_{km} + \delta_{im}\delta_{kl}).</math>
+</div>

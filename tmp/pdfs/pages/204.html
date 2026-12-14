@@ -1,0 +1,39 @@
+<div data-bbox="122 67 157 84" data-label="Page-Header">
+<p>§49</p>
+</div>
+<div data-bbox="336 67 657 84" data-label="Page-Header">
+<p><i>The general equation of heat transfer</i></p>
+</div>
+<div data-bbox="835 67 876 83" data-label="Page-Header">
+<p>195</p>
+</div>
+<div data-bbox="120 92 876 158" data-label="Text">
+<p>transformed into the integral of the entropy flux <math>\rho s v</math> over the surface. If we consider an unbounded volume of fluid at rest at infinity, the bounding surface can be removed to infinity; the integrand in the surface integral is then zero, and so is the integral itself. The integral of the third term on the right is transformed as follows:</p>
+</div>
+<div data-bbox="226 164 767 202" data-label="Equation-Block">
+<math display="block">\int \frac{1}{T} \operatorname{div} (\kappa \mathbf{grad} T) dV = \int \operatorname{div} \left( \frac{\kappa \mathbf{grad} T}{T} \right) dV + \int \frac{\kappa (\mathbf{grad} T)^2}{T^2} dV.</math>
+</div>
+<div data-bbox="120 209 876 259" data-label="Text">
+<p>Assuming that the fluid temperature tends sufficiently rapidly to a constant value at infinity, we can transform the first integral into one over an infinitely remote surface, on which <math>\mathbf{grad} T = 0</math> and the integral therefore vanishes.</p>
+</div>
+<div data-bbox="142 259 253 274" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="212 280 875 362" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{d}{dt} \int \rho s dV = &amp; \int \frac{\kappa (\mathbf{grad} T)^2}{T^2} dV + \int \frac{\eta}{2T} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_i}{\partial x_l} \right)^2 dV + \\ &amp; + \int \frac{\zeta}{T} (\operatorname{div} \mathbf{v})^2 dV. \end{aligned} \quad (49.6)</math>
+</div>
+<div data-bbox="120 370 876 469" data-label="Text">
+<p>The first term on the right is the rate of increase of entropy owing to thermal conduction, and the other two terms give the rate of increase due to internal friction. The entropy can only increase, i.e. the sum on the right of (49.6) must be positive. In each term, the integrand may be non-zero even if the other two integrals vanish. Thus each integral separately must always be positive. Hence it follows that the second viscosity coefficient <math>\zeta</math> is positive, as well as <math>\kappa</math> and <math>\eta</math>, which we already know are positive.</p>
+</div>
+<div data-bbox="120 468 876 584" data-label="Text">
+<p>It has been tacitly assumed in the derivation of formula (49.1) that the heat flux depends only on the temperature gradient, and not on the pressure gradient. This assumption, which is not evident a priori, can now be justified as follows. If <math>\mathbf{q}</math> contained a term proportional to <math>\mathbf{grad} p</math>, the expression (49.6) for the rate of change of entropy would include another term having the product <math>\mathbf{grad} p \cdot \mathbf{grad} T</math> in the integrand. Since the latter might be either positive or negative, the time derivative of the entropy would not necessarily be positive, which is impossible.</p>
+</div>
+<div data-bbox="120 583 876 715" data-label="Text">
+<p>Finally, the above arguments must also be refined in the following respect. Strictly speaking, in a system which is not in thermodynamic equilibrium, such as a fluid with velocity and temperature gradients, the usual definitions of thermodynamic quantities are no longer meaningful, and must be modified. The necessary definitions are, firstly, that <math>\rho</math>, <math>\varepsilon</math> and <math>\mathbf{v}</math> are defined as before: <math>\rho</math> and <math>\rho\varepsilon</math> are the mass and internal energy per unit volume, and <math>\mathbf{v}</math> is the momentum of unit mass of fluid. The remaining thermodynamic quantities are then defined as being the same functions of <math>\rho</math> and <math>\varepsilon</math> as they are in thermal equilibrium. The entropy <math>s = s(\rho, \varepsilon)</math>, however, is no longer the true thermodynamic entropy: the integral</p>
+</div>
+<div data-bbox="462 721 531 758" data-label="Equation-Block">
+<math display="block">\int \rho s dV</math>
+</div>
+<div data-bbox="120 764 876 879" data-label="Text">
+<p>will not, strictly speaking, be a quantity that must increase with time. Nevertheless, it is easy to see that, for small velocity and temperature gradients, <math>s</math> is the same as the true entropy in the approximation here used. For, if there are gradients present, they in general lead to additional terms (besides <math>s(\rho, \varepsilon)</math>) in the entropy. The results given above, however, can be altered only by terms linear in the gradients (for instance, a term proportional to the scalar <math>\operatorname{div} \mathbf{v}</math>). Such terms would necessarily take both positive and negative values. But they ought to be negative definite, since the equilibrium value <math>s = s(\rho, \varepsilon)</math> is the maximum</p>
+</div>

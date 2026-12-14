@@ -1,0 +1,42 @@
+<div data-bbox="122 67 157 84" data-label="Page-Header">§19</div>
+<div data-bbox="404 67 588 84" data-label="Page-Header">The law of similarity</div>
+<div data-bbox="845 67 875 83" data-label="Page-Header">57</div>
+<div data-bbox="117 93 876 176" data-label="Text">
+<p>consider any particular type of motion, for instance the motion of a body of some definite shape through a fluid. If the body is not a sphere, its direction of motion must also be specified: e.g. the motion of an ellipsoid in the direction of its greatest or least axis. Alternatively, we may be considering flow in a region with boundaries having a definite form (a pipe with given cross-section, etc.).</p>
+</div>
+<div data-bbox="117 176 876 258" data-label="Text">
+<p>In such a case we say that bodies of the same shape are <i>geometrically similar</i>; they can be obtained from one another by changing all linear dimensions in the same ratio. Hence, if the shape of the body is given, it suffices to specify any one of its linear dimensions (the radius of a sphere or of a cylindrical pipe, one semi-axis of a spheroid with given eccentricity, and so on) in order to determine its dimensions completely.</p>
+</div>
+<div data-bbox="117 257 876 307" data-label="Text">
+<p>We shall at present consider steady flow. If, for example, we are discussing flow past a solid body (which case we shall take below, for definiteness), the velocity of the main stream must therefore be constant. We shall suppose the fluid incompressible.</p>
+</div>
+<div data-bbox="117 306 876 455" data-label="Text">
+<p>Of the parameters which characterize the fluid itself, only the kinematic viscosity <math>\nu = \eta/\rho</math> appears in the equations of hydrodynamics (the Navier-Stokes equations); the unknown functions which have to be determined by solving the equations are the velocity <math>v</math> and the ratio <math>p/\rho</math> of the pressure <math>p</math> to the constant density <math>\rho</math>. Moreover, the flow depends, through the boundary conditions, on the shape and dimensions of the body moving through the fluid and on its velocity. Since the shape of the body is supposed given, its geometrical properties are determined by one linear dimension, which we denote by <math>l</math>. Let the velocity of the main stream be <math>u</math>. Then any flow is specified by three parameters, <math>v</math>, <math>u</math> and <math>l</math>. These quantities have the following dimensions:</p>
+</div>
+<div data-bbox="315 461 675 479" data-label="Equation-Block">
+<math display="block">v = \text{cm}^2/\text{sec}, \quad l = \text{cm}, \quad u = \text{cm/sec}.</math>
+</div>
+<div data-bbox="117 486 876 520" data-label="Text">
+<p>It is easy to verify that only one dimensionless quantity can be formed from the above three, namely <math>ul/v</math>. This combination is called the <i>Reynolds number</i> and is denoted by <math>R</math>:</p>
+</div>
+<div data-bbox="415 527 876 545" data-label="Equation-Block">
+<math display="block">R = \rho ul/\eta = ul/v. \quad (19.1)</math>
+</div>
+<div data-bbox="117 552 729 569" data-label="Text">
+<p>Any other dimensionless parameter can be written as a function of <math>R</math>.</p>
+</div>
+<div data-bbox="117 568 876 635" data-label="Text">
+<p>We shall now measure lengths in terms of <math>l</math>, and velocities in terms of <math>u</math>, i.e. we introduce the dimensionless quantities <math>r/l</math>, <math>v/u</math>. Since the only dimensionless parameter is the Reynolds number, it is evident that the velocity distribution obtained by solving the equations of incompressible flow is given by a function having the form</p>
+</div>
+<div data-bbox="432 642 876 659" data-label="Equation-Block">
+<math display="block">\mathbf{v} = u\mathbf{f}(r/l, R). \quad (19.2)</math>
+</div>
+<div data-bbox="117 667 876 781" data-label="Text">
+<p>It is seen from this expression that, in two different flows of the same type (for example, flow past spheres with different radii by fluids with different viscosities), the velocities <math>v/u</math> are the same functions of the ratio <math>r/l</math> if the Reynolds number is the same for each flow. Flows which can be obtained from one another by simply changing the unit of measurement of coordinates and velocities are said to be <i>similar</i>. Thus flows of the same type with the same Reynolds number are similar. This is called the <i>law of similarity</i> (O. Reynolds 1883).</p>
+</div>
+<div data-bbox="117 780 876 862" data-label="Text">
+<p>A formula similar to (19.2) can be written for the pressure distribution in the fluid. To do so, we must construct from the parameters <math>v</math>, <math>l</math>, <math>u</math> some quantity with the dimensions of pressure divided by density; this quantity can be <math>u^2</math>, for example. Then we can say that <math>p/\rho u^2</math> is a function of the dimensionless variable <math>r/l</math> and the dimensionless parameter <math>R</math>. Thus</p>
+</div>
+<div data-bbox="418 862 876 881" data-label="Equation-Block">
+<math display="block">p = \rho u^2 f(r/l, R). \quad (19.3)</math>
+</div>

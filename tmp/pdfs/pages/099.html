@@ -1,0 +1,60 @@
+<div data-bbox="125 67 150 82" data-label="Page-Header">90</div>
+<div data-bbox="436 67 561 82" data-label="Page-Header">Viscous Fluids</div>
+<div data-bbox="835 67 875 83" data-label="Page-Header">§24</div>
+<div data-bbox="125 94 876 133" data-label="Text">
+<p>The first term in this expression corresponds to the inertial force in potential flow past a sphere (see §11, Problem 1), while the second gives the limit of the dissipative force. This second term could also have been found by calculating the energy dissipation according to (24.14); see Problem 6.</p>
+</div>
+<div data-bbox="125 147 876 174" data-label="Text">
+<p><b>PROBLEM 6.</b> Find the expression, in the limit of high frequencies (<math>\delta \ll R</math>), for the dissipative drag on an infinite cylinder with radius <math>R</math> oscillating at right angles to its axis.</p>
+</div>
+<div data-bbox="141 188 718 202" data-label="Text">
+<p><b>SOLUTION.</b> The velocity distribution round a cylinder at rest in a transverse flow is</p>
+</div>
+<div data-bbox="393 206 605 221" data-label="Equation-Block">
+<math display="block">v = (R^2/r^2) [2n(\mathbf{u} \cdot \mathbf{n}) - \mathbf{u}] - \mathbf{u};</math>
+</div>
+<div data-bbox="125 226 777 240" data-label="Text">
+<p>see §10, Problem 3. From this, we find as the tangential velocity at the surface of the cylinder</p>
+</div>
+<div data-bbox="441 250 558 264" data-label="Equation-Block">
+<math display="block">v_0 = -2u \sin \phi,</math>
+</div>
+<div data-bbox="125 268 876 295" data-label="Text">
+<p>where <math>r</math> and <math>\phi</math> are polar coordinates in the transverse plane, with <math>\phi</math> measured from the direction of <math>\mathbf{u}</math>. From (24.14) we find the energy dissipated per unit length of the cylinder:</p>
+</div>
+<div data-bbox="420 296 578 313" data-label="Equation-Block">
+<math display="block">\tilde{E}_{\text{kin}} = \pi u^2 R \sqrt{(2\eta\rho\omega)}.</math>
+</div>
+<div data-bbox="125 317 488 333" data-label="Text">
+<p>Comparison with (24.15) and (24.16) gives the result</p>
+</div>
+<div data-bbox="421 336 577 353" data-label="Equation-Block">
+<math display="block">F_{\text{dis}} = 2\pi u R \sqrt{(2\eta\rho\omega)}.</math>
+</div>
+<div data-bbox="125 362 876 388" data-label="Text">
+<p><b>PROBLEM 7.</b> Determine the drag on a sphere moving in an arbitrary manner, the velocity being given by a function <math>u(t)</math>.</p>
+</div>
+<div data-bbox="141 394 494 408" data-label="Text">
+<p><b>SOLUTION.</b> We represent <math>u(t)</math> as a Fourier integral:</p>
+</div>
+<div data-bbox="323 413 672 459" data-label="Equation-Block">
+<math display="block">u(t) = \frac{1}{2\pi} \int_{-\infty}^{\infty} u_{\omega} e^{-i\omega t} d\omega, \quad u_{\omega} = \int_{-\infty}^{\infty} u(\tau) e^{i\omega \tau} d\tau.</math>
+</div>
+<div data-bbox="125 464 876 492" data-label="Text">
+<p>Since the equations are linear, the total drag may be written as the integral of the drag forces for velocities which are the separate Fourier components <math>u_{\omega} e^{-i\omega t}</math>; these forces are given by (3) of Problem 5, and are</p>
+</div>
+<div data-bbox="333 500 664 530" data-label="Equation-Block">
+<math display="block">\pi \rho R^3 u_{\omega} e^{-i\omega t} \left\{ \frac{6v}{R^2} - \frac{2i\omega}{3} + \frac{3\sqrt{(2v)}}{R} (1-i)\sqrt{\omega} \right\}.</math>
+</div>
+<div data-bbox="125 535 514 551" data-label="Text">
+<p>Noticing that <math>(du/dt)_{\omega} = -i\omega u_{\omega}</math>, we can rewrite this as</p>
+</div>
+<div data-bbox="332 554 664 585" data-label="Equation-Block">
+<math display="block">\pi \rho R^3 e^{-i\omega t} \left\{ \frac{6v}{R^2} u_{\omega} + \frac{3}{2} (\dot{u})_{\omega} + \frac{3\sqrt{(2v)}}{R} (\dot{u})_{\omega} \frac{1+i}{\sqrt{\omega}} \right\}.</math>
+</div>
+<div data-bbox="125 596 876 660" data-label="Text">
+<p>On integration over <math>\omega/2\pi</math>, the first and second terms give respectively <math>u(t)</math> and <math>\dot{u}(t)</math>. To integrate the third term, we notice first of all that for negative <math>\omega</math> this term must be written in the complex conjugate form, <math>(1+i)\sqrt{\omega}</math> being replaced by <math>(1-i)/\sqrt{|\omega|}</math>; this is because formula (3) of Problem 5 was derived for a velocity <math>u = u_0 e^{-i\omega t}</math> with <math>\omega &gt; 0</math>, and for a velocity <math>u_0 e^{i\omega t}</math> we should obtain the complex conjugate. Instead of an integral over <math>\omega</math> from <math>-\infty</math> to <math>+\infty</math>, we can therefore take twice the real part of the integral from 0 to <math>\infty</math>. We write</p>
+</div>
+<div data-bbox="168 673 750 871" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{1}{\pi} \operatorname{re} \left\{ (1+i) \int_0^{\infty} \frac{(\dot{u})_{\omega} e^{-i\omega t}}{\sqrt{\omega}} d\omega \right\} &amp;= \frac{1}{\pi} \operatorname{re} \left\{ (1+i) \int_{-\infty}^{\infty} \int_0^{\infty} \frac{\dot{u}(\tau) e^{i\omega(\tau-t)}}{\sqrt{\omega}} d\omega d\tau \right\} \\ &amp;= \frac{1}{\pi} \operatorname{re} \left\{ (1+i) \int_{-\infty}^t \int_0^{\infty} \frac{\dot{u}(\tau) e^{-i\omega(t-\tau)}}{\sqrt{\omega}} d\omega d\tau + (1+i) \int_t^{\infty} \int_0^{\infty} \frac{\dot{u}(\tau) e^{i\omega(\tau-t)}}{\sqrt{\omega}} d\omega d\tau \right\} \\ &amp;= \sqrt{\frac{2}{\pi}} \operatorname{re} \left\{ \int_{-\infty}^t \frac{\dot{u}(\tau)}{\sqrt{(t-\tau)}} d\tau + i \int_t^{\infty} \frac{\dot{u}(\tau)}{\sqrt{(\tau-t)}} d\tau \right\} \\ &amp;= \sqrt{\frac{2}{\pi}} \int_{-\infty}^t \frac{\dot{u}(\tau)}{\sqrt{(t-\tau)}} d\tau. \end{aligned}</math>
+</div>
