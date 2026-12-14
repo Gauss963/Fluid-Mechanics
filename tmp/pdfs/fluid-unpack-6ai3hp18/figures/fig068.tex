@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(4.25,0) node[below] {$V_2$};
+\draw[axisline] (0,0)--(0,4.72) node[left] {$p_2$};
+\coordinate (A) at (3.48,.51); \coordinate (B) at (.89,3.95);
+\coordinate (C) at ($(B)!.12!(A)$);
+\draw[track] (1.15,4.41).. controls (1.16,4.15) and (1.18,3.86)..(C)..controls (1.37,1.49) and (1.9,.66)..(A);
+\draw[FieldTeal,dashed,thick] (.88,4.46)..controls (.88,4.27) and (.88,4.11)..(B)..controls (.93,2.19) and (1.99,1.49)..(A);
+\draw[ForceRed] (B) node[pt,label=left:$1'$] {}--(A) node[pt,label=right:1] {};
+\node[pt,label=right:2] at (C) {};
+\end{tikzpicture}

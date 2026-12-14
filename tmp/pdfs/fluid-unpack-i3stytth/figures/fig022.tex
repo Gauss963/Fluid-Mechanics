@@ -1,0 +1,20 @@
+\begin{tikzpicture}[mechanics,scale=.96]
+\foreach \x/\lab/\lo/\hi/\width in {0/a/0/6/.43,4.65/b/0/3/2.2,9.3/c/0/0/1}{
+ \begin{scope}[xshift=\x cm]
+  \node at (-1.73,1.94) {(\lab)};
+  \begin{scope}[rotate=18]
+  \foreach \j in {\lo,...,\hi}{
+   \pgfmathsetmacro{\q}{(\j*\j+1)/(\hi*\hi+1)}
+   \draw[BodyBlue,line width={\width pt*(1+.86*\j)}] plot[smooth cycle,domain=0:350,samples=36,variable=\t]
+   ({(.98+.95*\q)*cos(\t)+.42*\q},{(.71+.65*\q)*sin(\t)-.095*cos(2*\t)});
+  }
+  \ifnum\hi=0
+    \fill[BodyBlue,even odd rule] plot[smooth cycle,domain=0:350,samples=36,variable=\t]
+       ({1.93*cos(\t)+.42},{1.36*sin(\t)-.095*cos(2*\t)})
+      plot[smooth cycle,domain=0:350,samples=36,variable=\t]
+       ({.98*cos(\t)},{.71*sin(\t)-.095*cos(2*\t)});
+  \fi
+  \end{scope}
+ \end{scope}}
+\foreach \x in {2.48,7.13} \draw[Guide,thin] (\x,-1.8)--(\x,2.15);
+\end{tikzpicture}

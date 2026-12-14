@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\foreach \s in {-1,1}{
+ \begin{scope}[yscale=\s,rotate=22]
+ \foreach \x in {.08,.28,...,5.94}\draw[Guide,thin] (\x,0)--++(.20,.18);
+ \draw[track] (0,0)--(6,0);
+ \end{scope}}
+\draw[Guide,dash dot] (0,0) node[left] {$O$}--(6,0);
+\draw[FieldTeal,dashed] (0,0)--(12:3.9) node[above left] {$r$};
+\draw[dim] (3.25,0) arc(0:12:3.25) node[midway,right,AngleInk] {$\phi$};
+\draw[dim] (2.8,0) arc(0:-22:2.8) node[midway,right,AngleInk] {$\alpha/2$};
+\end{tikzpicture}

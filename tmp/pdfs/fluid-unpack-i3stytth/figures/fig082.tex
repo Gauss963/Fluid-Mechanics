@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(6.4,0)node[right]{$x$};
+\draw[axisline] (0,0)--(0,4.9)node[above]{$v$};
+\draw[guide](0,3.37)node[left]{$v_2$}--(3.2,3.37)--(3.2,0)node[below]{$x_s$};
+\draw[guide](0,1.04)node[left]{$v_1$}--(3.2,1.04);
+\foreach \s/\t/\l/\k in {1/1/a/b,-1/-1/e/d}{
+\begin{scope}[shift={(3.2,2.205)},xscale=\s,yscale=\t]
+\draw[track] (-2.59,0)..controls(-1.8,.46)and(-.6,1.165)..(0,1.165);
+\draw[track,fill=BodyBlue!14] (0,1.165)..controls(.68,1.165)and(.39,.59)..(0,0);
+\end{scope}}
+\draw[ForceRed,thick] (3.2,3.37)node[above,black]{$a$}--(3.2,1.04)node[below right,black]{$e$};
+\node at (3.97,3.02){$b$};\node at (2.92,2.46){$c$};\node at (2.44,1.48){$d$};
+\end{tikzpicture}

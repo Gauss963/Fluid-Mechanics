@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (O) at (0,0);
+\coordinate (M) at (198:4.4);
+\coordinate (N) at (183:2.92);
+\draw[guide] (157:4.4) arc(157:214:4.4);
+\draw[guide] (155:2.92) arc(155:211:2.92);
+\draw[track,fill=BodyBlue!8] (M) .. controls ++(108:.38) and (-3.62,-.67)..(-3.73,-.22)
+ .. controls (-3.94,.75) and ($(N)+(93:.76)$).. (N)
+ .. controls ++(-87:.45) and (-3.24,-.62)..(-3.07,-1.36)
+ .. controls (-2.93,-2.04) and ($(M)+(-72:.36)$)..cycle;
+\node[BodyBlue] at (-4.04,-.22) {$C$};
+\draw[alt] (O)--node[above] {$d$} (N);
+\draw[vec] (O)--node[below] {$D$} (M);
+\node[pt,label=right:$O$] at (O) {};
+\end{tikzpicture}

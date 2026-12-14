@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[thin,Guide] (-2.45,0)--(2.45,0) (0,-2.45)--(0,2.45);
+\draw[track,motion=.19,motion=.69] (0:2.45) arc(0:360:2.45);
+\node[below left] at (228:2.45) {$C'$};
+\draw[FieldTeal,thick,motion=.24,motion=.77] (-.1,.16)--(.92,.16) arc(90:-90:.16)--(-.1,-.16) arc(-90:-270:.16);
+\draw[thick] (0,0)--(.86,0);
+\node[above left] at (0,.15) {$C$};
+\node[below] at (.86,-.16) {$a$};
+\draw[ForceRed,motion=.75] (1.55,1.22) arc(0:360:.24);
+\fill (1.31,1.22) circle(.95pt) node[above left=5pt] {$z$};
+\node[right] at (1.54,1.22) {$L$};
+\end{tikzpicture}

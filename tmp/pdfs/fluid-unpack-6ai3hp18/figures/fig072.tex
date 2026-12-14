@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics,x=7.5cm,y=3cm]
+\draw[axisline] (0,0)--(1.09,0)node[right]{$p$};
+\draw[axisline] (0,0)--(0,1.35)node[above]{$j$};
+\draw[guide] (1,0)node[below]{$p_0$}--(1,1.3);
+\pgfmathsetmacro{\jm}{sqrt(.185^(10/7)*(1-.185^(2/7)))/.258804}
+\draw[guide] (0,1) node[left]{$j_*$}-|(.528,0) node[below]{$p_*$};
+\draw[guide] (0,\jm) node[left]{$j_{1\max}$}-|(.185,0) node[below]{$p'_1$};
+\draw[track] plot[domain=0:90,samples=140] ({sin(\x)^2},{sqrt(sin(\x)^(20/7)*max(0,1-sin(\x)^(4/7)))/.258804});
+\node[above right] at (.024,0) {$a$};
+\node[above] at (.528,1) {$b$};
+\node[above left] at (1,0) {$c$};
+\node[above left] at (.185,\jm) {$d$};
+\node[above right] at (.75,.89) {$e$};
+\end{tikzpicture}

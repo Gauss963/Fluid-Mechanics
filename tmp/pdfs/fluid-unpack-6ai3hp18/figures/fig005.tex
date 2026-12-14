@@ -1,0 +1,35 @@
+\begin{tikzpicture}[mechanics,plane/.style={circle,draw=FieldTeal,text=FieldTeal,inner sep=2pt},every node/.append style={inner sep=2pt}]
+\begin{scope}
+ \draw[guide] (0,-2.04)--(0,2.15) node[right] {$y$} (-2.2,0)--(2.2,0) node[right] {$x$};
+ \foreach \s/\p in {-1/',1/}{
+  \draw[track] (\s*2,0) node[below] {$A\p$} -- (\s*.76,0) node[above] {$\ifnum\s<0 -\fi\frac{a}{2}$};
+  \draw[FieldTeal,thick] (\s*.76,0) .. controls (\s*.57,-.7) and (\s*.51,-1.31) .. (\s*.51,-1.96);
+  \node at (\s*.97,-.24) {$B\p$};
+  \node at (\s*.82,-1.92) {$C\p$};}
+ \draw[dim,>={Stealth[length=3pt]}] (-.51,-1.88)--(.51,-1.88) node[midway,fill=white,inner sep=1pt] {$a_1$};
+ \node[plane] at (1.8,1.75) {$z$};\node at (-2,-1.78) {(a)};
+\end{scope}
+\begin{scope}[yshift=-5cm]
+ \draw[guide] (0,-2)--(0,2) node[right] {$\psi$};
+ \draw[track] (-2,.45) node[above] {$C$}--(2,.45) node[above] {$A$} node[right] {$\phi$};
+ \draw[track] (-2,-.73) node[below] {$C'$}--(2,-.73) node[below] {$A'$};
+ \node[above right] at (0,.45) {$B$}; \node[below right] at (0,.45) {$0$};
+ \node[below right] at (0,-.73) {$B'$};\node[above right] at (0,-.73) {$-Q/\rho$};
+ \node[plane] at (1.8,1.75) {$w$};\node at (-2,-1.78) {(b)};
+\end{scope}
+\begin{scope}[xshift=6.5cm]
+ \draw[guide] (0,-2)--(0,2) node[right] {$\frac{\pi}{2}+\theta$} (-2,0)--(1.81,0) node[right] {$\log\frac{v_1}{v}$};
+ \draw[track] (2,.79) node[above] {$A$}--(0,.79) node[above right] {$B$} node[left] {$\frac{\pi}{2}$}
+ --(0,-.79) node[left] {$-\frac{\pi}{2}$} node[below right] {$B'$}--(2,-.79) node[below] {$A'$};
+ \node[above right] at (0,0) {$C,C'$};
+ \node[plane] at (2,1.75) {$\zeta$};\node at (-2,-1.78) {(c)};
+\end{scope}
+\begin{scope}[shift={(6.5,-5)}]
+ \draw[guide] (0,-1.53)--(0,1.75);
+ \draw[track] (-2,0) node[above] {$A'$}--(2,0) node[above] {$A$};
+ \foreach \s/\p in {-1/',1/}{
+ \fill[FieldTeal] (\s,0) circle(1.7pt) node[above=1pt] {$B\p$} node[below=1pt] {$\s$};}
+ \node[above,fill=white] at (0,0) {$C,C'$};
+ \node[plane] at (2,1.75) {$u$};\node at (-2,-1.78) {(d)};
+\end{scope}
+\end{tikzpicture}

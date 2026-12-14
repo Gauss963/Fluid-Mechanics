@@ -1,0 +1,20 @@
+\begin{tikzpicture}[mechanics,font=\footnotesize,sonic/.style={FieldTeal,dash dot,thick},weak/.style={BodyBlue,dashed,thick}]
+\draw[axisline] (-2.46,0)--(4,0)node[right]{$\eta$};
+\draw[sonic,->](0,-3.23)--(0,3.33)node[above]{$\theta$};
+\foreach \s/\l in {1/a,-1/b}\draw[weak]plot[domain=0:3.52](\x,{.211*\s*\x^1.5})node[right]{$\l$};
+\node[below left]at(0,0){$O$};
+\node[left]at(0,2.49){$d$};\node[left]at(0,-2.49){$c$};
+\foreach \x/\y/\k in {1.46/1.78/1,2.68/0/2,1.46/-1.78/3,-1.16/0/4}\node[fill=white,inner sep=1pt] at(\x,\y){\k};
+\draw[weak](1.11,-2.46)--(2.21,-2.46)node[right]{Weak discontinuity};
+\draw[sonic](1.11,-3.02)--(2.21,-3.02)node[right]{Sonic line};
+\node at (-1.73,-3.21){(a)};
+\begin{scope}[xshift=8cm]
+\draw[axisline](-2.59,0)--(2.61,0)node[right]{$x$};
+\draw[axisline](0,-3.36)--(0,3.53)node[above]{$y$};
+\foreach \s/\a/\b in {-1/a/d,1/b/c}{
+\draw[weak,motion=.81]plot[domain=.01:3.36]({.25*\s*\x^1.5},-\x)node[right]{$\a$};
+\draw[sonic]plot[domain=.01:3.36]({.55*\s*\x^1.2},\s*\x)node[left]{$\b$};}
+\foreach \x/\y/\k in {-1.67/0/4,1.66/0/3,-.08/-2.34/2,-1.54/-2.83/1}\node[fill=white,inner sep=1pt]at(\x,\y){\k};
+\node at (-3,-3.21){(b)};
+\end{scope}
+\end{tikzpicture}

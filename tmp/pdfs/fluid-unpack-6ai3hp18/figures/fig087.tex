@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics,x=1.6cm]
+\draw[axisline] (-.68,0)--(4.6,0)node[right]{$x$};
+\draw[axisline] (0,0)--(0,5.73)node[above]{$t$};
+\foreach \s in {0,.48,.96,1.44} \draw[track] (\s,0)--++(2.6,5.2);
+\foreach \s in {.54,1,1.5,2,2.5,3.04}
+\draw[FieldTeal] ({.075*\s*\s},\s)--++({(.5+.18*\s)*(5.23-\s)},5.23-\s);
+\draw[ForceRed,thick] plot[domain=0:4.63] ({.075*\x*\x},\x);
+\node[rotate=55] at (.47,3.48) {Piston};
+\draw[AngleInk,thick] plot[domain=2.778:5.42] ({.5*\x+(.18*\x-.5)^2/.42},\x);
+\node[AngleInk,above] at (3.24,5.44){Envelope};
+\node[rotate=51,fill=white,inner sep=1pt] at (1.07,1.59){$x=c_0t$};
+\end{tikzpicture}

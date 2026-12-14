@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\l in {0/a,-3.7/b}{
+\begin{scope}[yshift=\y cm]
+\draw[axisline] (0,0)--(6.55,0)node[right]{$x/t$};
+\draw[axisline] (0,0)--(0,2.38)node[above]{$-v$};
+\node at (-1,.55) {(\l)};
+\node[below] at (5.65,0) {$c_0$};
+\end{scope}}
+\draw[guide] (3.31,1.51)--(3.31,0)node[below]{$c_0-\frac{\gamma+1}{2}v_e$};
+\draw[track] (0,1.51)node[above right]{$v_e$}--(3.31,1.51)--(5.65,0);
+\draw[track] (0,-2.19)node[left]{$\dfrac{2c_0}{\gamma-1}$}--(5.65,-3.7);
+\end{tikzpicture}

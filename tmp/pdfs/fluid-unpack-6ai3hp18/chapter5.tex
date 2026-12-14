@@ -1,0 +1,783 @@
+% Source PDF 201
+\chapter{Thermal Conduction in Fluids}
+\origpage{192}%
+\section{The general equation of heat transfer}
+
+It has been mentioned at the end of \S{}2 that a complete system of equations of fluid dynamics must contain five equations. For a fluid in which processes of thermal conduction and internal friction occur, one of these equations is, as before, the equation of continuity, and Euler's equations are replaced by the Navier-Stokes equations. The fifth equation for an ideal fluid is the equation of conservation of entropy (2.6). In a viscous fluid this equation does not hold, of course, since irreversible processes of energy dissipation occur in it.
+
+In an ideal fluid the law of conservation of energy is expressed by equation (6.1):
+\[\frac{\partial}{\partial t} \left( \frac{1}{2} \rho v^2 + \rho \varepsilon \right) = - \nabla\cdot  [\rho \mathbf{v} (\frac{1}{2} v^2 + w)].\]
+The expression on the left is the rate of change of energy in unit volume of the fluid, while that on the right is the divergence of the energy flux density. In a viscous fluid the law of conservation of energy still holds, of course: the change per unit time in the total energy of the fluid in any volume must still be equal to the total flux of energy through the surface bounding that volume. The energy flux density, however, now has a different form. Besides the flux $\rho \mathbf{v} (\frac{1}{2} v^2 + w)$ due to the simple transfer of mass by the motion of the fluid, there is also a flux due to processes of internal friction. This latter flux is given by the vector $\mathbf{v} \cdot \bm{\sigma}'$, with components $v_i \sigma'_{ik}$ (see \S{}16). There is, moreover, another term that must be included in the energy flux. If the temperature of the fluid is not constant throughout its volume, there will be, besides the two means of energy transfer indicated above, a transfer of heat by what is called \emph{thermal conduction}. This signifies the direct molecular transfer of energy from points where the temperature is high to those where it is low. It does not involve macroscopic motion, and occurs even in a fluid at rest.
+
+We denote by $\mathbf{q}$ the heat flux density due to thermal conduction. The flux $\mathbf{q}$ is related to the variation of temperature through the fluid. This relation can be written down at once in cases where the temperature gradient in the fluid is not large; in phenomena of thermal conduction we are almost always concerned with such cases. We can then expand $\mathbf{q}$ as a series of powers of the temperature gradient, taking only the first terms of the expansion. The constant term is evidently zero, since $\mathbf{q}$ must vanish when $\nabla  T$ does so. Thus we have
+\[\mathbf{q} = -\kappa \nabla  T.\tag{49.1}\]
+The constant $\kappa$ is called the \emph{thermal conductivity}. It is always positive, as we see at once from the fact that the energy flux must be from points at a high temperature to those at a low temperature, i.e.~$\mathbf{q}$ and $\nabla  T$ must be in opposite directions. The coefficient $\kappa$ is in general a function of temperature and pressure.
+
+% Source PDF 202
+\origpage{193}%
+Thus the total energy flux in a fluid when there is viscosity and thermal conduction is $\rho \mathbf{v}(\frac{1}{2}v^2 + w) - \mathbf{v} \cdot \bm{\sigma}' - \kappa \nabla  T$. Accordingly, the general law of conservation of energy is given by the equation
+\[\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \varepsilon) = -\nabla\cdot  [\rho \mathbf{v}(\frac{1}{2}v^2 + w) - \mathbf{v} \cdot \bm{\sigma}' - \kappa \nabla  T].\tag{49.2}\]
+This equation could be taken to complete the system of fluid-mechanical equations of a viscous fluid. It is convenient, however, to put it in another form by transforming it with the aid of the equations of motion. To do so, we calculate the time derivative of the energy in unit volume of fluid, starting from the equations of motion. We have
+\[\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \varepsilon) = \frac{1}{2}v^2 \frac{\partial \rho}{\partial t} + \rho \mathbf{v} \cdot \frac{\partial \mathbf{v}}{\partial t} + \rho \frac{\partial \varepsilon}{\partial t} + \varepsilon \frac{\partial \rho}{\partial t}.\]
+Substituting for $\partial \rho / \partial t$ from the equation of continuity and for $\partial \mathbf{v} / \partial t$ from the Navier-Stokes equation, we have
+\[\begin{aligned} \frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \varepsilon) = & -\frac{1}{2}v^2 \nabla\cdot  (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \nabla  \frac{1}{2}v^2 - \mathbf{v} \cdot \nabla  p \\ & {}+ v_i \frac{\partial \sigma'_{ik}}{\partial x_k} + \rho \frac{\partial \varepsilon}{\partial t} - \varepsilon \nabla\cdot  (\rho \mathbf{v}). \end{aligned}\]
+Using now the thermodynamic relation $\dd \varepsilon = T \dd s - p \dd V = T \dd s + (p/\rho^2) \dd \rho$, we find
+\[\frac{\partial \varepsilon}{\partial t} = T \frac{\partial s}{\partial t} + \frac{p}{\rho^2} \frac{\partial \rho}{\partial t} = T \frac{\partial s}{\partial t} - \frac{p}{\rho^2} \nabla\cdot  (\rho \mathbf{v}).\]
+Substituting this and introducing the heat function $w = \varepsilon + p/\rho$, we obtain
+\[\begin{aligned} \frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \varepsilon) = & -(\frac{1}{2}v^2 + w) \nabla\cdot  (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \nabla  \frac{1}{2}v^2 - \mathbf{v} \cdot \nabla  p \\ & {}+ \rho T \frac{\partial s}{\partial t} + v_i \frac{\partial \sigma'_{ik}}{\partial x_k}. \end{aligned}\]
+Next, from the thermodynamic relation $\dd w = T \dd s + \dd p/\rho$ we have $\nabla  p = \rho \nabla  w - \rho T \nabla  s$. The last term on the right of the above equation can be written
+\[v_i \frac{\partial \sigma'_{ik}}{\partial x_k} = \frac{\partial}{\partial x_k} (v_i \sigma'_{ik}) - \sigma'_{ik} \frac{\partial v_i}{\partial x_k} \equiv \nabla\cdot  (\mathbf{v} \cdot \bm{\sigma}') - \sigma'_{ik} \frac{\partial v_i}{\partial x_k}.\]
+Substituting these expressions, and adding and subtracting $\nabla\cdot  (\kappa \nabla  T)$, we obtain
+\[\begin{aligned} \frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + \rho \varepsilon) = & -\nabla\cdot  [\rho \mathbf{v}(\frac{1}{2}v^2 + w) - \mathbf{v} \cdot \bm{\sigma}' - \kappa \nabla  T] \\ & {}+ \rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \nabla  s \right) - \sigma'_{ik} \frac{\partial v_i}{\partial x_k} - \nabla\cdot  (\kappa \nabla  T). \end{aligned}\tag{49.3}\]
+Comparing this expression for the time derivative of the energy in unit volume with (49.2), we have
+\[\rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \nabla  s \right) = \sigma'_{ik} \frac{\partial v_i}{\partial x_k} + \nabla\cdot  (\kappa \nabla  T).\tag{49.4}\]
+% Source PDF 203
+\origpage{194}%
+This equation is called the \emph{general equation of heat transfer}. If there is no viscosity or thermal conduction, the right-hand side is zero, and the equation of conservation of entropy (2.6) for an ideal fluid is obtained.
+
+The following interpretation of equation (49.4) should be noticed. The expression on the left is just the total time derivative $\dd s/\dd t$ of the entropy, multiplied by $\rho T$. The quantity $\dd s/\dd t$ gives the rate of change of the entropy of a unit mass of fluid as it moves about in space, and $T \dd s/\dd t$ is therefore the quantity of heat gained by this unit mass in unit time, so that $\rho T \dd s/\dd t$ is the quantity of heat gained per unit volume. We see from (49.4) that the amount of heat gained by unit volume of the fluid is therefore
+\[\sigma'_{ik} \partial v_i / \partial x_k + \nabla\cdot  (\kappa \nabla  T).\]
+The first term here is the energy dissipated into heat by viscosity, and the second is the heat conducted into the volume concerned.
+
+We expand the term $\sigma'_{ik} \partial v_i / \partial x_k$ in (49.4) by substituting the expression (15.3) for $\sigma'_{ik}$. We have
+\[\sigma'_{ik} \frac{\partial v_i}{\partial x_k} = \eta \frac{\partial v_i}{\partial x_k} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right) + \zeta \frac{\partial v_i}{\partial x_k} \delta_{ik} \frac{\partial v_l}{\partial x_l}.\]
+It is easy to verify that the first term may be written as
+\[\frac{1}{2} \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right)^2,\]
+and the second is
+\[\zeta \frac{\partial v_i}{\partial x_k} \delta_{ik} \frac{\partial v_l}{\partial x_l} = \zeta \frac{\partial v_i}{\partial x_i} \frac{\partial v_l}{\partial x_l} \equiv \zeta (\nabla\cdot  \mathbf{v})^2.\]
+Thus equation (49.4) becomes
+\[\begin{aligned} \rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \nabla  s \right) &= \nabla\cdot  (\kappa \nabla  T) + \frac{1}{2} \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right)^2 \\ &\quad {}+ \zeta (\nabla\cdot  \mathbf{v})^2. \end{aligned}\tag{49.5}\]
+The entropy of the fluid increases as a result of the irreversible processes of thermal conduction and internal friction. Here, of course, we mean not the entropy of each volume element of fluid separately, but the total entropy of the whole fluid, equal to the integral
+\[\int \rho s \dd V.\]
+The change in entropy per unit time is given by the derivative
+\[d[\int \rho s \dd V]/\dd t = \int [\partial(\rho s)/\partial t] \dd V.\]
+Using the equation of continuity and equation (49.5) we have
+\[\begin{aligned} \frac{\partial(\rho s)}{\partial t} &= \rho \frac{\partial s}{\partial t} + s \frac{\partial \rho}{\partial t} = -s \nabla\cdot  (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \nabla  s + \frac{1}{T} \nabla\cdot  (\kappa \nabla  T) \\ &\quad {}+ \frac{\eta}{2T} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right)^2 + \frac{\zeta}{T} (\nabla\cdot  \mathbf{v})^2. \end{aligned}\]
+The first two terms on the right together give $-\nabla\cdot  (\rho s \mathbf{v})$. The volume integral of this is
+% Source PDF 204
+\origpage{195}%
+transformed into the integral of the entropy flux $\rho s \mathbf{v}$ over the surface. If we consider an unbounded volume of fluid at rest at infinity, the bounding surface can be removed to infinity; the integrand in the surface integral is then zero, and so is the integral itself. The integral of the third term on the right is transformed as follows:
+\[\int \frac{1}{T} \nabla\cdot  (\kappa \nabla  T) \dd V = \int \nabla\cdot  \left( \frac{\kappa \nabla  T}{T} \right) \dd V + \int \frac{\kappa (\nabla  T)^2}{T^2} \dd V.\]
+Assuming that the fluid temperature tends sufficiently rapidly to a constant value at infinity, we can transform the first integral into one over an infinitely remote surface, on which $\nabla  T = 0$ and the integral therefore vanishes.
+
+The result is
+\[\begin{aligned} \frac{\dd }{\dd t} \int \rho s \dd V = & \int \frac{\kappa (\nabla  T)^2}{T^2} \dd V + \int \frac{\eta}{2T} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \frac{\partial v_l}{\partial x_l} \right)^2 \dd V \\ & {}+ \int \frac{\zeta}{T} (\nabla\cdot  \mathbf{v})^2 \dd V. \end{aligned}\tag{49.6}\]
+The first term on the right is the rate of increase of entropy owing to thermal conduction, and the other two terms give the rate of increase due to internal friction. The entropy can only increase, i.e.~the sum on the right of (49.6) must be positive. In each term, the integrand may be non-zero even if the other two integrals vanish. Thus each integral separately must always be positive. Hence it follows that the second viscosity coefficient $\zeta$ is positive, as well as $\kappa$ and $\eta$, which we already know are positive.
+
+It has been tacitly assumed in the derivation of formula (49.1) that the heat flux depends only on the temperature gradient, and not on the pressure gradient. This assumption, which is not evident a priori, can now be justified as follows. If $\mathbf{q}$ contained a term proportional to $\nabla  p$, the expression (49.6) for the rate of change of entropy would include another term having the product $\nabla  p \cdot \nabla  T$ in the integrand. Since the latter might be either positive or negative, the time derivative of the entropy would not necessarily be positive, which is impossible.
+
+Finally, the above arguments must also be refined in the following respect. Strictly speaking, in a system which is not in thermodynamic equilibrium, such as a fluid with velocity and temperature gradients, the usual definitions of thermodynamic quantities are no longer meaningful, and must be modified. The necessary definitions are, firstly, that $\rho$, $\varepsilon$ and $\mathbf{v}$ are defined as before: $\rho$ and $\rho\varepsilon$ are the mass and internal energy per unit volume, and $\mathbf{v}$ is the momentum of unit mass of fluid. The remaining thermodynamic quantities are then defined as being the same functions of $\rho$ and $\varepsilon$ as they are in thermal equilibrium. The entropy $s = s(\rho, \varepsilon)$, however, is no longer the true thermodynamic entropy: the integral
+\[\int \rho s \dd V\]
+will not, strictly speaking, be a quantity that must increase with time. Nevertheless, it is easy to see that, for small velocity and temperature gradients, $s$ is the same as the true entropy in the approximation here used. For, if there are gradients present, they in general lead to additional terms (besides $s(\rho, \varepsilon)$) in the entropy. The results given above, however, can be altered only by terms linear in the gradients (for instance, a term proportional to the scalar $\nabla\cdot  \mathbf{v}$). Such terms would necessarily take both positive and negative values. But they ought to be negative definite, since the equilibrium value $s = s(\rho, \varepsilon)$ is the maximum
+% Source PDF 205
+\origpage{196}%
+possible value. Hence the expansion of the entropy in powers of the small gradients can contain (apart from the zero-order term) only terms of the second and higher orders.
+
+Similar remarks should have been made in \S{}15 (cf.~the first footnote to that section), since the presence of even a velocity gradient implies the absence of thermodynamic equilibrium. The pressure $p$ which appears in the expression for the momentum flux density tensor in a viscous fluid must be taken to be the same function $p = p(\rho, \varepsilon)$ as in thermal equilibrium. In this case $p$ will not, strictly speaking, be the pressure in the usual sense, viz. the normal force on a surface element. Unlike what happens for the entropy (see above), there is here a resulting difference of the first order with respect to the small gradient; we have seen that the normal component of the force includes, besides $p$, a term proportional to $\nabla\cdot  \mathbf{v}$ (in an incompressible fluid, this term is zero, and the difference is then of higher order).
+
+Thus the three coefficients $\eta$, $\zeta$, $\kappa$ which appear in the equations of motion of a viscous conducting fluid completely determine the mechanical properties of the fluid in the approximation considered (i.e.~when the higher-order space derivatives of velocity, temperature, etc. are neglected). The introduction of any further terms (for example, the inclusion in the mass flux density of terms proportional to the gradient of density or temperature) has no physical meaning, and would mean at least a change in the definition of the basic quantities; in particular, the velocity would no longer be the momentum of unit mass of fluid.\fn{Worse still, the inclusion of such terms may violate the necessary conservation laws. It must be borne in mind that, whatever the definitions used, the mass flux density $\mathbf{j}$ must always be the momentum of unit volume of fluid. For $\mathbf{j}$ is defined by the equation of continuity,
+\[\partial \rho / \partial t + \nabla\cdot  \mathbf{j} = 0;\]}
+
+\section{Thermal conduction in an incompressible fluid}
+
+The general equation of thermal conduction (49.4) or (49.5) can be considerably simplified in certain cases. If the fluid velocity is small compared with the velocity of sound, the pressure variations occurring as a result of the motion are so small that the variation in the density (and in the other thermodynamic quantities) caused by them may be neglected. However, a non-uniformly heated fluid is still not completely incompressible in the sense used previously. The reason is that the density varies with the temperature; this variation cannot in general be neglected, and therefore, even at small velocities, the density of a non-uniformly heated fluid cannot be supposed constant. In determining the derivatives of thermodynamic quantities in this case, it is therefore necessary to suppose the pressure constant, and not the density. Thus we have
+\[\frac{\partial s}{\partial t} = \left( \frac{\partial s}{\partial T} \right)_p \frac{\partial T}{\partial t}, \quad \nabla  s = \left( \frac{\partial s}{\partial T} \right)_p \nabla  T,\]
+and, since $T(\partial s / \partial T)_p$ is the specific heat at constant pressure, $c_p$, we obtain $T \partial s / \partial t = c_p \partial T / \partial t$, $T \nabla  s = c_p \nabla  T$. Equation (49.4) becomes
+
+multiplying this by $\mathbf{r}$ and integrating over the fluid volume, we have
+\[\dd (\int \rho \mathbf{r} \dd V)/\dd t = \int \mathbf{j} \dd V,\]
+and since the integral $\int \rho \mathbf{r} \dd V$ determines the position of the centre of mass, it is clear that the integral $\int \mathbf{j} \dd V$ is the momentum.
+
+% Source PDF 206
+\origpage{197}%
+\[\rho c_p \left( \frac{\partial T}{\partial t} + \mathbf{v} \cdot \nabla  T \right) = \nabla\cdot  (\kappa \nabla  T) + \sigma'_{ik} \frac{\partial v_i}{\partial x_k}.\tag{50.1}\]
+If the density is to be supposed constant in the equations of motion for a non-uniformly heated fluid, it is necessary that the fluid velocity should be small compared with that of sound, and also that the temperature differences in the fluid should be small. We emphasize that we mean the actual values of the temperature differences, not the temperature gradient. The fluid may then be supposed incompressible in the usual sense; in particular, the equation of continuity is simply $\nabla\cdot  \mathbf{v} = 0$. Supposing the temperature differences small, we neglect also the temperature variation of $\eta$, $\kappa$ and $c_p$, supposing them constant. Writing the term $\sigma'_{ik} \partial v_i / \partial x_k$ as in (49.5), we obtain the equation of heat transfer in an incompressible fluid in the following comparatively simple form:
+\[\frac{\partial T}{\partial t} + \mathbf{v} \cdot \nabla  T = \chi \Delta T + \frac{\nu}{2c_p} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2,\tag{50.2}\]
+where $\nu = \eta/\rho$ is the kinematic viscosity, and we have written $\kappa$ in terms of the \emph{thermometric conductivity}, defined as
+\[\chi = \kappa/\rho c_p.\tag{50.3}\]
+The equation of heat transfer is particularly simple for an incompressible fluid at rest, in which the transfer of energy takes place entirely by thermal conduction. Omitting the terms in (50.2) which involve the velocity, we have simply
+\[\partial T / \partial t = \chi \Delta T.\tag{50.4}\]
+This equation is called in mathematical physics the \emph{equation of thermal conduction} or \emph{Fourier's equation}. It can, of course, be obtained much more simply without using the general equation of heat transfer in a moving fluid. According to the law of conservation of energy, the amount of heat absorbed in some volume in unit time must equal the total heat flux into this volume through the surface surrounding it. As we know, such a law of conservation can be expressed as an ``equation of continuity'' for the amount of heat. This equation is obtained by equating the amount of heat absorbed in unit volume in unit time to minus the divergence of the heat flux density. The former is $\rho c_p \partial T / \partial t$; we must take the specific heat $c_p$, since the pressure is of course constant throughout a fluid at rest. Equating this to $-\nabla\cdot  \mathbf{q} = \kappa \Delta T$, we have equation (50.4).
+
+It must be mentioned that the applicability of the thermal conduction equation (50.4) to fluids is actually very limited. The reason is that, in fluids in a gravitational field, even a small temperature gradient usually results in considerable motion (\emph{convection}; see \S{}56). Hence we can actually have a fluid at rest with a non-uniform temperature distribution only if the direction of the temperature gradient is opposite to that of the gravitational force, or if the fluid is very viscous. Nevertheless, a study of the equation of thermal conduction in the form (50.4) is very important, since processes of thermal conduction in solids are described by an equation of the same form. We shall therefore consider it in more detail in \S{}\S{}51 and 52.
+
+If the temperature distribution in a non-uniformly heated medium at rest is maintained constant in time (by means of some external source of heat), the equation of thermal conduction becomes
+\[\Delta T = 0.\tag{50.5}\]
+% Source PDF 207
+\origpage{198}%
+Thus a steady temperature distribution in a medium at rest satisfies Laplace's equation. In the more general case where $\kappa$ cannot be regarded a constant, we have in place of (50.5) the equation
+\[\nabla\cdot (\kappa \nabla  T) = 0.\tag{50.6}\]
+If the fluid contains external sources of heat (for example, heating by an electric current), the equation of thermal conduction must correspondingly contain another term. Let $Q$ be the quantity of heat generated by these sources in unit volume of the fluid per unit time; $Q$ is, in general, a function of the coordinates and of the time. Then the heat balance equation, i.e.~the equation of thermal conduction, is
+\[\rho c_p \partial T / \partial t = \kappa \Delta T + Q.\tag{50.7}\]
+Let us write down the boundary conditions on the equation of thermal conduction which hold at the boundary between two media. First of all, the temperatures of the two media must be equal at the boundary:
+\[T_1 = T_2.\tag{50.8}\]
+Furthermore, the heat flux out of one medium must equal the heat flux into the other medium. Taking a coordinate system in which the part of the boundary considered is at rest, we can write this condition as $\kappa_1 \nabla  T_1 \cdot \dd \mathbf{f} = \kappa_2 \nabla  T_2 \cdot \dd \mathbf{f}$ for each surface element $\dd \mathbf{f}$. Putting $\nabla  T \cdot \dd \mathbf{f} = (\partial T / \partial n) \dd f$, where $\partial T / \partial n$ is the derivative of $T$ along the normal to the surface, we obtain the boundary condition in the form
+\[\kappa_1 \partial T_1 / \partial n = \kappa_2 \partial T_2 / \partial n.\tag{50.9}\]
+If there are on the surface of separation external sources of heat which generate an amount of heat $Q^{(s)}$ on unit area in unit time, then (50.9) must be replaced by
+\[\kappa_1 \partial T_1 / \partial n - \kappa_2 \partial T_2 / \partial n = Q^{(s)}.\tag{50.10}\]
+In physical problems concerning the distribution of temperature in the presence of heat sources, the strength of the latter is usually given as a function of temperature. If the function $Q(T)$ increases sufficiently rapidly with $T$, it may be impossible to establish a steady temperature distribution in a body whose boundaries are maintained in fixed conditions (e.g.~at a given temperature). The loss of heat through the outer surface of the body is proportional to some mean value of the temperature difference $T - T_0$ between the body and the external medium, regardless of the law of heat generation within the body; it is clear that, if the generation of heat increases sufficiently rapidly with temperature, the loss of heat may be inadequate to achieve an equilibrium state.
+
+There may then be a \emph{thermal explosion}: if the rate of an exothermic combustion reaction increases sufficiently rapidly with temperature, the impossibility of a steady distribution leads to a rapid non-steady ignition of the substance and an acceleration of the reaction (N. N. Semenov 1923). The rate of explosive combustion reactions, and therefore the rate of heat generation, depend on the temperature roughly as $\e^{-U/T}$, with a large activation energy $U$. To investigate the conditions for a thermal explosion to occur, we must consider the course of the reaction when the ignition of the substance is comparatively slow, and therefore use the expansion
+\[\frac{1}{T} \cong \frac{1}{T_0} - \frac{T - T_0}{T_0^2},\]
+% Source PDF 208
+\origpage{199}%
+where $T_0$ is the external temperature. The problem thus leads to a study of the equation of thermal conduction with a volume density of heat sources
+\[Q = Q_0 \e^{\alpha(T-T_0)}\tag{50.11}\]
+(D.A. Frank-Kamenetski\textsuperscript{X} 1939); see Problem 1.
+
+\problems
+
+\problem Heat sources with the strength (50.11) are distributed in a layer of material bounded by two parallel planes, which are kept at a constant temperature. Find the condition for a steady temperature distribution to be possible (D. A. Frank-Kamenetski\textsuperscript{X} 1939).\fn{A more detailed discussion of related topics is given by Frank-Kamenetski\textsuperscript{X} in \emph{Diffusion and Heat Transfer in Chemical Kinetics}, New York 1969.}
+
+\solution The equation for steady heat conduction is here
+\[\kappa \dd ^2 T/\dd x^2 = -Q_0 \e^{\alpha(T-T_0)},\]
+with the boundary conditions $T = T_0$ for $x = 0$ and $x = 2l$ ($2l$ being the thickness of the layer). We introduce the dimensionless variables $\tau = \alpha(T-T_0)$ and $\xi = x/l$. Then
+\[\tau'' + \lambda \e^\tau = 0, \quad \lambda = Q_0 \alpha l^2 / \kappa.\]
+Integrating this equation once (after multiplying by $2\tau'$), we find
+\[\tau'^2 = 2\lambda(\e^{\tau_0} - \e^\tau),\]
+where $\tau_0$ is a constant, which is evidently the maximum value of $\tau$; by symmetry, this value must be attained halfway through the layer, i.e.~for $\xi = 1$. Hence a second integration, with the condition $\tau = 0$ for $\xi = 0$, gives
+\[\frac{1}{\sqrt{(2\lambda)}} \int_0^{\tau_0} \frac{\dd \tau}{\sqrt{(\e^{\tau_0} - \e^\tau)}} = \int_0^1 \dd \xi = 1.\]
+Effecting the integration, we have
+\[\e^{-\frac{1}{2}\tau_0} \cosh^{-1} \e^{\frac{1}{2}\tau_0} = \sqrt{(\frac{1}{2}\lambda)}.\tag{1}\]
+The function $\lambda(\tau_0)$ determined by this equation has a maximum $\lambda = \lambda_{cr}$ for a definite value $\tau_0 = \tau_{0,cr}$; if $\lambda > \lambda_{cr}$, there is no solution satisfying the boundary conditions.\fn{Only the smaller of the two roots of equation (1) for $\lambda < \lambda_{cr}$ corresponds to a stable temperature distribution.} The numerical values are $\lambda_{cr} = 0.88$, $\tau_{0,cr} = 1.2$.\fn{The corresponding values for a spherical region (with radius $l$) are $\lambda_{cr} = 3.32$, $\tau_{0,cr} = 1.47$, and for an infinite cylinder $\lambda_{cr} = 2.00$, $\tau_{0,cr} = 1.36$.}
+
+\problem A sphere is immersed in a fluid at rest, in which a constant temperature gradient is maintained. Determine the resulting steady temperature distribution in the fluid and the sphere.
+
+\solution The temperature distribution satisfies the equation $\Delta T = 0$ in all space, with the boundary conditions
+\[T_1 = T_2, \quad \kappa_1 \partial T_1 / \partial r = \kappa_2 \partial T_2 / \partial r\]
+for $r = R$ (where $R$ is the radius of the sphere; quantities with the suffixes 1 and 2 refer to the sphere and the fluid respectively), and $\nabla  T = \mathbf{A}$ at infinity, where $\mathbf{A}$ is the given temperature gradient. By the symmetry of the problem, $\mathbf{A}$ is the only vector which can determine the required solution. Such solutions of Laplace's equation are constant $\times \mathbf{A} \cdot \mathbf{r}$ and constant $\times \mathbf{A} \cdot \nabla  (1/r)$. Noticing also that the solution must remain finite at the centre of the sphere, we seek the temperatures $T_1$ and $T_2$ in the forms
+\[T_1 = c_1 \mathbf{A} \cdot \mathbf{r}, \quad T_2 = c_2 \mathbf{A} \cdot \mathbf{r} / r^3 + \mathbf{A} \cdot \mathbf{r}.\]
+The constants $c_1$ and $c_2$ are determined from the conditions for $r = R$, the result being
+\[T_1 = \frac{3\kappa_2}{\kappa_1 + 2\kappa_2} \mathbf{A} \cdot \mathbf{r}, \quad T_2 = \left[ 1 + \frac{\kappa_2 - \kappa_1}{\kappa_1 + 2\kappa_2} \left( \frac{R}{r} \right)^3 \right] \mathbf{A} \cdot \mathbf{r}.\]
+
+% Source PDF 209
+\origpage{200}%
+\section{Thermal conduction in an infinite medium}
+
+Let us consider thermal conduction in an infinite medium at rest. The most general problem of this kind is as follows. The temperature distribution is given in all space at the initial instant $t = 0$:
+\[T = T_0(\mathbf{r}) \text{ for } t = 0,\]
+where $T_0(\mathbf{r})$ is a given function of the coordinates. It is required to determine the temperature distribution at all subsequent instants.
+
+We expand the required function $T(\mathbf{r}, t)$ as a Fourier integral with respect to the coordinates:
+\[T(\mathbf{r}, t) = \int T_{\mathbf{k}}(t) \exp(\ii \mathbf{k} \cdot \mathbf{r}) \dd ^3k/(2\pi)^3, \quad T_{\mathbf{k}}(t) = \int T(\mathbf{r}, t) \exp(-\ii \mathbf{k} \cdot \mathbf{r}) \dd ^3x.\tag{51.1}\]
+For each Fourier component $T_{\mathbf{k}} \exp(\ii \mathbf{k} \cdot \mathbf{r})$, equation (50.4) gives
+\[\dd T_{\mathbf{k}}/\dd t + k^2\chi T_{\mathbf{k}} = 0.\]
+This equation gives $T_{\mathbf{k}}$ as a function of time:
+\[T_{\mathbf{k}} = \exp(-k^2\chi t)T_{0\mathbf{k}}.\]
+Since we must have $T = T_0(\mathbf{r})$ for $t = 0$, it is clear that the $T_{0\mathbf{k}}$ are the expansion coefficients of the function $T_0$ as a Fourier integral:
+\[T_{0\mathbf{k}} = \int T_0(\mathbf{r}') \exp(-\ii \mathbf{k} \cdot \mathbf{r}') \dd ^3x'.\]
+Thus
+\[T = \iint T_0(\mathbf{r}') \exp(-k^2\chi t) \exp[\ii \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}')] \dd ^3x' \dd ^3k/(2\pi)^3.\]
+The integral over $k$ is the product of three simple integrals, each having the form
+\[\int_{-\infty}^{\infty} \exp(-\alpha\xi^2) \cos \beta\xi \dd \xi = \sqrt{(\pi/\alpha)} \exp(-\beta^2/4\alpha),\]
+where $\xi$ is one component of $\mathbf{k}$; the similar integral with $\sin$ in place of $\cos$ is zero, since the sine function is odd. Thus we have finally
+\[T(\mathbf{r}, t) = \frac{1}{8(\pi\chi t)^{\frac{3}{2}}} \int T_0(\mathbf{r}') \exp\{-[(\mathbf{r} - \mathbf{r}')^2]/4\chi t\} \dd ^3x'.\tag{51.2}\]
+This formula gives the complete solution of the problem; it determines the temperature distribution at any instant in terms of the given initial distribution.
+
+If the initial temperature distribution is a function of only one coordinate, $x$, then we can integrate over $y'$ and $z'$ in (51.2) and obtain
+\[T(x, t) = \frac{1}{2\sqrt{(\pi\chi t)}} \int_{-\infty}^{\infty} T_0(x') \exp[-(x - x')^2/4\chi t] \dd x'.\tag{51.3}\]
+% Source PDF 210
+\origpage{201}%
+At time $t = 0$, let the temperature be zero in all space except for one point (the origin), where it is infinite in such a way that the total quantity of heat (proportional to $\int T_0(\mathbf{r}) \dd ^3x$) is finite. Such a distribution can be represented by a delta function:
+\[T_0(\mathbf{r}) = \text{constant} \times \delta(\mathbf{r}).\tag{51.4}\]
+The integration in formula (51.2) then amounts to replacing $\mathbf{r}'$ by zero, the result of which is
+\[T(\mathbf{r}, t) = \text{constant} \times \frac{1}{8(\pi\chi t)^{3/2}} \exp(-r^2/4\chi t).\tag{51.5}\]
+In the course of time, the temperature at the point $r = 0$ decreases as $t^{-3/2}$. The temperature in the surrounding space rises correspondingly, and the region where the temperature is appreciably different from zero expands (Fig.~39). The manner of this expansion is determined principally by the exponential factor in (51.5). The order of magnitude $l$ of the dimension of this region is given by
+\[l \sim \sqrt{\chi t},\tag{51.6}\]
+i.e.~$l$ increases as the square root of the time.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig039}
+  \caption{}\label{fig:39}
+\end{figure}
+
+Similarly, if at the initial instant a finite amount of heat is concentrated on the plane $x = 0$, the subsequent temperature distribution is
+\[T(x, t) = \text{constant} \times \frac{1}{2\sqrt{(\pi\chi t)}} \exp(-x^2/4\chi t).\tag{51.7}\]
+% Source PDF 211
+\origpage{202}%
+Formula (51.6) can also be interpreted in a somewhat different way. Let $l$ be the order of magnitude of the dimension of a body. Then we can say that, if the body is heated non-uniformly, the order of magnitude $\tau$ of the time required for the temperature to become more or less the same throughout the body is
+\[\tau \sim l^2/\chi.\tag{51.8}\]
+The time $\tau$, which may be called the \emph{relaxation time} for thermal conduction, is proportional to the square of the dimension of the body, and inversely proportional to the thermometric conductivity.
+
+The thermal conduction process described by the formulae obtained above has the property that the effect of any perturbation is propagated instantaneously through all space. It is seen from formula (51.5) that the heat from a point source is propagated in such a manner that, even at the next instant, the temperature of the medium is zero only at infinity. This property holds also for a medium in which the thermometric conductivity $\chi$ depends on the temperature, provided that $\chi$ does not vanish anywhere. If, however, $\chi$ is a function of temperature which vanishes when $T = 0$, the propagation of heat is retarded, and at each instant the effect of a given perturbation extends only to a finite region of space (we suppose that the temperature outside this region can be taken as zero). This result, as well as the solution of the following Problems, is due to Ya. B. Zel'dovich and A. S. Kompaneets (1950).
+
+\problems
+
+\problem The specific heat and thermal conductivity of a medium vary as powers of the temperature, while its density is constant. Determine the manner in which the temperature tends to zero near the boundary of the region which, at a given instant, has received heat propagated from an arbitrary source (the temperature outside that region being zero).
+
+\solution If $\kappa$ and $c_p$ vary as powers of the temperature, the same is true of the thermometric conductivity $\chi$ and of the heat function
+\[w = \int c_p \dd T\]
+(we omit a constant in $w$). Hence we can put $\chi = aW^n$, denoting by $W = \rho w$ the heat function per unit volume. Then the thermal conduction equation
+\[\rho c_p \partial T / \partial t = \nabla\cdot  (\kappa \nabla  T)\]
+becomes
+\[\partial W / \partial t = a \nabla\cdot  (W^n \nabla  W).\tag{1}\]
+During a short interval of time, a small portion of the boundary of the region may be regarded as plane, and its rate of displacement in space, $v$, may be supposed constant. Accordingly, we seek a solution of equation (1) in the form $W = W(x - vt)$, where $x$ is the coordinate in the direction perpendicular to the boundary. We have
+\[-v \dd W/\dd x = a \dd (W^n \dd W/\dd x)/\dd x,\tag{2}\]
+whence we find, after two integrations, that $W$ vanishes as
+\[W \propto |x|^{1/n},\tag{3}\]
+where $|x|$ is the distance from the boundary of the heated region. This also confirms our conclusion that, if $n > 0$, the heated region has a boundary outside which $W$ and $T$ are zero. If $n \leq 0$, then equation (2) has no solution vanishing at a finite distance, i.e.~the heat is distributed through all space at every instant.
+
+\problem A medium like that described in Problem 1 has, at the initial instant, an amount of heat $Q$ per unit area concentrated on the plane $x = 0$, while $T = 0$ everywhere else. Determine the temperature distribution at subsequent instants.
+
+% Source PDF 212
+\origpage{203}%
+\solution In the one-dimensional case, equation (1) is
+\[\frac{\partial W}{\partial t} = a \frac{\partial}{\partial x} \left( W^n \frac{\partial W}{\partial x} \right).\tag{4}\]
+From the parameters $Q$ and $a$ and variables $x$ and $t$ at our disposal, we can form only one dimensionless combination,
+\[\xi = x/(Q^n at)^{1/(2+n)},\tag{5}\]
+$Q$ and $a$ have the dimensions $\text{erg/cm}^2$ and $(\text{cm}^2/\text{sec})(\text{cm}^3/\text{erg})^n$. Hence the required function $W(x, t)$ must have the form
+\[W = (Q^2/at)^{1/(2+n)} f(\xi),\tag{6}\]
+where the dimensionless function $f(\xi)$ is multiplied by a quantity having the dimensions $\text{erg/cm}^3$. With this substitution, equation (4) gives
+\[(2+n) \frac{\dd }{\dd \xi} \left( f^n \frac{\dd f}{\dd \xi} \right) + \xi \frac{\dd f}{\dd \xi} + f = 0.\]
+This ordinary differential equation has a simple solution which satisfies the conditions of the problem, namely
+\[f(\xi) = [\frac{1}{2}n(\xi_0^2 - \xi^2)/(2+n)]^{1/n},\tag{7}\]
+where $\xi_0$ is a constant of integration.
+
+For $n > 0$, this formula gives the temperature distribution in the region between the planes $x = \pm x_0$ corresponding to the equation $\xi = \pm \xi_0$; outside this region, $W = 0$. Hence it follows that the heated region expands with time in a manner given by $x_0 = \text{constant} \times t^{1/(2+n)}$. The constant $\xi_0$ is determined by the condition that the total amount of heat be constant:
+\[Q = \int_{-x_0}^{x_0} W \dd x = Q \int_{-\xi_0}^{\xi_0} f(\xi) \dd \xi,\tag{8}\]
+whence we have
+\[\xi_0^{2+n} = \frac{(2+n)^{1+n} 2^{1-n}}{n\pi^{n/2}} \frac{\Gamma^n(\frac{1}{2}+1/n)}{\Gamma^n(1/n)}.\tag{9}\]
+For $n = -\nu  < 0$, we write the solution in the form
+\[f(\xi) = \left[ \frac{\nu }{2(2-\nu )} (\xi_0^2 + \xi^2) \right]^{-1/\nu }.\tag{10}\]
+Here the heat is distributed through all space, and at large distances $W$ decreases as $x^{-2/\nu }$. This solution is valid only for $\nu  < 2$; for $\nu  \geq 2$, the normalization integral (8) (which now extends to $\pm\infty$) diverges, which means physically that the heat is conducted instantaneously to infinity. For $\nu  < 2$, the constant $\xi_0$ in (10) is given by
+\[\xi_0^{2-\nu } = \frac{2(2-\nu )\pi^{\nu /2}}{\nu } \frac{\Gamma^\nu (1/\nu  - \frac{1}{2})}{\Gamma^\nu (1/\nu )}.\tag{11}\]
+Finally, for $n \rightarrow 0$ we have $\xi_0 \rightarrow 2/\sqrt{n}$, and the solution given by formulae (5)--(7) is
+\[W = \lim_{n \rightarrow 0} \left\{ \frac{Q}{2\sqrt{(\pi at)}} \left( 1 - n \frac{x^2}{4at} \right)^{1/n} \right\} = \frac{Q}{2\sqrt{(\pi at)}} \exp(-x^2/4at),\]
+in agreement with formula (51.7).
+
+\section{Thermal conduction in a finite medium}
+
+In problems of thermal conduction in a finite medium, the initial temperature distribution does not suffice to determine a unique solution, and the boundary conditions at the surface of the medium must also be given.
+
+Let us consider thermal conduction in a half-space ($x > 0$), beginning with the case where a given constant temperature is maintained on the bounding plane $x = 0$. We may arbitrarily take this temperature as zero, i.e.~measure the temperature at other points
+% Source PDF 213
+\origpage{204}%
+relative to it. At the initial instant, the temperature distribution throughout the medium is given, as before. The boundary and initial conditions are therefore
+\[T = 0 \text{ for } x = 0; \quad T = T_0(x, y, z) \text{ for } t = 0 \text{ and } x > 0.\tag{52.1}\]
+The solution of the thermal conduction equation with these conditions can, by means of the following device, be reduced to the solution for a medium infinite in all directions. We imagine the medium to extend on both sides of the plane $x = 0$, the temperature distribution for $t = 0$ and $x < 0$ being given by $-T_0$. That is, the temperature distribution at the initial instant is given in all space by an odd function of $x$:
+\[T_0(-x, y, z) = -T_0(x, y, z).\tag{52.2}\]
+It follows from equation (52.2) that $T_0(0, y, z) = -T_0(0, y, z) = 0$, i.e.~the necessary boundary condition (52.1) is automatically satisfied for $t = 0$, and it is evident from symmetry that it will continue to be satisfied for all $t$.
+
+Thus the problem is reduced to the solution of equation (50.4) in an infinite medium with an initial function $T_0(x, y, z)$ which satisfies (52.2), and without boundary conditions. Hence we can use the general formula (51.2). We divide the range of integration over $x'$ in (51.2) into two parts, from $-\infty$ to 0 and from 0 to $\infty$. Using the relation (52.2), we then have
+\[\begin{aligned} T(\mathbf{r}, t) = & \frac{1}{8(\pi\chi t)^{\frac{3}{2}}} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \int_0^{\infty} T_0(\mathbf{r}') \times \\ & \times \{ \exp [ -(x - x')^2 / 4\chi t ] - \exp [ -(x + x')^2 / 4\chi t ] \} \times \\ & \times \exp \{ - [ (y - y')^2 + (z - z')^2 ] / 4\chi t \} \dd x' \dd y' \dd z'. \end{aligned}\tag{52.3}\]
+This formula gives the solution of the problem, since it determines the temperature throughout the medium.
+
+If the initial temperature distribution is a function of $x$ only, formula (52.3) becomes
+\[T(x, t) = \frac{1}{2\sqrt{(\pi\chi t)}} \int_0^{\infty} T_0(x') \{ \exp [ -(x - x')^2 / 4\chi t ] - \exp [ -(x + x')^2 / 4\chi t ] \} \dd x'.\tag{52.4}\]
+As an example, let us consider the case where the initial temperature is a given constant everywhere except at $x = 0$. Without loss of generality, this constant may be taken as $-1$. The temperature on the plane $x = 0$ is always zero. The appropriate solution is obtained at once by substituting $T_0(x) = -1$ in (52.4). The integral in (52.4) is the sum of two integrals, in each of which we change the variables as in $\xi = (x' - x)/2\sqrt{(\chi t)}$. We then obtain for $T(x, t)$ the expression
+\[T(x, t) = \frac{1}{2} \{ \operatorname{erf} [ -x/2\sqrt{(\chi t)} ] - \operatorname{erf} [ x/2\sqrt{(\chi t)} ] \},\]
+where the function $\operatorname{erf}$ $x$ is defined as
+\[\text{erf } x = \frac{2}{\sqrt{\pi}} \int_0^x \e^{-\xi^2} \dd \xi,\tag{52.5}\]
+% Source PDF 214
+\origpage{205}%
+and is called the \emph{error function} (we notice that $\operatorname{erf} \infty = 1$). Since $\operatorname{erf}(-x) = -\text{erf } x$, we have finally
+\[T(x, t) = -\operatorname{erf}[x/2\sqrt{(\chi t)}].\tag{52.6}\]
+Figure 40 shows a graph of the function $\text{erf } x$. The temperature distribution becomes more uniform in space in the course of time. This occurs in such a way that any given value of the temperature ``moves'' proportionally to $\sqrt{t}$. This last result is obviously true. For the problem under consideration is characterized by only one parameter, the initial temperature difference $T_0$ between the boundary plane and the remaining space; in the above discussion, this difference was arbitrarily taken as unity. From the parameters $T_0$ and $\chi$ and variables $x$ and $t$ at our disposal we can form only one dimensionless combination, $x/\sqrt{(\chi t)}$; hence it is clear that the required temperature distribution must be given by a function having the form $T = T_0 f(x/\sqrt{(\chi t)})$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig040}
+  \caption{}\label{fig:40}
+\end{figure}
+
+Let us now consider a case where the surface bounding the medium is a thermal insulator. That is, there is no heat flux at the plane $x = 0$, so that we must have $\partial T / \partial x = 0$. We thus have the following boundary and initial conditions:
+\[\partial T / \partial x = 0 \text{ for } x = 0; \quad T = T_0(x, y, z) \text{ for } t = 0, x > 0.\tag{52.7}\]
+To find the solution we proceed as in the previous problem. That is, we again imagine the medium to extend on both sides of the plane $x = 0$, the initial temperature distribution being this time symmetrical about the plane. In other words, we now suppose that $T_0(x, y, z)$ is an even function of $x$:
+\[T_0(-x, y, z) = T_0(x, y, z).\tag{52.8}\]
+Then $\partial T_0(x, y, z) / \partial x = -\partial T_0(-x, y, z) / \partial x$, and $\partial T_0 / \partial x = 0$ for $x = 0$. It is evident from symmetry that this condition will continue to be satisfied for all $t$.
+
+Repeating the calculations given above, but using (52.8) in place of (52.2), we have the general solution of the problem in a form which differs from (52.3) or (52.4) only in having the sum instead of the difference of the two exponentials.
+
+Let us now consider problems with boundary conditions of a different type, which also enable the equation of thermal conduction to be solved in a general form. Let a heat flux (a
+% Source PDF 215
+\origpage{206}%
+given function of time) enter a medium through its bounding plane $x = 0$. The boundary and initial conditions are then
+\[-\kappa \partial T / \partial x = q(t) \text{ for } x = 0; T = 0 \text{ for } t = -\infty, x > 0,\tag{52.9}\]
+where $q(t)$ is a given function.
+
+We first solve an auxiliary problem, in which $q(t) = \delta(t)$. It is easy to see that this problem is physically equivalent to that of the propagation of heat in an infinite medium from a point source which generates a given amount of heat. For the boundary condition $-\kappa \partial T / \partial x = \delta(t)$ for $x = 0$ signifies physically that a unit of heat enters through each unit area of the plane $x = 0$ at the instant $t = 0$. In the problem where the condition is $T = 2\delta(x)/\rho c_p$ for $t = 0$, an amount of heat
+\[\int \rho c_p T \, \dd x = 2\]
+is concentrated on this area at time $t = 0$; half of this is then propagated in the positive $x$-direction, and the other half in the negative $x$-direction. Hence it is clear that the solutions of the two problems are identical, and we find from (51.7) $\kappa T(x, t) = \sqrt{(\chi/\pi t)} \exp(-x^2/4\chi t)$.
+
+Since the equations are linear, the effects of the heat entering at different moments are simply additive, and therefore the required general solution of the equation of thermal conduction with the conditions (52.9) is
+\[\kappa T(x, t) = \int_{-\infty}^t \sqrt{\frac{\chi}{\pi(t-\tau)}} q(\tau) \exp[-x^2/4\chi(t-\tau)] \, \dd \tau.\tag{52.10}\]
+In particular, the temperature on the plane $x = 0$ varies according to
+\[\kappa T(0, t) = \int_{-\infty}^t \sqrt{\frac{\chi}{\pi(t-\tau)}} q(\tau) \, \dd \tau.\tag{52.11}\]
+Using these results, we can obtain at once the solution of another problem, in which the temperature $T$ on the plane $x = 0$ is a given function of time:
+\[T = T_0(t) \text{ for } x = 0; \quad T = 0 \text{ for } t = -\infty, \quad x > 0.\tag{52.12}\]
+To do so, we notice that, if some function $T(x, t)$ satisfies the equation of thermal conduction, then so does its derivative $\partial T / \partial x$. Differentiating (52.10) with respect to $x$, we obtain
+\[-\kappa \frac{\partial T(x, t)}{\partial x} = \int_{-\infty}^t \frac{x q(\tau)}{2\sqrt{[\pi\chi(t-\tau)^3]}} \exp[-x^2/4\chi(t-\tau)] \, \dd \tau.\]
+This function satisfies the equation of thermal conduction and (by (52.9)) its value for $x = 0$ is $q(t)$; it therefore gives the required solution of the problem whose conditions are (52.12). Writing $T(x, t)$ instead of $-\kappa \partial T / \partial x$, and $T_0(t)$ instead of $q(t)$, we thus have
+\[T(x, t) = \frac{x}{2\sqrt{(\pi\chi)}} \int_{-\infty}^t \frac{T_0(\tau)}{(t-\tau)^{3/2}} \exp[-x^2/4\chi(t-\tau)] \, \dd \tau.\tag{52.13}\]
+% Source PDF 216
+\origpage{207}%
+The heat flux $q = -\kappa\partial T/\partial x$ through the bounding plane $x = 0$ is found by a simple calculation to be
+\[q(t) = \frac{\kappa}{\sqrt{(\pi\chi)}} \int_{-\infty}^t \frac{\dd T_0(\tau)}{\dd \tau} \frac{\dd \tau}{\sqrt{(t-\tau)}}.\tag{52.14}\]
+This formula is the inverse of (52.11).
+
+The solution is easily obtained for the important problem where the temperature on the bounding plane $x = 0$ is a given periodic function of time: $T = T_0 \e^{-\ii \omega t}$ for $x = 0$. It is clear that the temperature distribution in all space will also depend on the time through a factor $\e^{-\ii \omega t}$. Since the one-dimensional equation of thermal conduction is formally identical with the equation (24.3) which determines the motion of a viscous fluid above an oscillating plane, we can immediately write down the required temperature distribution by analogy with (24.5):
+\[T = T_0 \exp[-x\sqrt{(\omega/2\chi)}] \exp\{i[x\sqrt{(\omega/2\chi)} - \omega t]\}.\tag{52.15}\]
+We see that the oscillations of the temperature on the bounding surface are propagated from it as \emph{thermal waves} which are rapidly damped in the interior of the medium.
+
+Another kind of thermal-conduction problem comprises those concerning the rate at which the temperature is equalized in a non-uniformly heated finite body whose surface is maintained in given conditions. To solve these problems by general methods, we seek a solution of the equation of thermal conduction in the form $T = T_n(\mathbf{r})\e^{-\lambda_n t}$, with $\lambda_n$ a constant. For the function $T_n$ we have the equation
+\[\chi \Delta T_n = -\lambda_n T_n.\tag{52.16}\]
+This equation, with given boundary conditions, has non-zero solutions only for certain $\lambda_n$, its \emph{eigenvalues}. All the eigenvalues are real and positive, and the corresponding functions $T_n(x, y, z)$ form a complete set of orthogonal functions. Let the temperature distribution at the initial instant be given by the function $T_0(x, y, z)$. Expanding this as a series of functions $T_n$,
+\[T_0(\mathbf{r}) = \sum c_n T_n(\mathbf{r}),\]
+we obtain the required solution in the form
+\[T(\mathbf{r}, t) = \sum c_n T_n(\mathbf{r}) \exp(-\lambda_n t).\tag{52.17}\]
+The rate of equalization of the temperature is evidently determined mainly by the term corresponding to the smallest $\lambda_n$, which we call $\lambda_1$. The ``equalization time'' may be defined as $\tau = 1/\lambda_1$.
+
+\problems
+
+\problem Determine the temperature distribution around a spherical surface (with radius $R$) whose temperature is a given function $T_0(t)$ of time.
+
+\solution The thermal-conduction equation for a centrally symmetrical temperature distribution is, in spherical polar coordinates, $\partial T / \partial t = (\chi/r) \partial^2 (r T) / \partial r^2$. The substitution $r T(r, t) = F(r, t)$ reduces this to $\partial F / \partial t = \chi \partial^2 F / \partial r^2$, which is the ordinary one-dimensional thermal-conduction equation. Hence the required solution can be found at once from (52.13), and is
+\[T(r, t) = \frac{R(r-R)}{2r\sqrt{(\pi\chi)}} \oint_{-\infty}^t \frac{T_0(\tau)}{(t-\tau)^{3/2}} \exp[-(r-R)^2/4\chi(t-\tau)] \dd \tau.\]
+
+% Source PDF 217
+\origpage{208}%
+\problem The same as Problem 1, but for the case where the temperature of the spherical surface is $T_0 \e^{-\ii\omega t}$.
+
+\solution Similarly to (52.15), we obtain
+\[T = T_0 \exp(-\ii\omega t) (R/r) \exp[-(1-\ii)(r-R)\sqrt{\omega/2\chi}].\]
+\problem Determine the temperature equalization time for a cube with side $a$ whose surface is (a) maintained at a temperature $T = 0$, (b) an insulator.
+
+\solution In case (a) the smallest value of $\lambda$ is given by the following solution of equation (52.16):
+\[T_1 = \sin(\pi x/a) \sin(\pi y/a) \sin(\pi z/a)\]
+(the origin being at one corner of the cube), when $\tau = 1/\lambda_1 = a^2/3\pi^2 \chi$. In case (b) we have $T_1 = \cos(\pi x/a)$ (or the same function of $y$ or $z$), when $\tau = a^2/\pi^2 \chi$.
+
+\problem The same as Problem 3, but for a sphere with radius $R$.
+
+\solution The smallest value of $\lambda$ is given by the centrally symmetrical solution of (52.16) $T_1 = (1/r) \sin kr$; in case (a), $k = \pi/R$, and $\tau = 1/\chi k^2 = R^2/\chi \pi^2$. In case (b) $k$ is the smallest non-zero root of the equation $kR = \tan kR$, whence we find $kR = 4.493$ and $\tau = 0.050 R^2/\chi$.
+
+\section{The similarity law for heat transfer}
+
+The processes of heat transfer in a fluid are more complex than those in solids, because the fluid may be in motion. A heated body immersed in a moving fluid cools considerably more rapidly than one in a fluid at rest, where the heat transfer is accomplished only by conduction. The motion of a non-uniformly heated fluid is called \emph{convection}.
+
+We shall suppose that the temperature differences in the fluid are so small that its physical properties may be supposed independent of temperature, but are at the same time so large that we can neglect in comparison with them the temperature changes caused by the heat from the energy dissipation by internal friction (see \S{}55). Then the viscosity term in equation (50.2) may be omitted, leaving
+\[\partial T / \partial t + \mathbf{v} \cdot \nabla  T = \chi \Delta T,\tag{53.1}\]
+where $\chi = \kappa / \rho c_p$ is the thermometric conductivity. This equation, together with the Navier--Stokes equation and the equation of continuity, completely determines the convection in the conditions considered.
+
+In what follows we shall be interested only in steady convective flow.\fn{In order that the convection can be steady, it is, strictly speaking, necessary that the solid bodies adjoining the fluid should contain sources of heat which maintain these bodies at a constant temperature.} Then all the time derivatives are zero, and we have the following fundamental equations:
+\[\mathbf{v} \cdot \nabla  T = \chi \Delta T,\tag{53.2}\]
+\[(\mathbf{v} \cdot \nabla )\mathbf{v} = -\nabla (p/\rho) + \nu \Delta \mathbf{v}, \quad \nabla\cdot  \mathbf{v} = 0.\tag{53.3}\]
+This system of equations, in which the unknown functions are $\mathbf{v}$, $T$ and $p/\rho$, contains only two constant parameters, $\nu$ and $\chi$. Furthermore, the solution of these equations depends also, through the boundary conditions, on some characteristic length $l$, velocity $U$, and temperature difference $T_1 - T_0$. The first two of these are given as usual by the dimension of the solid bodies which appear in the problem and the velocity of the main stream, while the third is given by the temperature difference between the fluid and these bodies.
+
+In forming dimensionless quantities from the parameters at our disposal, the question arises of the dimensions to be ascribed to the temperature. To resolve this, we notice that
+% Source PDF 218
+\origpage{209}%
+the temperature is determined by equation (53.2), which is linear and homogeneous in $T$. Hence the temperature can be multiplied by any constant and still satisfy the equations. In other words, the unit of measurement of temperature can be chosen arbitrarily. The possibility of this transformation of the temperature can be formally allowed for by giving it a dimension of its own, unrelated to those of the other quantities. This can be measured in degrees, the usual unit of temperature.
+
+Thus convection in the above-mentioned conditions is characterized by five parameters, whose dimensions are $\nu = \chi = \text{cm}^2/\text{sec}$, $U = \text{cm}/\text{sec}$, $l = \text{cm}$, $T_1 - T_0 = \text{deg}$. From these we can form two independent dimensionless combinations. These may be the Reynolds number $\mathrm{R} = Ul/\nu$ and the \emph{Prandtl number}, defined as
+\[\mathrm{P} = \nu/\chi.\tag{53.4}\]
+Any other dimensionless combination can be expressed in terms of $\mathrm{R}$ and $\mathrm{P}$.\fn{The \emph{Péclet number} is sometimes used; it is defined as $Ul/\chi = \mathrm{R}P$.}
+
+The Prandtl number is just a constant of the material, and does not depend on the properties of the flow. For gases it is always of the order of unity. The value of $\mathrm{P}$ for liquids varies more widely. For very viscous liquids, it may be very large. The following are values of $\mathrm{P}$ at $20^\circ\text{C}$ for various substances:
+
+\begin{center}
+\begin{tabular}{@{}l r@{}}
+\toprule
+Substance & $\mathrm{P}$ at $20\,^\circ\mathrm{C}$\\
+\midrule
+Air & 0.733\\
+Water & 6.75\\
+Alcohol & 16.6\\
+Glycerine & 7250\\
+Mercury & 0.044\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+As in \S{}19, we can now conclude that, in steady convection (of the type described), the temperature and velocity distributions have the form
+\[\frac{T - T_0}{T_1 - T_0} = f\left(\frac{\mathbf r}{l}, \mathrm{R}, \mathrm{P}\right), \quad \frac{\mathbf v}{U} = \mathbf f\left(\frac{\mathbf r}{l}, \mathrm{R}\right).\tag{53.5}\]
+The dimensionless function which gives the temperature distribution depends on both $\mathrm{R}$ and $\mathrm{P}$ as parameters, but the velocity distribution depends only on $\mathrm{R}$, since it is determined by equations (53.3), which do not involve the conductivity. Two convective flows are similar if their Reynolds and Prandtl numbers are the same.
+
+The heat transfer between solid bodies and the fluid is usually characterized by the \emph{heat transfer coefficient} $\alpha$, defined by
+\[\alpha = q/(T_1 - T_0),\tag{53.6}\]
+where $q$ is the heat flux density through the surface and $T_1 - T_0$ is a characteristic temperature difference between the solid body and the fluid. If the temperature distribution in the fluid is known, the heat transfer coefficient is easily found by calculating the heat flux density $q = -\kappa\partial T/\partial n$ at the boundary of the fluid (the derivative being taken along the normal to the surface).
+
+The heat transfer coefficient is not a dimensionless quantity. A dimensionless quantity which characterizes the heat transfer is the \emph{Nusselt number}:
+\[\mathrm{N} = \alpha l/\kappa.\tag{53.7}\]
+% Source PDF 219
+\origpage{210}%
+It follows from similarity arguments that, for any given type of convective flow, the Nusselt number is a definite function of the Reynolds and Prandtl numbers only:
+\[\mathrm{N} = f(\mathrm R, \mathrm{P}).\tag{53.8}\]
+This function is very simple for convection at sufficiently small Reynolds numbers. These correspond to small velocities. Hence, in the first approximation, we can neglect the velocity term in equation (53.2), so that the temperature distribution is determined by the equation $\Delta T = 0$, i.e.~the ordinary equation of steady thermal conduction in a medium at rest. The heat transfer coefficient can then depend on neither the velocity nor the viscosity, and so we must have simply
+\[\mathrm{N} = \text{constant},\tag{53.9}\]
+and in calculating the constant the fluid may be supposed at rest.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the temperature distribution in a fluid moving in Poiseuille flow along a pipe with circular cross-section, when the temperature of the walls varies linearly along the pipe.
+
+\solution The conditions of the flow are the same at every cross-section of the pipe, and we can look for the temperature distribution in the form $T = Az + f(r)$, where $Az$ is the wall temperature; we use cylindrical polar coordinates, with the $z$-axis along the axis of the pipe. For the velocity we have, by (17.9), $v_z = v = 2\bar{v}(1 - r^2/R^2)$, where $\bar{v}$ is the mean velocity. Substituting in (53.2), we find
+\[\frac{1}{r} \frac{\dd }{\dd r} \left( r \frac{\dd f}{\dd r} \right) = \frac{2\bar{v}A}{\chi} \left[ 1 - \left( \frac{r}{R} \right)^2 \right].\]
+The solution of this equation which is finite for $r = 0$ and zero for $r = R$ is
+\[f(r) = -\frac{\bar{v}AR^2}{2\chi} \left[ \frac{3}{4} - \left( \frac{r}{R} \right)^2 + \frac{1}{4} \left( \frac{r}{R} \right)^4 \right].\]
+The heat flux density is
+\[q = \kappa [\partial T / \partial r]_R = \frac{1}{2} \rho c_p \bar{v} R A.\]
+It is independent of the thermal conductivity.
+
+\section{Heat transfer in a boundary layer}
+
+The temperature distribution in a fluid at very high Reynolds numbers exhibits properties similar to those of the velocity distribution. Very large values of $R$ are equivalent to a very small viscosity. But since the number $\mathrm{P} = \nu/\chi$ is not small, the thermometric conductivity $\chi$ must be supposed small, as well as $\nu$. This corresponds to the fact that, for sufficiently high velocities, the fluid may be approximately regarded as an ideal fluid, and in an ideal fluid both internal friction and thermal conduction are absent.
+
+This viewpoint, however, must again be abandoned in a boundary layer, since neither the boundary condition of no slip nor that of equal temperatures would be satisfied. In the boundary layer, therefore, there occurs both a rapid decrease of the velocity and a rapid change of the fluid temperature to a value equal to the temperature of the solid surface. The boundary layer is characterized by the presence of large gradients of both velocity and temperature.
+
+% Source PDF 220
+\origpage{211}%
+It is easy to see that, in flow past a heated body (with $\mathrm{R}$ large), the heating of the fluid occurs almost exclusively in the wake, while outside the wake the fluid temperature does not change. For, when $\mathrm{R}$ is large, the processes of thermal conduction in the main stream are unimportant. Hence the temperature varies only in the region reached by fluid that has been heated in the boundary layer. We know (see \S{}35) that the streamlines from the boundary layer enter the main stream only beyond the line of separation, where they go into the region of the turbulent wake. From the wake, however, the streamlines do not emerge at all. Thus the fluid which flows past the surface of the heated body in the boundary layer goes entirely into the wake and remains there. We see that the heat becomes distributed through the regions where the vorticity is non-zero.
+
+In the turbulent region itself, a very considerable exchange of heat occurs, which is due to the intensive mixing of the fluid characteristic of any turbulent flow. This mechanism of heat transfer may be called \emph{turbulent conduction} and characterized by a coefficient $\chi_{\text{turb}}$, in the same way as we introduced the turbulent viscosity $\eta_{\text{turb}}$ in \S{}33. The turbulent thermometric conductivity is defined, in order of magnitude, by the same formula as $\nu_{\text{turb}}$ (33.2): $\chi_{\text{turb}} \sim l \Delta u$.
+
+Thus the processes of heat transfer in laminar and in turbulent flow are fundamentally different. In the limiting case of very small viscosity and thermal conductivity, in laminar flow, the processes of heat transfer are absent, and the fluid temperature is constant at every point in space. In turbulent flow, however, even in the same limiting case, heat transfer occurs and rapidly equalizes the temperatures in various parts of the stream.
+
+Let us begin by considering heat transfer in a laminar boundary layer. The equations of motion (39.13) are unaltered. A similar simplification must now be performed for equation (53.2). Written explicitly, this equation is (since all quantities are independent of the coordinate $z$)
+\[v_x \frac{\partial T}{\partial x} + v_y \frac{\partial T}{\partial y} = \chi \left( \frac{\partial^2 T}{\partial x^2} + \frac{\partial^2 T}{\partial y^2} \right).\]
+On the right-hand side we may neglect the derivative $\partial^2 T / \partial x^2$ in comparison with $\partial^2 T / \partial y^2$, leaving
+\[v_x \frac{\partial T}{\partial x} + v_y \frac{\partial T}{\partial y} = \chi \frac{\partial^2 T}{\partial y^2}.\tag{54.1}\]
+By comparing this equation with the first of (39.13) we see that, if the Prandtl number is of the order of unity, then the order of magnitude $\delta$ of the thickness of the layer in which the velocity $v_x$ decreases and the temperature $T$ varies will again be given by the formulae obtained in \S{}39, i.e.~it will be inversely proportional to $\sqrt{\mathrm{R}}$. The heat flux $q = -\kappa \partial T / \partial n$ is equal, in order of magnitude, to $\kappa(T_1 - T_0)/\delta$. Hence we conclude that $q$, and therefore the Nusselt number, are proportional to $\sqrt{\mathrm{R}}$. The dependence of $\mathrm{N}$ on $\mathrm{P}$ is not determined. Thus we have
+\[\mathrm{N} = \sqrt{\mathrm{R}} f(\mathrm{P}).\tag{54.2}\]
+From this it follows, in particular, that the heat transfer coefficient $\alpha$ is inversely proportional to the square root of the dimension $l$ of the body.
+
+Let us now consider heat transfer in a turbulent boundary layer. Here it is convenient, as in \S{}42, to take an infinite plane-parallel turbulent stream flowing along an infinite plane surface. The transverse temperature gradient $\dd T/\dd y$ in such a flow can be determined from the same kind of dimensional argument as we used to find the velocity gradient
+% Source PDF 221
+\origpage{212}%
+$\dd u/\dd y$. We denote by $q$ the heat flux density along the $y$-axis caused by the temperature gradient. This flux is a constant (independent of $y$), like the momentum flux $\sigma$, and can likewise be regarded as a given parameter which determines the properties of the flow. Furthermore, we have as parameters also the density $\rho$ and the specific heat $c_p$ per unit mass. Instead of $\sigma$ we use as parameter $v_*$; $q$ and $c_p$ have the dimensions $\text{erg/cm}^2\text{sec} = \text{g/sec}^3$ and $\text{erg/g deg} = \text{cm}^2/\text{sec}^2\text{ deg}$. The viscosity and thermal conductivity cannot appear explicitly in $\dd T/\dd y$ when $\mathrm{R}$ is sufficiently large.
+
+Because of the homogeneity of the equations as regards the temperature, already mentioned in \S{}53, the temperature can be changed by any factor without violating the equations. When the temperature is changed in this way, however, the heat flux must change by the same factor. Hence $q$ and $T$ must be proportional. From $q, v_*, \rho, c_p$ and $y$ we can form only one quantity proportional to $q$ and having the dimension $\text{deg/cm}$, namely $q/\rho c_p v_* y$. Thus we must have $\dd T/\dd y = \beta q / \kappa \rho c_p v_* y$, where $\beta$ is a numerical constant which must be determined by experiment.\fn{Here $\kappa$ is the von Kármán constant appearing in the logarithmic velocity profile (42.4). With this definition, $\beta$ is the ratio $\nu_{\text{turb}}/\chi_{\text{turb}}$ where $\nu_{\text{turb}}$ and $\chi_{\text{turb}}$ are the coefficients in $q = \rho c_p \chi_{\text{turb}} \dd T/\dd y$, $\sigma = \rho \nu_{\text{turb}} \dd u/\dd y$.} Hence
+\[T = (\beta q / \kappa \rho c_p v_*)(\log y + c).\tag{54.3}\]
+Thus the temperature, like the velocity, varies logarithmically. The constant of integration $c$ which appears here must be determined from the conditions in the viscous sublayer, as in the derivation of (42.7). The temperature difference between the fluid at a given point and the wall (which we arbitrarily take to be at zero temperature) is composed of the temperature change across the turbulent layer and that across the viscous sublayer. The logarithmic law (54.3) determines only the first of these. Hence, if we write (54.3) in the form $T = (\beta q / \kappa \rho c_p v_*)[\log(y v_* / \nu ) + \text{constant}]$, including in the argument of the logarithm a factor equal to the thickness $y_0$, then the constant (multiplied by the coefficient of the bracket) must be the change in temperature across the viscous sublayer. This change, of course, depends on the coefficients $\nu $ and $\chi$ also. Since the constant is dimensionless, it must be some function of $\mathrm{P}$, which is the only dimensionless combination of the quantities $\nu $, $\chi$, $\rho$, $v_*$ and $c_p$ ($q$ cannot appear, since $T$ must be proportional to $q$, which already occurs in the coefficient). Thus we find the temperature distribution to be
+\[T = (\beta q / \kappa \rho c_p v_*)[\log(y v_* / \nu ) + f(\mathrm{P})]\tag{54.4}\]
+(L. D. Landau 1944). The empirical value of $\beta$ here is about 0.9. The value of $f$ for air is $f(0.7) \cong 1.5$.
+
+Using formula (54.4), we can calculate the heat transfer for turbulent flow in a pipe, along a flat plate, etc. We shall not pause to do this here.
+
+\subsection*{Turbulent temperature fluctuations}
+
+In referring to the temperature of a turbulent fluid, we have of course meant the time average. The actual temperature at any point in space undergoes very irregular variations with time, similar to those of the velocity.
+
+We shall suppose that a significant change in the mean temperature occurs over the same distances $l$ (the fundamental scale of the turbulence) as for the mean flow velocity. The same concepts and arguments involving similarity as were used in \S{}33 in discussing the local properties of turbulence can be applied to the small-scale ($\lambda \ll l$) temperature fluctuations. Here it will be assumed that $\mathrm{P} \sim 1$; otherwise, it may be necessary to use two internal scales, determined by $\nu $ and by $\chi$. The inertial range of scales is then also the
+% Source PDF 222
+\origpage{213}%
+\emph{convective range:} the equalization of temperatures within it takes place by mechanical mixing of ``fluid particles'' at different temperatures without involving true thermal conduction, and the properties of the temperature fluctuations in this range are independent of the large-scale flow also. Let us determine how the temperature differences $T_\lambda$ depend on the distance $\lambda$ in the inertial range (A. M. Obukhov 1949).
+
+The energy dissipation by thermal conduction, per unit volume, is $\kappa(\nabla  T)^2/T$; compare (49.6), or (79.1) below. Dividing this by $\rho c_p$, we have $\chi(\nabla  T)^2/T \equiv \phi/T$, which determines the rate at which the temperature is lowered by dissipation; assuming the turbulent temperature fluctuations to be relatively small, we can replace $T$ in the denominator by a constant mean temperature. The quantity $\phi$ thus defined is another parameter (besides $\varepsilon$) which determines the local properties of turbulence in a non-uniformly heated fluid.
+
+With the method described in \S{}33 (see after (33.1)), we express $\phi$ in terms of quantities which relate to fluctuations with scale $\lambda$:
+\[\phi \sim \chi_{\text{turb},\lambda}(T_\lambda/\lambda)^2.\]
+Substituting from (33.2) and (33.6)
+\[\chi_{\text{turb},\lambda} \sim \nu_{\text{turb},\lambda} \sim \lambda v_\lambda, \quad v_\lambda \propto (\varepsilon \lambda)^{1/3},\]
+we get the required result
+\[T_\lambda^2 \propto \phi \varepsilon^{-1/3} \lambda^{2/3}.\tag{54.5}\]
+Thus, when $\lambda \gg \lambda_0$, the temperature fluctuations, like the velocity fluctuations, are proportional to $\lambda^{1/3}$.
+
+At distances $\lambda \lesssim \lambda_0$, however, the temperature is equalized by true thermal conduction. At scales $\lambda \ll \lambda_0$, the temperature varies smoothly. By the same reasoning as for the velocity (cf.~(33.19)), the differences $T_\lambda$ are then proportional to $\lambda$.
+
+\problems
+
+\problem Determine the limiting form of the dependence of the Nusselt number on the Prandtl number in a laminar boundary layer when P and R are large.
+
+\solution For large P, the distance $\delta'$ over which the temperature changes is small compared with the thickness $\delta$ of the layer in which the velocity $v_x$ diminishes. $\delta'$ may be called the thickness of the temperature boundary layer. The order of magnitude of $\delta'$ may be obtained from an estimate of the terms in equation (54.1). Over the distance from $y = 0$ to $y \sim \delta'$, the temperature varies by an amount of the order of the total temperature difference $T_1 - T_0$ between the fluid and the solid body, while the velocity $v_x$ varies over this distance by an amount of the order of $U\delta'/\delta$ (since the total change, of the order of $U$, occurs over a distance $\delta$). Hence, for $y \sim \delta'$, the terms in equation (54.1) are, in order of magnitude,
+\[\chi \partial^2 T / \partial y^2 \sim \chi (T_1 - T_0) / \delta'^2 \text{ and } v_x \partial T / \partial x \sim U \delta' (T_1 - T_0) / \delta.\]
+If the two expressions are comparable, we have $\delta'^3 \sim \chi \delta / U$. Substituting $\delta \sim 1/\sqrt{\mathrm{R}}$, we obtain $\delta' \sim 1/\mathrm{R}^{\frac{1}{2}} \mathrm{P}^{\frac{1}{3}} \sim \delta / \mathrm{P}^{\frac{1}{3}}$. Thus, for large P, the thickness of the temperature boundary layer decreases, relative to that of the velocity boundary layer, inversely as the cube root of P.
+
+The heat flux $q = -\kappa \partial T / \partial y \sim \kappa (T_1 - T_0) / \delta'$, and the required limiting law of heat transfer is found to be\fn{For the values of the thermal conductivity actually found, the Prandtl number does not reach the values for which this limiting law holds. Such laws can, however, be applied to convective diffusion; this obeys the same equations as convective heat transfer, but with the temperature replaced by the concentration of the solute, and the heat flux by the flux of solute, the ``diffusion Prandtl number'' being defined as $\mathrm{P}_D = \nu/D$, where $D$ is the diffusion coefficient. For example, for solutions in water and similar liquids, $\mathrm{P}_D$ reaches values of the order of $10^3$, while for very viscous solvents it is $10^6$ or more.}
+\[\mathrm{N} = \text{constant} \times \mathrm{R}^{\frac{1}{2}} \mathrm{P}^{\frac{1}{3}}.\]
+
+% Source PDF 223
+\origpage{214}%
+\problem Determine the limiting form of the function $f(\mathrm{P})$, in the logarithmic temperature distribution (54.4), for large values of $\mathrm{P}$.
+
+\solution According to what was said in \S{}42, the transverse velocity in the viscous sublayer is of the order of $v_*(y/y_0)^2$, while the scale of the turbulence is of the order of $y^2/y_0$. The turbulent thermometric conductivity is therefore
+\[\chi_{\text{turb}} \sim v_* y_0 (y/y_0)^4 \sim \nu(y/y_0)^4\]
+(where we have used the relation (42.5)); $\chi_{\text{turb}}$ is comparable in magnitude with the ordinary coefficient $\chi$ at distances $y_1 \sim y_0 \mathrm{P}^{-1/4}$. Since $\chi_{\text{turb}}$ increases very rapidly with $y$, it is clear that most of the temperature change in the viscous sublayer occurs over distances from the wall of the order of $y_1$, and may be supposed proportional to $y_1$, being in order of magnitude $qy_1/\kappa \sim qy_0/\kappa \mathrm{P}^{1/4} \sim qP^{3/4}/\rho c_p v_*$. Comparing with formula (54.4), we see that function $f(\mathrm{P})$ is a numerical constant times $\mathrm{P}^{3/4}$.
+
+\problem Derive a relation between the local correlation functions
+\[B_{TT} = \langle (T_2 - T_1)^2 \rangle, \quad B_{iTT} = \langle (v_{2i} - v_{1i})(T_2 - T_1)^2 \rangle\]
+in a non-uniformly heated turbulent flow (A. M. Yaglom 1949).
+
+\solution The calculations are similar to those in \S{}34. Together with $B_{TT}$ and $B_{iTT}$, we use the auxiliary functions
+\[b_{TT} = \langle T_1 T_2 \rangle, \quad b_{iTT} = \langle v_{1i} T_1 T_2 \rangle,\]
+and to facilitate the calculations we regard the turbulence as completely homogeneous and isotropic. Then
+\[B_{TT} = 2 \langle T^2 \rangle - 2b_{TT}, \quad B_{iTT} = 4b_{iTT};\tag{1}\]
+the mean values $\langle v_{1i} T_1 T_2 \rangle = - \langle v_{2i} T_1 T_2 \rangle$, and mean values of the type $\langle v_{1i} T_2^2 \rangle$ are zero, because the fluid is incompressible---compare the derivation of (34.18). With the equations
+\[\partial T / \partial t + (\mathbf{v} \cdot \nabla )T = \chi \Delta T, \quad \nabla\cdot  \mathbf{v} = 0,\]
+we calculate the derivative
+\[\partial b_{TT} / \partial t = -2\partial b_{iTT} / \partial x_{1i} + 2\chi \Delta_1 b_{TT}.\tag{2}\]
+The isotropy and homogeneity also mean that
+\[b_{iTT} = n_i b_{rTT},\tag{3}\]
+where $n$ is a unit vector parallel to $\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1$; $b_{rTT}$ and $b_{iTT}$ depend only on $r$. Using (1) and (3), we can put (2) in the form
+\[\begin{aligned} -2\phi - \partial B_{TT} / \partial t &= \frac{1}{2} \nabla\cdot (\mathbf{n} B_{rTT}) - \chi \Delta B_{TT} \\ &= \frac{1}{2r^2} \frac{\partial}{\partial r} (r^2 B_{rTT}) - \frac{\chi}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial B_{TT}}{\partial r} \right), \end{aligned}\]
+where $\phi = -\frac{1}{2} \partial \langle T^2 \rangle / \partial t$ as in the text. Since the local turbulence may be regarded as steady, we neglect $\partial B_{TT} / \partial t$. Integration of the resulting equation with respect to $r$ gives the required relation, analogous to (34.21),
+\[B_{rTT} - 2\chi \dd B_{TT} / \dd r = -\frac{4}{3} r \phi.\tag{4}\]
+When $r \gg \lambda_0$, the term in $\chi$ is small, since from (54.5) $B_{TT} \propto r^{2/3}$. Then, from (4),
+\[B_{rTT} \cong -\frac{4}{3} r \phi.\]
+At distances $r \ll \lambda_0$, we have $B_{TT} \propto r^2$, and $B_{rTT}$ may be neglected; in this case,
+\[B_{TT} \cong \frac{1}{3} r^2 \phi / \chi.\]
+\section{Heating of a body in a moving fluid}
+
+A thermometer immersed in a fluid at rest indicates a temperature equal to that of the fluid. If the fluid is in motion, however, the thermometer indicates a somewhat higher
+% Source PDF 224
+\origpage{215}%
+temperature. This is because the fluid brought to rest at the surface of the thermometer is heated by internal friction.
+
+The general problem may be formulated as follows. A body of arbitrary shape is immersed in a moving fluid; thermal equilibrium is established after a sufficient length of time, and it is required to determine the temperature difference $T_1 - T_0$ then existing between the body and the fluid.
+
+The solution of this problem is given by equation (50.2), in which, however, we cannot now neglect the term containing the viscosity as we did in (53.1); it is this term which is responsible for the effect under consideration. Thus we have for a steady state
+\[\mathbf{v} \cdot \nabla  T = \chi \Delta T + \frac{\nu}{2c_p} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2.\tag{55.1}\]
+This must be supplemented by the equations of motion (53.3) of the fluid itself and also, strictly speaking, by the equation of thermal conduction in the body. In the limiting case where the body has a sufficiently small thermal conductivity, we can neglect the latter and suppose the temperature at any point on the surface of the body to be simply equal to the fluid temperature at that point, obtained by solving equation (55.1) with the boundary condition $\partial T / \partial n = 0$, i.e.~the condition that there be no heat flux through the surface of the body. In the opposite limiting case where the body has a sufficiently large thermal conductivity, we can use the approximate condition that the temperature should be the same at every point of its surface; the derivative $\partial T / \partial n$ will not then in general vanish over the whole surface, and we must require only that the total heat flux through the surface of the body (i.e.~the integral of $\partial T / \partial n$ over the surface) should be zero. In both these limiting cases the thermal conductivity of the body does not appear explicitly in the solution of the problem, and we shall suppose in what follows that one of these cases holds.
+
+Equations (55.1) and (53.3) contain the constant parameters $\chi$, $\nu $ and $c_p$, and their solutions involve also the dimension $l$ of the body and the velocity $U$ of the main stream. (The temperature difference $T_1 - T_0$ is not now an arbitrary parameter, but must itself be determined by solving the equations.) From these parameters we can construct two independent dimensionless quantities, which we take to be R and P. Then we can say that the required temperature difference $T_1 - T_0$ is equal to some quantity having the dimensions of temperature (which we take to be $U^2/c_p$), multiplied by a function of R and P:
+\[T_1 - T_0 = (U^2/c_p) f(\mathrm{R}, \mathrm{P}).\tag{55.2}\]
+It is easy to determine the form of this function for very small Reynolds numbers, i.e.~for sufficiently small velocities $U$. In this case the term $\mathbf{v} \cdot \nabla  T$ in (55.1) is small compared with $\chi \Delta T$, so that this equation becomes
+\[\chi \Delta T = -\frac{\nu}{2c_p} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right)^2.\tag{55.3}\]
+The temperature and velocity vary considerably over distances of the order of $l$. Hence an estimate of the two sides of equation (55.3) gives $\chi(T_1 - T_0)/l^2 \sim vU^2/c_p l^2$. Thus we conclude that, for small R,
+\[T_1 - T_0 = \text{constant} \times \text{P}U^2/c_p,\tag{55.4}\]
+% Source PDF 225
+\origpage{216}%
+where the numerical constant depends on the shape of the body. It should be noticed that the temperature difference is proportional to the square of the velocity $U$.
+
+Some general conclusions concerning the form of the function $f(\mathrm{P}, \mathrm{R})$ in (55.2) can be drawn in the opposite limiting case of large $R$, when the velocity and the temperature vary only in a narrow boundary layer. Let $\delta$ and $\delta'$ be the distances over which the velocity and temperature respectively vary; $\delta$ and $\delta'$ differ by a factor depending on $\mathrm{P}$. The amount of heat evolved in the boundary layer in unit time owing to the viscosity of the fluid is given by (16.3). This integral per unit area of the surface is of the order of $\nu \rho(U^2/\delta^2)\delta = \nu \rho U^2/\delta$. The same amount of heat must be lost from the body, and it is therefore equal to the heat flux $q = -\kappa\partial T/\partial n \sim \chi c_p \rho (T_1 - T_0)/\delta'$. Comparing the two expressions, we find
+\[T_1 - T_0 = (U^2/c_p)f(\mathrm{P}).\tag{55.5}\]
+Thus, in this case, the function $f$ is independent of $R$, but its dependence on $\mathrm{P}$ remains undetermined.
+
+\problems
+
+\problem Determine the temperature distribution in a fluid moving in Poiseuille flow in a pipe with circular cross-section whose walls are maintained at constant temperature $T_0$.
+
+\solution In cylindrical polar coordinates, with the $z$-axis along the axis of the pipe, we have $v_z = \nu  = 2\bar{v}[1 - (r/R)^2]$, where $\bar{v}$ is the mean velocity of the flow. Substitution in (55.3) gives the equation
+\[\frac{1}{r} \frac{\dd }{\dd r} \left( r \frac{\dd T}{\dd r} \right) = -\frac{16\bar{v}^2}{R^4} \frac{\nu}{\chi c_p} r^2.\]
+The solution finite at $r = 0$ and equal to $T_0$ for $r = R$ is
+\[T - T_0 = \bar{v}^2 \frac{P}{c_p} \left[ 1 - \left( \frac{r}{R} \right)^4 \right].\]
+\problem Determine the temperature difference between a solid sphere and a fluid moving past it at small Reynolds numbers. The thermal conductivity of the sphere is supposed large.
+
+\solution We take spherical polar coordinates $r, \theta, \phi$, with the origin at the centre of the sphere and the polar axis in the direction of the velocity of the main stream. Calculating the components of the tensor $\partial v_i / \partial x_k + \partial v_k / \partial x_i$ by means of formulae (15.20) and (20.9), for the velocity of flow past a sphere, we obtain equation (55.3) in the form
+\[\begin{aligned} \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial T}{\partial r} \right) + \frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial T}{\partial \theta} \right) \\ = -A(R/r)^4 [\cos^2 \theta \{ 3 - 6(R/r)^2 + 2(R/r)^4 \} + (R/r)^4], \end{aligned}\]
+where $A = 9u^2 \mathrm{P}/4c_p$. We look for $T(r, \theta)$ in the form $T = f(r)\cos^2 \theta + g(r)$, and, separating the part which depends on $\theta$, find two equations for $f$ and $g$:
+\[\begin{aligned} r^2 f'' + 2r f' - 6 f &= -A[3(R/r)^2 - 6(R/r)^4 + 2(R/r)^6], \\ r^2 g'' + 2r g' + 2 f &= -A(R/r)^6. \end{aligned}\]
+% Source PDF 226
+\origpage{217}%
+From the first we obtain
+\[f = A[\frac{3}{4}(R/r)^2 + (R/r)^4 - \frac{1}{12}(R/r)^6] + c_1(R/r)^3;\]
+the term having the form $c_1 \times r^2$ is omitted, since it does not vanish at infinity. The second equation then gives
+\[g = -\frac{1}{2}A[\frac{3}{2}(R/r)^2 + \frac{1}{3}(R/r)^4 + \frac{1}{18}(R/r)^6] - \frac{1}{3}c_1(R/r)^3 + c_2R/r + c_3.\]
+The constants $c_1, c_2, c_3$ are determined from the conditions
+\[T = \text{constant and } \int (\partial T/\partial r)r^2 \sin \theta \, \dd \theta = 0\]
+for $r = R$, which are equivalent to $f(R) = 0$ and $g'(R) + \frac{1}{3}f'(R) = 0$; also $T = T_0$ at infinity. Thus $c_1 = -5A/3$, $c_2 = 2A/3$, $c_3 = T_0$. The temperature difference between $T_1 = T(R)$ and $T_0$ is found to be $T_1 - T_0 = 5u^2 \mathrm{P}/8c_p$. It may be noted that the temperature distribution obtained actually satisfies the condition $\partial T/\partial r = 0$ for $r = R$, i.e.~$f'(R) = g'(R) = 0$. Hence it is also the solution of the same problem for a sphere with small thermal conductivity.
+
+\section{Free convection}
+
+We have seen in \S{}3 that, if there is mechanical equilibrium in a fluid in a gravitational field, the temperature distribution can depend only on the altitude $z$: $T = T(z)$. If the temperature distribution does not satisfy this condition, but is a function of the other coordinates also, then mechanical equilibrium in the fluid is not possible. Furthermore, even if $T = T(z)$, mechanical equilibrium may still be impossible if the vertical temperature gradient is directed downwards and its magnitude exceeds a certain value (\S{}4).
+
+The absence of mechanical equilibrium results in the appearance of internal currents in the fluid, which tend to mix the fluid and bring it to a constant temperature. Such motion in a gravitational field is called \emph{free convection}.
+
+Let us derive the equations describing this convection. We shall suppose the fluid incompressible. This means that the pressure is supposed to vary only slightly through the fluid, so that the density change due to changes in pressure may be neglected. For example, in the atmosphere, where the pressure varies with height, this assumption means that we shall not consider columns of air of great height, in which the density varies considerably over the height of the column. The density change due to non-uniform heating of the fluid, of course, cannot be neglected; it results in the forces which bring about the convection.
+
+We write the variable temperature in the form $T = T_0 + T'$, where $T_0$ is some constant mean temperature from which the variation $T'$ is reckoned. We shall suppose that $T'$ is small compared with $T_0$.
+
+We write the fluid density also in the form $\rho = \rho_0 + \rho'$, with $\rho_0$ a constant. Since the temperature variation $T'$ is small, the resulting density change $\rho'$ is also small, and we can write
+\[\rho' = (\partial \rho_0 / \partial T)_p T' = -\rho_0 \beta T'.\tag{56.1}\]
+Here $\beta = -(1/\rho)\partial\rho/\partial T$ is the thermal-expansion coefficient of the fluid.\fn{We shall assume that $\beta > 0$.}
+
+In the pressure $p = p_0 + p'$, $p_0$ is not constant. It is the pressure corresponding to mechanical equilibrium, when the temperature and density are constant and equal to $T_0$
+% Source PDF 227
+\origpage{218}%
+and $\rho_0$ respectively. It varies with height according to the hydrostatic equation
+\[p_0 = \rho_0 \mathbf{g} \cdot \mathbf{r} + \text{constant} = -\rho_0 gz + \text{constant},\tag{56.2}\]
+the coordinate $z$ being measured vertically upwards.
+
+In a fluid column with height $h$, the hydrostatic pressure drop is $\rho_0 gh$. This causes a density change $\sim \rho gh/c^2$, where $c$ is the velocity of sound; see (64.4). According to the condition stated, this change must be negligible, not only in comparison with the density itself, but also in comparison with the thermal change (56.1). That is, we must have
+\[gh/c^2 \ll \beta \Theta,\tag{56.3}\]
+where $\Theta$ is a characteristic temperature difference.
+
+We start by transforming the Navier--Stokes equation, which has, in the presence of a gravitational field, the form
+\[\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \nabla ) \mathbf{v} = -(1/\rho) \nabla  p + \nu \Delta \mathbf{v} + \mathbf{g};\]
+this is obtained by adding the force $\mathbf{g}$ per unit mass to the right-hand side of equation (15.7). We now substitute $p = p_0 + p'$, $\rho = \rho_0 + \rho'$; to the first order of small quantities, we have
+\[\frac{\nabla  p}{\rho} = \frac{\nabla  p_0}{\rho_0} + \frac{\nabla  p'}{\rho_0} - \frac{\nabla  p_0}{\rho_0^2} \rho',\]
+or, substituting (56.1) and (56.2),
+\[\frac{\nabla  p}{\rho} = \mathbf{g} + \frac{\nabla  p'}{\rho_0} + \mathbf{g} T' \beta.\]
+With this expression, the Navier--Stokes equation gives
+\[\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \nabla ) \mathbf{v} = -\nabla (p'/\rho) + \nu \Delta \mathbf{v} - \beta T' \mathbf{g},\tag{56.4}\]
+where the suffix has been dropped from $\rho_0$. In the thermal conduction equation (50.2), the viscosity term can be shown to be small in free convection compared with the other terms, and may therefore be omitted. We thus obtain
+\[\partial T' / \partial t + \mathbf{v} \cdot \nabla  T' = \chi \Delta T'.\tag{56.5}\]
+Equations (56.4) and (56.5), together with the equation of continuity $\nabla\cdot  \mathbf{v} = 0$, form a complete system of equations governing free convection (A. Oberbeck 1879, J. Boussinesq 1903).
+
+For steady flow, the equations of convection become
+\[(\mathbf{v} \cdot \nabla ) \mathbf{v} = -\nabla (p'/\rho) - \beta T' \mathbf{g} + \nu \Delta \mathbf{v},\tag{56.6}\]
+\[\mathbf{v} \cdot \nabla  T' = \chi \Delta T',\tag{56.7}\]
+\[\nabla\cdot  \mathbf{v} = 0.\tag{56.8}\]
+This system of five equations for the unknown functions $\mathbf{v}$, $p'/\rho$ and $T'$ contains three parameters, $\nu$, $\chi$ and $\beta g$. Moreover, the solution will involve the characteristic length $h$ and the temperature difference $\Theta$. There is here no characteristic velocity, since there is no flow due to external forces, and the whole motion of the fluid is due to its non-uniform heating. From these quantities we can form two independent dimensionless combinations (the temperature is to be regarded as having a dimension of its own; see \S{}53), which are usually
+% Source PDF 228
+\origpage{219}%
+taken to be the Prandtl number $\mathrm{P} = \nu /\chi$ and the Rayleigh number\fn{The Grashof number $G = \beta g \Theta h^3 / \nu ^2 = \mathcal{R}/\mathrm{P}$ is also sometimes used.}
+\[\mathcal{R} = \beta g \Theta h^3 / \nu  \chi.\tag{56.9}\]
+The Prandtl number depends only on the properties of the fluid; the Rayleigh number is the chief characteristic of the convection as such.
+
+The similarity law for free convection is
+\[\mathbf{v} = (\nu /h)\mathbf{f}(\mathbf{r}/h, \mathcal{R}, \mathrm{P}), \quad T = \Theta f(\mathbf{r}/h, \mathcal{R}, \mathrm{P}).\tag{56.10}\]
+Two flows are similar if their Rayleigh and Prandtl numbers are the same. Convective heat transfer under gravity is again described by the Nusselt number (53.7), which is now a function of $\mathcal{R}$ and $\mathrm{P}$ only.
+
+Convective flow may be either laminar or turbulent. The onset of turbulence is governed by the Rayleigh number: the convection becomes turbulent when $\mathcal{R}$ is very large.
+
+\problems
+
+\problem Reduce to the solution of ordinary differential equations the determination of the Nusselt number for free convection on a flat vertical wall. It is assumed that the velocity and the temperature differences are appreciably different from zero only in a thin boundary layer adjoining the surface of the wall (E. Pohlhausen 1921).
+
+\solution We take the origin on the lower edge of the wall, the x-axis vertical, and the y-axis perpendicular to the wall. The pressure in the boundary layer does not vary along the y-axis (cf.~\S{}39), and therefore is everywhere equal to the hydrostatic pressure $p_0(x)$, i.e.~$p' = 0$. With the usual accuracy of boundary-layer theory, equations (56.6)--(56.8) become
+\[\left. \begin{aligned} v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} &= \nu  \frac{\partial^2 v_x}{\partial y^2} + \beta g (T - T_0), \\ v_x \frac{\partial T}{\partial x} + v_y \frac{\partial T}{\partial y} &= \chi \frac{\partial^2 T}{\partial y^2}, \\ \frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} &= 0, \end{aligned} \right\}\tag{1}\]
+with the boundary conditions $v_x = v_y = 0$ and $T = T_1$ for $y = 0$ ($T_1$ being the temperature of the wall), $v_x = 0$ and $T = T_0$ for $y = \infty$ ($T_0$ being the fluid temperature at a great distance). These equations can be converted into ordinary differential equations by introducing as the independent variable
+\[\xi = G^{1/4} y / (4xh^3)^{1/4}, \quad G = \beta g (T_1 - T_0) h^3 / \nu ^2,\tag{2}\]
+where $h$ is the height of the wall. We put
+\[\left. \begin{aligned} v_x &= (2\nu /h^{3/2}) \sqrt{Gx}\,\phi'(\xi), \\ T - T_0 &= (T_1 - T_0) \theta(\xi). \end{aligned} \right\}\tag{3}\]
+The last equation (1) then gives
+\[v_y = \nu  G^{1/4} (\xi \phi' - 3\phi) / (4xh^3)^{1/4},\]
+and the first two give equations for $\phi(\xi)$ and $\theta(\xi)$:
+\[\phi''' + 3\phi\phi'' - 2\phi'^2 + \theta = 0, \quad \theta'' + 3\mathrm{P}\phi\theta' = 0.\tag{4}\]
+% Source PDF 229
+\origpage{220}%
+It follows from (3) and (4) that the boundary layer thickness $\delta \sim (xh^3/G)^{\frac{1}{4}}$. The condition $\delta \ll h$ for the solution to be valid is satisfied when $G$ is sufficiently large.
+
+The total heat flux per unit area of the wall is
+\[\begin{aligned} q &= -\frac{1}{h} \int_0^h \kappa \left( \frac{\partial T}{\partial y} \right)_{y=0} \dd x \\ &= -\frac{4}{3} \kappa \theta' (0, \mathrm{P}) (T_1 - T_0) (G/4h)^{\frac{1}{4}}. \end{aligned}\]
+The Nusselt number is
+\[N = f(\mathrm{P})G^{\frac{1}{4}},\]
+where $f(\mathrm{P})$ is determined by solving the equations (4).
+
+\problem A hot turbulent submerged jet of gas is bent round by a gravitational field; find its shape (G. N. Abramovich 1938).
+
+\solution Let $T'$ be some mean value (over the cross-section of the jet) of the temperature difference between the jet and the surrounding gas, $u$ some mean velocity of the gas in the jet, and $l$ the distance along the jet from its point of entry; $l$ is supposed large compared with the dimensions of the aperture by which the jet enters. The condition of constant heat flux $Q$ along the jet is $Q \sim \rho c_p T' u R^2 = \text{constant}$ and, since the radius of a turbulent jet is proportional to $l$ (cf.~\S{}36), we have
+\[T' u l^2 = \text{constant} \sim Q / \rho c_p;\tag{1}\]
+we notice that, in the absence of the gravitational field, $u \propto 1/l$ (see (36.3)) and it then follows from (1) that $T' \propto 1/l$.
+
+The momentum flux vector through the cross-section of the jet is proportional to $\rho u^2 R^2 \mathbf{n} \sim \rho u^2 l^2 \mathbf{n}$, where $\mathbf{n}$ is a unit vector along the jet. Its horizontal component is constant along the jet:
+\[u^2 l^2 \cos \theta = \text{constant},\tag{2}\]
+where $\theta$ is the angle between $\mathbf{n}$ and the horizontal, while the change in the vertical component is due to the ``lift force'' on the jet. This force is proportional to
+\[\rho \beta g T' R^2 \sim \rho \beta g T'l^2 \sim \beta g Q /  c_p u.\]
+Hence we have
+\[\dd (l^2 u^2 \sin \theta) / \dd l \sim \beta g Q / \rho c_p u.\tag{3}\]
+It then follows from (2) that $\dd (\tan \theta) / \dd l = \text{constant} \times l \cos^{\frac{1}{2}} \theta$, whence we obtain finally
+\[\int_{\theta_0}^{\theta} \frac{\dd \theta}{\cos^{5/2} \theta} = \text{constant} \times l^2,\tag{4}\]
+where $\theta_0$ gives the direction of the emergent jet.
+
+In particular, if $\theta$ does not vary appreciably along the jet, (4) gives $\theta - \theta_0 = \text{constant} \times l^2$. This means that the jet is a cubical parabola, in which the deviation $d$ from a straight line is $d = \text{constant} \times l^3$.
+
+\problem A turbulent jet of heated gas (i.e.~one with a large Rayleigh number) rises from a fixed hot body. Determine the variation of the velocity and temperature in the jet with height (Ya. B. Zel'dovich 1937).
+
+\solution As in the preceding case, the radius of the jet is proportional to the distance from its source, and we have, analogously to (1) of Problem 2, $T' u z^2 = \text{constant}$, and instead of (3) $\dd (z^2 u^2) / \dd z = \text{constant} / u$, where $z$ is the height above the body, supposed large compared with the dimension of the body. Integrating, we find $u \propto z^{-\frac{1}{3}}$, and for the temperature $T' \propto z^{-\frac{5}{3}}$.
+
+\problem The same as Problem 3, but for a laminar convective jet rising freely (Ya. B. Zel'dovich 1937).
+
+\solution Together with the relation $T' u R^2 = \text{constant}$, which expresses the constancy of the heat flux, we have $u^2 / z \sim \nu u / R^2 \sim \beta g T'$, which follows from equation (56.6). From these relations we find the following variation of the radius, velocity and temperature with height: $R \propto \sqrt{z}$, $u = \text{constant}$, $T' \propto 1/z$. It may be noticed that the number $\mathcal{R} \propto T' R^3 \propto \sqrt{z}$, i.e.~increases with height, and the jet must therefore become turbulent at a certain altitude.
+
+% Source PDF 230
+\origpage{221}%
+\section{Convective instability of a fluid at rest}
+
+If the Rayleigh number is gradually increased in a given configuration of a fluid and solid walls, a point is reached when the fluid at rest becomes unstable with respect to infinitesimal perturbations.\fn{This is not to be confused with the convected instability discussed in \S{}28.} This gives rise to convection; the transition from pure thermal conduction in the fluid at rest to the convective regime takes place continuously. The dependence of the Nusselt number on $\mathcal{R}$ therefore has only a kink at the transition, not a discontinuity.
+
+The theoretical determination of the critical value $\mathcal{R}_{cr}$ is to be carried out as described in \S{}26. The treatment will be repeated here for the case now in question.
+
+We write
+\[T' = T'_0 + \tau, \quad p' = p'_0 + \rho w,\tag{57.1}\]
+where $T'_0$ and $p'_0$ refer to the fluid at rest; $\tau$ and $w$ are perturbations. $T'_0$ and $p'_0$ satisfy the equations
+\[\Delta T'_0 = \dd ^2 T'_0 / \dd z^2 = 0, \quad \dd p'_0 / \dd z = \rho \beta g T'_0.\]
+The first of these gives $T'_0 = -Az$, where $A$ is a constant; in the case considered here, where the fluid is heated from below, $A > 0$.
+
+In equations (56.4) and (56.5), the small quantities are $\mathbf{v}$ (the unperturbed velocity is zero), $\tau$ and $w$. Omitting quadratic terms and considering perturbations which vary with time as $\e^{-\ii \omega t}$, we get the equations
+\[-\ii \omega \mathbf{v} = -\nabla  w + \nu \Delta \mathbf{v} - \beta \tau \mathbf{g},\]
+\[-\ii \omega \tau - Av_z = \chi \Delta \tau, \quad \nabla\cdot  \mathbf{v} = 0.\]
+It is useful to write these in dimensionless form, measuring lengths in terms of $h$, frequencies of $\nu/h^2$, velocities of $\nu/h$, pressures of $\rho \nu^2/h^2$, and temperatures of $Ah\nu/\chi$. In the rest of this section and in the Problems, all symbols denote the appropriate dimensionless quantities. The equations become
+\[-\ii \omega \mathbf{v} = -\nabla  w + \Delta \mathbf{v} + \mathcal{R} \tau \mathbf{n},\tag{57.2}\]
+\[-\ii \omega \tau \mathrm{P} = \Delta \tau + v_z,\tag{57.3}\]
+\[\nabla\cdot  \mathbf{v} = 0,\tag{57.4}\]
+$\mathbf{n}$ being a unit vector in the $z$-direction, vertically upwards. The dimensionless parameters $\mathcal{R}$ and $\mathrm{P}$ now appear explicitly. If the solid surfaces bounding the fluid are kept at constant temperatures, the following conditions must be satisfied there:\fn{We are considering the simplest boundary conditions, appropriate to perfectly conducting walls. When the conductivity of the walls is finite, the equation of heat transfer in the wall has to be included. Cases where the fluid has a free surface will also not be discussed. Here it would, strictly speaking, be necessary to take into account the deformation of the surface by the perturbation and the resulting surface tension forces.}
+\[\mathbf{v} = 0, \quad \tau = 0.\tag{57.5}\]
+Equations (57.2)--(57.4) with the boundary conditions (57.5) determine the spectrum of eigenfrequencies $\omega$. When $\mathcal{R} < \mathcal{R}_{cr}$, their imaginary parts $\gamma \equiv \operatorname{Im} \omega < 0$, and the perturbations are damped. The value of $\mathcal{R}_{cr}$ is given by the point at which, with increasing $\mathcal{R}$, an eigenfrequency with $\gamma > 0$ first appears; at $\mathcal{R} = \mathcal{R}_{cr}$, $\gamma$ passes through zero.
+
+% Source PDF 231
+\origpage{222}%
+The problem of convective instability of a fluid at rest has the particular feature that all the eigenvalues $\ii \omega$ are real, so that the perturbations decay or are amplified monotonically, without oscillations. Accordingly, the stable flow resulting from the instability of the fluid at rest is steady. We shall show this for a fluid occupying a closed cavity with the boundary conditions (57.5) at its walls.\fn{We follow V. S. Sorokin (1953) in this derivation and in the subsequent formulation of the variational principle.}
+
+We multiply equations (57.2) and (57.3) by $\mathbf{v}^*$ and $\tau^*$ respectively, and integrate them over the volume of the cavity. On integrating by parts\fn{Using the equations
+\[\begin{aligned} \mathbf{v}^* \cdot \Delta \mathbf{v} &= -\mathbf{v}^* \cdot \nabla\times  \nabla\times  \mathbf{v} = \nabla\cdot  (\mathbf{v}^* \times \nabla\times  \mathbf{v}) - |\nabla\times  \mathbf{v}|^2, \\ \tau^* \Delta \tau &= \nabla\cdot  (\tau^* \nabla  \tau) - |\nabla  \tau|^2, \\ \mathbf{v} \cdot \nabla  w &= \nabla\cdot  (w \mathbf{v}). \end{aligned}\]} for the terms $\mathbf{v}^* \cdot \Delta \mathbf{v}$ and $\tau^* \Delta \tau$, and noting that the integrals over the cavity surface are zero on account of the boundary conditions, we find
+\[\left. \begin{aligned} -\ii \omega \int |\mathbf{v}|^2 \, \dd V &= \int (-|\nabla\times  \mathbf{v}|^2 + \mathcal{R} \tau v^*_z) \, \dd V, \\ -\ii \omega \mathrm{P} \int |\tau|^2 \, \dd V &= \int (-|\nabla  \tau|^2 + \tau^* v_z) \, \dd V. \end{aligned} \right\}\tag{57.6}\]
+Subtracting from these the complex conjugate equations gives
+\[\begin{aligned} -i(\omega + \omega^*) \int |\mathbf{v}|^2 \, \dd V &= \mathcal{R} \int (\tau v^*_z - \tau^* v_z) \, \dd V, \\ -i(\omega + \omega^*) \mathrm{P} \int |\tau|^2 \, \dd V &= -\int (\tau v^*_z - \tau^* v_z) \, \dd V. \end{aligned}\]
+Lastly, we multiply the second equation by $\mathcal{R}$ and add, obtaining
+\[\operatorname{Re}\omega \int (|\mathbf{v}|^2 + \mathcal{R} \mathrm{P} |\tau|^2) \, \dd V = 0.\]
+Since the integral is positive definite, it follows that $\operatorname{Re}\omega = 0$, as was to be proved.\fn{Mathematically, this proof amounts to showing that equations (57.2)--(57.4) are self-adjoint. Physically, the result can be interpreted as follows. Let a perturbation cause a fluid element to move upwards, say. It is then surrounded by cooler fluid, and its temperature is reduced by conduction, but remains above that of the environment. The buoyancy force on it is therefore upwards, and it continues to move in the same direction, more slowly or more quickly according to the relation between the temperature gradient and the dissipative coefficients. In either case, there is no ``restoring force'' and therefore no oscillations. When a free surface is present, a restoring force is provided by surface tension, which seeks to smooth the deformed surface; if this force is taken into account, the statements made are no longer correct.} When $A < 0$ (the fluid is heated from above), formally corresponding to $\mathcal{R} < 0$, the integral can be zero, and $\ii \omega$ may be complex.
+
+Let us now return to the equations (57.6). Multiplying the second equation by $\mathcal{R}$ and adding, we find for the growth rate $\gamma = -\ii \omega$ the expression
+\[-\gamma = J/N,\tag{57.7}\]
+% Source PDF 232
+\origpage{223}%
+where
+\[\left. \begin{aligned} J &= \int [(\nabla\times  \mathbf{v})^2 + \mathcal{R}(\nabla  \tau)^2 - 2\mathcal{R}\tau v_z] \dd V, \\ N &= \int (\mathbf{v}^2 + \mathcal{R}\mathrm{P}\tau^2) \dd V; \end{aligned} \right\}\tag{57.8}\]
+$\mathbf{v}$ and $\tau$ are assumed to be real. It is well known that the eigenvalue problem for self-adjoint linear differential operators allows a variational formulation based on expressions having the form (57.7), (57.8). Regarding $J$ and $N$ as functionals of $\mathbf{v}$ and $\tau$, we make $J$ an extremum under the constraints $\nabla\cdot  \mathbf{v} = 0$ and $N = 1$, the latter acting as a ``normalization condition''. Following the general rules of the variational calculus, we form the variational equation
+\[\delta J + \gamma \delta N - \int 2w\delta(\nabla\cdot  \mathbf{v}) \dd V = 0.\tag{57.9}\]
+where the constant $\gamma$ and the function $w(\mathbf{r})$ act as undetermined Lagrange multipliers. Calculating the variations (with integration by parts, using the boundary conditions (57.5)) and equating to zero the expressions with the independent variations $\delta \mathbf{v}$ and $\delta \tau$, we in fact get equations (57.2) and (57.3). The value of $J$ calculated from this variational problem determines, by (57.7), the lowest value of $-\gamma = -\gamma_1$, that is, the growth rate of the most rapidly amplified perturbations (or the decay rate of the least rapidly damped ones, depending on the sign of $\gamma$).
+
+According to its derivation, the critical value $\mathcal{R}_{cr}$ defines the limit of stability with respect to infinitesimal perturbations. For the case of convective instability of a fluid at rest, however, this value proves to be also the limit of stability with respect to any finite perturbations.\fn{When referring to perturbations with finite amplitude we mean here those for which the non-linear terms in (56.4) and (56.5) cannot be neglected, while at the same time the conditions imposed when deriving these equations are still satisfied.} That is, when $\mathcal{R} < \mathcal{R}_{cr}$ there are no solutions of the equations of motion, other than the state of rest, which do not decay in the course of time. We shall now prove this result (V. S. Sorokin 1954).
+
+For finite perturbations, the equations of motion have to be written in the form
+\[\left. \begin{aligned} \partial \mathbf{v} / \partial t &= -\nabla  w + \Delta \mathbf{v} + \mathcal{R}\tau \mathbf{n} - (\mathbf{v} \cdot \nabla ) \mathbf{v}, \\ \mathrm{P}\partial\tau / \partial t &= \Delta \tau + v_z - \mathrm{P} \mathbf{v} \cdot \nabla  \tau, \end{aligned} \right\}\tag{57.10}\]
+which differ from (57.2) and (57.3) by containing non-linear terms. We carry out with these equations just the same operations as we did with (57.2) and (57.3) when deriving (57.6) and (57.7). Since $\nabla\cdot  \mathbf{v} = 0$, the non-linear terms reduce to divergences:
+\[\mathbf{v} \cdot (\mathbf{v} \cdot \nabla ) \mathbf{v} = \nabla\cdot (\frac{1}{2}v^2 \mathbf{v}), \quad \tau(\mathbf{v} \cdot \nabla )\tau = \nabla\cdot (\frac{1}{2}\tau^2 \mathbf{v}),\]
+and give zero when integrated. We therefore arrive at the relation
+\[\frac{1}{2}\dd N/\dd t = -J,\]
+which differs from $\gamma N = -J$ (57.7) only by having the time derivative instead of the product $\gamma N$. According to the variational principle formulated above, $-J \leq \gamma_1 N$ for any functions $\mathbf{v}$ and $\tau$. Hence
+\[\dd N(t)/\dd t \leq 2\gamma_1 N(t),\]
+% Source PDF 233
+\origpage{224}%
+whence
+\[N(t) \leq N(0)\e^{2\gamma_1 t}\tag{57.11}\]
+Below the critical value ($\mathcal{R} < \mathcal{R}_c$), all growth rates are negative in the linear theory, including the largest one $\gamma_1$. It therefore follows from (57.11) that $N(t) \rightarrow 0$ as $t \rightarrow \infty$, and, since the integrand in $N$ is positive definite, the functions $\mathbf{v}$ and $\tau$ tend to zero also.
+
+Let us now return to the calculation of $\mathcal{R}_c$. Since all the eigenvalues $\ii \omega$ are real, the equation $\gamma = 0$ for $\mathcal{R} = \mathcal{R}_c$ implies that $\omega = 0$. The value of $\mathcal{R}_c$ is then found as the smallest eigenvalue of $\mathcal{R}$ in the equations
+\[\left. \begin{aligned} \Delta \mathbf{v} - \nabla  w + \mathcal{R} \tau \mathbf{n} &= 0, \\ \Delta \tau = -v_z, \quad \nabla\cdot  \mathbf{v} &= 0; \end{aligned} \right\}\tag{57.12}\]
+this problem too can have a variational formulation (see Problem 2). Note that P does not appear in the equations (57.12) or in the boundary conditions. Thus the critical Rayleigh number which they yield for a given configuration of the fluid and the solid walls is independent of the fluid substance.
+
+The simplest problem, which is also of theoretical importance\fn{First proposed experimentally by H. Bénard (1900) and discussed theoretically by Rayleigh (1916).}, is that of the stability of a layer of fluid between two infinite horizontal planes, of which the upper one is maintained at a lower temperature than the other.\fn{It has been shown by A. Pellew and R. V. Southwell (1940) that $\ii \omega$ is real in this case.}
+
+Here it is convenient to reduce (57.12) to a single equation. Taking $\nabla\times\nabla\times=\nabla\nabla\cdot{}-\Delta$ of the first equation, then the $z$-component, and using the other two equations, we get
+\[\Delta^3 \tau = \mathcal{R} \Delta_2 \tau,\tag{57.13}\]
+where $\Delta_2 = \partial^2 / \partial x^2 + \partial^2 / \partial y^2$ is the two-dimensional Laplacian. The boundary conditions on the two planes are
+\[\tau = 0, \quad v_z = 0, \quad \partial v_z / \partial z = 0 \text{ and } 1;\]
+the last is equivalent to $v_x = v_y = 0$ for all $x$ and $y$, by the equation of continuity. From the second equation (57.12), the conditions on $v_z$ can be replaced by conditions on higher derivatives of $\tau$:
+\[\frac{\partial^2 \tau}{\partial z^2} = 0, \quad \frac{\partial^3 \tau}{\partial z^3} - k^2 \frac{\partial \tau}{\partial z} = 0.\]
+We seek $\tau$ in the form
+\[\tau = f(z)\phi(x, y), \quad \phi = \e^{\ii\mathbf{k} \cdot \mathbf{r}},\tag{57.14}\]
+where $\mathbf{k}$ is a vector in the $xy$-plane, obtaining for $f(z)$ the equation
+\[\left( \frac{\dd ^2}{\dd z^2} - k^2 \right)^3 f + \mathcal{R} k^2 f = 0.\]
+The general solution is a linear combination of $\cosh \mu z$ and $\sinh \mu z$, where $\mu^2 = k^2 - \mathcal{R}^{1/3} k^{2/3}\sqrt[3]{1}$, with the three different values of the cube root. The coefficients in this
+% Source PDF 234
+\origpage{225}%
+combination are determined by the boundary conditions, which lead to a system of algebraic equations, and the condition for these to be compatible yields a transcendental equation whose roots determine the functions $k = k_n(\mathcal{R})$, $n = 1, 2, \dots$. The inverse functions $\mathcal{R} = \mathcal{R}_n(k)$ have minima for certain values of $k$, and the smallest of these gives $\mathcal{R}_{cr}$.\fn{The details of the calculations are given by G. Z. Gershuni and E. M. Zhukhovitskii in \emph{Convective Stability of Incompressible Fluids}, Jerusalem 1976, and also in the books by Chandrasekhar and by Drazin and Reid cited in \S{}27.} The value is found to be 1708, and the corresponding value of the wave number $k_{cr}$ is 3.12 in units of $1/h$ (H. Jeffreys 1928).
+
+Thus a horizontal layer of fluid with thickness $h$ and a downward temperature gradient $A$ becomes unstable when\fn{For a given value of $A$, this condition is always satisfied when $h$ is sufficiently large. To avoid misunderstanding, it should be mentioned that we are concerned here only with values of $h$ for which the fluid density does not vary significantly in the gravitational field. The condition is therefore not applicable to tall columns of fluid. For these, the condition derived in \S{}4 should be used, and shows that convection may be absent for any column height if the temperature gradient is not too great.}
+\[\beta g A h^3 / \nu \chi > 1708.\tag{57.15}\]
+When $\mathcal{R} > \mathcal{R}_{cr}$, there is steady convective flow, periodic in the $xy$-plane. The whole space between the planes is divided into adjacent identical cells, in each of which the fluid moves in closed paths without passing from one cell to another. The outlines of these cells on the bounding planes form some kind of lattice. The value of $k_{cr}$ determines the periodicity of this lattice but not its symmetry; the linearized equations of motion allow in (57.14) any function $\phi(x, y)$ that satisfies the equation $(\Delta_2 - k^2)\phi = 0$. The uncertainty cannot be eliminated in the linear theory. There must evidently be a ``two-dimensional'' structure of the flow, having in the $xy$-plane only a one-dimensional periodicity, as a system of parallel bands.\fn{The theoretical indications are that just above $\mathcal{R}_{cr}$ only this structure is stable with respect to small perturbations; ``three-dimensional'' prismatic structures are unstable. The experimental results depend considerably on the conditions used, including the shape and size of the side walls, and are not definite. The three-dimensional hexagonal structure seems to be due to the influence of surface tension at the upper free surface and the temperature dependence of the viscosity; in the theory given here, $\nu$ has of course been treated as a constant.}
+
+\problems
+
+\problem Find the critical Rayleigh number for the occurrence of convection in a fluid in a vertical cylindrical pipe along which a constant temperature gradient is maintained; the pipe walls are (a) perfectly conducting or (b) perfectly insulating (G. A. Ostroumov 1946).
+
+\solution We seek a solution of (57.2) -- (57.4) in which the convective velocity $v$ is everywhere parallel to the axis of the pipe (the $z$-axis) and the flow pattern does not vary along this axis, i.e.~$v_z = v$, $\tau$ and $\partial w / \partial z$ depend only on the coordinates in the plane of the pipe cross-section.\fn{The equations also have solutions periodic in the $z$-direction, which contain a factor $\e^{\ii kz}$. These, however, all give higher values of $\mathcal{R}_{cr}$. It should be noted that the solution under consideration with $k = 0$ also satisfies the exact (not linearized) equations (57.10), since the non-linear terms $(\mathbf{v}\cdot\nabla)\mathbf{v}$ and $\mathbf{v}\cdot\nabla\tau$ vanish identically.} The equations become
+\[\partial w / \partial x = \partial w / \partial y = 0, \quad \Delta_2 v = -\mathcal{R}\tau + \partial w / \partial z, \quad \Delta_2 \tau = v,\]
+where $\mathcal{R} = \beta g A R^4 / \chi \nu$ and $R$ is the pipe radius. From the first two, it follows that $\partial w / \partial z = \text{constant}$; eliminating $\tau$ from the others, we find $\Delta_2^2 v = \mathcal{R}v$. On the walls of the pipe ($r = 1$) we must have $v = 0$ and $\tau = 0$ for case a, $\partial \tau / \partial r = 0$ for case b. In addition, the total mass flux through a cross-section of the pipe must be zero.
+
+The equation has solutions of the form $J_n(kr) \cos n\phi$ and $I_n(kr) \cos n\phi$, where $J_n$ and $I_n$ are Bessel functions with real and imaginary argument respectively, $k^4 = \mathcal{R}$, $r$ and $\phi$ are polar coordinates in the pipe cross-section. The onset of convection corresponds to the solution for which $\mathcal{R}$ is least. This is found to be the solution with $n = 1$:
+\[\begin{aligned} v &= v_0 \cos \phi [J_1(kr)I_1(k) - I_1(kr)J_1(k)], \\ \tau &= (v_0/\mathcal{R}^{\frac{1}{2}}) \cos \phi [J_1(kr)I_1(k) + I_1(kr)J_1(k)], \end{aligned}\]
+% Source PDF 235
+\origpage{226}%
+with the gradient $\partial w / \partial z = 0$. The flow described by these formulae is antisymmetrical about a vertical plane through the pipe axis bisecting the cavity; the fluid descends in one half and rises in the other. The solution shown satisfies the condition $v = 0$ for $r = 1$. In case a, the condition $\tau = 0$ leads to $J_1(k) = 0$; its smallest root gives $\mathcal{R}_{cr} = k^4 = 216$. In case b, the condition $\partial \tau / \partial r = 0$ leads to
+\[\frac{J_0(k)}{J_1(k)}+\frac{I_0(k)}{I_1(k)} = \frac{2}{k}.\]
+The smallest root gives $\mathcal{R}_{cr} = 68$.
+
+\problem Formulate a variational principle for the problem of $\mathcal{R}$ eigenvalues with equations (57.12).
+
+\solution We put the equations in a more symmetrical form by replacing $\tau$ by a new function $\tilde{\tau} = \tau \sqrt{\mathcal{R}}$, again changing the unit of temperature measurement. Then
+\[\sqrt{\mathcal{R}} \tilde{\tau} \mathbf{n} = \nabla  w - \Delta \mathbf{v}, \quad \sqrt{\mathcal{R}} v_z = -\Delta \tilde{\tau}, \quad \nabla\cdot  \mathbf{v} = 0.\]
+Proceeding as in the derivation of (57.7), we find $\sqrt{\mathcal{R}} = J/N$, where
+\[J = \frac{1}{2} \int [(\nabla\times  \mathbf{v})^2 + (\nabla  \tilde{\tau})^2] \dd V, \quad N = \int v_z \tilde{\tau} \dd V;\]
+$N$ is positive, as is easily seen by converting it to $\mathcal{R}^{-\frac{1}{2}} \int (\nabla  \tilde{\tau})^2 \dd V$. The variational principle is formulated as requiring an extremum of $J$ under the constraints $\nabla\cdot  \mathbf{v} = 0$ and $N = 1$. The minimum of $J$ determines the smallest eigenvalue of $\sqrt{\mathcal{R}}$.

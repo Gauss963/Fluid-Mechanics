@@ -1,0 +1,23 @@
+\begin{tikzpicture}[mechanics,font=\footnotesize]
+\draw[axisline] (-2.85,0)--(3.89,0)node[right]{$\eta$};
+\draw[axisline] (0,-2.88)--(0,2.87)node[left]{$\theta$};
+\foreach \s in {-1,1}\draw[track]plot[domain=0:3.16](\x,{.27*\s*\x^1.5});
+\foreach \a in {20,110,200,290}\draw[FieldTeal,dashed,motion=.69](\a:2.16)arc(\a:\a+90:2.16);
+\draw[FieldTeal,dashed,motion=.75](-22:2.65)arc(-22:22:2.65);
+\node[fill=white,inner sep=1pt]at(-1.13,0){1};
+\node at (1.73,2.17){2};\node at (1.73,-2.17){6};
+\node[fill=white,inner sep=1pt]at(3.19,0){3, 4, 5};
+\begin{scope}[xshift=7.83cm]
+\draw[axisline](-3.2,0)--(3.38,0)node[right]{$x$};
+\draw[axisline](0,-3.54)--(0,3.54)node[above]{$y$};
+\draw[track,very thick]plot[domain=-3:3]({-.24*\x*\x},\x);
+\foreach \x in {-.12,.24}\draw[ForceRed,dashed]plot[domain=-3:3,variable=\xvar]({\x*\xvar*\xvar},\xvar);
+\node[left]at(-2.11,3){$x=-ay^2/2$};
+\node[right]at(1.92,3){$x=ay^2/2$};
+\node[below]at(-2.03,-3.2){$x=-ay^2/4$};
+\node[align=center]at(-1.83,.88){Subsonic\\region};
+\node[align=center]at(1.88,.88){Supersonic\\region};
+\node[BodyBlue,rotate=50]at(-1.89,-2.05){Sonic line};
+\foreach \x/\y/\l in {-2.38/0/1,-1.31/2.73/2,0/1.83/3,2.16/0/4,0/-2.4/5,-1.31/-2.72/6}\node[fill=white,inner sep=1pt]at(\x,\y){\l};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics,x=1.42cm,y=1.7cm]
+\draw[axisline](0,0)--(6,0)node[right]{$V$};
+\draw[axisline](0,0)--(0,4.69)node[left]{$p$};
+\draw[track]plot[domain=.975:5.71,samples=134] (\x,{5/\x-.64});
+\draw[FieldTeal,dashed,thick]plot[domain=.543:4.69,samples=148] (\x,{1.1/(\x-.3)});
+\draw[ForceRed,dashed] (.6417,3.219)--(4,.2975)--(.72279,2.6018);
+\foreach \x/\y/\k/\where in {4/.2975/a/below right,3.37446/.8417/b/above right,1.70312/2.2958/c/above right,.6417/3.219/d/right,.72279/2.6018/e/right,2.66667/1.235/O/below left}
+\fill[BodyBlue](\x,\y)circle(1.1pt)node[\where,black]{$\k$};
+\node[above right] at(4.2,.66){$p_1,V_1$};
+\end{tikzpicture}

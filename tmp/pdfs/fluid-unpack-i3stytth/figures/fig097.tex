@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics,x=.036cm,y=6.7cm]
+\draw[Guide] (0,0)rectangle(220.454,1);
+\foreach \a in {40,80,...,200}\draw[Guide](\a,.02)--(\a,0)node[below]{$\a^\circ$};
+\foreach \n in {0,1,...,10}{
+\pgfmathsetmacro{\t}{\n/10}
+\draw[Guide] (4,\t)--(0,\t)node[left]{$\pgfmathprintnumber[fixed]{\t}$};}
+\foreach \b in {0,20,...,140}\draw[ForceRed](217,\b/200)--(220.454,\b/200)node[right]{$\b^\circ$};
+\draw[track] plot[domain=0:90,samples=121] ({sqrt(6)*\x},{cos(\x)^7});
+\draw[thick,FieldTeal] plot[domain=0:90,samples=121] ({sqrt(6)*\x},{1/sqrt(1+5*sin(\x)^2)});
+\draw[thick,ForceRed] plot[domain=0:90,samples=121] ({sqrt(6)*\x},{(\x*sqrt(6)+atan2(cos(\x),sqrt(6)*sin(\x))-90)/200});
+\node[below] at (110,-.105){$\phi$};
+\node[rotate=90] at (-30,.5){$p/p_*,\ c_*/v$};
+\node[ForceRed] at (262,.4){$\chi_1$};
+\node[BodyBlue] at (41,.43){$p/p_*$};
+\node[FieldTeal] at (110,.68){$c_*/v$};
+\node[ForceRed] at (158,.28){$\chi_1$};
+\end{tikzpicture}

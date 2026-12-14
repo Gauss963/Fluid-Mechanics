@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\y/\l in {-2.7/-2.85/a,2.72/-2.76/b,1.84/3.29/c}
+\draw[track,motion=.76] (0,0)--(\x,\y)node[inner sep=0pt,pos=1.125]{$\l$};
+\draw[ForceRed,dashed] (0,0)--(3.47,.65)node[right]{$d$};
+\node[above left] at (0,0){$O$};
+\begin{scope}
+\draw[FieldTeal,motion] (-3.15,1.67)--(.8,1.43);
+\draw[FieldTeal,motion] (.8,1.43)--(3.58,1.96);
+\draw[FieldTeal,motion] (-3.15,-1.77)--(-1.63,-1.72);
+\draw[FieldTeal,motion] (-1.63,-1.72)--(.98,-1.0);
+\draw[FieldTeal,motion] (.98,-1.0)--(3.66,-.57);\end{scope}
+\node at (-2.06,.09){1};\node at (0,-1.91){2};\node at (2.55,-.12){3};\node at (2.48,1.21){4};
+\end{tikzpicture}

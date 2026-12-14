@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\draw[track,motion=.33,name path=upper] (0,1.25)..controls (2,1.4) and (3.3,2.25)..(6.8,3.01);
+\draw[thick,FieldTeal,motion=.36,name path=middle] (-.22,-.21)..controls (2.4,1.14) and (5.48,2.5)..(7.57,2.82) node[right,align=left] {Saddle\\path};
+\draw[track,motion=.38,name path=lower] (1,-.46)..controls (3.2,.78) and (6.78,1.07)..(10,1.14);
+\path[name path=v] (.13,2)--(.13,-1);
+\path[name path=w] (5.16,3)--(5.16,1);
+\path[name intersections={of=v and upper,by=A},name intersections={of=v and middle,by=B},
+ name intersections={of=w and upper,by=C},name intersections={of=w and middle,by=D}];
+\path[name path=t] (B)--++(1.7,-.41);
+\path[name path=u] (D)--++(4.8,-1.33);
+\path[name intersections={of=t and lower,by=E},name intersections={of=u and lower,by=F}];
+\draw[Guide,dashed] (A)--node[left] {$l_2(0)$}(B) node[below right,yshift=-3pt] {$l_1(0)$}--(E)
+ (C) node[above left] {$l_2(t)$}--(D)--(F) node[midway,above=3pt] {$l_1(t)$};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \s/\l/\r in {1/a/c,-1/b/d}{
+\fill[pattern=north east lines,pattern color=Guide] (0,\s)rectangle(8.94,1.23*\s);
+\draw[Guide](0,\s)--(8.94,\s);
+\node at (2.71,1.48*\s){$\l$};\node at(6.74,1.48*\s){$\r$};}
+\fill[pattern=north east lines,pattern color=Guide](-.23,-1.2)rectangle(0,1.2);
+\draw[Guide](0,-1.2)--(0,1.2);
+\filldraw[draw=ForceRed,fill=ForceRed!22](2.47,-1)rectangle(2.95,1);
+\draw[track](6.74,-1)--(6.74,1);
+\foreach \x in {2.98,4.65,6.74}\draw[alt](\x,0)--++(.81,0);
+\node at(1.27,0){2};\node at(4.32,0){1};\node at(7.91,0){3};
+\end{tikzpicture}

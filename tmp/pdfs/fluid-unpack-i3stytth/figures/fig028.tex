@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\foreach \h/\partname in {0/a,-3.7/b}{
+\begin{scope}[yshift=\h cm]
+\draw[Guide] (0,2.85) node[left,black] {$v_x$} -- (0,0) -- (4.5,0) node[right,black] {$y$};
+\draw[guide] (0,2) node[left,black] {$U$} -- (4.55,2);
+\node at (2.2,-.45) {(\partname)};
+\end{scope}}
+\draw[track] (0,0) .. controls (1.1,1.4) and (2.4,1.78) .. (4.25,1.92);
+\draw[track] (0,-3.7) .. controls (1.7,-3.7) and (2.15,-1.78) .. (4.25,-1.78);
+\end{tikzpicture}

@@ -8,7 +8,7 @@ The necessity of allowing for relativistic effects in fluid dynamics may not onl
 To derive the relativistic equations of fluid dynamics, we must first establish the form of the energy-momentum 4-tensor $T^{ik}$ for a fluid in motion.\fn{This section largely reproduces \emph{Fields}, \S{}35; it is given here so as to make the discussion complete in itself.
 The notation is the same as there. Latin suffixes and indices take the values 0, 1, 2, 3; $x^0 = ct$ is the time coordinate (in this chapter, $c$ is the velocity of light). The letters $\alpha, \beta, \gamma, \dots$ from the beginning of the Greek alphabet take the values 1, 2, 3, corresponding to the spatial coordinates. The Galilean metric (special theory of relativity) corresponds to the metric tensor with components $g_{00} = 1$, $g_{11} = g_{22} = g_{33} = -1$.} We recall that $T^{00} = T_{00}$ is the energy density, $T^{0\alpha}/c = -T_{0\alpha}/c$ the momentum component density; $T^{\alpha\beta} = T_{\alpha\beta}$ form the momentum flux density tensor; the energy flux density $cT^{0\alpha}$ differs from the momentum density only by the factor $c^2$.
 
-The momentum flux through an element $\dd \mathbf{f}$ of the surface of a body\fn{For the three-dimensional vector $\dd \mathbf{f}$ (and the velocity vector $\mathbf{v}$ below) in Cartesian coordinates, there is no need to distinguish contravariant and covariant components, and these will be written with suffixes. The same applies to the three-dimensional unit tensor $\delta_{\alpha\beta}$.} is just the force acting on this element. Hence $T^{\alpha\beta} \dd \mathbf{f}_\beta$ is the $\alpha$-component of the force acting on the surface element. Let us consider some volume element in a frame of reference in which it is at rest (the \emph{local proper frame} or \emph{local rest frame}; quantities in this frame are said to have \emph{proper values}). In this frame, Pascal's law is valid, that is, the pressure exerted by a given portion of the fluid is the same in all directions and is everywhere perpendicular to the surface on which it acts. We can therefore write $T^{\alpha\beta} \dd \mathbf{f}_\beta = p \dd \mathbf{f}_\alpha$, whence $T_{\alpha\beta} = p \delta_{\alpha\beta}$.
+The momentum flux through an element $\dd \mathbf{f}$ of the surface of a body\fn{For the three-dimensional vector $\dd \mathbf{f}$ (and the velocity vector $\mathbf{v}$ below) in Cartesian coordinates, there is no need to distinguish contravariant and covariant components, and these will be written with suffixes. The same applies to the three-dimensional unit tensor $\delta_{\alpha\beta}$.} is just the force acting on this element. Hence $T^{\alpha\beta} \dd f_\beta$ is the $\alpha$-component of the force acting on the surface element. Let us consider some volume element in a frame of reference in which it is at rest (the \emph{local proper frame} or \emph{local rest frame}; quantities in this frame are said to have \emph{proper values}). In this frame, Pascal's law is valid, that is, the pressure exerted by a given portion of the fluid is the same in all directions and is everywhere perpendicular to the surface on which it acts. We can therefore write $T^{\alpha\beta} \dd f_\beta = p \dd f_\alpha$, whence $T_{\alpha\beta} = p \delta_{\alpha\beta}$.
 
 The components $T^{0\alpha}$ which give the momentum density are zero in the local proper frame. The component $T^{00}$ is the proper internal energy density of the fluid, which in this chapter will be denoted by $e$.
 
@@ -26,7 +26,7 @@ The non-relativistic case is that of small velocities ($v \ll c$) and small velo
 
 We thus find that the limiting value of $T_{00}$ is $\rho c^2 + \rho \varepsilon + \frac{1}{2} \rho v^2$, i.e.~it is $\rho c^2$ together with the non-relativistic energy density. The corresponding limiting form of the tensor $T_{\alpha\beta}$ is $\rho v_\alpha v_\beta + p \delta_{\alpha\beta}$, i.e.~it coincides, as it should, with the usual expression for the momentum flux density, which we have denoted in \S{}7 by $\Pi_{\alpha\beta}$.
 
-The simple relation between the momentum density and the energy flux density (divided by $c^2$) no longer holds in the non-relativistic limit, because the non-relativistic energy does not include the rest energy. The components $T^{0\alpha}/c$ form a three-dimensional vector, approximately equal to $\rho v + (\rho \varepsilon + p + \frac{1}{2} \rho v^2) v/c^2$. Hence we see that the limiting value of the momentum density is just $\rho v$, as it should be; for the energy flux density we have, omitting the term $\rho c^2 v$, the expression $(\rho \varepsilon + p + \frac{1}{2} \rho v^2) v$, in agreement with the result obtained in \S{}6.
+The simple relation between the momentum density and the energy flux density (divided by $c^2$) no longer holds in the non-relativistic limit, because the non-relativistic energy does not include the rest energy. The components $T^{0\alpha}/c$ form a three-dimensional vector, approximately equal to $\rho \mathbf{v} + (\rho \varepsilon + p + \frac{1}{2} \rho v^2) \mathbf{v}/c^2$. Hence we see that the limiting value of the momentum density is just $\rho \mathbf{v}$, as it should be; for the energy flux density we have, omitting the term $\rho c^2 \mathbf{v}$, the expression $(\rho \varepsilon + p + \frac{1}{2} \rho v^2) \mathbf{v}$, in agreement with the result obtained in \S{}6.
 
 \section{The equations of relativistic fluid dynamics}
 
@@ -73,7 +73,7 @@ If the flow is also steady, with all quantities independent of time, the spatial
 \[\gamma (\mathbf{v} \cdot \nabla ) (\gamma w \mathbf{v}/n) + c^2 \nabla  (w/n) = 0.\]
 Scalar multiplication by $\mathbf{v}$ readily leads to the result $(\mathbf{v} \cdot \nabla ) (\gamma w/n) = 0$. It follows that along any streamline
 \[\gamma w/n = \text{constant}.\tag{134.11}\]
-This is the relativistic generalization of Bernoulli's equation.\fn{For $v \ll c$, $w/n = mc^2 + mw_{\text{non-}\tau}$, where $w_{\text{non-}\tau}$ is the non-relativistic heat function per unit mass, denoted in \S{}5 by $w$, and (134.11) becomes (5.3).}
+This is the relativistic generalization of Bernoulli's equation.\fn{For $v \ll c$, $w/n = mc^2 + mw_{\mathrm{non\text{-}r}}$, where $w_{\mathrm{non\text{-}r}}$ is the non-relativistic heat function per unit mass, denoted in \S{}5 by $w$, and (134.11) becomes (5.3).}
 
 Without assuming that the isentropic flow is steady, we can easily see that the equations (134.10) have solutions in the form
 \[wu_i/n = -\partial\phi/\partial x^i,\tag{134.12}\]
@@ -92,7 +92,7 @@ where the prime denotes the variable parts of quantities. Eliminating $\mathbf{v
 the suffix $ad$ signifies that the derivative is taken for an adiabatic process, i.e.~for constant $\sigma/n$. This formula differs from the corresponding non-relativistic expression in that the mass density is replaced by $e/c^2$. With the ultra-relativistic equation of state $p = \frac{1}{3}e$, the velocity of sound is $u = c/\sqrt{3}$.
 
 Finally, let us discuss briefly the equations of fluid dynamics in the presence of significant gravitational fields, i.e.~in the general theory of relativity. They are obtained from equations (134.8) and (134.9) by simply replacing the ordinary derivatives by the covariant ones:\fn{In general, these equations are quite complicated. They are written in full, in terms of the three-dimensional space metric tensor ($\gamma_{ab}$ in \emph{Fields}, \S{}84) by R. A. Nelson, \emph{General Relativity and Gravitation} 13, 569, 1981. The equations of fluid dynamics in the first approximation beyond the Newtonian are given by S. Chandrasekhar, \emph{Astrophysical Journal} 142, 1488, 1965, and by C. W. Misner, K. S. Thorne and J. A. Wheeler, \emph{Gravitation}, San Francisco 1973, \S{}39.11.}
-\[w u^k u_{i;k} = -\partial p / \partial x^i - u_i u^k \partial p / \partial x^k, \quad (\sigma u^i)_{,i} = 0.\tag{134.15}\]
+\[w u^k u_{i;k} = -\partial p / \partial x^i - u_i u^k \partial p / \partial x^k, \quad (\sigma u^i)_{;i} = 0.\tag{134.15}\]
 From these equations we can derive the condition of mechanical equilibrium in a gravitational field. In equilibrium, the field is static; we can take a frame of reference in which the substance is at rest ($u^a = 0$, $u^0 = 1/\sqrt{g_{00}}$), all quantities are independent of time, and the mixed components of the metric tensor are zero ($g_{0a} = 0$). The spatial components of equation (134.15) then give
 \[w \Gamma_{a0}^0 u^0 u_0 = \frac{1}{2} (w / g_{00}) \partial g_{00} / \partial x^a = -\partial p / \partial x^a,\]
 or
@@ -109,22 +109,20 @@ This is the required equation of equilibrium. In the non-relativistic limit $w =
 \[\frac{\partial T_{00}}{c \partial t} - \frac{\partial T_{01}}{\partial x} = 0, \quad \frac{\partial T_{01}}{c \partial t} - \frac{\partial T_{11}}{\partial x} = 0,\tag{1}\]
 and supposing $T_{00}$, $T_{01}$, $T_{11}$ to be functions of one another, we obtain $\dd T_{00}\dd T_{11} = (\dd T_{01})^2$. Here we must substitute $T_{00} = eu_0^2 + pu_1^2$, $T_{01} = wu_0u_1$, $T_{11} = eu_1^2 + pu_0^2$, using the fact that $u_1^2 - u_0^2 = -1$; it is convenient to introduce a parameter $\eta$ such that $u_0 = \cosh \eta$, $u_1 = \sinh \eta$. The result is
 \[\tanh^{-1}(v/c) = \pm (1/c) \int (u/w) \dd e,\tag{2}\]
-where $u$ is the velocity of sound. Next, from (1) we find $\partial x/\partial t = cdT_{01}/\dd T_{00}$, and a calculation of the derivative gives
+where $u$ is the velocity of sound. Next, from (1) we find $\partial x/\partial t = c\,\dd T_{01}/\dd T_{00}$, and a calculation of the derivative gives
 \[x = \frac{t(v \pm u)}{1 \pm uv/c^2} + f(v).\tag{3}\]
 Formulae (2) and (3) give the required solution.
 
 \problem Derive the equations of fluid dynamics for an ultra-relativistic medium with an indeterminate number of particles that is itself determined by the conditions of thermodynamic equilibrium.
 
-\solution The condition of thermodynamic equilibrium which determines the number of particles in such a medium is that all the chemical potentials be zero. Then $e - T\sigma + p = 0$, i.e.~$w = T\sigma$, and the thermodynamic expression for the differential of the heat function with a fixed (unit) volume and zero chemical potentials is $\dd w = Td\sigma + \dd p$; these two formulae give $\dd p = \sigma \dd T$. Equation (134.5) (in which we have not yet used the continuity equation) gives the adiabatic equation in the form (134.8). Equation (134.9) becomes
+\solution The condition of thermodynamic equilibrium which determines the number of particles in such a medium is that all the chemical potentials be zero. Then $e - T\sigma + p = 0$, i.e.~$w = T\sigma$, and the thermodynamic expression for the differential of the heat function with a fixed (unit) volume and zero chemical potentials is $\dd w = T\dd \sigma + \dd p$;\fn{With the ultra-relativistic equation of state $p = \frac{1}{3}e$, the above expressions readily lead to $e \propto T^4$, $\sigma \propto T^3$, the same as for black-body radiation (SP 1, \S{}63), as we should expect.} these two formulae give $\dd p = \sigma \dd T$. Equation (134.5) (in which we have not yet used the continuity equation) gives the adiabatic equation in the form (134.8). Equation (134.9) becomes
 \[u^k \partial(Tu_i)/\partial x^k = \partial T/\partial x^i.\]
 \section{Shock waves in relativistic fluid dynamics}
 
 The theory of shock waves in relativistic fluid dynamics is constructed analogously to the non-relativistic theory (A. H. Taub 1948).
 
 As in \S{}85, we consider the surface of discontinuity in coordinates where it is at rest and the gas moves at right angles to it in the $x^1 \equiv x$-direction from side 1 to side 2. The conditions of continuity for the particle number, momentum and energy flux densities are
-\[\begin{aligned} [n^x] &= [nu^x] = 0, & [T^{xx}] &= [w(u^x)^2 + p] = 0, \\ c[T^{0x}] &= c[wu^0u^x] = 0, \end{aligned}\]\fn{With the ultra-relativistic equation of state $p = \frac{1}{2}e$, the above expressions readily lead to $e \propto T^4$, $\sigma \propto T^3$, the same as for black-body radiation (SP 1, \S{}63), as we should expect.}
-
-% Source PDF 520
+\[\begin{aligned} [n^x] &= [nu^x] = 0, & [T^{xx}] &= [w(u^x)^2 + p] = 0, \\ c[T^{0x}] &= c[wu^0u^x] = 0, \end{aligned}\]% Source PDF 520
 \origpage{511}%
 or, after substitution of the 4-velocity components,
 \[v_1 \gamma_1 / V_1 = v_2 \gamma_2 / V_2 \equiv j,\tag{135.1}\]
@@ -142,7 +140,7 @@ We shall also give expressions for the gas velocities on either side of the disc
 \[\frac{v_1}{c} = \sqrt{\left[ \frac{(p_2 - p_1)(e_2 + p_1)}{(e_2 - e_1)(e_1 + p_2)} \right]}, \quad \frac{v_2}{c} = \sqrt{\left[ \frac{(p_2 - p_1)(e_1 + p_2)}{(e_2 - e_1)(e_2 + p_1)} \right]}.\tag{135.6}\]
 The relative velocity of the gases on either side of the discontinuity is, according to the relativistic rule of velocity addition,
 \[v_{12} = \frac{v_1 - v_2}{1 - v_1 v_2 / c^2} = c \sqrt{\frac{(p_2 - p_1)(e_2 - e_1)}{(e_1 + p_2)(e_2 + p_1)}}.\tag{135.7}\]
-In the non-relativistic limit, if we put $e \cong mc^2 n = mc^2 / V$ and neglect $p$ in comparison with $e$, equations (135.4), (135.6) and (135.7) become (85.4), (85.6) and (85.7), with the changed definitions of $j$ and $V$ (see the last footnote but one).\fn{In the passage to the limit from the adiabatic equation (135.5) to the non-relativistic equation (85.10), this approximation is insufficient; we have to put $w = nmc^2 + nme + p$ (where $e$ is the non-relativistic internal energy per unit mass), and take the limit as $c \rightarrow \infty$ after dividing (135.5) by $c^2$.} The ultra-relativistic equation of state $p = \frac{1}{3}e$ and (135.6) give
+In the non-relativistic limit, if we put $e \cong mc^2 n = mc^2 / V$ and neglect $p$ in comparison with $e$, equations (135.4), (135.6) and (135.7) become (85.4), (85.6) and (85.7), with the changed definitions of $j$ and $V$ (see the last footnote but one).\fn{In the passage to the limit from the adiabatic equation (135.5) to the non-relativistic equation (85.10), this approximation is insufficient; we have to put $w = nmc^2 + nm\varepsilon + p$ (where $\varepsilon$ is the non-relativistic internal energy per unit mass), and take the limit as $c \rightarrow \infty$ after dividing (135.5) by $c^2$.} The ultra-relativistic equation of state $p = \frac{1}{3}e$ and (135.6) give
 \[\frac{v_1}{c} = \sqrt{\left[ \frac{3e_2 + e_1}{3(3e_1 + e_2)} \right]}, \quad \frac{v_2}{c} = \sqrt{\left[ \frac{3e_1 + e_2}{3(3e_2 + e_1)} \right]};\tag{135.8}\]
 $v_1 v_2 = \frac{1}{3}c^2$. As the shock wave becomes stronger ($e_2 \rightarrow \infty$), $v_1$ tends to the velocity of light and $v_2$ to $\frac{1}{3}c$.
 
@@ -153,12 +151,12 @@ As in Chapter IX we plotted the shock adiabatic in the $Vp$-plane, the natural v
 Weak relativistic shock waves can be treated in exactly the same way as for the non-relativistic case in \S{}86 (I. M. Khalatnikov 1954). Without repeating the calculations, we shall give the result for the entropy discontinuity, which is a third-order small quantity relative to the pressure discontinuity:
 \[\sigma_2 - \sigma_1 = \frac{1}{12} \left[ \frac{1}{wV^2 T} \left( \frac{\partial^2(wV^2)}{\partial p^2} \right)_{\text{ad}} \right]_1 (p_2 - p_1)^3.\tag{135.9}\]
 Since we must have $\sigma_2 > \sigma_1$, we see that the shock wave is a compression wave if
-\[(\partial^2(wV^2)/\partial p^2)_{\sigma_V} > 0.\tag{135.10}\]
+\[(\partial^2(wV^2)/\partial p^2)_{\sigma V} > 0.\tag{135.10}\]
 This is the relativistic generalization of the condition (86.2) in non-relativistic fluid dynamics.\fn{Using the thermodynamic relation for the heat function per particle, $\dd (wV) = V \dd p$ (when $\sigma V = \text{constant}$), we find that the condition (135.10) is equivalent to
 \[(\partial^2 V / \partial p^2)_{\text{ad}} > (3/w) |(\partial V / \partial p)_{\text{ad}}|.\]
 In the non-relativistic limit, the right-hand side is replaced by zero.} When $p_2 > p_1$, we get from (135.4) and (135.5)
 \[w_2 V_2^2 < w_1 V_1^2, \quad w_2 V_2 > w_1 V_1;\]
-hence, in turn, it follows that we always have $V_2 < V_1$: the volume $V$ must decrease even more rapidly than $wV$ increases. The velocities $v_1$ and $v_2$ for a weak shock are, of course, equal to that of sound in the first approximation: since the entropy change is third-order, the expressions (135.6) become the derivative (134.14) when $p_2 \rightarrow p_1$, $e_2 \rightarrow e_1$.\fn{The expression (135.4) becomes the derivative $-c^2[\dd p/\dd (wV^2)]_1$. With the thermodynamic relations $\dd (eV) = -p \dd V_i \dd (wV) = V \dd p$ (when $\sigma V = \text{constant}$), we easily see that this derivative multiplied by $V_1^2$ is equal to $u_1^2/(1 - u_1^2)$, as it should be.} Arguments entirely similar to those in \S{}86 show that in the next approximation $v_1 > u_1$, $v_2 < u_2$.
+hence, in turn, it follows that we always have $V_2 < V_1$: the volume $V$ must decrease even more rapidly than $wV$ increases. The velocities $v_1$ and $v_2$ for a weak shock are, of course, equal to that of sound in the first approximation: since the entropy change is third-order, the expressions (135.6) become the derivative (134.14) when $p_2 \rightarrow p_1$, $e_2 \rightarrow e_1$.\fn{The expression (135.4) becomes the derivative $-c^2[\dd p/\dd (wV^2)]_1$. With the thermodynamic relations $\dd (eV) = -p \dd V$, $\dd (wV) = V \dd p$ (when $\sigma V = \text{constant}$), we easily see that this derivative multiplied by $V_1^2$ is equal to $u_1^2/(1 - u_1^2)$, as it should be.} Arguments entirely similar to those in \S{}86 show that in the next approximation $v_1 > u_1$, $v_2 < u_2$.
 
 Thus the direction of variation of quantities in a weak relativistic shock wave satisfies, subject to the condition (135.10), the same inequalities as in the non-relativistic case. The generalization to shock waves of any strength can be made in exactly the same way as in \S{}87.\fn{See K. S. Thorne, \emph{Astrophysical Journal} 179, 897, 1973.}
 
@@ -166,36 +164,36 @@ At the same time, it should be emphasized that the inequalities $v_1 > u_1$ and 
 
 \section{Relativistic equations for flow with viscosity and thermal conduction}
 
-The finding of the relativistic equations of fluid dynamics in the presence of dissipative processes (viscosity and thermal conduction) amounts to determining the form of the additional terms in the energy-momentum tensor and in the particle flux density vector. Denoting these terms by $\tau_{ik}$ and $v_i$ respectively, we write
+The finding of the relativistic equations of fluid dynamics in the presence of dissipative processes (viscosity and thermal conduction) amounts to determining the form of the additional terms in the energy-momentum tensor and in the particle flux density vector. Denoting these terms by $\tau_{ik}$ and $\nu_i$ respectively, we write
 \[T_{ik} = -pg_{ik} + wu_i u_k + \tau_{ik},\tag{136.1}\]
 % Source PDF 522
 \origpage{513}%
-\[n_i = nu_i + v_i.\tag{136.2}\]
+\[n_i = nu_i + \nu_i.\tag{136.2}\]
 The equations of motion are again contained in $\partial T_i^k / \partial x^k = 0$, $\partial n^i / \partial x^i = 0$.
 
 First of all, however, we must discuss more closely the concept of the velocity $u^i$ itself. In relativistic mechanics, an energy flux necessarily involves a mass flux. Hence, when there is (e.g.) a heat flux, the definition of the velocity in terms of the mass flux density (as in non-relativistic fluid dynamics) has no direct meaning. We now define the velocity by the condition that, in the proper frame of any given fluid element, the momentum of the element be zero and its energy expressible in terms of the other thermodynamic quantities by the same formulae as when dissipative processes are absent. This means that, in the proper frame, the components $\tau_{00}$ and $\tau_{0\alpha}$ of the tensor $\tau_{ik}$ are zero; since, in this frame, $u^\alpha = 0$ also, we have (in any frame) the tensor equation
 \[\tau_{ik} u^k = 0.\tag{136.3}\]
 A similar relation,
-\[v_i u^i = 0,\tag{136.4}\]
-must hold for the vector $v_i$, since the component $n^0$ of the particle flux 4-vector $n^i$ in the proper frame must, by definition, equal the particle number density $n$.
+\[\nu_i u^i = 0,\tag{136.4}\]
+must hold for the vector $\nu_i$, since the component $n^0$ of the particle flux 4-vector $n^i$ in the proper frame must, by definition, equal the particle number density $n$.
 
-The required form of the tensor $\tau_{ik}$ and the vector $v_i$ can be established from the requirements of the law of increase of entropy. This law must be contained in the equations of motion (in the same way as the condition of constant entropy for an ideal fluid was obtained in \S{}134 from these equations). By simple transformations, using the equation of continuity, we easily obtain the equation
-\[u^i \frac{\partial T_i^k}{\partial x^k} = T \frac{\partial}{\partial x^i} (\sigma u^i) + \mu \frac{\partial v^i}{\partial x^i} + u^i \frac{\partial \tau_i^k}{\partial x^k},\]
+The required form of the tensor $\tau_{ik}$ and the vector $\nu_i$ can be established from the requirements of the law of increase of entropy. This law must be contained in the equations of motion (in the same way as the condition of constant entropy for an ideal fluid was obtained in \S{}134 from these equations). By simple transformations, using the equation of continuity, we easily obtain the equation
+\[u^i \frac{\partial T_i^k}{\partial x^k} = T \frac{\partial}{\partial x^i} (\sigma u^i) + \mu \frac{\partial \nu^i}{\partial x^i} + u^i \frac{\partial \tau_i^k}{\partial x^k},\]
 where $\mu = (w - T\sigma)/n$ is the relativistic chemical potential, and we have used the thermodynamic relation
 \[\dd \mu = (1/n) \dd p - (\sigma/n) \dd T\tag{136.5}\]
 for its differential. Finally, using the relation (136.3), we can rewrite this equation as
-\[\frac{\partial}{\partial x^i} \left( \sigma u^i - \frac{\mu}{T} v^i \right) = - v^i \frac{\partial}{\partial x^i} \left( \frac{\mu}{T} \right) + \frac{\tau_i^k}{T} \frac{\partial u^i}{\partial x^k}.\tag{136.6}\]
+\[\frac{\partial}{\partial x^i} \left( \sigma u^i - \frac{\mu}{T} \nu^i \right) = - \nu^i \frac{\partial}{\partial x^i} \left( \frac{\mu}{T} \right) + \frac{\tau_i^k}{T} \frac{\partial u^i}{\partial x^k}.\tag{136.6}\]
 The expression on the left must be the 4-divergence of the entropy flux, and that on the right the increase in entropy owing to dissipative processes. Thus the entropy flux density 4-vector is
-\[\sigma^i = \sigma u^i - (\mu/T) v^i,\tag{136.7}\]
-and $\tau_{ik}$ and $v^i$ must be linear functions of the gradients of velocity and thermodynamic quantities, such as to make the right-hand side of equation (136.6) necessarily positive. This condition, together with (136.3) and (136.4), uniquely determines the form of the symmetrical 4-tensor $\tau_{ik}$ and the 4-vector $v_i$:
-\[\tau_{ik} = -c\eta \left( \frac{\partial u_i}{\partial x^k} + \frac{\partial u_k}{\partial x^i} - u_k u^i \frac{\partial u_i}{\partial x^i} - u_i u^i \frac{\partial u_k}{\partial x^i} \right) - c(\zeta - \frac{2}{3}\eta) \frac{\partial u^i}{\partial x^i} (g_{ik} - u_i u_k),\tag{136.8}\]
-\[v_i = \frac{\kappa}{c} \left( \frac{nT}{w} \right)^2 \left[ \frac{\partial}{\partial x^i} \left( \frac{\mu}{T} \right) - u_i u^k \frac{\partial}{\partial x^k} \left( \frac{\mu}{T} \right) \right].\tag{136.9}\]
+\[\sigma^i = \sigma u^i - (\mu/T) \nu^i,\tag{136.7}\]
+and $\tau_{ik}$ and $\nu^i$ must be linear functions of the gradients of velocity and thermodynamic quantities, such as to make the right-hand side of equation (136.6) necessarily positive. This condition, together with (136.3) and (136.4), uniquely determines the form of the symmetrical 4-tensor $\tau_{ik}$ and the 4-vector $\nu_i$:
+\[\tau_{ik} = -c\eta \left( \frac{\partial u_i}{\partial x^k} + \frac{\partial u_k}{\partial x^i} - u_k u^l \frac{\partial u_i}{\partial x^l} - u_i u^l \frac{\partial u_k}{\partial x^l} \right) - c(\zeta - \frac{2}{3}\eta) \frac{\partial u^l}{\partial x^l} (g_{ik} - u_i u_k),\tag{136.8}\]
+\[\nu_i = \frac{\kappa}{c} \left( \frac{nT}{w} \right)^2 \left[ \frac{\partial}{\partial x^i} \left( \frac{\mu}{T} \right) - u_i u^k \frac{\partial}{\partial x^k} \left( \frac{\mu}{T} \right) \right].\tag{136.9}\]
 % Source PDF 523
 \origpage{514}%
 Here $\eta$ and $\zeta$ are the two viscosity coefficients, and $\kappa$ the thermal conductivity, taken in accordance with their non-relativistic definitions. In the non-relativistic limit, the $\tau_{\alpha\beta}$ reduce to the components of the three-dimensional viscous stress tensor $\sigma'_{\alpha\beta}$ (15.3).
 
-Pure thermal conduction corresponds to an energy flux with no particle flux. The condition of zero particle flux is $nu^\alpha + v^\alpha = 0$. The spatial components $u^\alpha = -v^\alpha/n$ of the 4-velocity are of the first order in the gradients; since the expressions (136.8) and (136.9) are written only as far as this order, the 4-velocity component $u^0$ must be taken as unity: $u_0^2 = 1 + u_\alpha u^\alpha = 1 + v_\alpha v^\alpha/n^2 \cong 1$. To the same accuracy, we must omit the second term in the square brackets in (136.9). The energy flux density is then
-\[\begin{aligned} cT^{0\alpha} &= -cT_\alpha^0 = -cwu_\alpha u^0 = cwv_\alpha/n \\ &= \frac{\kappa nT^2}{w^2} \frac{\partial}{\partial x^\alpha} \left( \frac{\mu}{T} \right). \end{aligned}\]
+Pure thermal conduction corresponds to an energy flux with no particle flux. The condition of zero particle flux is $nu^\alpha + \nu^\alpha = 0$. The spatial components $u^\alpha = -\nu^\alpha/n$ of the 4-velocity are of the first order in the gradients; since the expressions (136.8) and (136.9) are written only as far as this order, the 4-velocity component $u^0$ must be taken as unity: $u_0^2 = 1 + u_\alpha u^\alpha = 1 + \nu_\alpha \nu^\alpha/n^2 \cong 1$. To the same accuracy, we must omit the second term in the square brackets in (136.9). The energy flux density is then
+\[\begin{aligned} cT^{0\alpha} &= -cT_\alpha^0 = -cwu_\alpha u^0 = cw\nu_\alpha/n \\ &= \frac{\kappa nT^2}{w^2} \frac{\partial}{\partial x^\alpha} \left( \frac{\mu}{T} \right). \end{aligned}\]
 Using the thermodynamic relation (136.5) in the form
 \[\dd (\mu/T) = -(w/nT^2)\dd T + (1/nT)\dd p,\]
 we find the energy flux

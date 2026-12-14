@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\foreach \s in {-1,1}{
+\begin{scope}[yscale=\s]
+\path[pattern=north east lines,pattern color=Guide] (-.22,2)--(-.22,1.21)--(0,1.21)--(0,1.45) .. controls (1,1) and (3,.9) .. (5,.68)--(5,.44) .. controls (3,.66) and (1,.76)..(0,1.21)--(0,2)--cycle;
+\draw[track] (0,2)--(0,1.21).. controls (1,.76) and (3,.66)..(5,.44);
+\draw[alt] (1.8,.24)--(2.9,.24);
+\end{scope}}
+\draw[guide] (-.3,0)--(5.4,0);
+\draw[ForceRed] (5,-.77)--(5,.77) node[right] {$S_{\min}$};
+\end{tikzpicture}

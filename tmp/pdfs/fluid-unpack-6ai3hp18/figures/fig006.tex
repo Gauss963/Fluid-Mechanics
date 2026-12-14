@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-6.5,0)--(.1,0);
+\begin{scope}[rotate=-14]
+ \path[section hatch] (0,0) rectangle (-6.2,-.15);
+ \draw[track] (-6.2,0)--(.04,0) node[above right] {$x$};
+ \draw[FieldTeal,thick] (-6.2,1.5)--(0,1.5);
+ \draw[Guide,dash dot] (-4.4,0)--(-4.4,3.7) node[left] {$z$};
+ \draw[dim] (-3.26,0)--(-3.26,1.5) node[midway,left] {$h$};
+\end{scope}
+\draw[AngleInk] (-2.7,0) arc(180:166:2.7) node[midway,left] {$\alpha$};
+\end{tikzpicture}

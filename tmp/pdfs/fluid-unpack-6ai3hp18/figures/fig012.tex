@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide,dash dot,motion=.88] (-4,0)--(4,0);
+\draw[track] (-4,.09)--(-.58,.09)--(-.42,0)--(-.58,-.09)--(-4,-.09);
+\foreach \s in {1,-1}{
+ \begin{scope}[yscale=\s]
+ \foreach \a/\b/\c in {1.45/.32/.89,2/.61/1.32}
+ \draw[FieldTeal,thick,postaction={decorate},decoration={markings,mark=at position .12 with {\arrow{Stealth}},mark=at position .83 with {\arrow{Stealth}}}]
+ (-4,\a) .. controls (-1.4,\a-.2) and (-.94,\b) .. (-.26,\b) .. controls (.57,\b) and (1,\c) .. (4,\c);
+ \end{scope}}
+\end{tikzpicture}

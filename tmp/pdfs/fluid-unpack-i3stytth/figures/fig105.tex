@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\fill[pattern=north east lines,pattern color=Guide] (-4,-.25)rectangle(4,0);
+\draw (-4,0)--(4,0);
+\draw[track] (-3.6,3.3)--(0,0)--(3.94,1.97);
+\draw[FieldTeal,motion](-4.28,1.75)--(-1.909,1.75);
+\draw[FieldTeal,motion](-1.909,1.75)--(1.71,.855);
+\draw[FieldTeal,motion](1.71,.855)--(4.05,.855);
+\draw[AngleInk](-1,0)arc(180:137.49:1)node[midway,left]{$\alpha_1$};
+\draw[AngleInk](1.22,0)arc(0:26.565:1.22)node[midway,right]{$\alpha_2$};
+\node at (-2.85,.82){1};\node at (.26,2.05){2};\node at (3.45,.44){3};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-4.97,0)--(5.93,0)node[right]{$x$};
+\draw[axisline](0,0)node[below=5pt]{$O$}--(0,4.58)node[left]{$y$};
+\path[pattern=north east lines,pattern color=Guide] (-4.97,0)--(0,0)parabola(4.16,-1.88)--++(0,-.18)parabola bend (0,-.18)(0,-.18)--(-4.97,-.18)--cycle;
+\draw[track](-4.97,0)--(0,0)parabola(4.16,-1.88);
+\foreach \x in {-4.1,-2.05,0}\draw[FieldTeal](\x,0)--++(3.47,4.09);
+\node[above] at (3.47,4.09){$A$};
+\draw[guide] (0,0)--(112:4.36)node[above]{$A'$};
+\draw[FieldTeal] (1.78,-.344)--++(3.89,2.87) (3.56,-1.376)--++(3.03,1.08);
+\draw[guide](1.78,-.344)--++(158.9:1.02) (1.78,-.344)--++(0:1.31);
+\draw[AngleInk] (-3.3,0)arc(0:49.7:.8)node[midway,right]{$\alpha_1$};
+\draw[AngleInk] (.58,0)arc(0:49.7:.58)node[midway,right]{$\phi_*$};
+\draw[AngleInk] (49.7:1.38)arc(49.7:112:1.38);
+\node[AngleInk] at (73:1.72){$\phi_1$};
+\draw[AngleInk] (1.78+.82,-.344)arc(0:36.4:.82);
+\node[AngleInk] at (3.62,.35){$\phi_*-\phi$};
+\node[AngleInk] at (1.37,.25){$\theta$};
+\end{tikzpicture}

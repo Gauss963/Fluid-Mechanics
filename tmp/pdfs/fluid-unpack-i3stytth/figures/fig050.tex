@@ -1,0 +1,19 @@
+\begin{tikzpicture}[mechanics]
+\foreach \a/\d/\lab in {0/.82/a,5.9/2.55/b}{
+\begin{scope}[xshift=\a cm]
+\coordinate (O) at (-\d,0);
+\draw[track,fill=BodyBlue!4] (0,0) circle (1.55);
+\pgfmathsetmacro{\an}{acos(-1.55/2.55)}
+\ifdim\a pt=0pt \def\an{59}\else
+ \pgfmathsetmacro{\al}{\an-90}
+ \draw[guide] (O)--(\an:1.55);
+ \draw[ang] ($(O)+(.66,0)$) arc(0:\al:.66);
+ \node[AngleInk] at ($(O)+(59:.86)$) {$\alpha$};
+\fi
+\coordinate (P) at (\an:1.55);
+\draw[-Stealth] (O) node[left] {$O$}--(P);
+\draw[alt] (O)--(0,0) node[midway,below] {$\mathbf v$};
+\draw[vec] (0,0)--(P) node[pos=.53,right] {$c\mathbf n$};
+\node at (0,-1.9) {(\lab)};
+\end{scope}}
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics,x=3.45cm,y=3.45cm]
+% Isentropic mass flux, gamma=7/5 (diatomic gas).
+\draw[Guide!60,very thin,step=.25] (0,0) grid (2.5,1);
+\draw (0,0) rectangle (2.5,1);
+\foreach \i in {0,...,10} \node[below,font=\scriptsize] at (\i/4,0) {\pgfmathparse{\i/4}\pgfmathprintnumber[fixed,precision=2]{\pgfmathresult}};
+\foreach \i in {1,...,4} \node[left,font=\scriptsize] at (0,\i/4) {\pgfmathparse{\i/4}\pgfmathprintnumber[fixed,precision=2]{\pgfmathresult}};
+\node[below=12pt] at (1.25,0) {$v/c_*$};
+\node[left=24pt] at (0,.5) {$j/j_*$};
+\draw[track] plot[domain=0:2.44949,samples=101] (\x,{\x*max(0,(6-\x*\x)/5)^2.5});
+\end{tikzpicture}

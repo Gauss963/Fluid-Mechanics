@@ -97,8 +97,7 @@ The flux $j$ has its maximum value $j_*$ at the point where the gas velocity is 
 \begin{figure}[htbp]
   \centering\input{figures/fig052}
   \caption{}\label{fig:52}
-\end{figure}
-
+\end{figure}%
 where the asterisk suffix indicates values corresponding to this point. The velocity $v_* = c_*$ is called the \emph{critical velocity}. In the general case of an arbitrary gas, the critical values of quantities can be expressed in terms of their values at the point $v = 0$, by solving the simultaneous equations
 \[s_* = s_0, \quad w_* + \frac{1}{2}c_*^2 = w_0.\tag{83.7}\]
 % Source PDF 327
@@ -312,8 +311,7 @@ Let $aa'$ (Fig.~54) be the shock adiabatic through the point $(p_1, V_1)$ as ini
 \begin{figure}[htbp]
   \centering\input{figures/fig054}
   \caption{}\label{fig:54}
-\end{figure}
-
+\end{figure}%
 take a gas from state 1 to state 2 and from there to state 3, the transition from state 1 to state 3 cannot in general be effected by the passage of any one shock wave.
 
 For a given initial thermodynamic state of the gas (i.e.~for given $p_1$ and $V_1$), the shock wave is defined by only one parameter; for instance, if the pressure $p_2$ behind the shock is given, then $V_2$ is determined by the Hugoniot adiabatic, and the flux density $j$ and the velocities $v_1$ and $v_2$ are then given by formulae (85.4) and (85.6). It should be mentioned, however, that we are here considering the shock wave in a coordinate system in which the gas is moving normal to the surface. If the shock wave may be situated obliquely to the direction of flow, another parameter is needed; for example, the value of the velocity component tangential to the surface.
@@ -594,7 +592,7 @@ To determine the conditions for this phenomenon to occur, we transform (90.10) b
 % Source PDF 348
 \origpage{339}%
 where $\omega_0$ is the sound frequency in coordinates moving with the gas behind the shock wave, and we obtain an equation quadratic in $\cos \theta$:
-\[\begin{aligned} & \frac{v_2^2}{c_2^2} \left[ \frac{4}{1+h} + \frac{v_1}{v_2} - 1 \right] \cos^2 \theta + \frac{2v_2}{c_2} \left[ \frac{3 + (v_2/c_2)^2}{1+h} - 1 \right] \cos \theta + \\ & + \frac{2[1 + (v_2/c_2)^2]}{1+h} - \left( 1 + \frac{v_1 v_2}{c^2} \right) = 0. \end{aligned}\tag{90.15}\]
+\[\begin{aligned} & \frac{v_2^2}{c_2^2} \left[ \frac{4}{1+h} + \frac{v_1}{v_2} - 1 \right] \cos^2 \theta + \frac{2v_2}{c_2} \left[ \frac{3 + (v_2/c_2)^2}{1+h} - 1 \right] \cos \theta \\ & {}+ \frac{2[1 + (v_2/c_2)^2]}{1+h} - \left( 1 + \frac{v_1 v_2}{c^2} \right) = 0. \end{aligned}\tag{90.15}\]
 The velocity of the sound wave in the gas moving with velocity $v_2$, relative to the discontinuity surface at rest, is $v_2 + c_2 \cos \theta$. The sound wave leaves the surface if this sum is positive, i.e.~if
 \[-v_2/c_2 < \cos \theta < 1\tag{90.16}\]
 (values of $\cos \theta < 0$ correspond to cases where $\mathbf{k}$ is towards the discontinuity but the transport of the sound wave by the moving gas makes it still a wave that leaves the discontinuity). The spontaneous emission of sound by the shock wave occurs if (90.15) has a root in this range. A simple analysis yields the following inequalities determining the range of the instability:\fn{This instability also was noted by S. P. D'yakov (1954); the correct value of the lower limit in (90.17) was given by V. M. Kontorovich (1957).}
@@ -627,8 +625,7 @@ The ultimate behaviour of shock waves having corrugation instability is closely 
 \begin{figure}[htbp]
   \centering\input{figures/fig061}
   \caption{}\label{fig:61}
-\end{figure}
-
+\end{figure}%
 about not only in a shock wave but also through a more complex system of waves. This second or decay solution consists of a weaker shock wave, a following contact discontinuity, and an isentropic non-steady rarefaction wave (see \S{}99 below) propagated in the opposite direction relative to the gas behind the shock; in the shock wave, the entropy increases from $s_1$ to a value $s_3 < s_2$, and the further increase to $s_2$ takes place abruptly in the contact discontinuity. This is the picture for the type shown in Fig.~78b (\S{}100); the inequality (86.2) is assumed satisfied.\fn{This is shown for the range (90.13) in Gardner's paper (\emph{Physics of Fluids} 6, 1366, 1963). A more general treatment including the range (90.12) has been given by N. M. Kuznetsov (\emph{Soviet Physics JETP} 61, 275, 1985), who also discusses shock adiabatics for which $(\partial^2 V/\partial p^2)_s$ is not positive and the decay solutions are made up of other sets of waves.}
 
 The question of what determines the choice of one of the two solutions in specific problems of fluid dynamics is not yet resolved. If the decay solution is chosen, this would mean that the instability of the shock wave with spontaneous amplification of surface ripples does not occur at all. It appears, however, that the choice may not be related to this instability, since the non-uniqueness of the solution is not limited by the conditions (90.12) and (90.13).\fn{It seems that the non-uniqueness range extends on the shock adiabatic somewhat beyond the limits of the instability range given by these conditions; see Kuznetsov's paper cited in the last footnote.}
@@ -791,12 +788,10 @@ when $\phi = \frac{1}{2}\pi$, the latter becomes (89.9).
 The two shock waves determined by the shock polar for a given deviation angle $\chi$ are said to belong to the \emph{weak} and \emph{strong} families. A shock wave of the strong family (the segment $PC$ of the polar) is strong (the ratio $p_2/p_1$ is large), makes a large angle $\phi$ with the direction of the velocity $v_1$, and converts the flow from supersonic to subsonic. A shock wave of the weak family (the segment $QC$) is weak, is inclined at a smaller angle to the stream, and almost always leaves the flow supersonic.
 
 As an illustration, Fig.~66 shows the deviation angle $\chi$ as a function of the angle $\phi$ of the discontinuity surface for air ($\gamma = 1.4$), for several values of $\mathrm{M}_1$, including the limit $\mathrm{M}_1 \rightarrow \infty$. The branches shown as continuous curves correspond to shock waves of the weak family, and the broken curves to those of the strong family. The broken line $\chi = \chi_{\max}$ is the locus of the points with the maximum deviation angle for each $\mathrm{M}_1$; the continuous line $\mathrm{M}_2 = 1$ divides the regions of supersonic and subsonic flow behind the discontinuity. The narrow region between these two lines corresponds to shock waves which belong to
-
 \begin{figure}[htbp]
   \centering\input{figures/fig066}
   \caption{}\label{fig:66}
-\end{figure}
-
+\end{figure}%
 % Source PDF 359
 \origpage{350}%
 the weak family but nevertheless convert the flow from supersonic to subsonic. The difference between the values of $\phi$ on $\chi = \chi_{\max}$ and $\mathrm{M}_2 = 1$ (for a given $\mathrm{M}_1$) nowhere exceeds $4.5^\circ$; that between $\chi_{\max}$ and the value $\chi_s$ on the line $\mathrm{M}_2 = 1$ (again for a given $\mathrm{M}_1$) does not exceed $0.5^\circ$.\fn{Detailed graphs and diagrams for the shock polar (with $\gamma = 1.4$) are given by H. W. Liepmann and A. Roshko, \emph{Elements of Gasdynamics}, New York 1957; K. Oswatitsch, \emph{Gas Dynamics}, New York 1956.}

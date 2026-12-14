@@ -1,0 +1,6 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-1.39,0)--(5.12,0)node[right]{$\eta$};
+\draw[axisline](0,-4.04)--(0,4.04)node[above]{$\theta$};
+\foreach \j in {-2.1,0,2.1}{
+\foreach \s/\c in {1/BodyBlue,-1/FieldTeal}\draw[\c,thick]plot[domain=0:4.24] (\x,{\j+.22*\s*\x^1.5});}
+\end{tikzpicture}

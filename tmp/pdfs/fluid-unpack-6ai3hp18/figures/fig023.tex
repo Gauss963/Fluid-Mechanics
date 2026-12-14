@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics,x=4.5cm,y=4.5cm]
+\draw[Guide] (-.98,0)--(1.03,0) node[below] {$x_j$}
+ (0,-.93)--(0,1.07) node[right] {$x_{j+1}$};
+\draw[Guide,thin] (-.92,-.92)--(.85,.85);
+\foreach \h/\c in {-.19/FieldTeal,0/BodyBlue,.19/ForceRed}
+ \draw[\c,thick] plot[domain=-.84:.58,samples=55] (\x,{\x+.63*\x*\x+\h});
+\node[ForceRed] at (-.91,-.105) {$\mathrm R>\mathrm R_{\rm cr}$};
+\node[BodyBlue] at (.89,.99) {$\mathrm R=\mathrm R_{\rm cr}$};
+\node[FieldTeal] at (.98,.28) {$\mathrm R<\mathrm R_{\rm cr}$};
+\fill[FieldTeal] (-.54917,-.54917) circle(1.3pt) node[below right] {$x_*^{(1)}$}
+ (.54917,.54917) circle(1.3pt) node[below right,xshift=4pt,yshift=1pt] {$x_*^{(2)}$};
+\end{tikzpicture}

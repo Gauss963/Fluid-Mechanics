@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\fill[pattern=north east lines,pattern color=Guide] (-.21,-1.6) rectangle (0,2.4);
+\draw[axisline] (0,-1.6)--(0,2.55) node[left] {$z$};
+\draw[axisline] (0,0)--(3.6,0) node[below] {$x$};
+\draw[guide] (0,1.12)--(2.1,1.12);
+\draw[dim] (1.96,1.12)--(1.96,.025) node[midway,right] {$h$};
+\draw[guide] (0,1.12)--++(-66:2.52);
+\draw[ang] (0,-.5) arc(-90:-66:1.62);
+\node[AngleInk] at ($(0,1.12)+(-78:2.02)$) {$\theta$};
+\draw[track] (0,1.12).. controls ++(-66:.9) and (1,.013).. (2.12,.013)--(3.31,.013);
+\end{tikzpicture}

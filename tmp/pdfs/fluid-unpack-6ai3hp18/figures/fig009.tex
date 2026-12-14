@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \s in {-1,1}{
+ \begin{scope}[yscale=\s,rotate=30]
+ \foreach \x in {.1,.28,...,5.1}\draw[Guide,thin] (\x,0)--++(.16,.17);
+ \draw[very thick] (0,0)--(5.3,0);
+ \end{scope}}
+\draw[Guide,dash dot] (-.3,0)--(5.5,0);
+\draw[track] (-30:4.5) arc(-30:30:4.5);
+\draw[FieldTeal,thick] plot[domain=-30:30,samples=71] (\x:{4.5-1.15*(1-(\x/30)*(\x/30))});
+\foreach \a in {-27,-24,...,27}{
+ \ifnum\a=0\else\draw[vec,>={Stealth[length=3.2pt]},thin] (\a:4.5)--(\a:{4.5-1.15*(1-(\a/30)^2)});\fi}
+\end{tikzpicture}

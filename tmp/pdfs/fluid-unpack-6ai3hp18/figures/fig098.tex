@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-3.54,0)--(3.56,0)node[right]{$v_x$};
+\draw[axisline] (0,-3.46)--(0,3.52)node[above]{$v_y$};
+\draw[Guide] (0,0)circle(3.062) (0,0)circle(1.25);
+\draw[FieldTeal,thick] (0,0)--(148:2.505) node[pos=.77,below left,inner sep=1pt]{$v$};
+\draw[vec] (0,0)--(220.45:3.062)node[pos=.73,sloped,below]{$v_{\max}$};
+\draw[vec] (0,0)--(0,1.25)node[above right]{$c_*$};
+\draw[ang] (.78,0)arc(0:148:.78);
+\node at (.49,.88){$\chi$};
+\draw[track] plot[domain=0:90,samples=150] ({1.25*(sqrt(6)*sin(\x)*cos(sqrt(6)*\x)-cos(\x)*sin(sqrt(6)*\x))},{1.25*(sqrt(6)*sin(\x)*sin(sqrt(6)*\x)+cos(\x)*cos(sqrt(6)*\x))});
+\end{tikzpicture}

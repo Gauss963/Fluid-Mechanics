@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-2.9,0)--(2.92,0) node[right] {$x$};
+\draw[axisline] (0,-2.18)--(0,2.7) node[left] {$y$};
+\draw[track] (247:2.41)--(67:2.75);
+\node[rotate=67,BodyBlue,above] at (247:1.58) {Shock wave};
+\draw[vec] (-2.65,0)--(-.55,0) node[midway,below] {$\mathbf v_1$};
+\draw[alt] (0,0)--(49:2.16) node[right] {$\mathbf v_2$};
+\draw[ang] (.64,0) arc (0:49:.64) node[midway,right] {$\chi$};
+\draw[ang] (1.37,0) arc (0:67:1.37) node[pos=.49,right] {$\phi$};
+\end{tikzpicture}

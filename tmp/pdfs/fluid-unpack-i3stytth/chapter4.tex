@@ -1,0 +1,660 @@
+% Source PDF 166
+\chapter{Boundary Layers}
+\origpage{157}%
+\section{The laminar boundary layer}
+
+We have several times mentioned the fact that very large Reynolds numbers are equivalent to very small viscosities, and consequently a fluid may be regarded as ideal if $\mathrm{R}$ is large. However, this approximation can never be used when the flow in question occurs near solid walls. The boundary conditions for an ideal fluid require only the normal velocity component to vanish; the component tangential to the surface in general remains finite. For a viscous fluid, however, the velocity at a solid wall must vanish entirely.
+
+From this we can conclude that, for large Reynolds numbers, the decrease of the velocity to zero occurs almost exclusively in a thin layer adjoining the wall. This is called the \emph{boundary layer}, and is thus characterized by the presence in it of considerable velocity gradients. The flow in the boundary layer may be either laminar or turbulent. In this section we shall consider the properties of the laminar boundary layer. The boundary of the layer is not, of course, sharp; the transition from the laminar flow in it to the main stream of fluid is continuous.
+
+The rapid decrease of the velocity in the boundary layer is due ultimately to the viscosity, which cannot be neglected even if $\mathrm{R}$ is large. Mathematically, this appears in the fact that the velocity gradients in the boundary layer are large, and therefore the viscosity terms in the equations of motion, which contain space derivatives of the velocity, are large even if $\nu $ is small.\fn{The concept and basic equations of the laminar boundary layer theory were formulated by L. Prandtl (1904).}
+
+Let us derive the equations of motion of the fluid in a laminar boundary layer. For simplicity, we consider two-dimensional flow along a plane portion of the surface. This plane is taken as the $xz$-plane, with the $x$-axis in the direction of flow. The velocity distribution is independent of $z$, and the velocity has no $z$-component.
+
+The exact Navier--Stokes equations and the equation of continuity are then
+\[v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} = -\frac{1}{\rho} \frac{\partial p}{\partial x} + \nu  \left( \frac{\partial^2 v_x}{\partial x^2} + \frac{\partial^2 v_x}{\partial y^2} \right),\tag{39.1}\]
+\[v_x \frac{\partial v_y}{\partial x} + v_y \frac{\partial v_y}{\partial y} = -\frac{1}{\rho} \frac{\partial p}{\partial y} + \nu  \left( \frac{\partial^2 v_y}{\partial x^2} + \frac{\partial^2 v_y}{\partial y^2} \right),\tag{39.2}\]
+\[\frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} = 0.\tag{39.3}\]
+The flow is supposed steady, and the time derivatives are therefore omitted.
+
+% Source PDF 167
+\origpage{158}%
+Since the boundary layer is thin, it is clear that the flow in it takes place mainly parallel to the surface, i.e.~the velocity $v_y$ is small compared with $v_x$ (as is seen immediately from the equation of continuity).
+
+The velocity varies rapidly along the $y$-axis, an appreciable change in it occurring at distances of the order of the thickness $\delta$ of the boundary layer. Along the $x$-axis, on the other hand, the velocity varies slowly, an appreciable change in it occurring only over distances of the order of a length $l$ characteristic of the problem (the dimension of the body, say). Hence the $y$-derivatives of the velocity are large in comparison with the $x$-derivatives. It follows that, in equation (39.1), the derivative $\partial^2 v_x / \partial x^2$ may be neglected in comparison with $\partial^2 v_x / \partial y^2$; comparing (39.1) with (39.2), we see that the derivative $\partial p / \partial y$ is small in comparison with $\partial p / \partial x$ (the ratio being of the same order as $v_y / v_x$). In the approximation considered we can put simply
+\[\partial p / \partial y = 0,\tag{39.4}\]
+i.e.~suppose that there is no transverse gradient in the boundary layer. In other words the pressure in the boundary layer is equal to the pressure $p(x)$ in the main stream, and is a given function of $x$ for the purpose of solving the boundary-layer problem. In equation (39.1) we can now write, instead of $\partial p / \partial x$, the total derivative $\dd p(x)/\dd x$; this derivative can be expressed in terms of the velocity $U(x)$ of the main stream. Since we have potential flow outside the boundary layer, Bernoulli's equation, $p + \frac{1}{2}\rho U^2 = \text{constant}$, holds, whence $(1/\rho)\dd p/\dd x = -U \dd U/\dd x$.
+
+Thus we obtain the equations of motion in the laminar boundary layer in the form of \emph{Prandtl's equations}:
+\[\begin{aligned} v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} - \nu  \frac{\partial^2 v_x}{\partial y^2} &= -\frac{1}{\rho} \frac{\dd p}{\dd x} \\ &= U \frac{\dd U}{\dd x}, \end{aligned}\tag{39.5}\]
+\[\frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} = 0.\tag{39.6}\]
+The boundary conditions on these equations are that the velocity be zero at the wall:
+\[v_x = v_y = 0 \quad \text{for } y = 0.\tag{39.7}\]
+Away from the wall, the longitudinal velocity must tend asymptotically to that of the main stream:
+\[v_x = U(x) \quad \text{for } y \rightarrow \infty.\tag{39.8}\]
+It is not necessary to specify a separate condition for $v_y$ at infinity.
+
+It can easily be shown that equations (39.5) and (39.6), though derived for flow along a plane wall, remain valid in the more general case of any two-dimensional flow (transverse flow past a cylinder with infinite length and arbitrary cross-section). Here $x$ is the distance measured along the circumference of the cross-section from some point on it, and $y$ is the distance from the surface along the normal.
+
+Let $U_0$ be a velocity characteristic of the problem (for example, the velocity of the main stream at infinity). Instead of the coordinates $x$, $y$ and the velocities $v_x$, $v_y$, we introduce the dimensionless variables $x'$, $y'$, $v'_x$, $v'_y$:
+\[x = lx', \quad y = ly'/\sqrt{\mathrm R}, \quad v_x = U_0 v'_x, \quad v_y = U_0 v'_y / \sqrt{\mathrm R}\tag{39.9}\]
+% Source PDF 168
+\origpage{159}%
+(and correspondingly $U = U_0 U'$), where $\mathrm{R} = U_0 l/\nu $. Then the equations (39.5) and (39.6) take the form
+\[\left. \begin{aligned} v'_x \frac{\partial v'_x}{\partial x'} + v'_y \frac{\partial v'_x}{\partial y'} - \frac{\partial^2 v'_x}{\partial y'^2} &= U' \frac{\dd U'}{\dd x'}, \\ \frac{\partial v'_x}{\partial x'} + \frac{\partial v'_y}{\partial y'} &= 0. \end{aligned} \right\}\tag{39.10}\]
+These equations (and the boundary conditions on them) do not involve the viscosity. This means that their solutions are independent of the Reynolds number. Thus we reach the important result that, when the Reynolds number is changed, the whole flow pattern in the boundary layer simply undergoes a similarity transformation, longitudinal distances and velocities remaining unchanged, while transverse distances and velocities vary as $1/\sqrt{\mathrm{R}}$.
+
+Next, we can say that the dimensionless velocities $v'_x$, $v'_y$, obtained by solving equations (39.10) must be of the order of unity, since they do not depend on $\mathrm{R}$. From formulae (39.9) we can therefore conclude that
+\[v_y \sim U_0 / \sqrt{\mathrm{R}},\tag{39.11}\]
+i.e.~the ratio of the transverse and longitudinal velocities is inversely proportional to $\sqrt{\mathrm{R}}$. The same is true of the boundary layer thickness $\delta$: in the dimensionless coordinates $x', y'$ we have $\delta' \cong 1$, and hence in the coordinates $x$ and $y$
+\[\delta \sim l / \sqrt{\mathrm{R}}.\tag{39.12}\]
+Let us apply the equations for the boundary layer to the case of plane-parallel flow along a semi-infinite flat plate (H. Blasius 1908). Let the plane of the plate be the $xz$ half-plane with $x > 0$ (the leading edge of the plate thus being the line $x = 0$). The velocity of the main stream in this case is constant ($U = \text{constant}$). The equations (39.5) and (39.6) become
+\[v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} = \nu  \frac{\partial^2 v_x}{\partial y^2}, \quad \frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} = 0.\tag{39.13}\]
+In the solution of Prandtl's equations, we have seen that $v_x/U$ and $v_y\sqrt{l/(U\nu)}$ can only be functions of $x' = x/l$ and $y'=y\sqrt{U/(l\nu)}$. The problem of a semi-infinite plate has no characteristic length $l$, however. Hence $v_x/U$ can depend only on a combination of $x'$ and $y'$ which does not involve $l$, namely $y'/\sqrt{x'} = y\sqrt{U/(\nu x)}$. Similarly, the product $v'_y \sqrt{x'}$ must be a function of $y'/\sqrt{x'}$.
+
+In order to take into account immediately the relation between $v_x$ and $v_y$ expressed by the equation of continuity, we use the stream function $\psi$ as defined by (10.9):
+\[v_x = \partial \psi / \partial y, \quad v_y = -\partial \psi / \partial x.\tag{39.14}\]
+The above-mentioned properties of $v_x(x, y)$ and $v_y(x, y)$ correspond to a stream function
+\[\psi = \sqrt{\nu x U}\,f(\xi), \quad \xi = y\sqrt{U/(\nu x)}.\tag{39.15}\]
+Then
+\[v_x = U f'(\xi), \quad v_y = \frac{1}{2} \sqrt{\nu U/x}\,(\xi f'-f).\tag{39.16}\]
+An important conclusion can be drawn without determining quantitatively the function $f(\xi)$. The chief characteristic of the flow in the boundary layer is the distribution of the
+% Source PDF 169
+\origpage{160}%
+longitudinal velocity $v_x$ in it (since $v_y$ is small). The velocity $v_x$ increases from zero at the surface of the plate to a definite fraction of $U$ for a given value of $\xi$. Hence we can conclude that the thickness of the boundary layer in flow along a plate (defined as the value of $y$ for which $v_x/U$ reaches a certain value $\sim 1$) is given in order of magnitude by
+\[\delta \sim \sqrt{(\nu x/U)}.\tag{39.17}\]
+Thus, as we move away from the edge of the plate, $\delta$ increases as the square root of the distance from the edge.
+
+Substituting (39.16) in the first equation (39.13), we get an equation for $f(\xi)$:
+\[ff'' + 2f''' = 0.\tag{39.18}\]
+The boundary conditions (39.7) and (39.8) become
+\[f(0) = f'(0) = 0, \quad f'(\infty) = 1;\tag{39.19}\]
+the velocity distribution is evidently symmetrical about the plane $y = 0$, and it is therefore sufficient to consider the side $y > 0$. Equation (39.18) has to be solved numerically; a graph of the function $f'(\xi)$ thus obtained is shown in Fig.~27. We see that $f'(\xi)$ tends very rapidly to its limiting value of unity. The limiting form of $f(\xi)$ itself for small $\xi$ is
+\[f(\xi) = \frac{1}{2}\alpha\xi^2 + O(\xi^5), \quad \alpha = 0.332;\tag{39.20}\]
+there cannot be terms in $\xi^3$ or $\xi^4$, as is easily seen from (39.18). The limiting form for large $\xi$ is
+\[f(\xi) = \xi - \beta, \quad \beta = 1.72;\tag{39.21}\]
+it can be shown that the error in this expression in exponentially small.
+
+The frictional force on unit area of the surface of the plate is
+\[\sigma_{xy} = \eta(\partial v_x/\partial y)_{y=0} = \eta\sqrt{(U^3/\nu x)}f''(0)\]
+or
+\[\sigma_{xy} = 0.332\sqrt{(\eta\rho U^3/x)}.\tag{39.22}\]
+If the plate has a length $l$ (in the $x$-direction), then the total frictional force on it per unit length along the edge is
+\[F = 2 \int_0^l \sigma_{xy} \dd x = 1.328\sqrt{(\eta\rho lU^3)}.\tag{39.23}\]
+The factor 2 is due to the fact that the plate has two sides exposed to the fluid.\fn{The boundary layer approximation is not valid near the leading edge of the plate, where $\delta \gtrsim x$. This, however, is not important in calculating the total force $F$, because the integral converges rapidly at the lower limit.} The frictional force is proportional to the $\frac{3}{2}$ power of the velocity of the main stream. Formula (39.23) can be applied, of course, only to long plates, for which $\mathrm{R} = Ul/\nu $ is sufficiently large. Instead of the force, it is customary to define the \emph{drag coefficient} as the dimensionless ratio
+\[C = F/\frac{1}{2}\rho U^2 \cdot 2l.\tag{39.24}\]
+% Source PDF 170
+\origpage{161}%
+By (39.23), this quantity for laminar flow past a plate is inversely proportional to the square root of the Reynolds number:
+\[C = 1.328/\sqrt{\mathrm R}.\tag{39.25}\]
+As an exactly definable characteristic of the boundary layer thickness, we can use the \emph{displacement thickness} $\delta^*$ defined by
+\[U\delta^* = \int_0^\infty (U - v_x) \dd y.\tag{39.26}\]
+Substitution of $v_x$ from (39.16) gives
+\[\begin{aligned} \delta^* &= \sqrt{(\nu x/U)} \int_0^\infty (1 - f') \dd \xi \\ &= \sqrt{(\nu x/U)} [\xi - f(\xi)]_{\xi \rightarrow \infty}, \end{aligned}\]
+and, with the limiting expression (39.21),
+\[\delta^* = \beta \sqrt{(\nu x/U)} = 1.72 \sqrt{(\nu x/U)}.\tag{39.27}\]
+The expression on the right of the definition (39.26) is the amount by which the discharge in the boundary layer is less than in a homogeneous flow with velocity $U$. We can therefore say that $\delta^*$ is the distance by which the flow is displaced outwards from the plate because of the retardation of the fluid in the boundary layer. This displacement has the result that the transverse velocity $v_y$ in the boundary layer tends, as $y \rightarrow \infty$, not to zero but to the non-zero value
+\[v_y = \frac{1}{2} \sqrt{(\nu U/x)} [\xi f' - f]_{\xi \rightarrow \infty} = \frac{1}{2} \beta \sqrt{(\nu U/x)} = 0.86 \sqrt{(\nu U/x)}.\tag{39.28}\]
+The quantitative formulae obtained above relate, of course, only to flow along a flat plate. The qualitative results, however, such as (39.11) and (39.12), hold for flow past bodies of any shape; in such cases $l$ is the dimension of the body in the direction of flow.
+
+We may make special mention of two cases of the boundary layer. If we have a plane disk, with large radius, rotating in the fluid about an axis perpendicular to its plane, then to
+\begin{figure}[htbp]
+  \centering\input{figures/fig027}
+  \caption{}\label{fig:27}
+\end{figure}%
+% Source PDF 171
+\origpage{162}%
+estimate the thickness of the boundary layer we must replace $U$ in (39.17) by $\Omega x$, where $\Omega$ is the angular velocity of rotation. We then find
+\[\delta \sim \sqrt{(\nu /\Omega)}.\tag{39.29}\]
+We see that the thickness of the boundary layer may be regarded as a constant over the surface of the disk, in accordance with the exact solution of this problem obtained in \S{}23. The moment of the frictional forces on the disk, as obtained from the equations for the boundary layer, is of course (23.4), since this formula is exact and therefore holds for laminar flow with any value of $\mathrm{R}$.
+
+Finally, let us consider the laminar boundary layer formed at the walls of a pipe near the point of entry of fluid. The fluid usually enters the pipe with a velocity distribution which is almost constant over the cross-section, and the velocity falls to zero entirely within the boundary layer. As we move away from the entrance to the pipe, the fluid layers nearer the axis are retarded. Since the mass of fluid that passes each cross-section is the same, the inner part of the stream, where the velocity is almost uniform, must be accelerated as its diameter is reduced. This continues until a Poiseuille velocity distribution is asymptotically reached; this distribution is thus found only at some distance from the entrance to the pipe. It is easy to determine the order of magnitude of the length $l$ of the ``inlet section''. It is given by the fact that, a distance $l$ from the entrance, the thickness of the boundary layer is of the same order of magnitude as the radius $a$ of the pipe, so that the boundary layer fills almost the whole cross-section. Putting in (39.17) $x \sim l$ and $\delta \sim a$, we obtain
+\[l \sim a^2 U / \nu  \sim a\mathrm R.\tag{39.30}\]
+Thus the length of the inlet section is proportional to the Reynolds number.\fn{We shall not discuss the theory of the boundary layer for a compressible fluid, which is considerably more complicated than that for an incompressible fluid. The compressibility has to be taken into account when the velocity is comparable with that of sound, or greater than this. Because of the then considerable heating of the gas and the body past which it flows, we have to deal with the equations of motion in the boundary layer together with the equation of heat transfer in it. It may also be necessary to take account of the temperature dependences of the viscosity and thermal conductivity of the gas.}
+
+\problems
+
+\problem Determine the thickness of the boundary layer near a stagnation point (see \S{}10).
+
+\solution Near the stagnation point the fluid velocity (outside the boundary layer) is proportional to the distance $x$ from that point, so that we can put $U = cx$. By estimating the magnitudes of the terms in the equations (39.5) and (39.6) we find $\delta \sim \sqrt{(\nu /c)}$. Thus the thickness of the boundary layer near the stagnation point is finite.
+
+\problem Determine the flow in the boundary layer in a converging channel (\S{}23) between two non-parallel planes (K. Pohlhausen 1921).
+
+\solution Considering the boundary layer along one of the planes, we measure the coordinate $x$ along that plane from the point $O$ (Fig.~8, \S{}23). For an ideal fluid we should have the velocity $U = Q/\alpha x\rho$; this simply expresses the conservation of the discharge $Q$ in the flow, $\alpha$ being the angle between the planes. Thus we have on the right-hand side of (39.5) $U \dd U/\dd x = -Q^2/\alpha^2 \rho^2 x^3$. It is easily seen that equations (39.5) and (39.6) then become invariant under the transformation $x \rightarrow ax$, $y \rightarrow ay$, $v_x \rightarrow v_x/a$, $v_y \rightarrow v_y/a$, $a$ being any constant. This means that we can look for $v_x$ and $v_y$ in the forms
+\[v_x = (Q/\alpha \rho x) f(\xi), \quad v_y = (Q/\alpha \rho x) f_1(\xi), \quad \xi = y/x,\]
+which is likewise invariant under the transformation mentioned. From the continuity equation (39.6) we find that $f_1 = \xi f$, and then (39.5) gives the following equation for $f(\xi)$:
+\[(\rho \nu  \alpha / Q) f'' = 1 - f^2.\tag{1}\]
+% Source PDF 172
+\origpage{163}%
+The boundary conditions (39.8) show that we must have $f(0) = 0$, $f(\infty) = 1$. The first integral of (1) is
+\[(\rho \nu  \alpha / 2Q) f'^2 = f - \frac{1}{3} f^3 + \text{constant}.\]
+Since, as $\xi \rightarrow \infty$, $f$ tends to unity, we see that $f'$ also tends to a definite limit, and it is clear that this can only be zero. The constant is thus determined, and
+\[(\rho \nu  \alpha / 2Q) f'^2 = -\frac{1}{3} (f - 1)^2 (f + 2).\tag{2}\]
+Since the right-hand side is negative in the range $0 \leq f \leq 1$, we must have $Q < 0$: a boundary layer of the type under consideration is formed only in converging flow (with large Reynolds numbers $\mathrm{R} = |Q|/\rho \alpha \nu $), not in diverging flow, in agreement with the results of \S{}23. A further integration gives finally
+\[f = 3 \tanh^2 [\tanh^{-1} \sqrt{2/3}+\sqrt{\mathrm{R}/2}\,\xi] - 2.\tag{3}\]
+The thickness of the boundary layer $\delta \sim x/\sqrt{\mathrm R}$. The derivative $f'(0) = 2\sqrt{\mathrm R/3}$, as is seen from (2). The frictional force per unit wall area is therefore
+\[\sigma_{xy} = (\eta U/x) f'(0) = \sqrt{(4U^3 \eta \rho/3x)} = (2/x^2) \sqrt{(\eta |Q|^3/3\alpha^3 \rho^2)}.\]
+\section{Flow near the line of separation}
+
+In describing the line of separation (\S{}35) we have already mentioned that the actual position of this line on the surface of the body is determined by the properties of the flow in the boundary layer. We shall see below that, from a mathematical point of view, the line of separation is a line whose points are singular points of the solutions of (Prandtl's) equations of motion in the boundary layers. The problem is to determine the properties of these solutions near such a line of singularities.\fn{The treatment of the problem given here, due to L. D. Landau (1944), is somewhat different from that usually given.}
+
+We know already that, from the line of separation, there begins a surface which extends into the fluid and marks off the region of turbulent flow. The flow is rotational throughout the turbulent region, whereas in the absence of separation it would be rotational only in the boundary layer, where the viscosity is important; the curl of the velocity would be zero in the main stream. Hence we can say that separation causes this quantity to penetrate from the boundary layer into the fluid. By the conservation of circulation, however, this penetration can occur only by the direct mixing of fluid moving near the surface (in the boundary layer) with the main stream. In other words, the flow in the boundary layer must be separated from the surface of the body, the streamlines consequently leaving the surface layer and entering the interior of the fluid. This phenomenon is therefore called \emph{separation or separation of the boundary layer}.
+
+The equations of motion in the boundary layer lead, as we have seen, to the result that the tangential velocity component $(v_x)$ in the boundary layer is large compared with the component $(v_y)$ normal to the surface of the body. This relation between $v_x$ and $v_y$ derives from our basic assumptions regarding the nature of the flow in the boundary layer, and must necessarily be found wherever Prandtl's equations have physically meaningful solutions. Mathematically, it is found at all points not lying in the immediate neighbourhood of singular points. But, if $v_y \ll v_x$ it follows that the fluid moves along the surface of the body, and moves away from the surface only very slightly, so that there can be no separation. We therefore reach the conclusion that separation can occur only on a line whose points are singularities of the solution of Prandtl's equations.
+
+The nature of these singularities also follows immediately. For, as we approach the line of separation, the flow deviates from the boundary layer towards the interior of the fluid.
+
+% Source PDF 173
+\origpage{164}%
+In other words, the normal velocity component ceases to be small compared with the tangential component, and is now of at least the same order of magnitude. We have seen (cf.~(39.11)) that the ratio $v_y/v_x$ is of the order of $1/\sqrt{\mathrm R}$, so that an increase of $v_y$ to the point where $v_y \sim v_x$ means an increase by a factor of $\sqrt{\mathrm R}$. Hence, for sufficiently large Reynolds numbers (which, of course, we are considering) we may suppose that $v_y$ increases by an infinite factor. If we use Prandtl's equations in dimensionless form (see (39.10)), the situation just described is formally equivalent to an infinite value of the dimensionless velocity $v'_y$ on the line of separation.
+
+In order to simplify the subsequent discussion a little, we shall consider the two-dimensional problem of transverse flow past a body with infinite length. As usual, $x$ is the coordinate along the surface in the direction of flow, while $y$ is the distance from the surface of the body. Instead of a line of separation, we now have a point of separation, namely the intersection of the line of separation with the $xy$-plane; in the coordinates used, this is the point $x = \text{constant} \equiv x_0$, $y = 0$. Let $x < x_0$ be the region in front of the point of separation.
+
+According to the above results, we have for all\fn{Except $y = 0$, where we must always have $v_y = 0$ in accordance with the boundary conditions at the surface of the body.} $y$
+\[v_y(x_0, y) = \infty.\tag{40.1}\]
+In Prandtl's equations, however, $v_y$ is a kind of parameter, which is usually of no interest (on account of its smallness) in investigating the flow in the boundary layer. Hence it is necessary to ascertain the properties of the function $v_x$ near the line of separation.
+
+It is clear from (40.1) that, for $x = x_0$, the derivative $\partial v_y/\partial y$ also becomes infinite. From the equation of continuity,
+\[\partial v_x/\partial x + \partial v_y/\partial y = 0,\tag{40.2}\]
+it then follows that $(\partial v_x/\partial x)_{x=x_0}$ is infinite, or
+\[\partial x/\partial v_x = 0\tag{40.3}\]
+for $v_x = v_0$, where $x$ is regarded as a function of $v_x$ and $y$, and $v_0(y) = v_x(x_0, y)$. Near the point of separation, the differences $v_x - v_0$ and $x_0 - x$ are small, and we can expand $x_0 - x$ in powers of $v_x - v_0$ (for a given $y$). From (40.3), the first-order term in this expansion must vanish identically, and we have as far as terms of the second order $x_0 - x = f(y)(v_x - v_0)^2$, or
+\[v_x = v_0(y) + \alpha(y)\sqrt{(x_0 - x)},\tag{40.4}\]
+where $\alpha = 1/\sqrt{f}$ is some function of $y$ alone. Putting now
+\[\frac{\partial v_y}{\partial y} = -\frac{\partial v_x}{\partial x} = \frac{\alpha(y)}{2\sqrt{(x_0 - x)}}\]
+and integrating, we have for $v_y$
+\[v_y = \beta(y)/\sqrt{(x_0 - x)},\tag{40.5}\]
+where $\beta(y)$ is another function of $y$.
+% Source PDF 174
+\origpage{165}%
+Next, we use the first equation (39.5):
+\[v_x \frac{\partial v_x}{\partial x} + v_y \frac{\partial v_x}{\partial y} = \nu  \frac{\partial^2 v_x}{\partial y^2} - \frac{1}{\rho} \frac{\dd p}{\dd x}.\tag{40.6}\]
+The derivative $\partial^2 v_x / \partial y^2$ does not become infinite for $x = x_0$, as we see from (40.2). The same is true of $\dd p/\dd x$, which is determined by the flow outside the boundary layer. Both terms on the left-hand side of equation (40.6) become infinite, however. In the first approximation we can therefore write for the region near the point of separation $v_x \partial v_x / \partial x + v_y \partial v_x / \partial y = 0$. With the equation of continuity (40.2), we can rewrite this as
+\[v_x \frac{\partial v_y}{\partial y} - v_y \frac{\partial v_x}{\partial y} = v_x^2 \frac{\partial}{\partial y} \left( \frac{v_y}{v_x} \right) = 0.\]
+Since the velocity $v_x$ does not in general vanish for $x = x_0$, it follows that the ratio $v_y/v_x$ is independent of $y$. From (40.4) and (40.5), we have to within terms of higher order
+\[\frac{v_y}{v_x} = \frac{\beta(y)}{v_0(y) \sqrt{(x_0 - x)}}.\]
+If this is a function of $x$ alone, we must have $\beta(y) = \frac{1}{2} A v_0(y)$, where $A$ is a numerical constant. Thus
+\[v_y = \frac{A v_0(y)}{2 \sqrt{(x_0 - x)}}.\tag{40.7}\]
+Finally, noticing that $\alpha$ and $\beta$ in (40.4) and (40.5) obey the relation $\alpha = 2\beta'$, we obtain $\alpha = A \dd v_0/\dd y$, so that
+\[v_x = v_0(y) + A(\dd v_0/\dd y) \sqrt{(x_0 - x)}.\tag{40.8}\]
+Formulae (40.7) and (40.8) determine $v_x$ and $v_y$ as functions of $x$ near the point of separation. We see that each can be expanded in this region in powers of $\sqrt{(x_0 - x)}$, the expansion of $v_y$ beginning with the $-1$ power, so that $v_y$ becomes infinite as $(x_0 - x)^{-\frac{1}{2}}$ for $x \rightarrow x_0$. For $x > x_0$, i.e.~beyond the point of separation, the expansions (40.7) and (40.8) are physically meaningless, since the square roots become imaginary; this means that the solutions of Prandtl's equations which give the flow up to the point of separation cannot meaningfully be continued beyond that point.
+
+From the boundary conditions at the surface of the body, we must always have $v_x = v_y = 0$ for $y = 0$. We therefore conclude from (40.7) and (40.8) that
+\[v_0(0) = 0, \quad (\dd v_0/\dd y)_{y=0} = 0.\tag{40.9}\]
+Thus we have the important result (due to Prandtl) that, at the point of separation itself ($x = x_0$, $y = 0$), not only the velocity $v_x$ but also its first derivative with respect to $y$ is zero.
+
+It must be emphasized that the equation $\partial v_x / \partial y = 0$ on the line of separation holds only when $v_y$ becomes infinite for that value of $x$. If the constant $A$ in (40.7) happens to be zero, so that $v_y(x_0, y) \neq \infty$, then the point $x = x_0$, $y = 0$ at which the derivative $\partial v_x / \partial y$ vanishes would have no other particular properties, and would not be a point of separation. $A$ can vanish, however, only by chance, and such an event is therefore unlikely. In practice a point on the surface of the body at which $\partial v_x / \partial y = 0$ is always a point of separation.
+
+If there is no separation at the point $x = x_0$ (i.e.~if $A = 0$), then for $x > x_0$ we have $(\partial v_x / \partial y)_{y=0} < 0$, i.e.~$v_x$ becomes negative (with increasing absolute magnitude) as we move
+% Source PDF 175
+\origpage{166}%
+away from the surface, $y$ being still small. That is, the fluid beyond the point $x = x_0$ moves, in the lower parts of the boundary layer, in the direction opposite to that of the main stream; there is a ``back-flow'' of fluid at this point. It must be emphasized that from such arguments we cannot conclude that there is necessarily a point of separation where $\partial v_x/\partial y = 0$; the whole flow pattern with the ``back-flow'' might lie (as it does for $A = 0$) entirely within the boundary layer and not enter the main stream, whereas it is characteristic of separation that the flow enters the main body of the fluid.
+
+It has been shown in the previous section that the flow pattern in the boundary layer is similar for different Reynolds numbers, and, in particular the scale in the $x$-direction remains unchanged. It follows from this that the value $x_0$ of the coordinate $x$ for which the derivative $(\partial v_x/\partial y)_{y=0}$ is zero is the same for all $\mathrm{R}$. Thus we have the important result that the position of the point of separation on the surface of the body is independent of the Reynolds number (so long as the boundary layer remains laminar, of course; see \S{}45).
+
+Let us also ascertain the properties of the pressure distribution $p(x)$ near the point of separation. For $y = 0$ the left-hand side of equation (40.6) is zero together with $v_x$ and $v_y$, and there remains
+\[\nu (\partial^2 v_x/\partial y^2)_{y=0} = (1/\rho) \dd p/\dd x.\tag{40.10}\]
+It is clear from this that the sign of $\dd p/\dd x$ is the same as that of $(\partial^2 v_x/\partial y^2)_{y=0}$. When $(\partial v_x/\partial y)_{y=0} > 0$ we can say nothing regarding the sign of the second derivative. However, since $v_x$ is positive and increases away from the surface (in front of the point of separation), we must always have $(\partial^2 v_x/\partial y^2)_{y=0} > 0$ at $x = x_0$ itself, where $\partial v_x/\partial y = 0$. Hence we conclude that
+\[(\dd p/\dd x)_{x=x_0} > 0,\tag{40.11}\]
+i.e.~the fluid near the point of separation moves from the lower pressure to the higher pressure. The pressure gradient is related to the gradient of the velocity $U(x)$ outside the boundary layer by $(1/\rho) \dd p/\dd x = -U \dd U/\dd x$. Since the positive direction of the $x$-axis is the same as the direction of the main stream, $U > 0$, and therefore
+\[(\dd U/\dd x)_{x=x_0} < 0,\tag{40.12}\]
+i.e.~the velocity $U$ decreases in the direction of flow near the point of separation.
+
+From the results obtained above we can deduce that there must be separation somewhere on the surface of the body. For there is on both the front and the back of the body a point (the stagnation point) at which the fluid velocity is zero for potential flow of an ideal fluid. Consequently, for some value of $x$, the velocity $U(x)$ must begin to decrease, and finally it becomes zero. It is clear, however, that the fluid moving over the surface of the body is retarded more strongly closer to the surface (i.e.~for smaller $y$). Hence, before the velocity $U(x)$ is zero at the outer limit of the boundary layer, the velocity in the immediate neighbourhood of the surface must be zero. Mathematically, this evidently means that the derivative $\partial v_x/\partial y$ must always vanish (and therefore there must be separation) for some $x$ less than the value for which $U(x) = 0$.
+
+In flow past bodies of any form the calculations can be carried out in an entirely similar manner, and they lead to the result that the derivatives $\partial v_x/\partial y$, $\partial v_z/\partial y$ of the two velocity components $v_x$ and $v_z$ tangential to the surface of the body vanish on the line of separation (the $y$-axis, as before, is along the normal to the portion of the surface considered).
+
+We may give a simple argument which demonstrates the necessity of separation in cases where the fluid would otherwise have a rapid increase of pressure (and therefore a rapid
+% Source PDF 176
+\origpage{167}%
+decrease in the velocity $U$) in the direction of its flow past the body. Over a small distance $\Delta x = x_2 - x_1$, let the pressure $p$ increase rapidly from $p_1$ to $p_2$ ($p_2 \gg p_1$). Over the same distance $\Delta x$, the fluid velocity $U$ outside the boundary layer falls from its initial value $U_1$ to a considerably smaller value $U_2$ determined by Bernoulli's equation:
+\[\frac{1}{2}(U_1^2 - U_2^2) = (p_2 - p_1)/\rho.\]
+Since $p$ is independent of $y$, the pressure increase $p_2 - p_1$ is the same at all distances from the surface. If the pressure gradient $\dd p/\dd x \sim (p_2 - p_1)/\Delta x$ is sufficiently high, the term $\nu\partial^2 v_x/\partial y^2$ involving the viscosity may be omitted from the equation of motion (40.6) (if, of course, $y$ is not small). Then, to estimate the change in the velocity $v$ in the boundary layer, we can use Bernoulli's equation, putting $\frac{1}{2}(v_2^2 - v_1^2) = -(p_2 - p_1)/\rho$, or, from the equation previously obtained, $v_2^2 = v_1^2 - (U_1^2 - U_2^2)$. The velocity $v_1$ in the boundary layer is less than that of the main stream, and we can select a value of $y$ for which $v_1^2 < U_1^2 - U_2^2$. The velocity $v_2$ is then imaginary, showing that Prandtl's equations have no physically significant solutions. In fact, there must be separation in the distance $\Delta x$, as a result of which the pressure gradient is reduced.
+
+An interesting case of the appearance of separation is given by flow at an angle formed by two intersecting solid surfaces. For laminar potential flow outside an angle (Fig.~3), the fluid velocity at the vertex of the angle would become infinite (see \S{}10, Problem 6), increasing in the stream approaching the vertex and diminishing in the stream leaving the vertex. In reality, the rapid decrease in velocity (and corresponding increase in pressure) beyond the vertex would lead to separation, the line of separation being the line of intersection of the surfaces. The resulting flow pattern is that discussed in \S{}36.
+
+In laminar flow inside an angle (Fig.~4), the fluid velocity is zero at the vertex. In this case the velocity diminishes (and the pressure increases) in the flow approaching the vertex. The result is in general the appearance of separation, the line of separation being upstream from the vertex of the angle.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the order of magnitude of the least possible increase $\Delta p$ in the pressure which can occur (in the main stream) over a distance $\Delta x$ and cause separation.
+
+\solution Let $y$ be a distance from the surface of the body at which, firstly, Bernoulli's equation can be applied and, secondly, the squared velocity $v^2(y)$ in the boundary layer is less than the change $|\Delta U^2|$ in the squared velocity outside that layer. For $v(y)$ we can write, in order of magnitude, $v(y) \cong y \dd v/\dd y \sim Uy/\delta$, where $\delta \sim \sqrt{\nu l/U}$ is the thickness of the boundary layer and $l$ the dimension of the body. Equating, in order of magnitude, the two terms on the right-hand side of equation (40.6), we find
+\[(1/\rho)\Delta p/\Delta x \sim \nu v(y)/y^2 \sim \nu U/\delta y.\]
+From the condition $v^2 = |\Delta U^2| = (2/\rho)\Delta p$ we have $U^2 y^2/\delta^2 \sim \Delta p/\rho$. Eliminating $y$, we finally obtain
+\[\Delta p \sim \rho U^2 (\Delta x/l)^{\frac{2}{3}}.\]
+\section{Stability of flow in the laminar boundary layer}
+
+Laminar flow in the boundary layer, like any other laminar flow, becomes to some extent unstable at sufficiently large Reynolds numbers. The manner of the loss of stability in the boundary layer is similar to that which occurs for flow in a pipe (\S{}28).
+
+The Reynolds number for flow in the boundary layer varies over the surface of the body. For example, in flow along a plate we could define the Reynolds number as $\mathrm{R}_x = Ux/\nu$,
+% Source PDF 177
+\origpage{168}%
+where $x$ is the distance from the leading edge of the plate, and $U$ the fluid velocity outside the boundary layer. A more suitable definition for the boundary layer, however, is one in which the length parameter directly characterizes the thickness of the layer; such, for instance, is the displacement thickness $\delta^*$ defined as in (39.26):
+\[\mathrm{R}_\delta = U\delta^*/\nu = 1.72 \sqrt{\mathrm{R}_x};\tag{41.1}\]
+the numerical factor is for a boundary layer on a flat surface.
+
+Because the change in the layer thickness with distance is comparatively slow, and the transverse velocity in the layer is small, in investigating the stability of flow in a small portion of the layer, we may consider a plane-parallel flow with a velocity profile that does not vary along the $x$-axis.\fn{In so doing, of course, we pass over the question of the effect which the curvature of the surface may have on the stability of the boundary layer. There is also some inconsistency in the approximations made, because the only plane-parallel flows (with the velocity profile depending on only one coordinate) that satisfy the Navier--Stokes equation are those with a linear profile (17.1) or a parabolic profile (17.4), whereas Euler's equation is satisfied by a plane-parallel flow with any profile. Thus the main stream flow considered in the theory of boundary layer stability is not, strictly speaking, a solution of the equations of motion.} Then, from a mathematical point of view, the problem is analogous to that of the stability of flow between two parallel planes discussed in \S{}29. The only difference is in the form of the velocity profile: instead of a symmetrical profile with $v = 0$ on both sides, we now have an unsymmetrical profile in which the velocity varies from zero at the surface of the body to some given value $U$, the velocity of the flow outside the boundary layer. The investigation leads to the following results (W. Tollmien 1929; H. Schlichting 1933; C. C. Lin 1945).
+
+The form of the neutral curve in the $\omega\mathrm{R}$-plane (see \S{}28) depends on the form of the velocity profile in the boundary layer. If the velocity profile has no point of inflexion, and the velocity $v_x$ increases monotonically with the curve $v_x = v_x(y)$ everywhere convex upwards (Fig.~28a), then the boundary of the stable region is completely similar in form to that which is obtained for flow in a pipe: there is a minimum value $\mathrm{R} = \mathrm{R}_{\mathrm{cr}}$ at which amplified perturbations first appear, and for $\mathrm{R} \rightarrow \infty$ both branches of the curve are asymptotic to the axis of abscissae (Fig.~29a). For the velocity profile which occurs in the boundary layer on a flat plate, the critical Reynolds number is found by calculation to be $\mathrm{R}_{\delta,cr} \cong 420$.\fn{For $\mathrm{R}_\delta \rightarrow \infty$, $\omega$ tends to zero, on the two branches I and II of the neutral curve, as $\mathrm{R}_\delta^{-\frac{1}{2}}$ and $\mathrm{R}_\delta^{-\frac{1}{5}}$ respectively. The point $\mathrm{R} = \mathrm{R}_{\mathrm{cr}}$ corresponds to a frequency $\omega_{cr} = 0.15 U / \delta^*$ and a wave number $k_{cr} = 0.36 / \delta^*$.}
+
+A velocity profile of the kind shown in Fig.~28a cannot occur if the fluid velocity outside the boundary layer decreases downstream. In this case the velocity profile must have a point of inflexion. For, let us consider a small portion of the surface, which we may regard as plane, and let $x$ be again the coordinate in the direction of flow, and $y$ the distance from the wall. From (40.10) we have
+\[\nu(\partial^2 v_x / \partial y^2)_{y=0} = (1/\rho) \dd p/\dd x = -U \partial U / \partial x,\]
+whence we see that, if $U$ decreases downstream ($\partial U / \partial x < 0$), we must have $\partial^2 v_x / \partial y^2 > 0$ near the surface, i.e.~the curve $v_x = v_x(y)$ is concave upwards. As $y$ increases, the velocity $v_x$ must tend asymptotically to the finite limit $U$. It is then clear from geometrical considerations that the curve must become convex upwards, and therefore must have a point of inflexion (Fig.~28b). In this case the form of the curve defining the stable region is slightly changed: the two branches have different asymptotes for $\mathrm{R} \rightarrow \infty$, one tending as before to the axis of abscissae and the other to a non-zero value of $\omega$ (Fig.~29b). The presence of a point of inflexion also reduces considerably the value of $\mathrm{R}_{\mathrm{cr}}$.
+
+% Source PDF 178
+\origpage{169}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig028}
+  \caption{}\label{fig:28}
+\end{figure}
+
+The fact that the Reynolds number increases along the boundary layer makes the behaviour of the perturbations as they are carried downstream somewhat unusual. Let us consider flow along a flat plate, and suppose that a perturbation with a given frequency $\omega$ occurs at some point in the boundary layer. Its propagation downstream corresponds to a movement in Fig.~29a to the right along a horizontal line $\omega = \text{constant}$. The perturbation is at first damped: then, on reaching branch I of the stability curve, it begins to be amplified. This continues until branch II is reached, whereupon the perturbation is again damped. The total amplification coefficient for the perturbation during its passage through the region of instability increases very rapidly as this region moves towards large $\mathrm{R}$ (i.e.~as the corresponding horizontal segment between branches I and II moves downwards).
+
+There is as yet no complete answer regarding the (absolute or convected) instability of the boundary layer under infinitesimal perturbations. For a velocity profile with no point of inflexion, the instability is convected for $\mathrm{R}$ values where both branches of the neutral curve (Fig.~29a) are close to the abscissa axis; the proof is the same as for plane Poiseuille flow in \S{}28. For lower values of $\mathrm{R}$ and for velocity profiles having a point of inflexion, the problem is still unsolved.
+
+Since the Reynolds number varies along the boundary layer, the whole layer does not become turbulent immediately, but only that part of it for which $\mathrm{R}_\delta$ exceeds a certain value. For a given velocity of the incident flow, this means that turbulence begins at a particular distance from the leading edge, which becomes smaller as the velocity increases. The experimental results show that the point where turbulence begins in the boundary layer also depends considerably on the strength of the perturbation in the incident flow. As this decreases, the onset of turbulence moves to higher values of $\mathrm{R}_\delta$.
+
+There is a fundamental difference between the neutral curves in Figs.~29a and 29b. The fact that, as $\mathrm{R}_\delta \rightarrow \infty$, the frequency on the upper branch tends to a non-zero limit signifies that the flow becomes unstable for any viscosity, however small, whereas for a curve as in Fig.~29a perturbations with any non-zero frequency decay as $\nu \rightarrow 0$. This difference is
+% Source PDF 179
+\origpage{170}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig029}
+  \caption{}\label{fig:29}
+\end{figure}%
+caused by the presence or absence of a point of inflexion on the velocity profile $v_x = v(y)$. Its origin may be traced mathematically by considering the stability problem for an ideal fluid (Rayleigh 1880).
+
+We substitute, in the equation (10.10) for two-dimensional flow of an ideal fluid, the stream function in the form
+\[\psi = \psi_0(y) + \psi_1(x, y, t),\]
+where $\psi_0$ is the stream function for the unperturbed flow, so that $\psi_0' = v(y)$; $\psi_1$ is a small perturbation, which we seek in the form
+\[\psi_1 = \phi(y)\e^{\ii (kx - \omega t)}.\]
+Substitution in (10.10) gives the following linearized equation\fn{Any function $\psi_0(y)$ satisfies (10.10) identically; cf.~the first footnote to this section.} for $\psi_1$:
+\[(v - \omega/k)(\phi'' - k^2\phi) - v''\phi = 0.\tag{41.2}\]
+If the flow is bounded (in the $y$-direction) by a solid wall, $\phi = 0$ there (since $v_y = 0$); if the flow is unlimited in width on one or both sides, a similar condition must be applied at infinity, where the flow is uniform. We shall regard $k$ as a given real quantity; the frequency $\omega$ is then determined from the eigenvalues of the boundary-value problem for equation (41.2).
+
+% Source PDF 180
+\origpage{171}%
+We divide (41.2) by $v - \omega/k$, multiply by $\phi^*$, and integrate with respect to $y$ between the limits of the flow $y_1$ and $y_2$. Integration by parts of the product $\phi^*\phi''$ gives
+\[\int_{y_1}^{y_2} (|\phi'|^2 + k^2|\phi|^2) \dd y + \int_{y_1}^{y_2} \frac{v''|\phi|^2}{v - \omega/k} \dd y = 0.\tag{41.3}\]
+The first term is always real. Assuming the frequency to be complex and separating the imaginary part of the equation, we get
+\[\operatorname{im} \omega \int_{y_1}^{y_2} \frac{v''|\phi|^2}{|v - \omega/k|^2} \dd y = 0.\tag{41.4}\]
+In order to have $\operatorname{im} \omega \neq 0$, the integral must be zero, and this certainly implies that $v''$ is zero somewhere in the range of integration. Thus instability can occur (when $\nu = 0$) only for velocity profiles having a point of inflexion).\fn{It should be noted that the formulation of the stability problem with the exact equation $\nu = 0$ is physically not quite correct. It ignores the fact that a real fluid necessarily has a small but non-zero viscosity. This causes various mathematical difficulties: some solutions disappear, because of the lower order of the differential equation for $\phi$, and new ones appear which do not occur when $\nu \neq 0$. The latter effect is related to the singularity of equation (41.2) (which is absent when $\nu \neq 0$); at the point where $v(y) = \omega/k$, the coefficient of the highest-order derivative in the equation is zero.}
+
+Physically, this instability is due to the resonance-type interaction between the oscillations of the medium and the movement of its particles in the main stream; in this sense, it is analogous to the Landau damping (or amplification in the case of instability) of oscillations in a collisionless plasma (\emph{PK}, \S{}30).\fn{This analogy was noted by A. V. Timofeev (1979) and by A. A. Andronov and A. L. Fabrikant (1979). The discussion below is as given by Timofeev.}
+
+According to (41.2), the natural oscillations (if any) of the flow are associated with the part of it where $v''(y) \neq 0$.\fn{When $v''(y) \equiv 0$, equation (41.2) has no solutions satisfying the necessary boundary conditions.} It is convenient to examine the mechanism of oscillation amplification for the case where the velocity profile has an oscillation source localized in one layer of the flow. Let us take a profile $v(y)$ whose curvature is small everywhere except near a point $y = y_0$. Replacing this simply by a kink in the profile, we get a term $A\delta(y - y_0)$ in $v''(y)$. This makes the main contribution to the integral in (41.3). We will describe the flow by means of coordinates in which the source is at rest, i.e.~$v(y_0) = 0$, as shown in Fig.~30. Separating the real part of equation (41.3), we have
+\[\int_{y_1}^{y_2} (|\phi'|^2 + k^2|\phi|^2) \dd y - \frac{A|\phi(y_0)|^2 \operatorname{re}(\omega/k)}{|\omega/k|^2} = 0.\]
+Let $A > 0$, as in Fig.~30. Since the first term in this equation is certainly positive, we must then have $\operatorname{re}(\omega/k) > 0$, the phase velocity of the wave being towards the right. The resonance point $y_r$, at which the phase velocity is the same as the local flow velocity, $v(y_r) = \operatorname{re}(\omega/k)$, is to the right of $y_0$. Fluid particles moving near the resonance point and overtaking the wave transfer energy to it; those leaving the wave absorb energy from it; the wave is amplified (there is instability) if there are more of the first particles than of the
+% Source PDF 181
+\origpage{172}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig030}
+  \caption{}\label{fig:30}
+\end{figure}%
+second.\fn{The flow in the wave is steady with respect to the resonance particles; the energy exchange between them and the wave is therefore not zero when averaged over time (as it is for other particles relative to which the flow in the wave oscillates). It may also be noted that the above-mentioned direction of energy exchange corresponds to a tendency for the velocity gradient in the flow to decrease, and in this sense is equivalent to allowing for a very small viscosity.} Because the fluid is assumed incompressible, the number of particles reaching an element $\dd y$ of the width of the flow is proportional to $\dd y$; thus the number of particles with velocities in the range $\dd v$ is proportional to $\dd y = (\dd y/\dd v)\dd v = \dd v/v'(y)$, so that $1/v'(y)$ acts as a velocity distribution function. Consequently, for instability to occur, it is necessary that the function $1/v'(y)$ should increase, and $v'(y)$ decrease, as we pass the point $y_r$ from left to right. That is, we must have $v''(y_r) < 0$; since $v''$ is positive at $y_0$, the velocity profile must have a point of inflexion somewhere between $y_0$ and $y_r$.
+
+The case where $A < 0$ can be treated similarly, and gives the same result; here, the phase velocity of the wave and the velocity of the resonance particles are to the left.
+
+\section{The logarithmic velocity profile}
+
+Let us consider plane-parallel turbulent flow along an unbounded plane surface; the term ``plane-parallel'' applies, of course, to the time average of the flow.\fn{The results given in \S{}\S{}42--44 are due to T. von Kármán (1930) and L. Prandtl (1932).} We take the direction of the flow as the $x$-axis, and the plane of the surface as the $xz$-plane, so that $y$ is the distance from the surface. The $y$ and $z$ components of the mean velocity are zero: $u_x = u$, $u_y = u_z = 0$. There is no pressure gradient, and all quantities depend on $y$ only.
+
+We denote by $\sigma$ the frictional force on unit area of the surface; this force is clearly in the $x$-direction. The quantity $\sigma$ is just the momentum transmitted by the fluid to the surface per unit time; it is the constant flux of the $x$-component of momentum, which is in the negative $y$-direction, and gives the amount of momentum continuously transmitted from the layers of fluid remote from the surface to those nearer it.
+
+The existence of this momentum flux is due, of course, to the presence of a gradient, in the $y$-direction, of the mean velocity $u$. If the fluid moved with the same velocity at every point, there would be no momentum flux. The converse problem can also be stated: given some definite value of $\sigma$, what must be the motion of a fluid with a given density $\rho$ to give rise to a momentum flux $\sigma$? With a view to deriving the asymptotic behaviour for very large Reynolds numbers, we again start from the supposition that this behaviour will not explicitly involve the fluid viscosity $\nu$, although the latter becomes important for very small distances $y$; see below.
+
+% Source PDF 182
+\origpage{173}%
+Thus the value of the velocity gradient $\dd u/\dd y$ at any distance from the wall must be determined by the constant parameters $\rho$, $\sigma$, and of course the distance $y$ itself. The only combination of $\rho$, $\sigma$ and $y$ that has the right dimensions is $\sqrt{\sigma/(\rho y^2)}$. Hence we must have
+\[\dd u/\dd y = v_*/\kappa y, \tag{42.1}\]
+with the quantity $v_*$ (having the dimensions of velocity), which is convenient later, defined by
+\[\sigma = \rho v_*^2, \tag{42.2}\]
+and $\kappa$ a numerical constant, the \emph{von Kármán constant}, whose value cannot be calculated theoretically and must be determined experimentally. It is found to be\fn{This value, and that of another constant in (42.8), are obtained from measurements of the velocity profile near the walls of pipes and rectangular channels, and in the boundary layer on flat surfaces.}
+\[\kappa = 0.4. \tag{42.3}\]
+Integration of (42.1) gives
+\[u = (v_*/\kappa)(\log y + c), \tag{42.4}\]
+where $c$ is a constant of integration. To determine this constant we cannot use the ordinary boundary conditions at the surface, since for $y = 0$ the first term in (42.4) becomes infinite. The reason for this is that the above expression is really inapplicable at very small distances $y$ from the surface, since the effect of the viscosity then becomes important, and cannot be neglected. There are also no conditions at infinity, since for $y = \infty$ the expression (42.4) again becomes infinite. This is because, in the idealized conditions which we have imposed, the surface is unbounded, and its influence therefore extends to infinitely great distances.
+
+Before determining the constant $c$, we may first point out the following important property of the flow considered: contrary to what usually happens, it has no characteristic constant parameters of length which might give the fundamental scale of the turbulence. This scale is therefore determined by the distance $y$ itself: the scale of turbulent flow at a distance $y$ from the surface is of the order of $y$. The fluctuating velocity of the turbulence is of the order of $v_*$. This also follows at once from dimensional arguments, since $v_*$ is the only quantity having the dimensions of velocity which can be formed from the quantities $\sigma$, $\rho$, $y$ at our disposal. It should be emphasized that, whereas the mean velocity decreases with decreasing $y$, the fluctuating velocity remains of the same order of magnitude at all distances from the surface. This result is in accordance with the general rule that the order of magnitude of the fluctuating velocity is determined by the variation $\Delta u$ of the mean velocity (\S{}33). In the present case, there is no characteristic length $l$ over which the variation of the mean velocity could be taken; $\Delta u$ must now be defined, reasonably, as the change in $u$ when the distance $y$ changes appreciably. According to (42.4), such a change in $y$ causes a change in the velocity $u$ that is just of the order of $v_*$.
+
+At sufficiently small distances from the surface, the viscosity of the fluid begins to be important; we denote the order of magnitude of these distances by $y_0$, which can be determined as follows. The scale of the turbulence at these distances is of the order of $y_0$, and the velocity is of the order of $v_*$. Hence the Reynolds number which characterizes the
+% Source PDF 183
+\origpage{174}%
+flow at distances of the order of $y_0$ is $\mathrm{R} \sim v_* y_0 / \nu $. The viscosity begins to be important when $\mathrm{R}$ becomes of the order of unity. Hence we find that
+\[y_0 \sim \nu /v_*,\tag{42.5}\]
+and this determines $y_0$.
+
+At distances from the surface small compared with $y_0$, the flow is determined by ordinary viscous friction. The velocity distribution here can be obtained directly from the usual formula for viscous friction: $\sigma = \rho \nu  \dd u/\dd y$, whence
+\[u = \sigma y / \rho \nu  = v_*^2 y / \nu .\tag{42.6}\]
+Thus, immediately adjoining the surface, there is a thin layer of fluid in which the mean velocity varies linearly with $y$; the velocity is small throughout this layer, varying from zero at the surface itself to values of the order of $v_*$ for $y \sim y_0$. We shall call this layer the \emph{viscous sublayer}. There is no sharp boundary between it and the rest of the flow, of course, and in this sense the concept is a purely qualitative one. It must be emphasized that the flow in the viscous sublayer is turbulent.\fn{In this respect the name ``laminar sublayer'' still sometimes used is unsuitable. The resemblance to laminar flow lies only in the fact that the mean velocity is distributed according to the same law as the true velocity would be for a laminar flow under the same conditions.
+The fluctuating flow in the viscous sublayer has some peculiar features that have not yet been given an adequate theoretical explanation.}
+
+We shall not be further interested in the flow in the viscous sublayer. Its presence has to be taken into account only in making the appropriate choice of the constant of integration in (42.4). This constant must be chosen so that the velocity becomes of the order of $v_*$ at distances of the order of $y_0$. For this to be so, we must take $c = -\log y_0$, so that
+\[u = (v_*/\kappa) \log(yv_*/\nu ).\tag{42.7}\]
+This formula determines (for a certain range of $y$) the velocity distribution in the turbulent stream which flows along the surface. This distribution is called the \emph{logarithmic velocity profile}.\fn{This simple derivation of the logarithmic profile is due to L. D. Landau (1944).}
+
+The argument of the logarithm in formula (42.7) should include a numerical coefficient. As written, it has only ``logarithmic'' accuracy. This means that the argument of the logarithm is supposed so large that the logarithm itself is large. The introduction of a small numerical coefficient in the argument of the logarithm in (42.7) is equivalent to adding a term of the form $\text{constant} \times v_*$, where the constant is of the order of unity; in the logarithmic approximation, such a term is negligible in comparison with that containing the large logarithm. In practice, however, the argument of the logarithm in the expressions derived here and below is still not very large, and therefore the accuracy of the logarithmic approximation is not high. The accuracy of the formulae can be improved by including an empirical numerical factor in the argument of the logarithm, or, equivalently, adding an empirical constant to the logarithm. For example, a more accurate expression for the velocity profile is
+\[\begin{aligned} u &= v_* [2.5 \log(yv_*/\nu ) + 5.1] \\ &= 2.5 v_* \log(yv_*/0.13 \nu ). \end{aligned}\tag{42.8}\]
+The two formulae (42.6) and (42.8) have the form
+\[u = v_* f(\xi), \quad \xi = yv_*/\nu ,\tag{42.9}\]
+% Source PDF 184
+\origpage{175}%
+where $f(\xi)$ is a universal function. This is a direct consequence of the fact that $\xi$ is the only dimensionless combination that can be formed from the available parameters $\rho, \sigma, \nu$ and the variable $y$. For this reason, such a dependence must hold at all distances from the surface, including the region intermediate between the ranges of applicability of (42.6) and (42.8). Figure 31 shows a graph of $f(\xi)$ on a decimal log scale. The continuous curves 1 and 2 correspond to (42.6) and (42.8) respectively; the dashed curve is the empirical dependence in the intermediate region, which occurs for values of $\xi$ between about 5 and about 30.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig031}
+  \caption{}\label{fig:31}
+\end{figure}
+
+It is not difficult to determine the energy dissipation in this turbulent flow. The value of $\sigma$ is the mean value of the component $\Pi_{xy}$ of the momentum flux density tensor. Outside the viscous sublayer, the viscosity term may be omitted, leaving $\Pi_{xy} = \rho v_x v_y$. With the fluctuating velocity $\mathbf{v}'$, and noting that the mean velocity is in the $x$-direction, we have $v_x = u + v'_x, v_y = v'_y$. Then\fn{The momentum flux tensor for the transfer by turbulent eddies is called the \emph{Reynolds stress tensor}; the concept is due to O. Reynolds (1895).}
+\[\begin{aligned} \sigma = \rho \langle v_x v_y \rangle &= \rho \langle v'_x v'_y \rangle + \rho u \langle v'_y \rangle \\ &= \rho \langle v'_x v'_y \rangle. \end{aligned}\tag{42.10}\]
+The energy flux density in the $y$-direction is $(p + \frac{1}{2}\rho v^2)v_y$, the viscosity term being again omitted. Putting $v^2 = (u + v'_x)^2 + {v'_y}^2 + {v'_z}^2$ and averaging the whole expression, we get
+\[\langle p' v'_y \rangle + \frac{1}{2}\rho \langle {v'_x}^2 v'_y + {v'_y}^3 + {v'_z}^2 v'_y \rangle + \rho u \langle v'_x v'_y \rangle.\]
+Here only the last term need be retained. The reason is that the fluctuating velocity is of the order of $v_*$, and hence, to logarithmic accuracy, it is small compared with $u$. The turbulent
+% Source PDF 185
+\origpage{176}%
+fluctuations in the pressure are $p' \sim \rho v_*^2$, and so we can, to the same accuracy, neglect the first term in the above expression. Thus we have for the mean energy flux density
+\[\langle q \rangle = \rho u \langle v'_x v'_y \rangle = u\sigma.\tag{42.11}\]
+As the surface is approached, this flux decreases, because energy is dissipated. The derivative $\dd \langle q \rangle/\dd y$ gives the dissipation per unit volume of the fluid; dividing it by $\rho$, we get the dissipation per unit mass:
+\[\varepsilon = v_*^3/\kappa y = (1/\kappa y)(\sigma/\rho)^{3/2}.\tag{42.12}\]
+So far, we have assumed that the surface is sufficiently smooth. If it is rough, the formulae derived may be somewhat modified. As a measure of the roughness, we can take the order of magnitude $d$ of the projections from the surface. What is important is the comparative size of $d$ and the sublayer thickness $y_0$. If the latter is much the greater, the roughness is not significant, and this is what is meant by a sufficiently smooth surface. If $y_0$ and $d$ have the same order of magnitude, no general formulae can be obtained.
+
+In the opposite limiting case of a very rough surface ($d\gg y_0$), some general relationships can again be established. In this case, we obviously cannot speak of a viscous sublayer. Near the projections on the surface, turbulent flow occurs, with characteristics $\rho$, $\sigma$, $d$; the viscosity $\nu $, as usual, will not appear explicitly. The flow velocity is of the order of $v_*$, the only available quantity having the dimensions of velocity. Thus we see that in flow along a rough surface the velocity is small ($\sim v_*$) at distances $y \sim d$, instead of $y \sim y_0$ as for flow along a smooth surface. It is therefore clear that the velocity distribution will be given by a formula obtained from (42.7) on replacing $\nu /v_*$ by $d$:
+\[u = (v_*/\kappa) \log(y/d).\tag{42.13}\]
+\section{Turbulent flow in pipes}
+
+Let us now apply the above results to turbulent flow in a pipe. Near the walls of the pipe (at distances small compared with its radius $a$), the surface may be approximately regarded as plane, and the velocity distribution must be given by formula (42.7) or (42.8). Since the function $\log y$ varies only slowly, we can use formula (42.7) to logarithmic accuracy to give the mean velocity $U$ of the flow in the pipe if we replace $y$ in that formula by $a$:
+\[U = (v_*/\kappa) \log(av_*/\nu ).\tag{43.1}\]
+By $U$ we mean the volume of fluid that passes through a cross-section of the pipe per unit time, divided by the cross-sectional area: $U = Q/\rho\pi a^2$.
+
+In order to relate the velocity $U$ to the pressure gradient $\Delta p/l$ which maintains the flow ($\Delta p$ being the pressure difference between the ends of the pipe, and $l$ its length), we notice that the force on a cross-section of the flow is $\pi a^2 \Delta p$. This force overcomes the friction at the walls. Since the frictional force per unit area of the wall is $\sigma = \rho v_*^2$, the total frictional force is $2\pi a \rho v_*^2$. Equating the two forces, we have
+\[\Delta p/l = 2\rho v_*^2/a.\tag{43.2}\]
+Equations (43.1) and (43.2) determine, through the parameter $v_*$, the relation between the velocity of flow in the pipe and the pressure gradient. This relation is called the \emph{resistance law} of the pipe. Expressing $v_*$ in terms of $\Delta p/l$ by (43.2), and substituting in (43.1), we obtain the resistance law in the form
+\[U = \sqrt{(a\Delta p/2\kappa^2\rho l)} \log[(a/\nu)\sqrt{a\Delta p/(2\rho l)}].\tag{43.3}\]
+% Source PDF 186
+\origpage{177}%
+In this formula it is customary to introduce what is called the \emph{resistance coefficient} of the pipe, a dimensionless quantity defined as
+\[\lambda = \frac{2a\Delta p/l}{\frac{1}{2}\rho U^2}.\tag{43.4}\]
+The dependence of $\lambda$ on the dimensionless Reynolds number $\mathrm{R} = 2aU/\nu $ is given in implicit form by the equation
+\[1/\sqrt{\lambda} = 0.88 \log(\mathrm{R}\sqrt{\lambda}) - 0.85.\tag{43.5}\]
+We have here substituted for $\kappa$ the value (42.3) and added to the logarithm an empirically determined constant.\fn{The coefficient of the logarithm in this formula is given to correspond with that in formula (42.8) for the logarithmic velocity profile. Only in this case does formula (43.5) have the theoretical significance of being a limiting formula for turbulent flow at sufficiently large values of the Reynolds number. If the values of the two constants appearing in formula (43.5) are chosen arbitrarily, it can only be a purely empirical formula for the dependence of $\lambda$ on $\mathrm{R}$. In that case, however, there would be no reason to prefer it to any other simpler empirical formula which adequately represents the experimental results.} The resistance coefficient determined by this formula is a slowly decreasing function of the Reynolds number. For comparison, we give the resistance law for laminar flow in a pipe. Introducing the resistance coefficient in formula (17.10), we obtain
+\[\lambda = 64/\mathrm{R}.\tag{43.6}\]
+In laminar flow the resistance coefficient diminishes with increasing Reynolds number more rapidly than in turbulent flow.
+
+Figure 32 shows a logarithmic graph of $\lambda$ as a function of $\mathrm{R}$. The steep straight line corresponds to laminar flow (formula (43.6)), and the less steep curve (which is almost a straight line also) to turbulent flow. The transition from the first line to the second occurs, as the Reynolds number increases, at the point where the flow becomes turbulent; this may occur for various Reynolds numbers, depending on the actual conditions (the intensity of the perturbations). The resistance coefficient increases abruptly at the transition point.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig032}
+  \caption{}\label{fig:32}
+\end{figure}
+
+% Source PDF 187
+\origpage{178}%
+The formulae above are for smooth-walled pipes. Similar ones for pipes with very rough walls are obtained on simply replacing $\nu /v_*$ by $d$; cf.~(42.13). The resistance is then, instead of (43.3),
+\[U = \sqrt{(a\Delta p/2\kappa^2\rho l)}\log(a/d).\tag{43.7}\]
+The argument of the logarithm is now a constant, and does not involve the pressure gradient as (43.3) did. We see that the mean velocity is now simply proportional to the square root of the pressure gradient in the pipe. If we introduce the resistance coefficient, (43.7) becomes
+\[\lambda = 8\kappa^2/\log^2(a/d) = 1.3/\log^2(a/d),\tag{43.8}\]
+i.e.~$\lambda$ is a constant and does not depend on the Reynolds number.
+
+\section{The turbulent boundary layer}
+
+The fact that we have obtained a logarithmic velocity distribution which formally holds in all space for plane-parallel turbulent flow is due to our having considered flow along a surface with infinite area. In flow along the surface of a finite body, only the motion at short distances from the surface---in the boundary layer---has a logarithmic profile. The thickness of the boundary layer increases along the surface of the body in the direction of flow, according to a law which we shall determine below. This explains why, for flow in a pipe, the logarithmic profile holds for the whole cross-section of the pipe. The thickness of the boundary layer at the wall of the pipe increases away from the point of entry of the fluid. At some finite distance from this point, the boundary layer fills almost the whole cross-section of the pipe. Hence, if we suppose the pipe sufficiently long and ignore its inlet section, the flow in the whole pipe will be of the same kind as in the turbulent boundary layer. We may recall that a similar situation occurs for laminar flow in a pipe. This is always in accordance with formula (17.9); the viscosity is important at all distances from the walls, and its effect is never limited to a thin layer adjoining them.
+
+The decrease in the mean velocity, both in the turbulent and in the laminar boundary layer, is due ultimately to the viscosity of the fluid. The effect of the viscosity appears in the turbulent boundary layer in a rather unusual manner, however. The manner of variation of the mean velocity in the layer does not itself depend directly on the viscosity; the latter appears in the expression for the velocity gradient only in the viscous sublayer. The total thickness of the boundary layer, however, is determined by the viscosity, and vanishes when the viscosity is zero (see below). If the viscosity were exactly zero, there would be no boundary layer.
+
+Let us apply the results of \S{}43 to a turbulent boundary layer formed in flow along a thin flat plate, such as was discussed in \S{}39 with respect to laminar flow. At the boundary of the turbulent layer, the fluid velocity is almost equal to the velocity of the main stream, which we denote by $U$. To determine this velocity at the boundary we can, however, use formula (42.7) with logarithmic accuracy, putting the thickness $\delta$ of the boundary layer instead of $y$.\fn{In practice, the logarithmic profile is not observed over the whole thickness of the boundary layer. The last 20--25\% of the velocity increase at the outside of the layer occurs faster than logarithmically. These deviations seem to be due to irregular oscillations of the layer boundary; cf.~the discussion of turbulent region boundaries at the end of \S{}35.} Equating the two expressions, we obtain
+\[U = (v_*/\kappa)\log(v_*\delta/\nu ).\tag{44.1}\]
+% Source PDF 188
+\origpage{179}%
+Here $U$ is a constant parameter for a given flow; the thickness $\delta$, however, varies along the plate, and $v_*$ is therefore also a slowly varying function of $x$. Formula (44.1) is inadequate to determine these functions; we need some other equation, relating $v_*$ and $\delta$ to $x$.
+
+To obtain this, we use the same arguments as in deriving formula (37.3) for the width of the turbulent wake. As there, the derivative $\dd \delta/\dd x$ must be of the order of the ratio of the velocity along the $y$-axis to that along the $x$-axis at the boundary of the layer. The latter velocity is of the order of $U$, while the former is due to the fluctuating velocity, and is therefore of the order of $v_*$. Thus $\dd \delta/\dd x \sim v_*/U$, whence
+\[\delta \sim v_* x/U.\tag{44.2}\]
+Formulae (44.1) and (44.2) together determine $v_*$ and $\delta$ as functions of the distance $x$.\fn{Here $x$ must, strictly speaking, be reckoned as approximately the distance from the point where the laminar layer becomes turbulent.} These functions, however, cannot be written explicitly. We shall express $\delta$ in terms of an auxiliary quantity. Since $v_*$ is a slowly varying function of $x$, it is seen from (44.2) that the thickness of the layer varies essentially as $x$. We may recall that the thickness of the laminar boundary layer increases as $\sqrt{x}$, i.e.~more slowly than that of the turbulent boundary layer.
+
+Let us determine the dependence on $x$ of the frictional force $\sigma$ acting on unit area of the plate. This dependence is given by two formulae:
+\[\sigma = \rho v_*^2, \quad U = (v_*/\kappa) \log(v_*^2 x/U\nu).\]
+The latter is obtained by substituting (44.2) in (44.1), and is valid to logarithmic accuracy. We introduce a drag coefficient $c$ (referred to unit area of the plate), defined as the dimensionless ratio
+\[c = 2\sigma/\rho U^2 = 2(v_*/U)^2.\tag{44.3}\]
+Then, eliminating $v_*$ from the two equations given, we obtain the following equation, which gives (to logarithmic accuracy) $c$ as an implicit function of $x$:
+\[\sqrt{(2\kappa^2/c)} = \log(c\mathrm R_x), \quad \mathrm{R}_x = Ux/\nu .\tag{44.4}\]
+The drag coefficient $c$ given by this formula is a slowly decreasing function of the distance $x$.
+
+Let us express the thickness of the boundary layer in terms of the function $c(x)$. We have $v_* = \sqrt{(\sigma/\rho)} = U\sqrt{(\frac{1}{2}c)}$. Substituting in (44.2), we find
+\[\delta = \text{constant} \times x\sqrt{c}.\tag{44.5}\]
+The empirical value of the constant is about 0.3.
+
+Similarly, we can derive expressions for the turbulent boundary layer on a rough surface. According to (42.13), (44.1) is then replaced by
+\[U = (v_*/\kappa) \log(\delta/d),\]
+where $d$ is the size of the projections on the surface. Substituting $\delta$ from (44.2), we get
+\[U = (v_*/\kappa) \log(xv_*/Ud),\]
+or, with the drag coefficient (44.3),
+\[\sqrt{(2\kappa^2/c)} = \log(x\sqrt{c}/d).\tag{44.6}\]
+% Source PDF 189
+\origpage{180}%
+\section{The drag crisis}
+
+From the results obtained in the previous sections we can draw important conclusions concerning the law of drag for large Reynolds numbers, i.e.~the relation between the drag force acting on the body and the value of $\mathrm{R}$ when the latter is large.
+
+The flow pattern for large $\mathrm{R}$ (the only case we shall discuss) has already been described, and is as follows. Throughout the main body of the fluid (i.e.~everywhere except in the boundary layer, which does not here concern us) the fluid may be regarded as ideal, with potential flow everywhere except in the turbulent wake. The width of the wake depends on the position of the line of separation on the surface of the body. It is important to note that, although this position is determined by the properties of the boundary layer, it is found to be independent of the Reynolds number, as we have seen in \S{}40. Thus we can say that the whole flow pattern for large Reynolds numbers is almost independent of the viscosity, i.e.~of $\mathrm{R}$ (so long as the boundary layer remains laminar; see below).
+
+Hence it follows that the drag also must be independent of the viscosity. There remain at our disposal only three quantities: the velocity $U$ of the main stream, the fluid density $\rho$ and the dimension $l$ of the body. From these we can construct only one quantity having the dimensions of force, namely $\rho U^2 l^2$. Instead of the squared linear dimension of the body $l^2$, we introduce, as is customarily done, the proportional quantity $S$, the area of a cross-section transverse to the direction of flow, putting
+\[F = \text{constant} \times \rho U^2 S,\tag{45.1}\]
+where the constant is a number depending only on the shape of the body. Thus the drag must be (for large $\mathrm{R}$) proportional to the cross-sectional area of the body and to the square of the main-stream velocity. We may recall for comparison that, for very small $\mathrm{R}$ ($\ll 1$), the drag is proportional to the linear dimension of the body and to the velocity itself ($F \sim \nu \rho l U$; see \S{}20).\fn{The flow past a bubble of gas is a special case, where the drag remains proportional to $U$ even for large $\mathrm{R}$; see Problem.}
+
+It is customary, as we have said, to introduce, in place of the drag force $F$, the drag coefficient $C$ defined by $C = F/\frac{1}{2}\rho U^2 S$. This is a dimensionless quantity, and can depend only on $\mathrm{R}$. Formula (45.1) becomes
+\[C = \text{constant},\tag{45.2}\]
+i.e.~the drag coefficient depends only on the shape of the body.
+
+The above behaviour of the drag force cannot continue to arbitrarily large Reynolds numbers. The reason is that, for sufficiently large $\mathrm{R}$, the laminar boundary layer (on the surface of the body as far as the line of separation) becomes unstable and hence turbulent. However, the whole boundary layer does not become turbulent, but only some part of it. The surface of the body may therefore be divided into three parts: at the front there is a laminar boundary layer, then a turbulent layer, and finally the region beyond the line of separation.
+
+The onset of turbulence in the boundary layer has an important effect on the whole pattern of flow in the main stream. It leads to a considerable displacement of the line of separation towards the rear of the body (i.e.~downstream), so that the turbulent wake beyond the body is contracted, as shown in Fig.~33, where the wake region is shaded.\fn{For example, in transverse flow past a long cylinder, the onset of turbulence in the boundary layer moves the point of separation from $95^\circ$ to $60^\circ$ (where the azimuthal angle on the cylinder is measured from the direction of flow).} The
+% Source PDF 190
+\origpage{181}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig033}
+  \caption{}\label{fig:33}
+\end{figure}%
+contraction of the turbulent wake leads to a reduction of the drag force. Thus the onset of turbulence in the boundary layer at large Reynolds numbers is accompanied by a decrease in the drag coefficient, which falls off by a considerable factor over a relatively narrow range of Reynolds numbers near $10^5$. We shall call this phenomenon the \emph{drag crisis}. The decrease in the drag coefficient is so great that the drag itself, which for constant $C$ is proportional to the square of the velocity, actually diminishes with increasing velocity in this range of Reynolds numbers.\fn{The first departure from steady flow past a sphere ($\mathrm{R}$ in the neighbourhood of 50) is not accompanied by any discontinuity of the drag. This is because the transition is continuous in the case of soft self-excitation. A change in the nature of the flow could occur only if there were a kink on the $C(\mathrm{R})$ curve.}
+
+It may be mentioned that the degree of turbulence in the main stream affects the drag crisis; the greater the incident turbulence, the sooner the boundary layer becomes turbulent (i.e.~the smaller is $\mathrm{R}$ when this happens). The decrease in the drag coefficient therefore begins at a smaller Reynolds number, and extends over a wider range of $\mathrm{R}$.
+
+Figures 34 and 35 give experimentally obtained graphs showing the drag coefficient as a function of the Reynolds number $\mathrm{R} = Ud/\nu $ for a sphere with diameter $d$; Fig.~34 is plotted
+\begin{figure}[htbp]
+  \centering\input{figures/fig034}
+  \caption{}\label{fig:34}
+\end{figure}%
+% Source PDF 191
+\origpage{182}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig035}
+  \caption{}\label{fig:35}
+\end{figure}%
+logarithmically. For very small $\mathrm{R}$ ($\ll 1$), the drag coefficient decreases according to $C = 24/\mathrm{R}$ (Stokes' formula). The decrease in $C$ continues more slowly as far as $\mathrm{R} \simeq 5 \times 10^3$, where $C$ reaches a minimum, beyond which it increases somewhat. In the range of Reynolds numbers $2 \times 10^4$ to $2 \times 10^5$, the law (45.2) holds, i.e.~$C$ is almost constant. The drag crisis occurs for $\mathrm{R}$ between $2 \times 10^5$ and $3 \times 10^5$, and the drag coefficient diminishes by a factor of 4 or 5.
+
+For comparison, we may give an example of flow in which there is no critical Reynolds number. Let us consider flow past a flat disk in the direction perpendicular to its plane. In this case the location of the separation is obvious from purely geometrical considerations: it is clear that separation occurs at the edge of the disk and does not move from there. Hence, as $\mathrm{R}$ increases, the drag coefficient of the disk remains constant, and there is no drag crisis.
+
+It must be borne in mind that, for the high velocities at which the drag crisis occurs, the compressibility of the fluid may begin to have a noticeable effect. The parameter which characterizes the extent of this effect is the \emph{Mach number} $\mathrm{M} = U/c$, where $c$ is the velocity of sound; if $\mathrm{M} \ll 1$, the fluid may be regarded as incompressible (\S{}10). Since, of the two numbers $\mathrm{M}$ and $\mathrm{R}$, only one contains the dimension of the body, these two numbers can vary independently.
+
+The experimental data indicate that the compressibility has in general a stabilizing effect on the flow in the laminar boundary layer. When $\mathrm{M}$ increases, the critical value of $\mathrm{R}$ increases. For example, when $\mathrm{M}$ for a sphere changes from 0.3 to 0.7, the drag crisis is postponed from $\mathrm{R} \simeq 4 \times 10^5$ to $\mathrm{R} \simeq 8 \times 10^5$.
+
+We may also mention that, when $\mathrm{M}$ increases, the position of the point of separation in the laminar boundary layer moves upstream, towards the front of the body, and this must lead to some increase in the drag.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the drag force on a gas bubble moving in a liquid at large Reynolds numbers.
+
+\solution At the boundary between the liquid and the gas the tangential fluid velocity component does not vanish, but its normal derivative does (we neglect the viscosity of the gas). Hence the velocity gradient near the boundary will not be particularly high, and there will be no boundary layer in the sense of \S{}39; there will therefore be no separation over almost the whole surface of the bubble. In calculating the energy dissipation from the volume integral (16.3) we can therefore use in all space the velocity distribution corresponding to potential flow
+% Source PDF 192
+\origpage{183}%
+past a sphere (\S{}10, Problem 2), neglecting the surface layer of liquid and the very narrow turbulent wake. Using the formula obtained in \S{}16, Problem, we find
+\[\dot{E}_{\text{kin}} = -\eta\int \left( \frac{\partial v^2}{\partial r} \right)_{r=R} 2\pi R^2 \sin \theta \dd \theta = -12\pi\eta RU^2.\]
+Hence we see that the required dissipative drag is $F = 12\pi\eta RU$.
+
+The range of applicability of this formula is actually not large, since, when the velocity increases sufficiently, the bubble ceases to be spherical.
+
+\section{Flow past streamlined bodies}
+
+The question may be asked what should be the shape of a body (with a given cross-sectional area, say) for the drag on it resulting from motion in a fluid to be as small as possible. It is clear from the above that, for this to be so, the separation must be as far back as possible: the separation must occur near the rear end of the body, so that the turbulent wake is as narrow as possible. We know already that the appearance of separation is facilitated by the presence of a rapid downstream increase in the pressure along the body. Hence the body must have a shape such that the variation in pressure along it, where the pressure is increasing, takes place as slowly and smoothly as possible. This can be achieved by giving the body a shape elongated in the direction of flow, tapering smoothly to a point downstream, so that the flows along the two sides of the body meet smoothly without having to go round any corners or turn through a considerable angle from the direction of the main stream. At the front end the body must be rounded; if there were an angle here, the fluid velocity at its vertex would become infinite (see \S{}10, Problem 6), and consequently the pressure would increase rapidly downstream, with separation inevitably resulting.
+
+All these requirements are closely satisfied by shapes of the kind shown in Fig.~36. The profile shown in Fig.~36b may be, for example, the cross-section of an elongated solid of revolution, or the cross-section of a body with a large span (we conventionally call such a body a \emph{wing}). The cross-sectional profile of a wing may be unsymmetrical, as in Fig.~36a. In flow past a body with this shape, separation occurs only in the immediate neighbourhood of the pointed end, and consequently the drag coefficient is relatively small. Such bodies are said to be \emph{streamlined}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig036}
+  \caption{}\label{fig:36}
+\end{figure}
+
+The direct friction of the fluid on the surface in the boundary layer is important in the drag on streamlined bodies. This effect for non-streamlined bodies (which were considered in the previous section) is relatively small and therefore, in practice, of no significance. In the opposite limiting case of flow parallel to a flat disk, the effect becomes the only source of drag (\S{}39).
+
+% Source PDF 193
+\origpage{184}%
+In flow past a streamlined wing inclined to the main stream at a small angle $\alpha$, called the \emph{angle of attack} (Fig.~36), a large lift force $F_y$ is developed, while the drag $F_x$ remains small, and the ratio $F_y/F_x$ may therefore reach large values ($\sim 10 - 100$). This continues, however, only while the angle of attack is small (usually $\lesssim 10^\circ$). For larger angles the drag rises very rapidly, and the lift decreases. This is explained by the fact that, at large angles of attack, the body ceases to be streamlined: the point of separation moves a considerable way towards the front of the body, and the wake consequently becomes wider. It must be borne in mind that the limiting case of a very thin body, i.e.~a flat plate, is streamlined only for a very small angle of attack; separation occurs at the leading edge of the plate when it is inclined at even a small angle to the main stream.
+
+The angle of attack $\alpha$ is, by definition, measured from the position of the wing for which the lift force is zero. For small angles of attack, we can expand the lift as a series of powers of $\alpha$. Taking only the first term, we can suppose that the force $F_y$ is proportional to $\alpha$. Next, by the same dimensional arguments as for the drag force, the lift must be proportional to $\rho U^2$. Introducing also the span $l_z$ of the wing, we can write
+\[F_y = \text{constant} \times \rho U^2 \alpha l_x l_z,\tag{46.1}\]
+where the numerical constant depends only on the shape of the wing and not, in particular, on the angle of attack. For very long wings, the lift may be supposed proportional to the span, in which case the constant depends only on the shape of the cross-section of the wing.
+
+Instead of the lift on the wing, the \emph{lift coefficient} is often used; it is defined as
+\[C_y = F_y / \frac{1}{2} \rho U^2 l_x l_z.\tag{46.2}\]
+For very long wings, according to what was said above, the lift coefficient is proportional to the angle of attack, and depends on neither the velocity nor the span:
+\[C_y = \text{constant} \times \alpha.\tag{46.3}\]
+To calculate the lift on a streamlined wing by means of Zhukovskii's formula, it is necessary to determine the velocity circulation $\Gamma$. This is done as follows. We have potential flow everywhere outside the wake. In the present case, the wake is very thin, and occupies on the surface of the wing only a very small area near its pointed trailing edge. Hence, to determine the velocity distribution (and therefore the circulation $\Gamma$), we can solve the problem of potential flow of an ideal fluid round a wing. The existence of the wake is taken into account by the presence of a tangential discontinuity, extending into the fluid from the sharp trailing edge of the wing, where the potential has a discontinuity $\phi_2 - \phi_1 = \Gamma$. As has been shown in \S{}38, the derivative $\partial\phi/\partial z$ also has a discontinuity on this surface, while the derivatives $\partial\phi/\partial x$ and $\partial\phi/\partial y$ are continuous. For a wing with finite span, the problem in this form has a unique solution. The finding of the exact solution is very complicated, however.
+
+If the wing is very long (and has a uniform cross-section), then, regarding it as infinite in the $z$-direction, we may regard the flow as two-dimensional (in the $xy$-plane). It is evident from symmetry that the velocity $v_z = \partial\phi/\partial z$ along the wing must be zero. In this case, therefore, we must seek a solution in which only the potential has a discontinuity, its derivatives being continuous; in other words, there is no surface of tangential discontinuity, and we have simply a many-valued function $\phi(x, y)$, which receives a finite increment $\Gamma$ when we go round a closed contour enclosing the profile of the wing. In this form, however, the problem of two-dimensional flow has no unique solution, since it
+% Source PDF 194
+\origpage{185}%
+admits solutions for any given discontinuity of the potential. To obtain a unique result, we must require the fulfilment of another condition (S. A. Chaplygin 1909).
+
+This condition consists in requiring that the fluid velocity shall not become infinite at the sharp trailing edge of the wing; in this connection we may recall that, when an ideal fluid flows round an angle, the fluid velocity in general becomes infinite, according to a power law, at the vertex of the angle (\S{}10, Problem 6). We can say that the condition stated implies that the jets coming from the two sides of the wing must meet smoothly without turning through an angle. When this condition is fulfilled, of course, the solution of the problem of potential flow gives a pattern very like the true one, where the velocity is everywhere finite and separation occurs only at the trailing edge. The solution now becomes unique and, in particular, the circulation $\Gamma$ needed to calculate the lift force has a definite value.
+
+\section{Induced drag}
+
+An important part of the drag on a streamlined wing (with finite span) is formed by the drag due to the dissipation of energy in the thin turbulent wake. This is called the \emph{induced drag}.
+
+It has been shown in \S{}21 how we may calculate the drag force due to the wake by considering the flow far from the body. Formula (21.1), however, is not applicable in the present case. According to that formula, the drag is given by the integral of $v_x$ over the cross-section of the wake, i.e.~the discharge through the wake. On account of the thinness of the wake beyond a streamlined wing, however, the discharge is small in the present case, and may be neglected in the approximation used below.
+
+As in \S{}21, we write the force $F_x$ as the difference between the total fluxes of the $x$-component of momentum through the planes $x = x_1$ and $x = x_2$ passing respectively far behind and far in front of the body. Writing the three velocity components as $U + v_x$, $v_y$, $v_z$, we have for the component $\Pi_{xx}$ of the momentum flux density the expression $\Pi_{xx} = p + \rho(U + v_x)^2$, so that the drag force is
+\[F_x = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) [p + \rho(U + v_x)^2] \dd y \dd z.\tag{47.1}\]
+On account of the thinness of the wake, we can neglect, in the integral over the plane $x = x_1$, the integral over the cross-section of the wake, and so integrate only over the region outside the wake. In that region, however, we have potential flow, and Bernoulli's equation $p + \frac{1}{2}\rho(\mathbf{U}+\mathbf{v})^2 = p_0 + \frac{1}{2}\rho U^2$ holds, whence
+\[p = p_0 - \rho U v_x - \frac{1}{2}\rho(v_x^2 + v_y^2 + v_z^2).\tag{47.2}\]
+Here we cannot neglect the quadratic terms as we did in \S{}21, since it is these terms which determine the required drag force in the case under consideration. Substituting (47.2) in (47.1), we obtain
+\[F_x = \left( \iint_{x=x_2} - \iint_{x=x_1} \right) [p_0 + \rho U^2 + \rho U v_x + \frac{1}{2}\rho(v_x^2 - v_y^2 - v_z^2)] \dd y \dd z.\]
+
+% Source PDF 195
+\origpage{186}%
+The difference of the integrals of the constant $p_0 + \rho U^2$ is zero; the difference of the integrals of $\rho U v_x$ is likewise zero, since the mass fluxes
+\[\iint \rho v_x \dd y \dd z\]
+through the front and back planes must be the same (we neglect the discharge through the wake in the approximation here considered). Next, if we take the plane $x = x_2$ sufficiently far in front of the body, the velocity $v$ on this plane is very small, so that the integral of $\frac{1}{2}\rho(v_x^2 - v_y^2 - v_z^2)$ over this plane may be neglected. Finally, in flow past a streamlined wing, the velocity $v_x$ outside the wake is small compared with $v_y$ and $v_z$. Hence we can neglect $v_x^2$ compared with $v_y^2 + v_z^2$ in the integral over the plane $x = x_1$. Thus we obtain
+\[F_x = \frac{1}{2}\rho \iint (v_y^2 + v_z^2) \dd y \dd z,\tag{47.3}\]
+where the integration is over a plane $x = \text{constant}$ lying at a great distance behind the body, the cross-section of the wake being excluded from the region of integration.\fn{Formula (47.3) may give the impression that the velocities $v_y, v_z$ do not decrease in order of magnitude as $x$ increases. This is true so long as the thickness of the wake is small compared with its width, as we have assumed in deriving formula (47.3). At very large distances behind the wing, the wake finally becomes so thick that it becomes approximately circular in cross-section. At this point, formula (47.3) is invalid, and $v_y, v_z$ diminish rapidly with increasing $x$.}
+
+The drag on a streamlined wing calculated in this way can be expressed in terms of the velocity circulation $\Gamma$ which determines the lift also. To do this, we first of all notice that, at sufficiently great distances from the body, the velocity depends only slightly on the coordinate $x$, and so we can regard $v_y(y, z)$ and $v_z(y, z)$ as the velocity of a two-dimensional flow, supposed independent of $x$. It is convenient to use as an auxiliary quantity the stream function (\S{}10), so that $v_z = \partial\psi/\partial y$, $v_y = -\partial\psi/\partial z$. Then
+\[F_x = \frac{1}{2}\rho \iint \left[ \left( \frac{\partial\psi}{\partial y} \right)^2 + \left( \frac{\partial\psi}{\partial z} \right)^2 \right] \dd y \dd z,\]
+where the integration over the vertical coordinate $y$ is from $+\infty$ to $y_1$ and from $y_2$ to $-\infty$, where $y_1$ and $y_2$ are the coordinates of the upper and lower boundaries of the wake (see Fig.~26, \S{}38). Since we have potential flow ($\nabla\times  \mathbf{v} = 0$) outside the wake, $\partial^2\psi/\partial y^2 + \partial^2\psi/\partial z^2 = 0$. Using the two-dimensional Green's formula, we thus find
+\[F_x = -\frac{1}{2}\rho \oint \psi (\partial\psi/\partial n) \dd l,\]
+where the integral is taken along a contour bounding the region of integration in the original integral, and $\partial/\partial n$ denotes differentiation in the direction of the outward normal to the contour. At infinity $\psi = 0$, and so the integral is taken round the cross-section of the wake by the $yz$-plane, giving
+\[F_x = \frac{1}{2}\rho \int \psi \left[ \left( \frac{\partial\psi}{\partial y} \right)_2 - \left( \frac{\partial\psi}{\partial y} \right)_1 \right] \dd z.\]
+Here the integration is over the width of the wake, and the difference in the brackets is the
+% Source PDF 196
+\origpage{187}%
+discontinuity of the derivative $\partial\psi/\partial y$ across the wake. Since $\partial\psi/\partial y = v_z = \partial\phi/\partial z$, we have
+\[\left(\frac{\partial\psi}{\partial y}\right)_2 - \left(\frac{\partial\psi}{\partial y}\right)_1 = \left(\frac{\partial\phi}{\partial z}\right)_2 - \left(\frac{\partial\phi}{\partial z}\right)_1 = \frac{\dd \Gamma}{\dd z},\]
+so that
+\[F_x = \frac{1}{2}\rho \int \psi (\dd \Gamma/\dd z)\dd z.\]
+Finally, we use a formula from potential theory,
+\[\psi = -\frac{1}{2\pi} \int \left[ \left(\frac{\partial\psi}{\partial n}\right)_2 - \left(\frac{\partial\psi}{\partial n}\right)_1 \right] \log r \, \dd l,\]
+where the integration is along a plane contour, $r$ is the distance from $\dd l$ to the point where $\psi$ is to be found, and the expression in brackets is the given discontinuity of the derivative of $\psi$ in the direction normal to the contour.\fn{This formula gives, in two-dimensional potential theory, the potential due to a charged plane contour with a charge density
+\[[(\partial\psi/\partial n)_2 - (\partial\psi/\partial n)_1]/2\pi.\]} In our case the contour of integration is a segment of the $z$-axis, so that we can write the value of the function $\psi(y, z)$ on the $z$-axis as
+\[\begin{aligned} \psi(0, z) &= \frac{1}{2\pi}\int \left[ \left(\frac{\partial\psi}{\partial y}\right)_1 - \left(\frac{\partial\psi}{\partial y}\right)_2 \right] \log|z - z'| \, \dd z' \\ &= -\frac{1}{2\pi} \int \frac{\dd \Gamma(z')}{\dd z'} \log|z - z'| \, \dd z'. \end{aligned}\]
+Finally, substituting this in $F_x$, we obtain the following formula for the induced drag:
+\[F_x = -\frac{\rho}{4\pi} \int_0^l \int_0^l \frac{\dd \Gamma(z)}{\dd z} \frac{\dd \Gamma(z')}{\dd z'} \log|z - z'| \, \dd z \, \dd z'\tag{47.4}\]
+(L. Prandtl 1918). The span of the wing is here denoted by $l_z = l$, and the origin of $z$ is at one end of the wing.
+
+If all the dimensions in the $z$-direction are increased by some factor ($\Gamma$ remaining constant), the integral (47.4) remains constant.\fn{To avoid misunderstanding, we should mention that it does not matter that the logarithm in the integrand is increased by a constant when the unit of length is changed. For the integral which differs from that in (47.4) by having a constant instead of $\log|z - z'|$ is zero, since
+\[\int (\dd \Gamma/\dd z)\dd z = \Gamma,\]
+and the definite integral is zero because $\Gamma$ vanishes at the edges of the wake.} This shows that the total induced drag on the wing remains of the same order of magnitude when its span is increased. In other words, the induced drag per unit length of the wing decreases with increasing length.\fn{In the limit of infinite span, the induced drag per unit length is zero. In reality, a small amount of drag remains, determined by the discharge through the wake (i.e.~the integral $\int \int v_x \dd y \dd z$), which we have neglected in deriving formula (47.3). This drag includes both the frictional drag and the remaining part due to dissipation in the wake.} Unlike the drag, the total lift force
+\[F_y = -\rho U \int \Gamma \dd z\tag{47.5}\]
+% Source PDF 197
+\origpage{188}%
+increases almost linearly with the span of the wing, and the lift per unit length is constant.
+
+The following method is convenient for the practical calculation of the integrals (47.4) and (47.5). Instead of the coordinate $z$, we introduce a new variable $\theta$, defined by
+\[z = \frac{1}{2}l(1 - \cos \theta) \quad (0 \leq \theta \leq \pi).\tag{47.6}\]
+The distribution of the velocity circulation is written as a Fourier series:
+\[\Gamma = -2Ul \sum_{n=1}^{\infty} A_n \sin n\theta.\tag{47.7}\]
+The condition that $\Gamma = 0$ at the ends of the wing ($z = 0$ and $l$, or $\theta = 0$ and $\pi$) is then fulfilled.
+
+Substituting the expression (47.7) in (47.5) and effecting the integration (using the orthogonality of the functions $\sin \theta$ and $\sin n\theta$ for $n \neq 1$), we obtain $F_y = \frac{1}{2}\rho U^2 \pi l^2 A_1$. Thus the lift force depends only on the first coefficient in the expansion (47.7). For the lift coefficient (46.2) we have
+\[C_y = \pi \lambda A_1,\tag{47.8}\]
+where $\lambda = l/l_x$ is the ratio of span to width of the wing.
+
+To calculate the drag, we rewrite formula (47.4), integrating once by parts:
+\[F_x = \frac{\rho}{4\pi} \int_0^l \int_0^l \Gamma(z) \frac{\dd\Gamma(z')}{\dd z'}\frac{\dd z'\,\dd z}{z-z'}.\tag{47.9}\]
+It is easily seen that the integral over $z'$ must be taken as a principal value. An elementary calculation, with the substitution (47.7),\fn{In integrating over $z'$ we need the integral
+\[P \int_0^\pi \frac{\cos n\theta'}{\cos \theta' - \cos \theta} \dd \theta' = \frac{\pi \sin n\theta}{\sin \theta}.\] In integrating over $z$ we use the fact that
+\[\begin{aligned} \int_0^\pi \sin n\theta \sin m\theta \dd \theta &= \frac{1}{2}\pi \quad (m = n), \\ &= 0 \quad (m \neq n). \end{aligned}\]} leads to the following formula for the induced drag coefficient:
+\[C_x = \pi \lambda \sum_{n=1}^{\infty} n A_n^2.\tag{47.10}\]
+The drag coefficient for a wing is defined as
+\[C_x = F_x / \frac{1}{2} \rho U^2 l_x l_z,\tag{47.11}\]
+being referred, like the lift coefficient, to unit area in the $xz$-plane.
+% Source PDF 198
+\origpage{189}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the least value of the induced drag for a given lift and a given span $l_z = l$.
+
+\solution It is clear from formulae (47.8) and (47.10) that the least value of $C_x$ for given $C_y$ (i.e.~for given $A_1$) is obtained if all $A_n$ for $n \neq 1$ are zero. Then
+\[C_{x,\min} = C_y^2 / \pi \lambda.\tag{1}\]
+The distribution of velocity circulation over the span is given by the formula
+\[\Gamma = -\frac{4}{\pi l} U l_x C_y \sqrt{[z(l-z)]}.\tag{2}\]
+If the span is sufficiently large, then the flow round any cross-section of the wing is approximately two-dimensional flow round a wing with infinite length and the same cross-section. In this case we can say that the circulation distribution (2) is obtained for a wing whose shape in the $xz$-plane is an ellipse with semi-axes $\frac{1}{2}l_x$ and $\frac{1}{2}l$.
+
+\section{The lift of a thin wing}
+
+The problem of calculating the lift force on a wing amounts, by Zhukovskii's theorem, to that of finding the velocity circulation $\Gamma$. A general solution of the latter problem can be given for a thin streamlined wing with infinite span, the cross-section being the same at every point. The method of solution given below is due to M. V. Keldysh and L. I. Sedov (1939).
+
+Let $y = \zeta_1(x)$ and $y = \zeta_2(x)$ be the equations of the lower and upper parts of the cross-sectional profile (Fig.~37). We suppose this profile to be thin, only slightly curved, and inclined at a small angle of attack to the main stream (the $x$-axis); that is, both $\zeta_1$, $\zeta_2$ themselves and their derivatives $\zeta_1'$, $\zeta_2'$ are small, i.e.~the normal to the profile contour is everywhere almost parallel to the $y$-axis. Under these conditions, we may suppose the perturbation $v$ in the fluid velocity, caused by the presence of the wing, to be everywhere (except in a small region near the rounded leading edge of the wing) small compared with the main-stream velocity $U$. The boundary condition at the surface of the wing is $v_y/U = \zeta'$ for $y = \zeta$. By virtue of the assumptions made, we can suppose this condition to hold for $y = 0$, and not for $y = \zeta$. Then we must have on the axis of abscissae between $x = 0$ and $x = l_x \equiv a$
+\[v_y = U\zeta_2'(x) \quad \text{for } y \rightarrow 0 +, \quad v_y = U\zeta_1'(x) \quad \text{for } y \rightarrow 0 -.\tag{48.1}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig037}
+  \caption{}\label{fig:37}
+\end{figure}
+
+In order to apply the methods of the theory of functions of a complex variable, we introduce the complex velocity $\dd w/\dd z = v_x - \ii v_y$ (cf.~\S{}10), which is an analytic function of the variable $z = x + \ii y$. In the present case this function must satisfy the conditions
+% Source PDF 199
+\origpage{190}%
+\[\left. \begin{aligned} \operatorname{im}(\dd w/\dd z) &= -U\zeta_2'(x) & \text{for } y \rightarrow 0+, \\ \operatorname{im}(\dd w/\dd z) &= -U\zeta_1'(x) & \text{for } y \rightarrow 0-, \end{aligned} \right\}\tag{48.2}\]
+on the segment (0, a) of the axis of abscissae.
+
+To solve the above problem, we first represent the required velocity distribution $\mathbf{v}(x, y)$ as a sum $\mathbf{v} = \mathbf{v}^+ + \mathbf{v}^-$ of two distributions having the following symmetry properties:
+\[\left. \begin{aligned} v^-_x(x, -y) &= v^-_x(x, y), & v^-_y(x, -y) &= -v^-_y(x, y), \\ v^+_x(x, -y) &= -v^+_x(x, y), & v^+_y(x, -y) &= v^+_y(x, y). \end{aligned} \right\}\tag{48.3}\]
+These properties of the separate distributions $\mathbf{v}^-$ and $\mathbf{v}^+$ do not violate the equation of continuity or that of potential flow, and, since the problem is linear, the two distributions may be sought separately.
+
+The complex velocity is correspondingly represented as a sum
+\[w' = w'_+ + w'_-,\]
+and the boundary conditions on the segment (0, a) for the two terms of the sum are
+\[\left. \begin{aligned} [\operatorname{im}w'_+]_{y \rightarrow 0+} &= [\operatorname{im}w'_+]_{y \rightarrow 0-} = -\frac{1}{2}U(\zeta_1' + \zeta_2'), \\ [\operatorname{im}w'_-]_{y \rightarrow 0+} &= -[\operatorname{im}w'_-]_{y \rightarrow 0-} = \frac{1}{2}U(\zeta_1' - \zeta_2'). \end{aligned} \right\}\tag{48.4}\]
+The function $w'_-$ can be determined at once by Cauchy's formula:
+\[w'_-(z) = \frac{1}{2\pi\ii } \oint_L \frac{w'_-(\xi)}{\xi - z} \dd \xi,\]
+where the integration in the plane of the complex variable $\xi$ is along a circle $L$ with small radius centred at the point $\xi = z$ (Fig.~38). The contour $L$ can be replaced by a circle $C'$ with infinite radius and a contour $C$ traversed clockwise; the latter can be deformed into the segment (0, a) twice over. The integral along $C'$ is zero, since $w'(z)$ vanishes at infinity. The integral along $C$ gives
+\[w'_- = -\frac{U}{2\pi} \int_0^a \frac{\zeta_2'(\xi) - \zeta_1'(\xi)}{\xi - z} \dd \xi.\tag{48.5}\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig038}
+  \caption{}\label{fig:38}
+\end{figure}
+
+% Source PDF 200
+\origpage{191}%
+Here we have used the boundary values (48.4) of the imaginary part of $w'_-$ on the segment $(0, a)$, and the fact that, by the symmetry conditions (48.3), the real part of $w'_-$ is continuous across this segment.
+
+To find the function $w'_+$, we have to apply Cauchy's formula, not to this function itself, but to the product $w'_+(z)g(z)$, where $g(z) = \sqrt{[z/(z-a)]}$, and the square root is taken with the plus sign for $z = x > a$. On the segment $(0, a)$ of the real axis, the function $g(z)$ is purely imaginary and discontinuous: $g(x+\ii 0) = -g(x-\ii 0) = -\ii\sqrt{[x/(a-x)]}$. It is clear from these properties of the function $g(z)$ that the imaginary part of the product $gw'_+$ is discontinuous across the segment $(0, a)$, while the real part is continuous, as with the function $w'_-$. Hence we have, exactly as in the derivation of formula (48.5),
+\[w'_+(z)g(z) = -\frac{U}{2\pi} \int_0^a \frac{\zeta_1'(\xi) + \zeta_2'(\xi)}{\xi - z} g(\xi + \ii 0) \dd \xi.\]
+Collecting the above expressions, we have the following formula for the velocity distribution in flow past a thin wing:
+\[\frac{\dd w}{\dd z} = -\frac{U}{2\pi\ii } \sqrt{\frac{z-a}{z}} \int_0^a \frac{\zeta_1'(\xi) + \zeta_2'(\xi)}{\xi - z} \sqrt{\frac{\xi}{a-\xi}} \dd \xi - \frac{U}{2\pi} \int_0^a \frac{\zeta_2'(\xi) - \zeta_1'(\xi)}{\xi - z} \dd \xi.\tag{48.6}\]
+Near the rounded leading edge (i.e.~for $z \rightarrow 0$), this expression in general becomes infinite, the approximation used above being invalid in this region. Near the pointed trailing edge (i.e.~for $z \rightarrow a$), the first term in (48.6) is finite, but the second term becomes infinite, though only logarithmically.\fn{This divergence disappears if $\zeta_1$ and $\zeta_2$ vanish as $(a-x)^k$, $k > 1$, near the trailing edge, i.e.~if the point at the trailing edge is a cusp.} This logarithmic singularity is due to the approximation used, and is removed by a more exact treatment; there is no power-law divergence at the trailing edge, in accordance with the Chaplygin condition. The fulfilment of this condition is achieved by an appropriate choice of the function $g(z)$ used above.
+
+Formula (48.6) immediately enables us to determine the velocity circulation $\Gamma$ round the wing profile. According to the general rule (see \S{}10), $\Gamma$ is given by the residue of the function $w'(z)$ at its simple pole $z = 0$. The required residue is easily found as the coefficient of $1/z$ in an expansion of $w'(z)$ in powers of $1/z$ about the point at infinity: $\dd w/\dd z = \Gamma/2\pi\ii z + \dots$, and $\Gamma$ is given by the simple formula
+\[\Gamma = U \int_0^a (\zeta_1' + \zeta_2') \sqrt{\frac{\xi}{a-\xi}} \dd \xi.\tag{48.7}\]
+We may point out that only the sum of the functions $\zeta_1$ and $\zeta_2$ appears here. The lift force is unchanged if the thin wing is replaced by a bent plate whose shape is given by the function $\frac{1}{2}(\zeta_1 + \zeta_2)$.
+
+For example, for a wing in the form of a thin plate with infinite length, inclined at a small angle of attack $\alpha$, we have $\zeta_1 = \zeta_2 = \alpha(a-x)$, and formula (48.7) gives $\Gamma = -\pi\alpha aU$. The lift coefficient for such a wing is $C_y = -\rho U \Gamma / \frac{1}{2} \rho U^2 a = 2\pi\alpha$.

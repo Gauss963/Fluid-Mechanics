@@ -14,7 +14,7 @@ for p in d:
     pix=z[i-1].get_pixmap()
     im=Image.frombytes('RGB',(pix.width,pix.height),pix.samples)
     left,top,right,bottom=ImageChops.invert(im).getbbox()
-    width=right-left+10;height=bottom-top+19
+    width=max(right-pix.width/2,pix.width/2-left)*2+9;height=bottom-top+19
     q=p.get_pixmap(matrix=fitz.Matrix(2.25,2.25),clip=(x-width/2,y-height,x+width/2,y))
     items[i]=(p.number+1,Image.frombytes('RGB',(q.width,q.height),q.samples))
 assert sorted(items)==list(range(1,len(items)+1))

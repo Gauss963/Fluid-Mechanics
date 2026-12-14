@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics,x=1.64cm,y=1.62cm]
+\draw[axisline](0,0)--(5.69,0)node[right]{$V_2$};
+\draw[axisline](0,0)--(0,6.53)node[left]{$p_2$};
+\draw[track]plot[domain=.94:2,samples=72] (\x,{6/\x});
+\draw[Guide,dashed,thick]plot[domain=2:2.5] (\x,{6/\x});
+\draw[FieldTeal,thick]plot[domain=2.5:3.618] (\x,{6/\x});
+\draw[FieldTeal,dashed,thick]plot[domain=3.618:5.53] (\x,{6/\x});
+\draw[guide](2,3)--(2,2.4)--(2.5,2.4);
+\draw[ForceRed,dashed](1.381966,4.34164)--(2,2.4)--(3.618034,1.65836);
+\foreach \x/\y/\k/\where in {2/2.4/1/below left,2/3/A/above right,2.5/2.4/A'/above right,1.381966/4.34164/O/right,3.618034/1.65836/O'/above}
+\fill[BodyBlue](\x,\y)circle(1.16pt)node[\where,black]{$\k$};
+\end{tikzpicture}

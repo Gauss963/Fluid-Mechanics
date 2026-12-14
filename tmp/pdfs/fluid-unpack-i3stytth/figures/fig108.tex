@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics,weak/.style={Guide,densely dotted,thick}]
+\foreach \y/\l/\a/\b in {0/a/-21/24,-5.63/b/-74/-56}{
+\begin{scope}[yshift=\y cm]
+\fill[pattern=north east lines,pattern color=Guide] (-4.14,0)--(0,0)--(\a:4.18)--++(-.21,-.21)--(0,-.21)--(-4.14,-.21)--cycle;
+\draw[track] (-4.14,0)node[below left,black]{$A$}--(0,0)node[above left,black]{$O$}--(\a:4.18)node[below,black]{$B$};
+\draw[weak] (0,0)--(57:4.02)node[above]{$a$} (0,0)--(\b:4.04)node[right]{$b$};
+\draw[AngleInk] (180:.55)arc(180:360+\a:.55);
+\node at (270+.5*\a:.92){$\beta$};
+\draw[FieldTeal,motion] (-4.21,1.65)--(1.07,1.65);
+\node at (-2.26,2.06){1};
+\node at (-3.01,-.99){(\l)};
+\end{scope}}
+\draw[FieldTeal,motion=.8] (1.07,1.65)..controls(2.39,1.65)and(2.83,1.26)..(4.48,.62);
+\node at (1.47,.87){2};\node at (3.18,.14){3};
+\draw[FieldTeal,motion=.78] (1.07,-3.98)..controls(3.21,-3.98)and(3.39,-5.24)..(4.72,-7.21);
+\node at (2.18,-5.76){2};\node at (1.29,-8.14){3};
+\end{tikzpicture}

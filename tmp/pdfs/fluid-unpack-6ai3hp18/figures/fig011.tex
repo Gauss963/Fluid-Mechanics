@@ -1,0 +1,24 @@
+\begin{tikzpicture}[mechanics]
+\foreach \k/\lab in {0/a,1/b,2/c}{
+ \begin{scope}[shift={({4.8*\k},0)}]
+ \node at (.82,1.45) {(\lab)};
+ \foreach \s in {-1,1}{
+  \begin{scope}[yscale=\s,rotate=30]
+   \foreach \x in {.08,.24,...,3.9}\draw[Guide,thin] (\x,0)--++(.14,.15);
+   \draw[very thick] (0,0)--(4,0);
+  \end{scope}}
+ \draw[Guide,dash dot] (0,0)--(4,0);
+ \draw[track] (-30:3.25) arc(-30:30:3.25);
+ \ifcase\k
+  \def\vel##1{.62*(1-(##1/30)*(##1/30))}
+ \or
+  \def\vel##1{.54*(1-(##1/30)*(##1/30))*(1+##1/12)}
+ \else
+  \def\vel##1{.68*(1-(##1/30)*(##1/30))*(1-(##1/17)*(##1/17))}
+ \fi
+ \draw[FieldTeal,thick] plot[domain=-30:30,samples=80] (\x:{3.25+\vel{\x}});
+ \foreach \a in {-26,-22,...,26}{
+  \pgfmathparse{abs(\vel{\a})>.116?1:0}
+  \ifnum\pgfmathresult=1\draw[vec,thin,>={Stealth[length=2.4pt]}] (\a:3.25)--(\a:{3.25+\vel{\a}});\fi}
+ \end{scope}}
+\end{tikzpicture}

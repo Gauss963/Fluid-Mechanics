@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-2.85,0)--(5.75,0)node[right]{$x$};
+\draw[axisline] (0,0)--(0,5.46)node[above]{$t$};
+\foreach \s in {0,1.03,2.06,3.09}\draw[track] (\s,0)--++(2.24,4.8);
+\foreach \s in {.51,1.08,1.82,2.46,3.1} \draw[FieldTeal] ({-.11*\s*\s},\s)--++({(.4667-.275*\s)*(5.05-\s)},5.05-\s);
+\draw[ForceRed,thick] plot[domain=0:4.36] ({-.11*\x*\x},\x);\node[rotate=-60,ForceRed] at (-1.21,2.28) {Piston};
+\node[fill=white,inner sep=1pt,align=center] at (-1.33,5.93){Simple\\wave};
+\node[above,BodyBlue] at (2.24,4.8){$x=c_0t$};
+\node[fill=white,inner sep=1pt,align=center] at (4.71,5.49){Gas at\\rest};
+\end{tikzpicture}

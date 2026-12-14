@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\s/\lab in {-1.25/-1/1,1.25/1/2}{
+ \path[section hatch] (\x,0) rectangle ++({.36*\s},10.6);
+ \draw[thick] (\x,10.6)--(\x,0) node[below] {$R_{\lab}$};}
+\begin{scope}
+ \clip (-1.25,0) rectangle (1.25,10.6);
+ \foreach \j/\s/\col in {0/-1/BodyBlue,1/1/FieldTeal,2/-1/BodyBlue,3/1/FieldTeal,4/-1/BodyBlue}{
+  \begin{scope}[shift={(0,{1.25+2.5*\j})},xscale=\s]
+   \foreach \a/\b/\r in {.35/.45/.34,.55/.70/.53,.76/.9/.66,.94/1.06/.55,1.1/1.19/.45}{
+    \draw[\col,thin,rounded corners=\r cm,postaction={decorate},decoration={markings,mark=at position .50 with {\arrow{Stealth[length=3.6pt]}},mark=at position .993 with {\arrow{Stealth[length=3.6pt]}}}]
+      (0,-\b)--(\a,-\b)--(\a,\b)--(-\a,\b)--(-\a,-\b)--cycle;
+   }
+  \end{scope}}
+\end{scope}
+\foreach \y in {0,2.5,5,7.5,10,10.6}\draw[Guide,thin] (-1.25,\y)--(1.25,\y);
+\end{tikzpicture}

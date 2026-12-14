@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y in {0,-2.9}{
+\fill[pattern=north east lines,pattern color=Guide] (4,\y)rectangle++(.25,2.1);
+\draw (4,\y)--++(0,2.1);
+\draw[alt] (.34,\y+1)--++(1,0) node[midway,above,black]{$2$};}
+\draw[track](1.68,0)--++(0,2.1);
+\draw[vec](1.68,1.23)--++(.68,0);
+\node at (2.98,1){1};
+\draw[track](2.65,-2.9)--++(0,2.1);
+\draw[vec](2.65,-1.71)--++(-.73,0);
+\node at (3.3,-1.89){3};
+\end{tikzpicture}

@@ -98,12 +98,10 @@ The expression on the right of the definition (39.26) is the amount by which the
 The quantitative formulae obtained above relate, of course, only to flow along a flat plate. The qualitative results, however, such as (39.11) and (39.12), hold for flow past bodies of any shape; in such cases $l$ is the dimension of the body in the direction of flow.
 
 We may make special mention of two cases of the boundary layer. If we have a plane disk, with large radius, rotating in the fluid about an axis perpendicular to its plane, then to
-
 \begin{figure}[htbp]
   \centering\input{figures/fig027}
   \caption{}\label{fig:27}
-\end{figure}
-
+\end{figure}%
 % Source PDF 171
 \origpage{162}%
 estimate the thickness of the boundary layer we must replace $U$ in (39.17) by $\Omega x$, where $\Omega$ is the angular velocity of rotation. We then find
@@ -152,7 +150,7 @@ In other words, the normal velocity component ceases to be small compared with t
 
 In order to simplify the subsequent discussion a little, we shall consider the two-dimensional problem of transverse flow past a body with infinite length. As usual, $x$ is the coordinate along the surface in the direction of flow, while $y$ is the distance from the surface of the body. Instead of a line of separation, we now have a point of separation, namely the intersection of the line of separation with the $xy$-plane; in the coordinates used, this is the point $x = \text{constant} \equiv x_0$, $y = 0$. Let $x < x_0$ be the region in front of the point of separation.
 
-According to the above results, we have for all \fn{Except$y = 0$, where we must always have $v_y = 0$ in accordance with the boundary conditions at the surface of the body.} $y$
+According to the above results, we have for all\fn{Except $y = 0$, where we must always have $v_y = 0$ in accordance with the boundary conditions at the surface of the body.} $y$
 \[v_y(x_0, y) = \infty.\tag{40.1}\]
 In Prandtl's equations, however, $v_y$ is a kind of parameter, which is usually of no interest (on account of its smallness) in investigating the flow in the boundary layer. Hence it is necessary to ascertain the properties of the function $v_x$ near the line of separation.
 
@@ -263,8 +261,7 @@ There is a fundamental difference between the neutral curves in Figs.~29a and 29
 \begin{figure}[htbp]
   \centering\input{figures/fig029}
   \caption{}\label{fig:29}
-\end{figure}
-
+\end{figure}%
 caused by the presence or absence of a point of inflexion on the velocity profile $v_x = v(y)$. Its origin may be traced mathematically by considering the stability problem for an ideal fluid (Rayleigh 1880).
 
 We substitute, in the equation (10.10) for two-dimensional flow of an ideal fluid, the stream function in the form
@@ -293,8 +290,7 @@ Let $A > 0$, as in Fig.~30. Since the first term in this equation is certainly p
 \begin{figure}[htbp]
   \centering\input{figures/fig030}
   \caption{}\label{fig:30}
-\end{figure}
-
+\end{figure}%
 second.\fn{The flow in the wave is steady with respect to the resonance particles; the energy exchange between them and the wave is therefore not zero when averaged over time (as it is for other particles relative to which the flow in the wave oscillates). It may also be noted that the above-mentioned direction of energy exchange corresponds to a tendency for the velocity gradient in the flow to decrease, and in this sense is equivalent to allowing for a very small viscosity.} Because the fluid is assumed incompressible, the number of particles reaching an element $\dd y$ of the width of the flow is proportional to $\dd y$; thus the number of particles with velocities in the range $\dd v$ is proportional to $\dd y = (\dd y/\dd v)\dd v = \dd v/v'(y)$, so that $1/v'(y)$ acts as a velocity distribution function. Consequently, for instability to occur, it is necessary that the function $1/v'(y)$ should increase, and $v'(y)$ decrease, as we pass the point $y_r$ from left to right. That is, we must have $v''(y_r) < 0$; since $v''$ is positive at $y_0$, the velocity profile must have a point of inflexion somewhere between $y_0$ and $y_r$.
 
 The case where $A < 0$ can be treated similarly, and gives the same result; here, the phase velocity of the wave and the velocity of the resonance particles are to the left.
@@ -458,26 +454,22 @@ The onset of turbulence in the boundary layer has an important effect on the who
 \begin{figure}[htbp]
   \centering\input{figures/fig033}
   \caption{}\label{fig:33}
-\end{figure}
-
+\end{figure}%
 contraction of the turbulent wake leads to a reduction of the drag force. Thus the onset of turbulence in the boundary layer at large Reynolds numbers is accompanied by a decrease in the drag coefficient, which falls off by a considerable factor over a relatively narrow range of Reynolds numbers near $10^5$. We shall call this phenomenon the \emph{drag crisis}. The decrease in the drag coefficient is so great that the drag itself, which for constant $C$ is proportional to the square of the velocity, actually diminishes with increasing velocity in this range of Reynolds numbers.\fn{The first departure from steady flow past a sphere ($\mathrm{R}$ in the neighbourhood of 50) is not accompanied by any discontinuity of the drag. This is because the transition is continuous in the case of soft self-excitation. A change in the nature of the flow could occur only if there were a kink on the $C(\mathrm{R})$ curve.}
 
 It may be mentioned that the degree of turbulence in the main stream affects the drag crisis; the greater the incident turbulence, the sooner the boundary layer becomes turbulent (i.e.~the smaller is $\mathrm{R}$ when this happens). The decrease in the drag coefficient therefore begins at a smaller Reynolds number, and extends over a wider range of $\mathrm{R}$.
 
 Figures 34 and 35 give experimentally obtained graphs showing the drag coefficient as a function of the Reynolds number $\mathrm{R} = Ud/\nu $ for a sphere with diameter $d$; Fig.~34 is plotted
-
 \begin{figure}[htbp]
   \centering\input{figures/fig034}
   \caption{}\label{fig:34}
-\end{figure}
-
+\end{figure}%
 % Source PDF 191
 \origpage{182}%
 \begin{figure}[htbp]
   \centering\input{figures/fig035}
   \caption{}\label{fig:35}
-\end{figure}
-
+\end{figure}%
 logarithmically. For very small $\mathrm{R}$ ($\ll 1$), the drag coefficient decreases according to $C = 24/\mathrm{R}$ (Stokes' formula). The decrease in $C$ continues more slowly as far as $\mathrm{R} \simeq 5 \times 10^3$, where $C$ reaches a minimum, beyond which it increases somewhat. In the range of Reynolds numbers $2 \times 10^4$ to $2 \times 10^5$, the law (45.2) holds, i.e.~$C$ is almost constant. The drag crisis occurs for $\mathrm{R}$ between $2 \times 10^5$ and $3 \times 10^5$, and the drag coefficient diminishes by a factor of 4 or 5.
 
 For comparison, we may give an example of flow in which there is no critical Reynolds number. Let us consider flow past a flat disk in the direction perpendicular to its plane. In this case the location of the separation is obvious from purely geometrical considerations: it is clear that separation occurs at the edge of the disk and does not move from there. Hence, as $\mathrm{R}$ increases, the drag coefficient of the disk remains constant, and there is no drag crisis.

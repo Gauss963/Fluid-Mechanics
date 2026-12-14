@@ -1,0 +1,21 @@
+\begin{tikzpicture}[mechanics]
+\draw[track,fill=BodyBlue!13] (0,1.02) .. controls (0,1.77) and (2.02,1.61) .. (3.2,1.12) .. controls (4.17,.73) and (4.81,.25) .. (5.8,0) .. controls (3.02,.04) and (0,.35) ..(0,1.02);
+\draw[Guide,dash dot] (-1.62,0)--(7.28,0) (5.8,0)--(-1.48,1.28);
+\draw[guide] (0,1.02)--(0,-.72) (5.8,0)--(5.8,-.72);
+\draw[dim] (0,0)--node[right,black] {$l_y$}(0,1.02);
+\draw[dim] (0,-.53)--node[midway,fill=white,text=black] {$l_x$}(5.8,-.53);
+\draw[ForceRed,<->] (-1,0) arc(180:170.026:6.8);
+\node[ForceRed] at (-.67,.59) {$\alpha$};
+\node at (6.8,-.43) {(a)};
+\begin{scope}[yshift=-2.55cm]
+\draw[track,fill=BodyBlue!13] (-.84,0) .. controls (-.84,.78) and (2.16,.91) .. (4.05,.59) .. controls (5.2,.39) and (5.98,.18) .. (6.72,0) .. controls (5.98,-.18) and (5.2,-.39) .. (4.05,-.59) .. controls (2.16,-.91) and (-.84,-.78) .. (-.84,0);
+\foreach \s in {-1,1}{
+ \begin{scope}[yscale=\s]
+ \foreach \h/\j in {.37/.88,.75/1.15}
+ \draw[alt] (-2.57,\h) .. controls (-.7,\h) and (.2,\j) .. (2.27,\j) .. controls (4.45,\j) and (5.24,\h) .. (8.26,\h);
+ \end{scope}}
+\draw[FieldTeal] (-2.57,0)--(-.84,0);
+\draw[alt] (6.72,0)--(8.26,0);
+\node at (7.2,-1.17) {(b)};
+\end{scope}
+\end{tikzpicture}

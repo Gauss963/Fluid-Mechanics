@@ -1,0 +1,23 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-.51,0)--(8.84,0)node[right]{$x$};
+\path[pattern=north east lines,pattern color=Guide,draw=BodyBlue,thick] (0,1.52)node[above]{$A$} ..controls(2.92,1.46)and(6.41,.62)..(8,0)node[above right]{$B$}..controls(5.86,.06)and(2.17,.65)..cycle;
+\draw[dim] (0,1.52)--(0,0)node[midway,left]{$l_y$};
+\draw[dim] (1.42,1.05)--(1.42,0)node[midway,right]{$\zeta_1(x)$};
+\draw[dim] (3.61,1.14)--(3.61,0)node[above=33pt]{$\zeta_2(x)$};
+\draw[dim](0,-.54)--(8,-.54)node[midway,fill=white]{$l_x$};
+\foreach \x in {0,8}\draw[guide](\x,0)--++(0,-.75);
+\node at(4,-1){(a)};
+\begin{scope}[yshift=-4.65cm]
+\path[pattern=north east lines,pattern color=Guide,draw=BodyBlue,thick] (1.56,0)node[left]{$A$}..controls(3.21,.11)and(4.35,-.08)..(6.13,-.68)node[right]{$B$}..controls(4.23,-.87)and(2.63,-.53)..cycle;
+\foreach \s/\a/\b in {1/a/b,-1/a'/b'}{
+\draw[guide](1.56,0)--++(.85,2.72*\s)node[above right]{$\a$};
+\draw[guide](6.13,-.68)--++(.85,2.72*\s)node[right]{$\b$};
+\foreach \y in {.53,1.06,1.59,2.12}{
+\draw[thin,FieldTeal,->](.24,\s*\y)--(1.56+.3125*\y,\s*\y)..controls(3+.3125*\y,\s*\y-.16+.19*\s)and(5+.3125*\y,\s*\y-.48+.19*\s)..(6.13+.3125*\y,\s*\y-.68)--(8.44,\s*\y-.68);}}
+\node[fill=white,inner sep=.5pt] at(.75,.23){$p{=}p_1$};
+\node[fill=white,inner sep=.5pt] at(7.52,-.4){$p{=}p_1$};
+\node[fill=white,inner sep=1pt] at(4.43,1.28){$p<p_1$};
+\node[fill=white,inner sep=1pt] at(4.43,-1.73){$p>p_1$};
+\node at(4,-3.69){(b)};
+\draw[FieldTeal,thin](.24,0)--(1.56,0) (6.13,-.68)--(8.44,-.68);\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[mechanics,font=\footnotesize]
+\draw[axisline](0,-3.04)--(0,3.21)node[right]{$y$};
+\draw[Guide](-1.76,0)--(1.95,0);
+\draw[FieldTeal,dash dot,thick](0,0)..controls(-.02,1.36)and(-.21,2.18)..(-.57,3.12);
+\draw[track](0,0)..controls(.06,-.98)and(.32,-2.21)..(.82,-2.93);
+\draw[ForceRed,dashed](0,0)..controls(-.09,-1.4)and(-.42,-2.17)..(-1.09,-2.92);
+\node[above left]at(0,.05){Supersonic};\node[below left]at(0,0){region};
+\node[above right]at(0,.05){Subsonic};\node[below right]at(0,0){region};
+\node at(-1.63,-3.19){(a)};
+\draw[FieldTeal,dash dot,thick] (1.24,-1.62)--++(.88,0)node[right,black]{Sonic line};
+\draw[track] (1.24,-2.07)--++(.88,0)node[right,black]{Shock wave};
+\draw[ForceRed,dashed] (1.24,-2.52)--++(.88,0)node[right,black]{Characteristic};
+\begin{scope}[xshift=6.41cm]
+\draw[track,motion=.22](-.82,1.21)..controls(-.48,.91)and(-.22,.48)..(0,0)..controls(.45,-.98)and(.28,-1.91)..(-.23,-2.78);
+\draw[FieldTeal,dash dot,thick] (0,0)to[bend right=16](-.56,2.36);
+\node[left,align=center]at(-.24,-.39){Supersonic\\region};
+\node[right,align=center]at(.45,-.39){Subsonic\\region};
+\node at(.22,-3.09){(b)};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,6 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(3.94,0) node[below] {$V$};
+\draw[axisline] (0,0)--(0,4.54) node[left] {$p$};
+\draw[track] (.75,4.32).. controls (.8,3.71) and (.85,3.49)..(.94,3.18).. controls (1.3,1.94) and (1.45,.89)..(2.73,.51).. controls (3.01,.427) and (3.23,.38)..(3.62,.36);
+\draw[ForceRed,dashed] (.94,3.18) node[pt,label=right:{$p_2,V_2$}] {}--(2.73,.51) node[pt,label=above right:{$p_1,V_1$}] {};
+\end{tikzpicture}

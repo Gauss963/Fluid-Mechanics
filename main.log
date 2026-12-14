@@ -1,5 +1,5 @@
 **
-(current.tex
+(main.tex
 LaTeX2e <2021-11-15> patch level 1
 L3 programming layer <2022-02-24> (book.cls
 Document Class: book 2021/10/04 v1.4n Standard LaTeX document class
@@ -885,8 +885,8 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 \Hy@SectionHShift=\skip66
 )
 \c@problem=\count358
- (current.aux (cover.aux))
-\openout1 = `current.aux'.
+ (main.aux (cover.aux))
+\openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 136.
 LaTeX Font Info:    ... okay on input line 136.
@@ -913,6 +913,7 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 136.
 LaTeX Font Info:    ... okay on input line 136.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 136.
 LaTeX Font Info:    ... okay on input line 136.
+
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
 *geometry* verbose mode - [ preamble ] result:
@@ -981,9 +982,9 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 LaTeX Info: Redefining \ref on input line 136.
 LaTeX Info: Redefining \pageref on input line 136.
 LaTeX Info: Redefining \nameref on input line 136.
- (current.out) (current.out)
+ (main.out) (main.out)
 \@outlinefile=\write4
-\openout4 = `current.out'.
+\openout4 = `main.out'.
 
 Package hyperref Info: Option `pageanchor' set `false' on input line 141.
 \openout2 = `cover.aux'.
@@ -1205,21 +1206,21 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 66.
  [4
 
-]) (current.toc [5
+]) (main.toc [5
 
 
-] [6])
+] [6] [7])
 \tf@toc=\write5
-\openout5 = `current.toc'.
+\openout5 = `main.toc'.
 
 
-(preface [7] [8
+(preface [8] [9
 
-]) (biography [9
+]) (biography [10
 
-] [10
+] [11
 
-]) (notation [11]) [12
+]) (notation [12]) [13
 
 ] (chapter1
 Chapter I.
@@ -1252,7 +1253,7 @@ Chapter III.
 [110] (figures/fig020) [111] [112] [113] (figures/fig021) [114] [115] [116]
 [117] (figures/fig022) [118] [119] (figures/fig023) [120] [121] [122] [123]
 [124] [125] [126] [127] [128] [129] [130] [131] [132] [133] [134] [135]
-[136] [137] (figures/fig024) [138] (figures/fig025) [139] [140] [141] [142]
+[136] (figures/fig024) [137] [138] (figures/fig025) [139] [140] [141] [142]
 (figures/fig026) [143] [144]) (chapter4 [145]
 Chapter IV.
 [146
@@ -1324,13 +1325,10 @@ Chapter X.
 [357] (figures/fig081) [358] [359] [360] [361] (figures/fig082) [362]
 (figures/fig083) [363] (figures/fig084) [364] [365] (figures/fig085) [366]
 (figures/fig086) (figures/fig087) [367] [368] [369] [370] (figures/fig088)
-[371] (figures/fig089) [372] (figures/fig090) [373] [374] [375] [376]
-(figures/fig091) [377] (figures/fig092) (figures/fig093) [378] [379] [380]
-[381] (figures/fig094) [382] [383] (figures/fig095) [384] [385]
-Overfull \vbox (1.99866pt too high) has occurred while \output is active []
-
-
-[386] [387]) (chapter11 [388]
+[371] (figures/fig089) (figures/fig090) [372] [373] [374] [375] [376]
+(figures/fig091) (figures/fig092) (figures/fig093) [377] [378] [379] [380]
+[381] (figures/fig094) [382] [383] (figures/fig095) [384] [385] [386] [387])
+(chapter11 [388]
 Chapter XI.
 [389
 
@@ -1340,10 +1338,41 @@ Chapter XI.
 (figures/fig105) [400] (figures/fig106) (figures/fig107) [401] (figures/fig108)
 [402] [403] (figures/fig109) (figures/fig110) [404] (figures/fig111)
 (figures/fig112) [405] (figures/fig113) [406] (figures/fig114) [407] [408])
-[409] (index [410
+(chapter12 [409]
+Chapter XII.
+[410
+
+] [411] [412] [413] (figures/fig115) [414] (figures/fig116) [415] [416]
+[417] [418] [419] (figures/fig117) [420] (figures/fig118) [421] [422] [423]
+(figures/fig119) [424] [425] (figures/fig120) [426] (figures/fig121) [427]
+[428] (figures/fig122) [429] (figures/fig123) [430] [431] [432] (figures/fig124
+) [433] (figures/fig125) [434] [435] [436] (figures/fig126) [437] [438])
+(chapter13 [439]
+Chapter XIII.
+(figures/fig127) [440
+
+] [441] (figures/fig128) [442] [443] [444] [445] [446]
+[447] [448] (figures/fig129) [449] [450] [451] [452] [453] (figures/fig130)
+[454]) (chapter14 [455]
+Chapter XIV.
+[456
+
+] [457] [458] (figures/fig131) [459] [460] [461] (figures/fig132) [462]
+[463] [464] [465] (figures/fig133) [466] [467] [468] (figures/fig134) [469]
+[470] (figures/fig135) [471] (figures/fig136) [472] [473] [474] [475])
+(chapter15 [476]
+Chapter XV.
+[477
+
+] [478] [479] [480] [481] [482] [483] [484]) (chapter16 [485]
+Chapter XVI.
+[486
+
+] [487] [488] [489] [490] [491] [492] [493] [494] [495] [496] [497]
+[498] [499] [500]) [501] (index [502
 
 
-] [411] [412]
+] [503] [504]
 LaTeX Font Info:    Calculating math sizes for size <9.5> on input line 372.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <9.5> on input line 372.
@@ -1351,8 +1380,9 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <6.64996> on input line 372.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <4.75> on input line 372.
- [413] [414] [415]) [416] (current.aux (cover.aux))
-Package rerunfilecheck Info: File `current.out' has not changed.
-(rerunfilecheck)             Checksum: BADE8BF6D3B23827BAA743779AB7F2D7;26466.
+ [505] [506] [507]) [508]
+(main.aux (cover.aux))
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 58EE7BA4B08E25A7AA30D7EF5C1FF5F1;34877.
  )
-Output written on current.xdv (430 pages, 12757992 bytes).
+Output written on main.xdv (523 pages, 15612512 bytes).

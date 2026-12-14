@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics,scale=1.18]
+\draw[axisline] (-.17,0)--(4.35,0) node[pos=.63,below=16pt] {$V_2/V_1$};
+\draw[axisline] (0,-.37)--(0,4.31) node[pos=.63,left=17pt] {$p_2/p_1$};
+\foreach \i in {1,...,4}{
+\draw (\i,.07)--(\i,0) node[below=3pt] {$\i$};
+\draw (.07,\i)--(0,\i) node[left] {$\i$};}
+\draw[guide] (0,1)--(1,1)--(1,0);
+\draw[guide] (.16667,-.3)--(.16667,4.1) (0,-.16667)--(4.17,-.16667);
+\node[above right,inner sep=1pt] at (.16667,0) {$\frac16$};
+\node[left] at (0,-.2) {$-\frac16$};
+\draw[track] plot[samples=65,domain=.4:1] (\x,{(6-\x)/(6*\x-1)});
+\draw[FieldTeal,dashed,thick] plot[samples=65,domain=1:4] (\x,{(6-\x)/(6*\x-1)});
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[track,motion] (-2.58,-4.1)--(1.27,-.71);
+\draw[track,motion] (0,0)--(3.12,2.21);
+\draw[track,motion] (0,0)--(3.29,-1.84);
+\draw[ForceRed,dashed] (-4.1,-.15)--(0,0)--(3.52,1.14) (0,0)--(-3.44,-3.23);
+\draw[FieldTeal,motion] (-4.1,.72)--(1.22,.865);
+\draw[FieldTeal,motion] (1.22,.865)--(3.63,1.72);
+\draw[FieldTeal,motion] (1.27,-.71)--(3.62,.04);
+\foreach \x/\y/\l in {-3.2/-1.1/1,.98/-2.31/2,3/-.73/3,3.58/2.19/4,-.51/1.37/5}\node at (\x,\y){\l};
+\end{tikzpicture}

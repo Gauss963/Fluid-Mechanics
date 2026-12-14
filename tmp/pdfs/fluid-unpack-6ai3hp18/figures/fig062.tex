@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\draw[track] plot[samples=130,domain=-2.75:2.75,variable=\t] ({-.83*cos(117*\t)},\t);
+\foreach \a in {-1,0,1}{
+\pgfmathsetmacro{\yy}{.39*\a}
+\pgfmathsetmacro{\xx}{-.83*cos(117*\yy)}
+\draw[alt] (\xx-.7,\yy+.65*\a)--(\xx,\yy);
+\draw[vec] (-\xx-.69,1.53846+\yy-.305*\a)--(-\xx,1.53846+\yy);}
+\end{tikzpicture}

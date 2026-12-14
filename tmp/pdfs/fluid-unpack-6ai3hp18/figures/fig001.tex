@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\path[fill=BodyBlue!7] (0,0) circle (.86);
+\path[section hatch] (0,0) circle (.86);
+\draw[track] (0,0) circle (.86);
+\foreach \s in {1,-1}{
+ \begin{scope}[yscale=\s]
+  \draw[FieldTeal,thick] (0,.86) .. controls (.83,.86) and (1.49,1.24) .. (2.36,1.24);
+  \foreach \a/\b/\c in {.16/1.49/.86,.53/1.78/1.19,.90/2.16/1.59}
+   \draw[track,motion=.36] (-3.7,\a) .. controls (-1.05,\a+.12) and (-1.37,\b-.16) .. (2.36,\b);
+ \end{scope}}
+\end{tikzpicture}

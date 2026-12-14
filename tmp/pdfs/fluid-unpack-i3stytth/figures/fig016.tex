@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (0,-3.3)--(0,2.65) node[left] {$\gamma_1$}
+ (0,0)--(5.35,0) node[right] {$k$};
+\draw[ForceRed,thick] plot[domain=-1.4:1.4] ({2.4+\x},{.87-.66*(\x)*(\x)}) ;\node[above] at (2.4,.92) {$\mathrm R>\mathrm R_{\rm cr}$};
+\draw[track] plot[domain=-1.18:1.18] ({2.4+\x},{-1.12*(\x)*(\x)}) node[right] {$\mathrm R=\mathrm R_{\rm cr}$};
+\draw[FieldTeal,thick] plot[domain=-1:1] ({2.4+\x},{-1.25-1.55*(\x)*(\x)}) node[right] {$\mathrm R<\mathrm R_{\rm cr}$};
+\end{tikzpicture}

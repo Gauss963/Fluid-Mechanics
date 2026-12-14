@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\l in {0/a,-3.7/b,-7.4/c}{
+\draw[axisline] (0,\y-1.6)--(0,\y+1.6);
+\draw[axisline] (0,\y)--(7.5,\y)node[right]{$x$};
+\node at (1.43,\y-.63) {(\l)};}
+\node[rotate=90] at (-.46,-3.7) {$\rho-\rho_0$};
+\draw[track] (0,-.37)..controls(1.8,1.92)and(1.96,1.92)..(3.45,0)..controls(5,-1.88)and(5.36,-1.88)..(7,.32);
+\draw[track] (.18,-3.97)..controls(3.46,-1.77)and(3.45,-1.77)..(3.6,-3.7)..controls(3.75,-5.63)and(3.74,-5.63)..(7,-3.46);
+\draw[track] (.18,-7.67)..controls(1.56,-6.82)and(3.14,-6.14)..(3.6,-6.08) (3.6,-8.72)..controls(4.06,-8.66)and(5.64,-7.98)..(7,-7.13);
+\draw[ForceRed,thick] (3.6,-6.08)--(3.6,-8.72);
+\draw[FieldTeal,dashed] (3.6,-6.08)..controls(5.06,-5.89)and(4.08,-6.89)..(3.6,-7.4)..controls(3.12,-7.91)and(2.14,-8.91)..(3.6,-8.72);
+\end{tikzpicture}

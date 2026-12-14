@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-1.49,0)--(6,0)node[right]{$\eta$};
+\draw[axisline] (0,-3.51)node[below]{$B'$}--(0,3.61)node[above]{$\theta$}node[right]{$B$};
+\node[below left] at (0,0){$O$};
+\foreach \s/\p in {1/{},-1/'}{
+\begin{scope}[yscale=\s]
+\draw[track]plot[domain=0:5](\x,{.28*\x^1.5})node[right]{$D\p$};
+\filldraw[ForceRed,pattern=north east lines,pattern color=ForceRed!65] (0,0)..controls(2,.01)and(3.71,1)..(5.31,2.11)--(5.31,1.19)..controls(3.69,.39)and(1.39,0)..(0,0);
+\node[right] at (5.34,1.63) {$F\p$};
+\end{scope}}
+\end{tikzpicture}

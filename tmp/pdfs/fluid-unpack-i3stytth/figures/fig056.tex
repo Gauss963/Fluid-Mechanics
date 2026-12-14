@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(3.94,0) node[below] {$V$};
+\draw[axisline] (0,0)--(0,4.54) node[left] {$p$};
+\coordinate (O) at (1.6,3.55);
+\coordinate (I) at (2.55,.65);
+\draw[track] (.72,4.04).. controls (1.16,4) and (1.486,3.898).. (O)..controls (1.79,2.97) and (1.27,1.49).. (I).. controls (2.87,.44) and (3.23,.29)..(3.59,.23);
+\draw[ForceRed,dashed] ($(O)!-.29!(I)$)--(O) node[pt,label=right:$O$] {}--(I) node[pt,label=above right:$1$] {};
+\end{tikzpicture}

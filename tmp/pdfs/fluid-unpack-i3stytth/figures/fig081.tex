@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\l/\x/\v/\h in {0/a/-1.38/{-v}/2.02,-3.95/b/1.37/v/1.8}{
+\begin{scope}[yshift=\y cm]
+\draw[axisline] (-2,0)--(5.75,0)node[right]{$x$};
+\draw[axisline] (0,0)--(0,2.61)node[above]{$\v$};
+\fill[pattern=north east lines,pattern color=Guide](\x,0)rectangle++(-.25,\h);
+\draw (\x,\h)--(\x,0);
+\node[below] at (4.76,0) {$c_0t$};
+\node at (-2.45,1.5){(\l)};
+\end{scope}}
+\draw[track] (-1.38,2.02) ..controls(.2,1.06)and(2.89,.36)..(4.76,0);
+\draw[track] (1.37,-2.15)..controls(3.13,-2.26)and(4.25,-3.16)..(4.76,-3.95);
+\node[below] at (-1.38,0) {$-at^2/2$};
+\node[below] at (1.37,-3.95) {$at^2/2$};
+\end{tikzpicture}

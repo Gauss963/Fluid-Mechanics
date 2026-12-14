@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(3.94,0) node[below] {$V$};
+\draw[axisline] (0,0)--(0,4.54) node[left] {$p$};
+\draw[track] (3.58,.59).. controls (3.45,.62) and (3.33,.655)..(3.2,.69)
+.. controls (2.42,.9) and (1.07,1.25)..(1.07,2.44)
+.. controls (1.07,2.8) and (1.23,3.12)..(1.43,3.12)
+.. controls (1.52,3.12) and (1.54,3.106)..(1.61,3.08)
+.. controls (1.73,3.035) and (1.78,2.98).. (1.9,2.98)
+.. controls (2.15,2.98) and (2.28,3.59).. (2.34,4.26);
+\draw[ForceRed,dashed] (1.61,3.08) node[pt,label=above right:2] {}--(3.2,.69) node[pt,label=above right:1] {};
+\draw[guide] (1.77,1.075)--(3.2,.69);
+\node[pt,label=above left:$a$] at (1.43,3.12) {};
+\node[pt,label=right:$b$] at (1.9,2.98) {};
+\end{tikzpicture}

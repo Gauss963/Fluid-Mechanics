@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\path[section hatch] (0,0)--(5.6,0)--(5.6,-.2)--(-.14,-.2)--(2.21,4.93)--(2.4,4.84)--cycle;
+\draw[very thick] (2.4,4.84)--(0,0)--(5.6,0);
+\draw[AngleInk] (.68,0) arc(0:63.6:.68) node[midway,right=2pt] {$\alpha$};
+\draw[track,->] (5.6,.15) .. controls (.28,.15) and (.78,.68) .. (2.53,4.83);
+\draw[track,->] (5.6,.44) .. controls (2.48,.44) and (1.99,2.38) .. (2.88,4.59);
+\foreach \i in {0,...,3}{
+ \draw[track,->] (5.6,{.88+.42*\i}) .. controls ({4.28+.33*\i},{1.04+.42*\i}) and ({2.65+.51*\i},{2.33+.12*\i}) .. ({3.26+.36*\i},{4.39-.19*\i});}
+\end{tikzpicture}

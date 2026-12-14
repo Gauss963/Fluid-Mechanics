@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-3.22,0)--(5.42,0)node[below]{$x$};
+\draw[axisline] (0,-3.45)--(0,4.66)node[left]{$y$};
+\fill[pattern=north west lines,pattern color=Guide] (0,0)--(4.2,2.85)--(4.2,2.59)--(.34,0)--(4.2,-1.08)--(4.2,-1.32)--cycle;
+\draw[track] (4.2,2.85)node[right]{$A$}--(0,0)node[below left]{$O$}--(4.2,-1.32)node[right]{$B$};
+\draw[track] (2.07,4.37)--(0,0)--(3.11,-3.02);
+\draw[FieldTeal,motion] (-3.13,2.46)--(1.165,2.46);
+\draw[FieldTeal,motion] (1.165,2.46)--(3.91,4.32);
+\draw[FieldTeal,motion] (-3.13,-1.71)--(1.761,-1.71);
+\draw[FieldTeal,motion] (1.761,-1.71)--(4.25,-2.49);
+\draw[AngleInk] (1.32,0)arc(0:34.16:1.32);
+\draw[AngleInk] (2.1,0)arc(0:64.66:2.1);
+\node[AngleInk] at (1.65,.41){$\chi$};\node[AngleInk] at (2.4,.69){$\phi$};
+\node at (-2.26,1.47){1};\node at (2.44,2.44){2};\node at (3.24,-1.52){3};
+\end{tikzpicture}

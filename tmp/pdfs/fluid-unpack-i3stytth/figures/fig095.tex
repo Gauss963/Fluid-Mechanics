@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics,x=5.1cm,y=7.1cm]
+\draw[axisline] (0,0)--(1.29,0)node[right]{$V$};
+\draw[axisline] (0,0)--(0,1.16)node[right]{$Z$};
+\draw[track] plot[domain=0:1,samples=85] (\x,{(1-\x)^2});
+\draw[FieldTeal,thick] plot[domain=.257:.985,samples=155] (\x,{\x*(1-\x)*(1.39431-\x)/(3*\x-.5633)});
+\draw[ForceRed,dashed,thick] (0,0) ..controls(.28,.008)and(.5,.053)..(.65352,.12005)..controls(.738,.155)and(.795,.175)..(.83333,.19444);
+\draw[ForceRed,fill=white] (.83333,.19444) circle(1.55pt)node[above right]{$Y$};
+\foreach \x/\y in {.430975/.32379,.65352/.12005} \fill[Guide] (\x,\y)circle(1.5pt);
+\node[BodyBlue]at(.056,.7){1};\node[BodyBlue]at(.67,.222){1};
+\node[FieldTeal]at(.331,.76){2};\node[FieldTeal]at(.37,.196){2};\node[FieldTeal]at(.99,.081){2};
+\end{tikzpicture}

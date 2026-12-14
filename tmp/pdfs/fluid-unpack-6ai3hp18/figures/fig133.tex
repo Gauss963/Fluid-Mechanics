@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\l/\b/\x in {0/a/0/1.72,-3.4/b/-.84/1.26}{
+\begin{scope}[yshift=\y cm]
+\draw[axisline](0,0)--(5.99,0)node[right]{$x/t$};
+\draw[axisline](0,\b-.18)--(0,2.21)node[left]{$v$};
+\draw[track](0,\b)--(\x,0)--(3.78,1.79)--(3.78,0);
+\node[below right,inner sep=1.3pt]at(\x,0){$c_0$};\node[below]at(3.78,0){$v_1$};
+\node at(2.9,-.82){(\l)};
+\end{scope}}
+\end{tikzpicture}

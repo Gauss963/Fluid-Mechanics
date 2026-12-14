@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[track] (-2.58,3.08)..controls(-.93,2.18)and(1.14,.21)..(2.16,-3.36)node[below right]{Sonic line};
+\draw[FieldTeal,motion=.31,motion=.82](-1.96,4.83)node[above]{Streamline}..controls(-1.41,2.94)and(-1.39,.76)..(-1.81,-1.76);
+\draw[FieldTeal,motion=.74](.37,-3.23)..controls(1.16,-1.09)and(1.64,.41)..(1.28,2.82);
+\foreach \x/\y/\a in {-1.587/2.41/-38,1.086/-.69/-62}{
+\begin{scope}[shift={(\x,\y)}]
+\draw[ForceRed,dashed] (0,0)..controls(.7,0)and(1.83,.18)..(3.25,1.36) (0,0)..controls(1,-.28)and(2.2,-.79)..(2.89,-2.21);
+\end{scope}}
+\node[rotate=27,ForceRed] at (.72,3.76){Characteristic};
+\draw[AngleInk] (-.97,2.43)arc(0:89:.61)node[midway,above right]{$\frac{\pi}{2}$};
+\end{tikzpicture}

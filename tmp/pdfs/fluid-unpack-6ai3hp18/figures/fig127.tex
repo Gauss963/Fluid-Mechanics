@@ -1,0 +1,18 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\l/\u in {0/a/1.74,6/b/1.14}{
+\begin{scope}[shift={(\x,0)}]
+\foreach \s in {-1,1}{
+\begin{scope}[yscale=\s]
+\path[pattern=north east lines,pattern color=Guide] (0,0)..controls(.16*\x/6,.55-.044*\x)and(1.31,.72)..(2.49,.84)--(2.49,0)--cycle;
+\draw[Guide,thick] (0,0)..controls(.16*\x/6,.55-.044*\x)and(1.31,.72)..(2.49,.84);
+\draw[track] plot[domain=0:4.17,variable=\t]({1.38*(\t/4.17)^1.59-.69+.115*\x},\t);
+\foreach \y in {.72,1.44,2.16,2.88,3.6}{
+\pgfmathsetmacro{\b}{1.38*(\y/4.17)^1.59-.69+.115*\x}
+\draw[FieldTeal,thin,->] (-\u,\y)--(\b,\y)..controls(\b+.47,\y+.23)and(1.61,\y+.47)..(2.58,\y+.59);}
+\end{scope}}
+\draw[FieldTeal,thin](-\u,0)--(0,0);
+\node at (.61,-4.58){(\l)};
+\end{scope}}
+\draw[guide](-.42,1.5)..controls(-.05,.24)and(-.05,-.24)..(-.42,-1.5);
+\node[above left]at(-.69,0){$A$};\node[above left,inner sep=1pt,fill=white]at(-.08,0){$O$};
+\end{tikzpicture}
